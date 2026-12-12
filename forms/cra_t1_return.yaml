@@ -1,0 +1,109 @@
+# Canada Revenue Agency (CRA) T1 Income Tax and Benefit Return — Formal Specification
+# Paired with CanadianTaxLean/Common/Currency.lean & CanadianTaxLean/T1Form/ScheduleT1.lean
+# (Mirrors emmilco/us-tax-model YAML + Lean 4 verification architecture for IRS Form 1040)
+
+form: CRA_T1_GENERAL
+jurisdiction: CA-FED
+statute: "Income Tax Act, RSC 1985, c 1 (5th Supp)"
+currency_unit: integer_cents
+
+steps:
+  - step: 2
+    name: Total Income
+    lines:
+      - line: 10100
+        label: Employment income (T4 box 14)
+        ita_authority: "ITA s. 5(1), s. 6(1)"
+        op: input_nonneg
+      - line: 12000
+        label: Taxable amount of dividends (eligible @ 138% + other than eligible @ 115%)
+        ita_authority: "ITA s. 82(1)(a)-(b)"
+        op: gross_up_dividends
+      - line: 12600
+        label: Net rental income (or loss)
+        ita_authority: "ITA s. 9(1)-(2), s. 20(1)(a)"
+        op: signed_input
+      - line: 12700
+        label: Taxable capital gains (Schedule 3 line 19900, floored at 0)
+        ita_authority: "ITA s. 3(b), s. 38(a)-(b)"
+        op: subtract_floor0
+      - line: 13500
+        label: Net business income (or loss) (Form T2125)
+        ita_authority: "ITA s. 9(1)-(2), s. 18(1)(a)"
+        op: signed_input
+      - line: 15000
+        label: Total income
+        ita_authority: "ITA s. 3(a)-(b) (Note: T1 nets signed 12600/13500 early; see ScheduleT1.lean)"
+        op: sum
+
+  - step: 3
+    name: Net Income
+    lines:
+      - line: 20800
+        label: RRSP deduction
+        ita_authority: "ITA s. 60(i)"
+        op: input_nonneg
+      - line: 21400
+        label: Child care expenses (Form T778)
+        ita_authority: "ITA s. 63"
+        op: input_nonneg
+      - line: 21700
+        label: Allowable business investment loss (ABIL)
+        ita_authority: "ITA s. 3(d), s. 38(c), s. 39(1)(c)"
+        op: input_nonneg
+      - line: 22900
+        label: Other employment expenses
+        ita_authority: "ITA s. 8(1), s. 8(2)"
+        op: input_nonneg
+      - line: 23600
+        label: Net income
+        ita_authority: "ITA s. 3(c)-(f)"
+        op: subtract_floor0
+
+  - step: 4
+    name: Taxable Income
+    lines:
+      - line: 24900
+        label: Security options deductions
+        ita_authority: "ITA s. 110(1)(d)"
+        op: input_nonneg
+      - line: 25200
+        label: Non-capital losses of other years
+        ita_authority: "ITA s. 111(1)(a)"
+        op: input_nonneg
+      - line: 25300
+        label: Net capital losses of other years (capped at Line 12700)
+        ita_authority: "ITA s. 111(1)(b), s. 111(1.1)"
+        op: min_with_line_12700
+      - line: 25400
+        label: Capital gains deduction (LCGE)
+        ita_authority: "ITA s. 110.6"
+        op: input_nonneg
+      - line: 26000
+        label: Taxable income
+        ita_authority: "ITA s. 2(2)"
+        op: subtract_floor0
+
+  - step: 5
+    name: Federal Tax
+    lines:
+      - line: 30000
+        label: Basic personal amount (Federal Worksheet phase-out $15,000 -> $12,298)
+        ita_authority: "ITA s. 118(1), s. 118(1.1)"
+        op: bpa_worksheet
+      - line: 35000
+        label: Total federal non-refundable tax credits (@ 14% appropriate percentage)
+        ita_authority: "ITA s. 118(1), s. 248(1)"
+        op: apply_rate_14pct
+      - line: 40400
+        label: Federal tax on taxable income (5-bracket schedule)
+        ita_authority: "ITA s. 117(2)(a)-(e)"
+        op: bracket_schedule
+      - line: 40425
+        label: Federal dividend tax credit (6/11 eligible gross-up + 9/13 non-eligible gross-up)
+        ita_authority: "ITA s. 121(a)-(b)"
+        op: dividend_tax_credit
+      - line: 42000
+        label: Net federal tax (subject to Form T691 Alternative Minimum Tax)
+        ita_authority: "ITA s. 117, s. 127.5"
+        op: max_with_amt

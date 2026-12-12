@@ -1,0 +1,351 @@
+{
+  "court": "Tax Court of Canada (TCC)",
+  "total_decisions": 8149,
+  "decisions_by_year": [
+    {
+      "year": 2003,
+      "count": 668
+    },
+    {
+      "year": 2004,
+      "count": 687
+    },
+    {
+      "year": 2005,
+      "count": 659
+    },
+    {
+      "year": 2006,
+      "count": 556
+    },
+    {
+      "year": 2007,
+      "count": 557
+    },
+    {
+      "year": 2008,
+      "count": 569
+    },
+    {
+      "year": 2009,
+      "count": 504
+    },
+    {
+      "year": 2010,
+      "count": 492
+    },
+    {
+      "year": 2011,
+      "count": 454
+    },
+    {
+      "year": 2012,
+      "count": 329
+    },
+    {
+      "year": 2013,
+      "count": 339
+    },
+    {
+      "year": 2014,
+      "count": 303
+    },
+    {
+      "year": 2015,
+      "count": 260
+    },
+    {
+      "year": 2016,
+      "count": 232
+    },
+    {
+      "year": 2017,
+      "count": 199
+    },
+    {
+      "year": 2018,
+      "count": 207
+    },
+    {
+      "year": 2019,
+      "count": 214
+    },
+    {
+      "year": 2020,
+      "count": 118
+    },
+    {
+      "year": 2021,
+      "count": 72
+    },
+    {
+      "year": 2022,
+      "count": 135
+    },
+    {
+      "year": 2023,
+      "count": 137
+    },
+    {
+      "year": 2024,
+      "count": 147
+    },
+    {
+      "year": 2025,
+      "count": 144
+    },
+    {
+      "year": 2026,
+      "count": 167
+    }
+  ],
+  "top_precedents_cited_by_tcc": [
+    {
+      "citation": "2005 SCC 54",
+      "name": "Canada Trustco Mortgage Co. v. Canada",
+      "tcc_citations": 199
+    },
+    {
+      "citation": "2001 SCC 59",
+      "name": "671122 Ontario Ltd. v. Sagaz Industries Canada Inc.",
+      "tcc_citations": 157
+    },
+    {
+      "citation": "2002 SCC 46",
+      "name": "Stewart v. Canada",
+      "tcc_citations": 109
+    },
+    {
+      "citation": "2006 FCA 87",
+      "name": "Royal Winnipeg Ballet v. Canada (Minister of National Revenue)",
+      "tcc_citations": 105
+    },
+    {
+      "citation": "2013 FCA 85",
+      "name": "1392644 Ontario Inc. (Connor Homes) v. Canada (National Revenue)",
+      "tcc_citations": 100
+    },
+    {
+      "citation": "2008 FCA 241",
+      "name": "Lacroix v. Canada",
+      "tcc_citations": 81
+    },
+    {
+      "citation": "2004 FCA 403",
+      "name": "Main Rehabilitation Co. v. Canada",
+      "tcc_citations": 79
+    },
+    {
+      "citation": "2008 FCA 89",
+      "name": "Canada v. Livingston",
+      "tcc_citations": 73
+    },
+    {
+      "citation": "2003 FCA 294",
+      "name": "Canada v. Anchor Pointe Energy Ltd.",
+      "tcc_citations": 66
+    },
+    {
+      "citation": "2006 SCC 20",
+      "name": "Placer Dome Canada Ltd. v. Ontario (Minister of Finance)",
+      "tcc_citations": 63
+    },
+    {
+      "citation": "2017 FCA 195",
+      "name": "Wynter v. Canada",
+      "tcc_citations": 59
+    },
+    {
+      "citation": "2013 TCC 380",
+      "name": "Torres v. The Queen",
+      "tcc_citations": 59
+    },
+    {
+      "citation": "2011 FCA 142",
+      "name": "Canada  v. Buckingham",
+      "tcc_citations": 59
+    },
+    {
+      "citation": "2004 FCA 146",
+      "name": "Canada v. Loewen",
+      "tcc_citations": 57
+    },
+    {
+      "citation": "2004 FCA 127",
+      "name": "Corporation de l'École Polytechnique v. Canada",
+      "tcc_citations": 57
+    },
+    {
+      "citation": "2002 DTC 6853",
+      "name": "External / Pre-2003 Authority",
+      "tcc_citations": 55
+    },
+    {
+      "citation": "2007 FCA 188",
+      "name": "Canada v. Anchor Pointe Energy Ltd.",
+      "tcc_citations": 55
+    },
+    {
+      "citation": "2003 FCA 453",
+      "name": "D & J Driveway Inc. v. Canada (Minister of National Revenue)",
+      "tcc_citations": 52
+    },
+    {
+      "citation": "2005 FCA 425",
+      "name": "Orly Automobiles Inc. v. Canada",
+      "tcc_citations": 52
+    },
+    {
+      "citation": "2002 FCA 96",
+      "name": "Wolf v. Canada",
+      "tcc_citations": 50
+    },
+    {
+      "citation": "2011 FCA 256",
+      "name": "TBT Personnel Services Inc. v. Canada",
+      "tcc_citations": 49
+    },
+    {
+      "citation": "2011 SCC 42",
+      "name": "R. v. Imperial Tobacco Canada Ltd.",
+      "tcc_citations": 49
+    },
+    {
+      "citation": "2006 DTC 6323",
+      "name": "External / Pre-2003 Authority",
+      "tcc_citations": 49
+    },
+    {
+      "citation": "2006 FCA 350",
+      "name": "City Water International Inc. v. Canada",
+      "tcc_citations": 48
+    },
+    {
+      "citation": "2005 TCC 545",
+      "name": "DeCosta v. The Queen",
+      "tcc_citations": 47
+    }
+  ],
+  "top_litigated_ita_sections_in_tcc": [
+    {
+      "ita_section": "5",
+      "tcc_cases_mentioning": 1479
+    },
+    {
+      "ita_section": "6",
+      "tcc_cases_mentioning": 1177
+    },
+    {
+      "ita_section": "3",
+      "tcc_cases_mentioning": 1119
+    },
+    {
+      "ita_section": "2",
+      "tcc_cases_mentioning": 940
+    },
+    {
+      "ita_section": "18",
+      "tcc_cases_mentioning": 915
+    },
+    {
+      "ita_section": "8",
+      "tcc_cases_mentioning": 874
+    },
+    {
+      "ita_section": "9",
+      "tcc_cases_mentioning": 855
+    },
+    {
+      "ita_section": "12",
+      "tcc_cases_mentioning": 804
+    },
+    {
+      "ita_section": "15",
+      "tcc_cases_mentioning": 794
+    },
+    {
+      "ita_section": "152",
+      "tcc_cases_mentioning": 772
+    },
+    {
+      "ita_section": "7",
+      "tcc_cases_mentioning": 762
+    },
+    {
+      "ita_section": "4",
+      "tcc_cases_mentioning": 758
+    },
+    {
+      "ita_section": "163",
+      "tcc_cases_mentioning": 756
+    },
+    {
+      "ita_section": "10",
+      "tcc_cases_mentioning": 744
+    },
+    {
+      "ita_section": "248",
+      "tcc_cases_mentioning": 736
+    },
+    {
+      "ita_section": "20",
+      "tcc_cases_mentioning": 643
+    },
+    {
+      "ita_section": "169",
+      "tcc_cases_mentioning": 623
+    },
+    {
+      "ita_section": "13",
+      "tcc_cases_mentioning": 604
+    },
+    {
+      "ita_section": "11",
+      "tcc_cases_mentioning": 586
+    },
+    {
+      "ita_section": "1",
+      "tcc_cases_mentioning": 574
+    },
+    {
+      "ita_section": "165",
+      "tcc_cases_mentioning": 481
+    },
+    {
+      "ita_section": "14",
+      "tcc_cases_mentioning": 464
+    },
+    {
+      "ita_section": "16",
+      "tcc_cases_mentioning": 461
+    },
+    {
+      "ita_section": "123",
+      "tcc_cases_mentioning": 446
+    },
+    {
+      "ita_section": "17",
+      "tcc_cases_mentioning": 440
+    },
+    {
+      "ita_section": "56",
+      "tcc_cases_mentioning": 438
+    },
+    {
+      "ita_section": "103",
+      "tcc_cases_mentioning": 415
+    },
+    {
+      "ita_section": "60",
+      "tcc_cases_mentioning": 387
+    },
+    {
+      "ita_section": "28",
+      "tcc_cases_mentioning": 373
+    },
+    {
+      "ita_section": "19",
+      "tcc_cases_mentioning": 371
+    }
+  ]
+}

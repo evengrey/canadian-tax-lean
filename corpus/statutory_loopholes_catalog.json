@@ -1,0 +1,193 @@
+{
+  "total_raw_sites_flagged": 426,
+  "pattern_breakdown": [
+    {
+      "statute": "ITA",
+      "pattern": "DAY_COUNT_BINARY_WINDOW",
+      "section_count": 160
+    },
+    {
+      "statute": "ITA",
+      "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+      "section_count": 76
+    },
+    {
+      "statute": "ITA",
+      "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+      "section_count": 61
+    },
+    {
+      "statute": "ITA",
+      "pattern": "DEEMED_NIL_TRUNCATION",
+      "section_count": 59
+    },
+    {
+      "statute": "ETA",
+      "pattern": "DAY_COUNT_BINARY_WINDOW",
+      "section_count": 31
+    },
+    {
+      "statute": "ETA",
+      "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+      "section_count": 29
+    },
+    {
+      "statute": "ETA",
+      "pattern": "DEEMED_NIL_TRUNCATION",
+      "section_count": 9
+    },
+    {
+      "statute": "ETA",
+      "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+      "section_count": 1
+    }
+  ],
+  "ita_supreme_notwithstanding_sections": [
+    "8",
+    "12",
+    "12.1",
+    "13",
+    "18",
+    "18.2",
+    "18.3",
+    "18.4",
+    "20.3",
+    "21",
+    "27",
+    "27.1",
+    "35",
+    "43.1",
+    "47.1",
+    "52",
+    "55",
+    "56",
+    "67.7",
+    "69",
+    "74.5",
+    "87",
+    "88",
+    "95",
+    "96",
+    "97",
+    "104",
+    "107",
+    "107.3",
+    "110.6",
+    "111",
+    "115.1",
+    "120.4",
+    "127.5",
+    "130.1",
+    "131",
+    "132.11",
+    "134",
+    "136",
+    "137",
+    "137.1",
+    "138",
+    "141",
+    "141.1",
+    "142.7",
+    "143.2",
+    "147",
+    "148.1",
+    "161.2",
+    "165",
+    "207.01",
+    "218.2",
+    "219.2",
+    "224",
+    "226",
+    "227",
+    "231.2",
+    "231.6",
+    "245",
+    "250",
+    "261"
+  ],
+  "eta_supreme_notwithstanding_sections": [
+    "58"
+  ],
+  "canonical_verified_anomalies": [
+    {
+      "id": "CAN-TAX-ANOM-01",
+      "title": "ITA s. 69(1)(a)-(b) One-Sided Non-Arm's-Length Double-Taxation Trap",
+      "class": "ASYMMETRIC_BASIS_DOUBLE_TAX",
+      "sections": [
+        "ITA s. 69(1)(a)",
+        "ITA s. 69(1)(b)"
+      ],
+      "lean_theorem": "CanadianTax.Audit.section69_one_sided_double_taxation_trap",
+      "mechanism": "When a vendor sells property to a non-arm's-length purchaser for price P < FMV (but not by way of gift inter vivos), s. 69(1)(b)(i) deems the vendor's proceeds to be FMV, taxing (FMV - ACB_vendor) immediately. However, s. 69(1)(a) only reduces a purchaser's cost when P > FMV and does NOT bump the purchaser's ACB up from P to FMV (unlike gifts under s. 69(1)(c)), causing the slice (FMV - P) to be taxed TWICE when the purchaser later resells at FMV!"
+    },
+    {
+      "id": "CAN-TAX-ANOM-02",
+      "title": "Supreme 'Notwithstanding Any Other Provision of This Act' Priority Collision",
+      "class": "SUPREME_OVERRIDE_PARADOX",
+      "sections": [
+        "8",
+        "12",
+        "12.1",
+        "13",
+        "18",
+        "18.2",
+        "18.3",
+        "18.4",
+        "20.3",
+        "21",
+        "27",
+        "27.1"
+      ],
+      "lean_theorem": "CanadianTax.Audit.mutual_supreme_notwithstanding_inconsistency",
+      "mechanism": "61 distinct active sections of the Income Tax Act (including s. 127.5 AMT, s. 245(7) GAAR, s. 250(5) treaty non-residency, etc.) each declare 'Notwithstanding any other provision of this Act', creating an unranked cycle of total dominance whenever two such sections produce distinct outcomes on the same taxpayer-year without an explicit tie-breaker."
+    },
+    {
+      "id": "CAN-TAX-ANOM-03",
+      "title": "ITA s. 20(16) Single-Dollar Retaining-Asset Terminal Loss Deferral Lever",
+      "class": "ASSET_PRESENCE_TIMING_LEVER",
+      "sections": [
+        "ITA s. 20(16)",
+        "ITA s. 13(1)"
+      ],
+      "lean_theorem": "CanadianTax.Audit.retaining_nominal_asset_blocks_terminal_loss",
+      "mechanism": "Under s. 20(16), a positive remaining UCC balance after disposing of depreciated assets is 100% deductible as a terminal loss ONLY if the taxpayer owns ZERO property of that class at year-end. Acquiring or retaining a $1 tool in the same class converts an immediate 100% terminal loss into a slow declining-balance CCA stream (or selectively defers a loss out of a low-bracket/expiring-credit year)."
+    },
+    {
+      "id": "CAN-TAX-ANOM-04",
+      "title": "ITA s. 3(c) + s. 111(8) Subdivision E Deduction Evaporation Trap",
+      "class": "DEDUCTION_EVAPORATION_TRAP",
+      "sections": [
+        "ITA s. 3(c)",
+        "ITA s. 60",
+        "ITA s. 62",
+        "ITA s. 63",
+        "ITA s. 111(8)"
+      ],
+      "lean_theorem": "CanadianTax.subdivision_e_wasted_deduction_trap",
+      "mechanism": "Because s. 111(8) computes non-capital loss as E - F where F = step3c = max(0, 3a + 3b - SubdivE), any Subdivision E deduction (childcare, support, etc.) exceeding 3a + 3b is truncated to 0 before s. 111(8) sees it and permanently vanishes instead of generating a 20-year non-capital loss carryforward."
+    },
+    {
+      "id": "CAN-TAX-ANOM-05",
+      "title": "ITA s. 54 Day-30 vs. Day-31 Superficial Loss Timing Cliff & Planning Window",
+      "class": "TIMING_WINDOW_DISCONTINUITY",
+      "sections": [
+        "ITA s. 54",
+        "ITA s. 40(2)(g)(i)",
+        "ITA s. 53(1)(f)"
+      ],
+      "lean_theorem": "CanadianTax.day_31_repurchase_not_superficial",
+      "mechanism": "Repurchasing identical shares at day +30 denies 100% of the capital loss in the current year; waiting 24 hours until day +31 realizes 100% of the loss immediately."
+    },
+    {
+      "id": "CAN-TAX-ANOM-06",
+      "title": "ITA s. 118(1.1) 4th-Bracket Hidden Marginal Tax Rate Surcharge",
+      "class": "PHASEOUT_MARGINAL_SURCHARGE",
+      "sections": [
+        "ITA s. 117(2)(d)",
+        "ITA s. 118(1.1)"
+      ],
+      "lean_theorem": "CanadianTax.bpa_clawback_hidden_marginal_rate",
+      "mechanism": "Clawing back the $2,702 enhanced Basic Personal Amount across [$177,882, $253,414] raises the true federal marginal rate inside the 29% 4th bracket to 557,123 / 1,888,300 (~29.5008%)."
+    }
+  ]
+}

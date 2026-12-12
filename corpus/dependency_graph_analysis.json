@@ -1,0 +1,722 @@
+{
+  "ITA": {
+    "statute": "ITA",
+    "total_nodes": 767,
+    "active_nodes": 717,
+    "total_edges": 4284,
+    "total_sccs": 320,
+    "nontrivial_circular_sccs": 5,
+    "largest_scc_size": 443,
+    "largest_scc_sample": [
+      "10",
+      "10.1",
+      "100",
+      "101",
+      "104",
+      "105",
+      "106",
+      "107",
+      "107.1",
+      "107.3",
+      "107.4",
+      "108",
+      "11",
+      "110",
+      "110.1",
+      "110.5",
+      "110.6",
+      "110.61",
+      "110.62",
+      "110.7",
+      "111",
+      "112",
+      "113",
+      "114",
+      "114.2",
+      "115",
+      "116",
+      "117",
+      "117.1",
+      "118"
+    ],
+    "other_nontrivial_sccs": [
+      [
+        "272",
+        "273",
+        "277"
+      ],
+      [
+        "118.06",
+        "118.07"
+      ],
+      [
+        "110.2",
+        "120.31"
+      ],
+      [
+        "282",
+        "283"
+      ]
+    ],
+    "mutual_two_cycles_count": 544,
+    "sample_mutual_two_cycles": [
+      [
+        "6",
+        "8"
+      ],
+      [
+        "6",
+        "80"
+      ],
+      [
+        "10",
+        "18"
+      ],
+      [
+        "10.1",
+        "18"
+      ],
+      [
+        "12",
+        "127"
+      ],
+      [
+        "12",
+        "13"
+      ],
+      [
+        "12",
+        "152"
+      ],
+      [
+        "12",
+        "18"
+      ],
+      [
+        "12",
+        "18.1"
+      ],
+      [
+        "12",
+        "18.2"
+      ],
+      [
+        "12",
+        "20"
+      ],
+      [
+        "12",
+        "207.5"
+      ],
+      [
+        "12",
+        "207.71"
+      ],
+      [
+        "12",
+        "248"
+      ],
+      [
+        "12",
+        "37"
+      ],
+      [
+        "12",
+        "53"
+      ],
+      [
+        "12",
+        "70"
+      ],
+      [
+        "12",
+        "80"
+      ],
+      [
+        "12.2",
+        "148"
+      ],
+      [
+        "12.2",
+        "56"
+      ],
+      [
+        "12.5",
+        "20.4"
+      ],
+      [
+        "12.5",
+        "87"
+      ],
+      [
+        "12.5",
+        "88"
+      ],
+      [
+        "12.7",
+        "18.4"
+      ],
+      [
+        "13",
+        "18"
+      ],
+      [
+        "13",
+        "20"
+      ],
+      [
+        "13",
+        "24"
+      ],
+      [
+        "13",
+        "37"
+      ],
+      [
+        "13",
+        "40"
+      ],
+      [
+        "13",
+        "45"
+      ],
+      [
+        "13",
+        "70"
+      ],
+      [
+        "13",
+        "80"
+      ],
+      [
+        "13",
+        "81"
+      ],
+      [
+        "13",
+        "85"
+      ],
+      [
+        "13",
+        "88"
+      ],
+      [
+        "13",
+        "89"
+      ],
+      [
+        "13",
+        "95"
+      ],
+      [
+        "15",
+        "17.1"
+      ],
+      [
+        "15",
+        "20"
+      ],
+      [
+        "15",
+        "227"
+      ]
+    ],
+    "top_blast_radius_sections": [
+      {
+        "section": "1",
+        "direct_dependents": 3,
+        "transitive_blast_radius": 584
+      },
+      {
+        "section": "272",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 584
+      },
+      {
+        "section": "277",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 584
+      },
+      {
+        "section": "273",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 584
+      },
+      {
+        "section": "275",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 584
+      },
+      {
+        "section": "271",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 583
+      },
+      {
+        "section": "263",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 582
+      },
+      {
+        "section": "270",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 581
+      },
+      {
+        "section": "231.1",
+        "direct_dependents": 4,
+        "transitive_blast_radius": 578
+      },
+      {
+        "section": "231.32",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 578
+      },
+      {
+        "section": "207.05",
+        "direct_dependents": 5,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "207.02",
+        "direct_dependents": 3,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "118.06",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "225",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "231.2",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "264",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "118.07",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "207",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "231.3",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 577
+      },
+      {
+        "section": "3",
+        "direct_dependents": 23,
+        "transitive_blast_radius": 576
+      },
+      {
+        "section": "2",
+        "direct_dependents": 17,
+        "transitive_blast_radius": 576
+      },
+      {
+        "section": "5",
+        "direct_dependents": 11,
+        "transitive_blast_radius": 576
+      },
+      {
+        "section": "65",
+        "direct_dependents": 11,
+        "transitive_blast_radius": 576
+      },
+      {
+        "section": "29",
+        "direct_dependents": 10,
+        "transitive_blast_radius": 576
+      },
+      {
+        "section": "118.01",
+        "direct_dependents": 9,
+        "transitive_blast_radius": 576
+      }
+    ]
+  },
+  "ETA": {
+    "statute": "ETA",
+    "total_nodes": 703,
+    "active_nodes": 651,
+    "total_edges": 1210,
+    "total_sccs": 538,
+    "nontrivial_circular_sccs": 11,
+    "largest_scc_size": 155,
+    "largest_scc_sample": [
+      "123",
+      "126",
+      "129",
+      "129.1",
+      "141.01",
+      "141.02",
+      "141.2",
+      "142",
+      "143",
+      "143.1",
+      "149",
+      "150",
+      "151",
+      "153",
+      "155",
+      "156",
+      "157",
+      "166",
+      "167.11",
+      "169",
+      "171",
+      "171.1",
+      "172",
+      "172.1",
+      "172.11",
+      "172.2",
+      "173",
+      "175",
+      "177",
+      "178"
+    ],
+    "other_nontrivial_sccs": [
+      [
+        "246",
+        "247",
+        "248"
+      ],
+      [
+        "12",
+        "13"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "20",
+        "20.1"
+      ],
+      [
+        "21.1",
+        "21.2"
+      ],
+      [
+        "21.32",
+        "21.33"
+      ],
+      [
+        "48",
+        "49"
+      ],
+      [
+        "102.1",
+        "99"
+      ],
+      [
+        "211.12",
+        "211.13"
+      ]
+    ],
+    "mutual_two_cycles_count": 65,
+    "sample_mutual_two_cycles": [
+      [
+        "10",
+        "11"
+      ],
+      [
+        "12",
+        "13"
+      ],
+      [
+        "20",
+        "20.1"
+      ],
+      [
+        "21.1",
+        "21.2"
+      ],
+      [
+        "21.32",
+        "21.33"
+      ],
+      [
+        "23",
+        "59"
+      ],
+      [
+        "48",
+        "49"
+      ],
+      [
+        "50",
+        "50.1"
+      ],
+      [
+        "72",
+        "81.17"
+      ],
+      [
+        "81.13",
+        "81.14"
+      ],
+      [
+        "81.14",
+        "81.15"
+      ],
+      [
+        "81.15",
+        "81.16"
+      ],
+      [
+        "81.15",
+        "81.19"
+      ],
+      [
+        "81.15",
+        "81.21"
+      ],
+      [
+        "102.1",
+        "99"
+      ],
+      [
+        "123",
+        "167.11"
+      ],
+      [
+        "123",
+        "252.4"
+      ],
+      [
+        "123",
+        "259"
+      ],
+      [
+        "123",
+        "277.1"
+      ],
+      [
+        "129",
+        "129.1"
+      ],
+      [
+        "150",
+        "151"
+      ],
+      [
+        "150",
+        "217"
+      ],
+      [
+        "157",
+        "172.1"
+      ],
+      [
+        "169",
+        "225.2"
+      ],
+      [
+        "172.1",
+        "232.01"
+      ],
+      [
+        "172.1",
+        "261.01"
+      ],
+      [
+        "172.11",
+        "261.01"
+      ],
+      [
+        "175",
+        "272.1"
+      ],
+      [
+        "177",
+        "231"
+      ],
+      [
+        "178",
+        "236.5"
+      ],
+      [
+        "178",
+        "242"
+      ],
+      [
+        "178.2",
+        "178.3"
+      ],
+      [
+        "178.2",
+        "178.4"
+      ],
+      [
+        "178.3",
+        "178.5"
+      ],
+      [
+        "179",
+        "180"
+      ],
+      [
+        "179",
+        "211.23"
+      ],
+      [
+        "179",
+        "217"
+      ],
+      [
+        "191",
+        "256.2"
+      ],
+      [
+        "193",
+        "211"
+      ],
+      [
+        "206",
+        "211"
+      ]
+    ],
+    "top_blast_radius_sections": [
+      {
+        "section": "248",
+        "direct_dependents": 14,
+        "transitive_blast_radius": 307
+      },
+      {
+        "section": "247",
+        "direct_dependents": 5,
+        "transitive_blast_radius": 307
+      },
+      {
+        "section": "246",
+        "direct_dependents": 4,
+        "transitive_blast_radius": 307
+      },
+      {
+        "section": "165",
+        "direct_dependents": 65,
+        "transitive_blast_radius": 300
+      },
+      {
+        "section": "250",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 299
+      },
+      {
+        "section": "80.1",
+        "direct_dependents": 3,
+        "transitive_blast_radius": 296
+      },
+      {
+        "section": "10",
+        "direct_dependents": 5,
+        "transitive_blast_radius": 295
+      },
+      {
+        "section": "11",
+        "direct_dependents": 4,
+        "transitive_blast_radius": 295
+      },
+      {
+        "section": "4",
+        "direct_dependents": 6,
+        "transitive_blast_radius": 291
+      },
+      {
+        "section": "20",
+        "direct_dependents": 7,
+        "transitive_blast_radius": 289
+      },
+      {
+        "section": "20.1",
+        "direct_dependents": 1,
+        "transitive_blast_radius": 289
+      },
+      {
+        "section": "212",
+        "direct_dependents": 18,
+        "transitive_blast_radius": 288
+      },
+      {
+        "section": "13",
+        "direct_dependents": 7,
+        "transitive_blast_radius": 288
+      },
+      {
+        "section": "79",
+        "direct_dependents": 4,
+        "transitive_blast_radius": 288
+      },
+      {
+        "section": "12",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 288
+      },
+      {
+        "section": "132",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 288
+      },
+      {
+        "section": "1",
+        "direct_dependents": 11,
+        "transitive_blast_radius": 287
+      },
+      {
+        "section": "266",
+        "direct_dependents": 6,
+        "transitive_blast_radius": 287
+      },
+      {
+        "section": "221",
+        "direct_dependents": 3,
+        "transitive_blast_radius": 287
+      },
+      {
+        "section": "6",
+        "direct_dependents": 9,
+        "transitive_blast_radius": 286
+      },
+      {
+        "section": "280.1",
+        "direct_dependents": 8,
+        "transitive_blast_radius": 286
+      },
+      {
+        "section": "5",
+        "direct_dependents": 6,
+        "transitive_blast_radius": 286
+      },
+      {
+        "section": "21",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 286
+      },
+      {
+        "section": "68.17",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 286
+      },
+      {
+        "section": "95.1",
+        "direct_dependents": 2,
+        "transitive_blast_radius": 286
+      }
+    ]
+  }
+}

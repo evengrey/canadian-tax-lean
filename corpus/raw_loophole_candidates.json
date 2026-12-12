@@ -1,0 +1,2984 @@
+[
+  {
+    "statute": "ITA",
+    "section": "7",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "eement — and, on a day that is no later than 30 days after the day that includes the particular time, the taxpayer disposes of a security that is identical to the particular sec"
+  },
+  {
+    "statute": "ITA",
+    "section": "8",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "of the taxpayer for the taxation year. (9) Notwithstanding any other provision of this Act, the total of all amounts that would otherwise be deductible by a taxpayer pursuant to paragraph 8(1)(f), 8(1"
+  },
+  {
+    "statute": "ITA",
+    "section": "8",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "(A) in the year, other than within the first 60 days of the year if the deferred payment was received in the immediately preceding taxation year, or (B) within 60 days after th"
+  },
+  {
+    "statute": "ITA",
+    "section": "8",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "loss from the disposition of the security is deemed to be nil and section 84 does not apply to deem a dividend to have been received in respect of the disposition. (13) Notwithstanding"
+  },
+  {
+    "statute": "ITA",
+    "section": "10",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "n of income under this Part for the year, be deemed to be nil. (7) Where an individual has made an election pursuant to subsection 10(6) for a taxation year, the value of the inventory"
+  },
+  {
+    "statute": "ITA",
+    "section": "12",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "t or the right in the debt obligation shall, notwithstanding any other provision of this Act, not be included in computing the taxpayer’s income, and for the purpose of this subsection, a debt obligat"
+  },
+  {
+    "statute": "ITA",
+    "section": "12",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ir spouse or common-law partner for at least 90 days prior to the disposition, (iv) a threat to the personal safety of the taxpayer or a related person, (v) the taxpayer or a"
+  },
+  {
+    "statute": "ITA",
+    "section": "12",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "business in respect of a flipped property is deemed to be nil."
+  },
+  {
+    "statute": "ITA",
+    "section": "12.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "Notwithstanding any other provision of this Act, where in a taxation year a taxpayer receives an amount from the Government of Canada in respect of a Canada Savings Bond as"
+  },
+  {
+    "statute": "ITA",
+    "section": "12.5",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "plies to the transfer, the transfer includes all or substantially all of the property and liabilities of the transferred business and, immediately after the transfer, the transferee carries on a"
+  },
+  {
+    "statute": "ITA",
+    "section": "12.5",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of A in the formulas in those subsections is deemed to be nil. (8) If at any time an insurer ceases to carry on all or substantially all of an insurance business (referred to in this su"
+  },
+  {
+    "statute": "ITA",
+    "section": "13",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "ole use regularly made of the property; (e) notwithstanding any other provision of this Act except subsection 70(13), where at a particular time a person or partnership (in this paragraph referred to "
+  },
+  {
+    "statute": "ITA",
+    "section": "13",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "he taxpayer at the earliest of (a) the time all or substantially all of the building is first used by the taxpayer for the purpose for which it was acquired, (b) the time the construction of t"
+  },
+  {
+    "statute": "ITA",
+    "section": "15",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "w shares as a consequence of the division is deemed to be nil; and (c) each property of the original corporation that becomes at any time (referred to in this paragraph as the “disposit"
+  },
+  {
+    "statute": "ITA",
+    "section": "17.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ins at that time and ends on the day that is 180 days after that time. (3) A particular loan or indebtedness that would, in the absence of this subsection, be a pertinent loan o"
+  },
+  {
+    "statute": "ITA",
+    "section": "18",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "n paragraph (a). (**fonds de terre**) (3.1) Notwithstanding any other provision of this Act, in computing a taxpayer’s income for a taxation year, (a) no deduction shall be made in respect of any outl"
+  },
+  {
+    "statute": "ITA",
+    "section": "18",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "n is actually completed and the day on which all or substantially all of the building is used for the purpose for which it was constructed, renovated or altered. (3.4) Subsection 18(3.1) does n"
+  },
+  {
+    "statute": "ITA",
+    "section": "18",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 9,
+    "sample_excerpt": "as contemplated by subsection 18(2.3) within 30 days after notice in writing by the Minister has been forwarded to any of them that such an agreement is required for the purpose"
+  },
+  {
+    "statute": "ITA",
+    "section": "18",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "eror’s loss, if any, from the disposition is deemed to be nil, and (b) the amount of the transferor’s loss, if any, from the disposition (determined without reference to this subsection"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "applies); (b) during the period that begins 30 days before and ends 30 days after the disposition or expiry, the taxpayer or a person affiliated, or who does not deal at arm’s"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.2",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "bsection (4). (**capacité transférée**) (2) Notwithstanding any other provision of this Act, in computing the income for a taxation year of a taxpayer (other than an excluded entity for the year) from"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.2",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "r (c) a taxpayer resident in Canada if (i) all or substantially all of the businesses, if any, and all or substantially all of the undertakings and activities of (A) the taxpayer are, through"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n year, or (B) on or before the day that is 90 days after the day of sending of (I) a notice of assessment of tax payable under this Part by the transferor or the transferee f"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.3",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "in respect of the particular security. (3) Notwithstanding any other provision of this Act, in computing the income of a particular entity for a taxation year from a business or property, no deduction"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.4",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "subsection applies in respect of a payment, notwithstanding any other provision of this Act, in computing a taxpayer’s income from a business or property for a taxation year, no deduction shall be mad"
+  },
+  {
+    "statute": "ITA",
+    "section": "18.21",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "evant taxation year, or (B) the day that is 90 days after the sending of (I) a notice of assessment of tax payable under this Part by a Canadian group member for a relevant ta"
+  },
+  {
+    "statute": "ITA",
+    "section": "20.3",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "requires. (**dette en devise faible**) (2) Notwithstanding any other provision of this Act, the following rules apply in respect of a particular debt of a taxpayer (other than a corporation described "
+  },
+  {
+    "statute": "ITA",
+    "section": "20.4",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "If at any time an insurer ceases to carry on all or substantially all of an insurance business (referred to in this subsection as the “discontinued business”), and none of subsections 12.5(4) to"
+  },
+  {
+    "statute": "ITA",
+    "section": "21",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "by the taxpayer in the particular year. (5) Notwithstanding any other provision of this Act, where a taxpayer has made an election in accordance with the provisions of subsection 21(1) or 21(2), such "
+  },
+  {
+    "statute": "ITA",
+    "section": "22",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "on a business has, in a taxation year, sold all or substantially all the property used in carrying on the business, including the debts that have been or will be included in computing the perso"
+  },
+  {
+    "statute": "ITA",
+    "section": "27",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "as the case may be, of the corporation. (2) Notwithstanding any other provision of this Act, a prescribed federal Crown corporation and any corporation controlled by such a corporation are each deemed"
+  },
+  {
+    "statute": "ITA",
+    "section": "27.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "immediately after the particular time. (3) Notwithstanding any other provision of this Act, in computing a taxpayer’s income from a business for a taxation year, the total amount deductible in respect"
+  },
+  {
+    "statute": "ITA",
+    "section": "31",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "r processing in Canada of goods for sale and all or substantially all output from all farming businesses carried on by the taxpayer is used in the manufacturing or processing."
+  },
+  {
+    "statute": "ITA",
+    "section": "35",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "’s efforts, the following rules apply: (c) notwithstanding any other provision of this Act, no amount in respect of the receipt of the share shall be included (i) in computing the income for the year "
+  },
+  {
+    "statute": "ITA",
+    "section": "37",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 7,
+    "sample_excerpt": "of which was an expenditure incurred for and all or substantially all of which was attributable to the prosecution of scientific research and experimental development, and (B) expenditures of a"
+  },
+  {
+    "statute": "ITA",
+    "section": "38",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "security to a qualified donee not more than 30 days after the exchange; (a.2) a taxpayer’s taxable capital gain for a taxation year from the disposition of a property is equal"
+  },
+  {
+    "statute": "ITA",
+    "section": "39",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "s subparagraph or subparagraph (ii), or (B) all or substantially all of the capital stock of which is owned by one or more corporations resident in Canada that are borrowing parties in respect"
+  },
+  {
+    "statute": "ITA",
+    "section": "39.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "at person to such creditor, and (j) a trust all or substantially all of the properties of which consist of shares of the capital stock of a corporation, where the trust was established pursuant"
+  },
+  {
+    "statute": "ITA",
+    "section": "39.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "taxation year that begins after that time is deemed to be nil."
+  },
+  {
+    "statute": "ITA",
+    "section": "40",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 6,
+    "sample_excerpt": ", or an interest in one or more partnerships all or substantially all of the property of which is such a film production), (ii) was raised pursuant to the terms of a written agreement (other th"
+  },
+  {
+    "statute": "ITA",
+    "section": "40",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "w partner is an annuitant or becomes, within 60 days after the end of the taxation year, an annuitant, is nil; (h) where the taxpayer is a corporation, its loss otherwise dete"
+  },
+  {
+    "statute": "ITA",
+    "section": "40",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "eror’s loss, if any, from the disposition is deemed to be nil, and (b) the amount of the transferor’s loss, if any, from the disposition (determined without reference to paragraph 40(2)"
+  },
+  {
+    "statute": "ITA",
+    "section": "43.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act, if at any time a taxpayer disposes of a remainder interest in real property (except as a result of a transaction to which s"
+  },
+  {
+    "statute": "ITA",
+    "section": "44.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "at that time, a taxable Canadian corporation all or substantially all of the fair market value of the assets of which at that time is attributable to assets of the corporation that are (a) asse"
+  },
+  {
+    "statute": "ITA",
+    "section": "44.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "a disposition of the other property, within 60 days after receipt of those funds or the other property by the investment manager; and (c) the provision of a statement of accou"
+  },
+  {
+    "statute": "ITA",
+    "section": "44.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "s subsection referred to as “new shares”) is deemed to be nil where (a) the new shares (or shares for which the new shares are substituted property) were issued to the individual or a p"
+  },
+  {
+    "statute": "ITA",
+    "section": "45",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "r before the earlier of (a) the day that is 90 days after a demand by the Minister for an election under this subsection is sent to the taxpayer, and (b) the taxpayer’s filing"
+  },
+  {
+    "statute": "ITA",
+    "section": "47.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ith subsections 47.1(27) and 47.1(28). (27) Notwithstanding any other provision of this Act, where paragraph 47.1(10)(f) of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952, as "
+  },
+  {
+    "statute": "ITA",
+    "section": "49",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "tal property immediately before that time is deemed to be nil, unless (a) the option is held, at that time, by a person who deals at arm’s length with the corporation and the option was"
+  },
+  {
+    "statute": "ITA",
+    "section": "51",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "osition of the convertible property shall be deemed to be nil, and (f) the cost to the taxpayer of all the shares of a particular class acquired in exchange for the convertible property"
+  },
+  {
+    "statute": "ITA",
+    "section": "52",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "(6) [Repealed, 2001, c. 17, s. 35(2)] (7) Notwithstanding any other provision of this Act, where a corporation disposes of property to another corporation in a transaction to which paragraph 219(1)(l)"
+  },
+  {
+    "statute": "ITA",
+    "section": "54",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "rty where (a) during the period that begins 30 days before and ends 30 days after the disposition, the taxpayer or a person affiliated with the taxpayer acquires a property (in"
+  },
+  {
+    "statute": "ITA",
+    "section": "54.2",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n has disposed of property that consisted of all or substantially all of the assets used in an active business carried on by that person to a corporation for consideration that included shares o"
+  },
+  {
+    "statute": "ITA",
+    "section": "55",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "e dividend received by a dividend recipient, notwithstanding any other provision of this Act, the amount of the dividend (other than the portion of it, if any, subject to tax under Part IV that is not"
+  },
+  {
+    "statute": "ITA",
+    "section": "56",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "bparagraph 56(4.1)(c)(ii) is applied. (4.2) Notwithstanding any other provision of this Act, subsection 56(4.1) does not apply to any income derived in a particular taxation year where (a) interest wa"
+  },
+  {
+    "statute": "ITA",
+    "section": "56",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "loan or indebtedness was paid not later than 30 days after the end of the particular year; and (c) the amount of interest that was payable in respect of each taxation year prec"
+  },
+  {
+    "statute": "ITA",
+    "section": "59",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "on 59(3.3) referred to as the “predecessor”) all or substantially all of the Canadian resource properties of the predecessor in circumstances in which any of subsection 29(25) of the Income Tax"
+  },
+  {
+    "statute": "ITA",
+    "section": "59",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "mount became receivable by a taxpayer within 60 days after the end of 1989 in respect of a disposition of property or services, and (b) the person to whom the disposition was m"
+  },
+  {
+    "statute": "ITA",
+    "section": "60",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "t paid by the taxpayer in the year or within 60 days after the end of the year (A) as a contribution to or under a registered pension plan for the taxpayer’s benefit, other tha"
+  },
+  {
+    "statute": "ITA",
+    "section": "60.02",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ied RDSP payments made in the year or within 60 days after the end of the year (or within any longer period after the end of the year that is acceptable to the Minister) in resp"
+  },
+  {
+    "statute": "ITA",
+    "section": "60.03",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e taxation year and for a period of at least 90 days commencing in the taxation year. (**cessionnaire**) **qualified pension income** has the meaning assigned by section 118. ("
+  },
+  {
+    "statute": "ITA",
+    "section": "61",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "made by the individual in the year or within 60 days after the end of the year as consideration for an income-averaging annuity contract of the individual, and (ii) in respect"
+  },
+  {
+    "statute": "ITA",
+    "section": "63",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "end of the year and for a period of at least 90 days that began in the year, and (ii) the number of months in the year (other than a month that includes all or part of a week i"
+  },
+  {
+    "statute": "ITA",
+    "section": "66",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "rson before the cost was incurred, or (iii) all or substantially all of which resulted from work performed more than one year before the cost was incurred, (b.2) if the agreement is made after"
+  },
+  {
+    "statute": "ITA",
+    "section": "66",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 12,
+    "sample_excerpt": "its last taxation year that ended more than 30 days before that time, and (b) the total of all amounts each of which is the taxable capital employed in Canada of another corpo"
+  },
+  {
+    "statute": "ITA",
+    "section": "66",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "d development expenses at that time shall be deemed to be nil. (12.41) Where a particular amount described in subsection (12.4) becomes receivable by a taxpayer at a particular time, th"
+  },
+  {
+    "statute": "ITA",
+    "section": "66.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "y to process bitumen or a similar feedstock (all or substantially all of which is from a mineral resource of the taxpayer) from a new mine to the crude oil stage or its equivalent; (**projet de"
+  },
+  {
+    "statute": "ITA",
+    "section": "66.6",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "algamation, merger, winding-up or otherwise, all or substantially all of the Canadian resource properties or foreign resource properties of a person whose taxable income is exempt from tax under"
+  },
+  {
+    "statute": "ITA",
+    "section": "66.7",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 11,
+    "sample_excerpt": "articular property, the corporation acquired all or substantially all of the property used by the person from whom it acquired the particular property in carrying on in Canada such of the busine"
+  },
+  {
+    "statute": "ITA",
+    "section": "66.7",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "amount determined under this subparagraph is deemed to be nil, and (ii) unless the amount determined under subparagraph (i) is nil by reason of the exception provided under that subpara"
+  },
+  {
+    "statute": "ITA",
+    "section": "66.8",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ection 66.4(5), as the case may be, shall be deemed to be nil."
+  },
+  {
+    "statute": "ITA",
+    "section": "67.7",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "tive days. (**location à court terme**) (2) Notwithstanding any other provision of this Act, no amount is deductible in computing income in respect of a short-term rental for a taxation year, to the e"
+  },
+  {
+    "statute": "ITA",
+    "section": "69",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "y or property substituted for the property, notwithstanding any other provision of this Act, where the subsequent disposition occurs, or arrangements for the subsequent disposition are made, before th"
+  },
+  {
+    "statute": "ITA",
+    "section": "70",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 7,
+    "sample_excerpt": "farming or fishing business in which it used all or substantially all of the property; (d) the child of the settlor was, immediately before that beneficiary’s death, resident in Canada; and (e"
+  },
+  {
+    "statute": "ITA",
+    "section": "70",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of death of the taxpayer and the day that is 90 days after the sending of any notice of assessment in respect of the tax of the taxpayer for the year of death, elected otherwise"
+  },
+  {
+    "statute": "ITA",
+    "section": "70",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "lue of a net income stabilization account is deemed to be nil. (13) For the purposes of this section and, where a provision of this section (other than this subsection) applies, for the"
+  },
+  {
+    "statute": "ITA",
+    "section": "74.5",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act, subsections 74.1(1) and (2) and section 74.2 do not apply to any income, gain or loss derived in a particular taxation year"
+  },
+  {
+    "statute": "ITA",
+    "section": "74.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "of the indebtedness was paid not later than 30 days after the end of the particular year, and (iii) the amount of interest that was payable in respect of each taxation year pr"
+  },
+  {
+    "statute": "ITA",
+    "section": "78",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e or employment is unpaid on the day that is 180 days after the end of the taxation year in which the expense was incurred, for the purposes of this Act other than this subsectio"
+  },
+  {
+    "statute": "ITA",
+    "section": "80",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "ion of, the loss restriction event, or (ii) all or substantially all of the proceeds from the issue of the obligation were used to satisfy the principal amount of another obligation to which su"
+  },
+  {
+    "statute": "ITA",
+    "section": "80",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ssor pool at that time for the obligation is deemed to be nil unless (e) the obligation was issued by the debtor before, and not in contemplation of, the event described in paragraph (8"
+  },
+  {
+    "statute": "ITA",
+    "section": "80.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "arried on business in that country, or (ii) all or substantially all of the property used by the taxpayer in carrying on business in that country, (which shares or property, as the case may be"
+  },
+  {
+    "statute": "ITA",
+    "section": "80.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "ital stock of the foreign affiliate shall be deemed to be nil; and (f) where the taxpayer has so elected in prescribed form and within prescribed time, subsection (2) applies as if the"
+  },
+  {
+    "statute": "ITA",
+    "section": "80.04",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "80(15)(a) in respect of such income shall be deemed to be nil. (5) For the purposes of this Part, where property is acquired at any time by an eligible transferee as consideration for e"
+  },
+  {
+    "statute": "ITA",
+    "section": "80.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "d on all such loans and debts not later than 30 days after the end of the year, and (d) any portion of the total determined in respect of the year under paragraph 80.4(1)(b) th"
+  },
+  {
+    "statute": "ITA",
+    "section": "83",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "dual where it is reasonable to consider that all or substantially all of the capital dividend account of the particular corporation immediately before the particular dividend became payable cons"
+  },
+  {
+    "statute": "ITA",
+    "section": "83",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "t is served does not comply therewith within 90 days of service thereof on the taxpayer, subsection 83(3) does not apply to such an election made by the taxpayer. (4) For the p"
+  },
+  {
+    "statute": "ITA",
+    "section": "85",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ansaction or series of transactions in which all or substantially all of the property used in the business referred to in paragraph 85(1.1)(h) is disposed of by the taxpayer to the corporation;"
+  },
+  {
+    "statute": "ITA",
+    "section": "85",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "airs of the partnership were wound up within 60 days after the disposition, and (c) immediately before the winding-up there was no partnership property other than money or prop"
+  },
+  {
+    "statute": "ITA",
+    "section": "85.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "8) as the “exchange period”) of no more than 60 days at the end of which all of the equity in the SIFT wind-up entity is owned by the corporation; (b) the taxpayer receives no"
+  },
+  {
+    "statute": "ITA",
+    "section": "86",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "m the disposition of the old shares shall be deemed to be nil, and (e) the cost to the taxpayer of any new shares of any class of the capital stock of the corporation receivable by the"
+  },
+  {
+    "statute": "ITA",
+    "section": "87",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "tion of, each predecessor corporation; (ll) notwithstanding any other provision of this Act, where any property was disposed of by a predecessor corporation, the new corporation shall, in computing (i"
+  },
+  {
+    "statute": "ITA",
+    "section": "87",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "the winding-up of another corporation, (a) all or substantially all the property (except amounts receivable from any predecessor foreign corporation or shares of the capital stock of any prede"
+  },
+  {
+    "statute": "ITA",
+    "section": "87",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "d or cancelled by the new corporation within 60 days after the amalgamation, the new share is deemed, for the purposes of subsection 116(6), the definitions qualified investmen"
+  },
+  {
+    "statute": "ITA",
+    "section": "87",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "m the disposition of the old shares shall be deemed to be nil, and (e) the cost to the shareholder of any new shares of any class of the capital stock of the new corporation acquired by"
+  },
+  {
+    "statute": "ITA",
+    "section": "88",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "whom the parent was dealing at arm’s length, notwithstanding any other provision of this Act other than subsection 69(11), the following rules apply: (a) subject to paragraphs 88(1)(a.1) and 88(1)(a.3"
+  },
+  {
+    "statute": "ITA",
+    "section": "88",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "icular time in the course of the winding-up, all or substantially all of the property owned by the corporation immediately before that time was distributed to the shareholders of the corporation"
+  },
+  {
+    "statute": "ITA",
+    "section": "88",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "sset of the subsidiary on the winding-up are deemed to be nil; (f) where property that was depreciable property of a prescribed class of the subsidiary has been distributed to the paren"
+  },
+  {
+    "statute": "ITA",
+    "section": "88.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "entity, the distribution occurs no more than 60 days after the earlier of (i) the first SIFT trust wind-up event of the trust, and (ii) the first distribution to the trust tha"
+  },
+  {
+    "statute": "ITA",
+    "section": "89",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "poration and in the particular taxation year all or substantially all of the assets of another corporation (in this subsection referred to as the “subsidiary”) were distributed to the parent on"
+  },
+  {
+    "statute": "ITA",
+    "section": "89",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "its shares, or (ii) before the day that is 30 days before the day that includes the particular time it was, by notice in writing to the corporation, designated by the Minister"
+  },
+  {
+    "statute": "ITA",
+    "section": "93",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 22,
+    "sample_excerpt": "a specified gain) that (I) was made within 30 days before or after the disposition time by the vendor and that 1 is deemed under subsection 39(2) to be a capital gain of the"
+  },
+  {
+    "statute": "ITA",
+    "section": "93",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": ", of the transferee from the disposition, is deemed to be nil; and (b) in computing the adjusted cost base to the transferee of a share of a particular class of the capital stock of an"
+  },
+  {
+    "statute": "ITA",
+    "section": "94",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "that the contributor notified, no later than 30 days after the end of the trust’s taxation year that ends in the initial year, the trust that the election would be made. (**cont"
+  },
+  {
+    "statute": "ITA",
+    "section": "95",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "year”) in which the taxation year ends, (I) notwithstanding any other provision of this Act, no deduction shall be made in respect of any amount that is included in the affiliate’s relevant affiliate "
+  },
+  {
+    "statute": "ITA",
+    "section": "95",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "ther foreign affiliate of the taxpayer where all or substantially all of the fair market value of the property of the other foreign affiliate is attributable to property, of that other foreign a"
+  },
+  {
+    "statute": "ITA",
+    "section": "95",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "that ends in the 12-month period that begins 60 days prior to the beginning of the year — or, if the affiliate was formed after the beginning of the period, in respect of a mont"
+  },
+  {
+    "statute": "ITA",
+    "section": "95",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 7,
+    "sample_excerpt": "n ordinary income in subsection 18.4(1) were deemed to be nil, (c) a taxable dividend to the extent that the amount thereof would, if the dividend were received by the taxpayer, be dedu"
+  },
+  {
+    "statute": "ITA",
+    "section": "96",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ular fiscal period of the partnership shall, notwithstanding any other provision of this Act, be included in computing the taxpayer’s income for the taxation year in which that fiscal period of the pa"
+  },
+  {
+    "statute": "ITA",
+    "section": "96",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "tnership before the particular time shall be deemed to be nil. (d) [Repealed, 2016, c. 12, s. 32] (9) For the purposes of applying subsection (8) and this subsection, (a) where it can"
+  },
+  {
+    "statute": "ITA",
+    "section": "97",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "oceeds equal to that fair market value. (2) Notwithstanding any other provision of this Act other than subsections (3) and 13(21.2), where a taxpayer at any time disposes of any property (other than a"
+  },
+  {
+    "statute": "ITA",
+    "section": "104",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "in computing the income of the trust. (7.2) Notwithstanding any other provision of this Act, where (a) a taxpayer has acquired a right to or to acquire an interest in a trust, or a right to or to acqu"
+  },
+  {
+    "statute": "ITA",
+    "section": "106",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "ncome interest of the taxpayer in a trust is deemed to be nil unless (a) any part of the interest was acquired by the taxpayer from a person who was the beneficiary in respect of the in"
+  },
+  {
+    "statute": "ITA",
+    "section": "107",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e of the application of subsection (5). (6) Notwithstanding any other provision of this Act, where a person or partnership (in this subsection referred to as the “vendor”) has disposed of property and"
+  },
+  {
+    "statute": "ITA",
+    "section": "107",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "entity, the distribution occurs no more than 60 days after the earlier of (i) the first SIFT trust wind-up event of the trust, and (ii) the first distribution to the trust tha"
+  },
+  {
+    "statute": "ITA",
+    "section": "107",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "amount of the interest to the beneficiary is deemed to be nil. (2.01) Where property that would, if a personal trust had designated the property under paragraph (c.1) of the definition"
+  },
+  {
+    "statute": "ITA",
+    "section": "107.3",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "income earned in Canada, as the case may be, notwithstanding any other provision of this Act, the income, the loss or the amount shall be attributed to the carrying on of business in Canada by the tax"
+  },
+  {
+    "statute": "ITA",
+    "section": "108",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "cribed for the purpose of subsection 107(2)) all or substantially all of the property of which is held for the purpose of providing benefits to individuals each of whom is provided with benefits"
+  },
+  {
+    "statute": "ITA",
+    "section": "110",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "in the year and on or before the day that is 30 days after the day on which the taxpayer acquired the security, and (iv) the taxpayer is entitled to a deduction under paragraph"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "information with the Minister not later than 90 days after the day on which the property was transferred and provide a copy of the return to the corporation. (17) If subsection"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.6",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "p, trust or corporation, as the case may be, notwithstanding any other provision of this Act, (a) no amount may be deducted under this section by the individual in respect of any such gain allocated o"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.6",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 11,
+    "sample_excerpt": "tedness of one or more corporations of which all or substantially all of the fair market value of the property was attributable to properties described in subparagraph (iv), (iii) a partnership"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.6",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "on or cancellation, and (D) the day that is 60 days after the payment of the proceeds under the policy, be deemed not to exceed the cash surrender value (within the meaning as"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.6",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "lue of a net income stabilization account is deemed to be nil. (1.2) [Repealed, 2014, c. 39, s. 30] (1.3) For the purpose of applying the definition **qualified farm or fishing propert"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.7",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "r, the standard amount for the individual is deemed to be nil for the taxation year. (4) The amount determined under subparagraph (1)(b)(ii) for a particular area for a taxpayer for a t"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.61",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "ion of subject shares (or the acquisition of all or substantially all of the risk of loss and opportunity for gain or profit in respect of the subject shares) by another person or partnership (o"
+  },
+  {
+    "statute": "ITA",
+    "section": "110.62",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "ion of subject shares (or the acquisition of all or substantially all of the risk of loss and opportunity for gain or profit in respect of the subject shares) by another person or partnership (o"
+  },
+  {
+    "statute": "ITA",
+    "section": "111",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "A) is deemed to be a separate debt, and (B) notwithstanding any other provision of this Act, is to be deducted as a bad debt under paragraph 20(1)(p) in computing the taxpayer’s income for its taxatio"
+  },
+  {
+    "statute": "ITA",
+    "section": "111",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "th the Minister on or before the day that is 90 days after the day on which a notice of assessment of tax payable for the year or notification that no tax is payable for the yea"
+  },
+  {
+    "statute": "ITA",
+    "section": "112",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "tic disposition period of the arrangement is 30 days or more, for the purposes of paragraphs (3.01)(b) and (3.11)(b), subclauses (3.2)(a)(ii)(C)(I) and (3.3)(a)(ii)(C)(I) and pa"
+  },
+  {
+    "statute": "ITA",
+    "section": "114",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "dividual was resident in Canada, or (ii) if all or substantially all of the individual’s income for the part of the year throughout which the individual was non-resident is included in the amou"
+  },
+  {
+    "statute": "ITA",
+    "section": "115",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ermitted by subsection (4.1), and (f) where all or substantially all of the non-resident person’s income for the year is included in computing the non-resident person’s taxable income earned in"
+  },
+  {
+    "statute": "ITA",
+    "section": "115.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act, where the Minister and another person have, under a provision contained in a tax convention or agreement with another count"
+  },
+  {
+    "statute": "ITA",
+    "section": "116",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "d shall remit to the Receiver General within 30 days after the end of the month in which the purchaser acquired the property, as tax under this Part for the year on behalf of th"
+  },
+  {
+    "statute": "ITA",
+    "section": "118.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "e by the person on or before the day that is 90 days after the day that the person was so notified of the first such determination, with all due dispatch confirm or redetermine"
+  },
+  {
+    "statute": "ITA",
+    "section": "118.4",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "ily living is markedly restricted only where all or substantially all of the time, even with therapy and the use of appropriate devices and medication, the individual is blind or is unable (or r"
+  },
+  {
+    "statute": "ITA",
+    "section": "118.8",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "r at the end of the year and for a period of 90 days commencing in the year), there may be deducted an amount determined by the formula A + B - C where **A** is the tuition t"
+  },
+  {
+    "statute": "ITA",
+    "section": "118.94",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ime in the year is resident in Canada unless all or substantially all the individual’s income for the year is included in computing the individual’s taxable income earned in Canada for the year."
+  },
+  {
+    "statute": "ITA",
+    "section": "120.4",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "individual’s split income for the year. (3) Notwithstanding any other provision of this Act, if an individual is a specified individual for a taxation year, the individual’s tax payable under this Par"
+  },
+  {
+    "statute": "ITA",
+    "section": "120.4",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e capital stock of the corporation; and (c) all or substantially all of the income of the corporation for the relevant taxation year in subparagraph (a)(i) is income that is not derived, direct"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "t union; (b) a security of a subject entity all or substantially all of the gross REIT revenue of which, for its taxation year that ends in the trust’s taxation year that includes that time, is"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.3",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "the Government of Canada, and (b) performed all or substantially all the duties of the individual’s employment outside Canada (i) in connection with a contract under which the specified employ"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "similar institution for a period of at least 90 days that includes the first day of the specified month; (c) is at the beginning of the specified month a non-resident person, o"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.5",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "or the taxation year under subsection (3) is deemed to be nil for that specified month. (5) If an individual is a qualified relation of another individual in relation to a month specifi"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.6",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "on-law partnership, for a period of at least 90 days that includes that time; (**époux ou conjoint de fait visé**) **earned income**[Repealed, 1998, c. 21, s. 92] **eligible i"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.7",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "similar institution for a period of at least 90 days during the taxation year. (**particulier non admissible**) **return of income** filed by an individual for a taxation year"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.8",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "similar institution for a period of at least 90 days that includes the first day of the specified month; (c) is at the beginning of the specified month a non-resident person, o"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.8",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "s of this section, that particular amount is deemed to be nil for the purpose of applying this section. (6) The amount deemed by this section to have been paid during a specified month"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.9",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "time in the year, resident in Canada, unless all or substantially all the eligible educator’s income for the year is included in computing the eligible educator’s taxable income earned in Canada"
+  },
+  {
+    "statute": "ITA",
+    "section": "122.72",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "or a period in the taxation year of at least 90 days that begins on or before the first day of the specified month; or (c) ceases to be resident in Canada on a day in the taxat"
+  },
+  {
+    "statute": "ITA",
+    "section": "123.6",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "rporation does not file the agreement within 30 days after receiving the request, the Minister may allocate the amount referred to in subsection (3) among the related group for"
+  },
+  {
+    "statute": "ITA",
+    "section": "125",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "ragraph (a) or (b), and (iii) at that time, all or substantially all of the fair market value of the property of the partnership was attributable to property described in this paragraph or in p"
+  },
+  {
+    "statute": "ITA",
+    "section": "125",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ent as contemplated by subsection (3) within 30 days after notice in writing by the Minister has been forwarded to any of them that such an agreement is required for the purpose"
+  },
+  {
+    "statute": "ITA",
+    "section": "125",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "hip income of a corporation for the year, be deemed to be nil. (6.3) For the purposes of subsection 125(6.2), a partnership shall be deemed to be controlled by one or more persons at an"
+  },
+  {
+    "statute": "ITA",
+    "section": "125.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "nd paid by it in the taxation year or within 60 days after the end of the taxation year (other than amounts incurred in that preceding taxation year that were paid within 60 day"
+  },
+  {
+    "statute": "ITA",
+    "section": "125.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "stage, and paid by it in the year or within 60 days after the end of the year to employees of the corporation who were resident in Canada at the time the payments were made (ot"
+  },
+  {
+    "statute": "ITA",
+    "section": "125.7",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "owned by participants in a joint venture and all or substantially all of the qualifying revenue of the eligible entity for a qualifying period is in respect of the joint venture, then the eligib"
+  },
+  {
+    "statute": "ITA",
+    "section": "125.7",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "y 1, 2019 and ends on March 15, 2020, begins 90 days prior to the date on which the employee commenced that leave and ends on the day prior to the date on which they commenced t"
+  },
+  {
+    "statute": "ITA",
+    "section": "125.7",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "deemed overpayment under subsection (2.2) is deemed to be nil; and (b) if the amount of any deemed overpayment under subsection (2.2) is greater than the amount of any deemed overpaymen"
+  },
+  {
+    "statute": "ITA",
+    "section": "126",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "tic disposition period of the arrangement is 30 days or more, (a) for the purpose of determining whether the period referred to in subsection (4.2) is one year or less, the per"
+  },
+  {
+    "statute": "ITA",
+    "section": "127",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "nergy or steam in a prescribed area, if (i) all or substantially all of the energy or steam (A) is used by the taxpayer for the purpose of gaining or producing income from a business (other th"
+  },
+  {
+    "statute": "ITA",
+    "section": "127",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "contemplated by subsection 127(10.3) within 30 days after notice in writing by the Minister is forwarded to any of them that such an agreement is required for the purposes of t"
+  },
+  {
+    "statute": "ITA",
+    "section": "127",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "des the end of the taxpayer’s taxation year, deemed to be nil unless the taxpayer is designated in prescribed form by all of those related taxpayers to be the only employer of the eligib"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.2",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e cost to the taxpayer of the share shall be deemed to be nil. (9) For the purposes of this section and subsection 193(5), a partnership shall be deemed to be a person and its taxation"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.3",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ation or right, as the case may be, shall be deemed to be nil. (7) For the purposes of this section and Part VIII, a partnership shall be deemed to be a person and its taxation year sha"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "inal acquisition in the year or in the first 60 days of the following taxation year of an approved share exceeds (ii) the portion of the total described in subparagraph 127.4("
+  },
+  {
+    "statute": "ITA",
+    "section": "127.5",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "Notwithstanding any other provision of this Act but subject to subsection 120.4(3) and section 127.55, where the amount that, but for section 120, would be determined under"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.42",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "under paragraph (5)(b), the payment rate is deemed to be nil. (7) For the purposes of this Act, and for greater certainty, an amount that a taxpayer is deemed under subsection (2) or ("
+  },
+  {
+    "statute": "ITA",
+    "section": "127.44",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "or (b), (ii) a building or other structure all or substantially all of which is used, or to be used, for the installation or operation of equipment described in paragraph (a), (b) or subparagr"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.44",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "tural Resources accepts plan filings, within 90 days after the first day on which such filings are accepted. (**plan de projet**) **qualified carbon capture expenditure** of a"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.44",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ligible use percentage for a CCUS project is deemed to be nil for the total CCUS project review period until such time as the taxpayer has filed the revised project plan, and (ii) once"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.45",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 8,
+    "sample_excerpt": "uipment, other than excluded equipment, used all or substantially all to generate heat or electricity, or a combination of heat and electricity, exclusively from concentrated sunlight, including"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.45",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "nology property is unpaid on the day that is 180 days after the end of the taxation year in which a deduction in respect of a clean technology investment tax credit would otherwi"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.46",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "s throughout the year, or (II) for at least 30 days from the time of posting, (ii) communicates with a trade union (which, if the designated work site is in Quebec, is a trade"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.48",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "generation of oxygen or nitrogen to be used all or substantially all in hydrogen and ammonia production for the project. (**matériel pour hydrogène et ammoniac à double usage**) **eligible cle"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.48",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "pplies, (a) the taxpayer shall file, within 180 days, a revised clean hydrogen project plan in respect of the project with the Minister of Natural Resources, in the form and man"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.49",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "**) **CTM use** means the use of a property all or substantially all in (a) activities described in paragraph (a) or (c) of the definition qualified zero emission technology manufacturing acti"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.49",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ar CTM property is unpaid on the day that is 180 days after the end of the taxation year in which a deduction in respect of a CTM investment tax credit would otherwise be availab"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.49",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "fying mineral activity in subsection (1), is deemed to be nil unless a taxpayer files with the Minister, together with the form and information described in subsection (2), a certificati"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.55",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "ed on a designated stock exchange represents all or substantially all of the total fair market value of all the units of the trust, (vii) an employee ownership trust, (viii) a trust if (A) it"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.421",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "designated province for the calendar year is deemed to be nil. (6) There is not to be included in computing the income of a corporation for a taxation year an amount that is deemed unde"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.491",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "of a fixed location system that (i) is used all or substantially all to generate electrical energy, or a combination of electrical energy and heat energy, from nuclear fission, as determined on"
+  },
+  {
+    "statute": "ITA",
+    "section": "127.491",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "ricity property is unpaid on the day that is 180 days after the end of the taxation year in which a deduction in respect of a clean electricity investment tax credit would otherw"
+  },
+  {
+    "statute": "ITA",
+    "section": "128",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "in a calendar year the trustee shall, within 90 days from the end of the year, file a return with the Minister, in prescribed form, on behalf of the individual of the individual"
+  },
+  {
+    "statute": "ITA",
+    "section": "128",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "taxation year that ended before that time is deemed to be nil; (h) where, in a taxation year commencing after an order of discharge has been granted in respect of the individual, the tr"
+  },
+  {
+    "statute": "ITA",
+    "section": "128.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "by notifying the Minister in writing within 90 days after the particular time, and (ii) deducted, if the amount of the paid-up capital adjustment in respect of the particular"
+  },
+  {
+    "statute": "ITA",
+    "section": "129",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "he end of the year, and (b) the day that is 30 days after the day on which the corporation’s return of income under this Part for the year was filed under section 150, unless t"
+  },
+  {
+    "statute": "ITA",
+    "section": "130.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "raph to be capital gains dividends; and (b) notwithstanding any other provision of this Act, if an amount is received by a taxpayer in a taxation year as, on account of, in lieu of payment of or in sa"
+  },
+  {
+    "statute": "ITA",
+    "section": "130.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "by the corporation during the year or within 90 days after the end of the year to the extent that those dividends were not deductible by the corporation in computing its income"
+  },
+  {
+    "statute": "ITA",
+    "section": "131",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "dend account atthe particular time; and (b) notwithstanding any other provision of this Act (other than paragraph (5.1)(b)), if an amount is received by a taxpayer in a taxation year as, on account of"
+  },
+  {
+    "statute": "ITA",
+    "section": "131",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of its incorporation and ends at that time, all or substantially all of its property consisted of property other than property that would be taxable Canadian property if the definition **taxabl"
+  },
+  {
+    "statute": "ITA",
+    "section": "131",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 9,
+    "sample_excerpt": "t is served does not comply therewith within 90 days after service of the request, subsection 131(1.1) does not apply to such an election made thereafter by it. (1.3) For the p"
+  },
+  {
+    "statute": "ITA",
+    "section": "131",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "axation year ending after that time shall be deemed to be nil; (b) the definition aggregate investment income in subsection 129(4) shall be read without reference to paragraph (a) of th"
+  },
+  {
+    "statute": "ITA",
+    "section": "132",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "st after that time unless (a) at that time, all or substantially all of its property consisted of property other than property that would be taxable Canadian property if the definition **taxabl"
+  },
+  {
+    "statute": "ITA",
+    "section": "132",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the later of (a) the day that is 90 days after the end of the year, and (b) the day on which the trust’s return of i"
+  },
+  {
+    "statute": "ITA",
+    "section": "132.2",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "time”) if (a) the transfer is a transfer of all or substantially all of the property (including an exchange of a unit of a mutual fund trust for another unit of that trust) of (i) a mutual fun"
+  },
+  {
+    "statute": "ITA",
+    "section": "132.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "ediately before the transfer time are within 60 days after the transfer time disposed of to the transferor; (c) no person disposing of shares of the transferor to the transfero"
+  },
+  {
+    "statute": "ITA",
+    "section": "132.11",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act, where a trust (other than a prescribed trust) that was a mutual fund trust on the 74th day after the end of a particular ca"
+  },
+  {
+    "statute": "ITA",
+    "section": "133",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "he end of the year, and (b) the day that is 30 days after the day on which the corporation’s return of income under this Part for the year was filed under section 150, unless t"
+  },
+  {
+    "statute": "ITA",
+    "section": "134",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "Notwithstanding any other provision of this Act, a non-resident-owned investment corporation that would, but for this section, be a Canadian corporation, taxable Canadian c"
+  },
+  {
+    "statute": "ITA",
+    "section": "135",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "the 30th day of the taxation year or within 30 days from the prescribed day, as the case may be. (6) For greater certainty, the amount of any payment pursuant to an allocation"
+  },
+  {
+    "statute": "ITA",
+    "section": "135.2",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "at the time they acquired the interest; (g) all or substantially all of the fair market value of its property at that time is based on the value of property that is (i) eligible debt, (ii) sh"
+  },
+  {
+    "statute": "ITA",
+    "section": "135.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "h the failure continues; and (b) if, within 30 days after the trust is served personally or by registered mail with a demand in writing from the Minister for the form to be fil"
+  },
+  {
+    "statute": "ITA",
+    "section": "135.2",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "the eligible trust of each eligible share is deemed to be nil; (c) in computing the paid-up capital in respect of the class of the capital stock of the Canadian Wheat Board that include"
+  },
+  {
+    "statute": "ITA",
+    "section": "136",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act, a cooperative corporation that would, but for this section, be a private corporation is deemed not to be a private corporat"
+  },
+  {
+    "statute": "ITA",
+    "section": "137",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "be, under section 125 from that tax. (4.1) Notwithstanding any other provision of this Act, an amount paid or payable by a credit union to a person is deemed to be paid or payable, as the case may be,"
+  },
+  {
+    "statute": "ITA",
+    "section": "137",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "n Act of the legislature of a province, (b) all or substantially all the members thereof having full voting rights therein were corporations, associations or federations (i) incorporated as cr"
+  },
+  {
+    "statute": "ITA",
+    "section": "137.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "agraphs 137.1(5.1)(a) to 137.1(5.1)(d). (6) Notwithstanding any other provision of this Act, a deposit insurance corporation that would, but for this subsection, be a private corporation shall be deem"
+  },
+  {
+    "statute": "ITA",
+    "section": "137.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "member institution of the subsidiary, where all or substantially all of the property of the subsidiary has at all times since the subsidiary was incorporated consisted of (a) investment proper"
+  },
+  {
+    "statute": "ITA",
+    "section": "138",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "as the case may be, of the corporation. (2) Notwithstanding any other provision of this Act, (a) if a life insurer resident in Canada carries on an insurance business in Canada and in a country other "
+  },
+  {
+    "statute": "ITA",
+    "section": "138",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 13,
+    "sample_excerpt": "n is actually completed and the day on which all or substantially all of the building is used for the purpose for which it was constructed, renovated or altered. (5) Notwithstanding any other p"
+  },
+  {
+    "statute": "ITA",
+    "section": "138",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": ") the transferor has, at that time or within 60 days after that time, transferred all or substantially all of the property (in this subsection referred to as the “transferred pr"
+  },
+  {
+    "statute": "ITA",
+    "section": "138",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of A in the formulas in those subsections is deemed to be nil. (24) If at any time an insurer ceases to carry on all or substantially all of an insurance business (referred to in this s"
+  },
+  {
+    "statute": "ITA",
+    "section": "138.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "a taxation year that begins before 2018 are deemed to be nil. (3) A capital gain or capital loss of a related segregated fund trust from the disposition of any property shall, to the e"
+  },
+  {
+    "statute": "ITA",
+    "section": "139.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "ance corporation, the end of the day that is 60 days after the day on which the offering is completed, (c) where the payment is made after the initial deadline for the payment"
+  },
+  {
+    "statute": "ITA",
+    "section": "139.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 7,
+    "sample_excerpt": "ation as a result of the demutualization, is deemed to be nil; (b) no amount paid or payable to a stakeholder in connection with the disposition, alteration or dilution of the stakehold"
+  },
+  {
+    "statute": "ITA",
+    "section": "141",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "same meaning as in subsection 139.1(1). (2) Notwithstanding any other provision of this Act, a life insurance corporation that is resident in Canada is deemed to be a public corporation. (3) A corpora"
+  },
+  {
+    "statute": "ITA",
+    "section": "141.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "Notwithstanding any other provision of this Act, an insurance corporation (other than a life insurance corporation) that would, but for this section, be a private corporati"
+  },
+  {
+    "statute": "ITA",
+    "section": "142.6",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "nister in writing before July 1998 or within 90 days after the day on which a notice of assessment of tax payable under this Part for the year, notification that no tax is payab"
+  },
+  {
+    "statute": "ITA",
+    "section": "142.7",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ontinuation of, the Canadian affiliate. (9) Notwithstanding any other provision of this Act, the rules in subsection (10) apply if (a) a dividend is paid by a Canadian affiliate of an entrant bank to "
+  },
+  {
+    "statute": "ITA",
+    "section": "142.7",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "liate on the assumption of the obligation is deemed to be nil, and (B) the entrant bank on the settlement or extinguishment of the obligation shall be determined based on the amount of"
+  },
+  {
+    "statute": "ITA",
+    "section": "142.51",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "plies to the transfer, the transfer includes all or substantially all of the property and liabilities of the transferred business and, immediately after the transfer, the transferee is an insure"
+  },
+  {
+    "statute": "ITA",
+    "section": "142.51",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of A in the formulas in those subsections is deemed to be nil. (10) [Repealed, 2022, c. 19, s. 28] (11) If at any time, a taxpayer ceases to be an insurer (a) there shall be deducted,"
+  },
+  {
+    "statute": "ITA",
+    "section": "143.2",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of the loan or obligation at that time. (6) Notwithstanding any other provision of this Act, the amount of any expenditure that is, or is the cost or capital cost of, a taxpayer’s tax shelter investme"
+  },
+  {
+    "statute": "ITA",
+    "section": "143.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "the indebtedness by the debtor no later than 60 days after the end of each taxation year of the debtor that ends in the period. (8) For the purpose of this section, the unpaid"
+  },
+  {
+    "statute": "ITA",
+    "section": "144.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "described in subparagraph (d)(i) or (ii) and all or substantially all of the total cost of the benefits is applicable to designated employee benefits; (b) on wind-up or reorganization, the prop"
+  },
+  {
+    "statute": "ITA",
+    "section": "145",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "enefit plan during a taxation year or within 30 days thereafter may be deducted in computing the employer’s income for the taxation year to the extent that it was not deductible"
+  },
+  {
+    "statute": "ITA",
+    "section": "146",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "after 1990 and on or before the day that is 60 days after the end of the year under a registered retirement savings plan under which the taxpayer was the annuitant at the time"
+  },
+  {
+    "statute": "ITA",
+    "section": "146.01",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 6,
+    "sample_excerpt": "rtner acquired the qualifying home more than 30 days before the particular time, (e) the individual did not have an owner-occupied home in the period (i) that began at the beg"
+  },
+  {
+    "statute": "ITA",
+    "section": "146.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "lan provides that the promoter shall, within 90 days after an individual becomes a beneficiary under the plan, notify the individ­ual (or, where the individual is under 19 years"
+  },
+  {
+    "statute": "ITA",
+    "section": "146.02",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "amounts paid by the individual in the first 60 days of the year that can reasonably be considered to have been deducted in computing the individual’s income, or designated unde"
+  },
+  {
+    "statute": "ITA",
+    "section": "146.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "bed information on or before the day that is 60 days after the later of (i) the day on which the issuer is advised of the entity having become a holder of the plan, and (ii) t"
+  },
+  {
+    "statute": "ITA",
+    "section": "146.4",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "nd (ii) the non-taxable portion of which is deemed to be nil. (11) A registered disability savings plan is non-compliant (a) at any time that the plan fails to comply with a condition"
+  },
+  {
+    "statute": "ITA",
+    "section": "146.6",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "id not acquire the qualifying home more than 30 days before the particular time. (**retrait admissible**) **survivor** of a holder means another individual who is, immediately"
+  },
+  {
+    "statute": "ITA",
+    "section": "147",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ot to be a deferred profit sharing plan, and notwithstanding any other provision of this Act, the following rules shall apply: (a) the revoked plan shall not be accepted for registration for the purpo"
+  },
+  {
+    "statute": "ITA",
+    "section": "147",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "eficiaries under the plan on or before a day 90 days after the end of the year in which they were received, made or sustained, as the case may be, to the extent that they have n"
+  },
+  {
+    "statute": "ITA",
+    "section": "147.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "n 207.7(3) before the particular day that is 90 days after the day of the final determination is not required to be filed until the particular day, and (ii) subsections 227(8)"
+  },
+  {
+    "statute": "ITA",
+    "section": "147.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "section (24) occurs. (26) At any time after 30 days after the day on which the notice of intent is mailed to an administrator of a PRPP, the Minister may give notice (in this s"
+  },
+  {
+    "statute": "ITA",
+    "section": "148",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "if the policy was reinstated not later than 60 days after the end of the calendar year in which the lapse occurred, (h) a payment under a policy as a disability benefit or as"
+  },
+  {
+    "statute": "ITA",
+    "section": "148.1",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "individual. (**versement admissible**) (2) Notwithstanding any other provision of this Act, (a) no amount that has accrued, is credited or is added to an eligible funeral arrangement shall be included"
+  },
+  {
+    "statute": "ITA",
+    "section": "149",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "d in section 2 of the National Housing Act), all or substantially all of the business of which is the construction, holding or management of low-rental housing projects; (o) a trust governed by"
+  },
+  {
+    "statute": "ITA",
+    "section": "150",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "rty as required by an order of a court; (f) all or substantially all of the property under the trust is Canadian resource property (as defined in subsection 66(15)) that is held solely for the"
+  },
+  {
+    "statute": "ITA",
+    "section": "150",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "c) in the case of an estate or trust, within 90 days from the end of the year; (d) in the case of any other person, on or before (i) the following April 30 by that person or,"
+  },
+  {
+    "statute": "ITA",
+    "section": "152",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "cial reassessment, and (ii) the day that is 90 days after the day of sending of a notice of the provincial reassessment. (4.01) Notwithstanding subsections (4) and (5), an ass"
+  },
+  {
+    "statute": "ITA",
+    "section": "153",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "eceiver General on or before the day that is 60 days after the end of the year on account of the tax payable under this Act by that person an amount equal to (a) in the case of"
+  },
+  {
+    "statute": "ITA",
+    "section": "153",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "nt determined for paragraph 125(5.1)(b) were deemed to be nil, or (B) if the corporation does not have a taxation year that ended before the start of the eligible period, would meet the"
+  },
+  {
+    "statute": "ITA",
+    "section": "160",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "erty at the time it was transferred shall be deemed to be nil, and (b) in respect of property so transferred before February 16, 1984, where the spouse common-law partner would, but for"
+  },
+  {
+    "statute": "ITA",
+    "section": "161",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "s tax payable, for the period (c) that ends 90 days after the day on which the taxpayer is first notified of the amount of the adjustment, if paragraph (a) applies, and (d) be"
+  },
+  {
+    "statute": "ITA",
+    "section": "161.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(c) it is made on or before the day that is 90 days after the latest of (i) the day of sending of the first notice of assessment giving rise to any portion of the corporation’"
+  },
+  {
+    "statute": "ITA",
+    "section": "161.2",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "Notwithstanding any other provision of this Act, if the Minister notifies a taxpayer that the taxpayer is required to pay a specified amount under this Act and the taxpayer"
+  },
+  {
+    "statute": "ITA",
+    "section": "161.4",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "es not exceed two dollars, those amounts are deemed to be nil. (2) If, at any time, the total of all amounts payable by the Minister to a person under this Act does not exceed two dolla"
+  },
+  {
+    "statute": "ITA",
+    "section": "162",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "a U.S. federal taxpayer identifying number, 90 days) after the request was received; and (b) the number is provided to the person who requested the number within 15 days after"
+  },
+  {
+    "statute": "ITA",
+    "section": "164",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "e taxpayer is an individual, the day that is 30 days after the individual’s balance-due day for the year; (b) if the taxpayer is a corporation, the day that is 120 days after t"
+  },
+  {
+    "statute": "ITA",
+    "section": "165",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "d or mailed to that Office or Centre. (2.1) Notwithstanding any other provision of this Act, paragraph (1)(a) shall apply only in respect of assessments, determinations and redeterminations under this"
+  },
+  {
+    "statute": "ITA",
+    "section": "165",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "date for the year, and (ii) the day that is 90 days after the day of sending of the notice of assessment; and (b) in any other case, on or before the day that is 90 days after"
+  },
+  {
+    "statute": "ITA",
+    "section": "166.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "inister has refused the application, or (b) 90 days have elapsed after service of the application under subsection 166.1(1) and the Minister has not notified the taxpayer of th"
+  },
+  {
+    "statute": "ITA",
+    "section": "168",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "e, the Minister may, after the expiration of 30 days from the day of mailing of the notice, or after the expiration of such extended period from the day of mailing of the notice"
+  },
+  {
+    "statute": "ITA",
+    "section": "169",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "firmed the assessment or reassessed, or (b) 90 days have elapsed after service of the notice of objection and the Minister has not notified the taxpayer that the Minister has v"
+  },
+  {
+    "statute": "ITA",
+    "section": "172",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "m or vacate that proposal or decision within 90 days after service of a notice of objection by the person under subsection 168(4) in respect of that proposal or decision, (a.1)"
+  },
+  {
+    "statute": "ITA",
+    "section": "180",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "iling a notice of appeal in the Court within 30 days from (a) the day on which the Minister notifies a person under subsection 165(3) of the Minister’s action in respect of a n"
+  },
+  {
+    "statute": "ITA",
+    "section": "181",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ration (i) listed in the schedule, or (ii) all or substantially all of the assets of which are shares or indebtedness of financial institutions to which the corporation is related; (**institut"
+  },
+  {
+    "statute": "ITA",
+    "section": "181.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "the particular year from any other business all or substantially all of the income of which was derived from the sale, leasing, rental or development, as the case may be, of similar properties"
+  },
+  {
+    "statute": "ITA",
+    "section": "181.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "year that has been outstanding for more than 365 days before the end of the year, and (g) the total of all amounts, each of which is the amount, if any, in respect of a partners"
+  },
+  {
+    "statute": "ITA",
+    "section": "181.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ation does not file such an agreement within 30 days after receiving the request, the Minister may allocate an amount among the members of the related group of which the corpora"
+  },
+  {
+    "statute": "ITA",
+    "section": "183.3",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "g-up (i) of the covered entity during which all or substantially all of the property owned by the covered entity is distributed to the equity holders of the covered entity, or (ii) to which su"
+  },
+  {
+    "statute": "ITA",
+    "section": "183.3",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ation year if the taxation year is less than 365 days), no tax is payable under this Part for the taxation year. (5) For the purposes of subsections (1) and (2), if a specified"
+  },
+  {
+    "statute": "ITA",
+    "section": "183.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "form; (b) if the entity is a trust, within 90 days after the end of the taxation year, the trustee of the trust shall file with the Minister a return for the year under this P"
+  },
+  {
+    "statute": "ITA",
+    "section": "184",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "escribed manner on or before the day that is 90 days after the day of sending of the notice of assessment in respect of the tax that would otherwise be payable under this Part,"
+  },
+  {
+    "statute": "ITA",
+    "section": "185.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "escribed manner on or before the day that is 90 days after the day of sending the notice of assessment in respect of that tax that would otherwise be payable under subsection (1"
+  },
+  {
+    "statute": "ITA",
+    "section": "187.3",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "right to the exchange for the new share and all or substantially all the terms and conditions of the new share were established in writing before that time shall be deemed to have been acquired"
+  },
+  {
+    "statute": "ITA",
+    "section": "189",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "on that debt by the taxpayer not later than 30 days after the end of the year. (2) For the purpose of paragraph 189(1)(a), where a debt in respect of which subsection 189(1) a"
+  },
+  {
+    "statute": "ITA",
+    "section": "190",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "business in Canada, or (e) is a corporation all or substantially all of the assets of which are shares or indebtedness of corporations described in any of paragraphs (a) to (d) or this paragrap"
+  },
+  {
+    "statute": "ITA",
+    "section": "190.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "the particular year from any other business all or substantially all of the income of which was derived from the sale, leasing, rental or development, as the case may be, of similar properties"
+  },
+  {
+    "statute": "ITA",
+    "section": "190.15",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ation does not file such an agreement within 30 days after receiving the request, the Minister may allocate an amount among the members of the related group of which the corpora"
+  },
+  {
+    "statute": "ITA",
+    "section": "191.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "s contemplated by subsection 191.1(3) within 30 days after notice in writing by the Minister has been forwarded to any of them that such an agreement is required for the purpose"
+  },
+  {
+    "statute": "ITA",
+    "section": "191.3",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "or the purposes of paragraph 191.3(1)(c), be deemed to be nil. (5) The Minister may at any time assess a transferor corporation in respect of any amount for which it is jointly and seve"
+  },
+  {
+    "statute": "ITA",
+    "section": "191.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "all its 2020 taxation years is greater than 365 days, the amount determined for the corporation under paragraph (a) of the description of A in subsection (2) shall be reduced to"
+  },
+  {
+    "statute": "ITA",
+    "section": "192",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "the corporation on or before the day that is 90 days after the day of the mailing. (9) Where, pursuant to subsection 192(8), a corporation made a late designation in respect of"
+  },
+  {
+    "statute": "ITA",
+    "section": "193",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "is to be paid to the Receiver General within 60 days after the end of the taxation year, and the excess shall be included in determining the total under paragraph 193(7.1)(b) fo"
+  },
+  {
+    "statute": "ITA",
+    "section": "194",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "the corporation on or before the day that is 90 days after the day of the mailing. (8) Where, pursuant to subsection 194(7), a corporation made a late designation in respect of"
+  },
+  {
+    "statute": "ITA",
+    "section": "195",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "is to be paid to the Receiver General within 60 days after the end of the taxation year, and the excess shall be included in determining the total under paragraph 195(7.1)(b) fo"
+  },
+  {
+    "statute": "ITA",
+    "section": "202",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Within 90 days from the end of each year after 1965, a trustee of every trust governed by a deferred profit sharing plan or revoked plan sh"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(i) an amount paid to the plan in the first 60 days of the year and deducted in computing the individual’s income for the immediately preceding taxation year, (ii) an amount p"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.3",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Within 90 days after the end of each year after 1975, a taxpayer to whom this Part applies shall (a) file with the Minister a return for t"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "for tax under section 204.6; or (b) within 30 days after receipt of a request in prescribed form from the registered investment for termination of its registration. (4) Notwi"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.7",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Within 90 days from the end of each taxation year commencing after 1980, a registered investment shall (a) file with the Minister a return"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.8",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "rtnership or a taxable Canadian corporation, all or substantially all of the fair market value of the property of which is, at that time, attributable to (i) property used in a specified active"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.81",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n, the Minister may, after the expiration of 30 days after the day of mailing of the notice, or after the expiration of such extended period after the day of mailing as the Fede"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.82",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "ear where (i) the redemption is made within 60 days after the end of the year, and (ii) either (A) tax under Part XII.5 became payable as a consequence of the redemption, or"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.84",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e is not issued on or before the day that is 180 days after the day the information return was issued, is liable to a penalty for the year equal to the amount of the considerati"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.85",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of the corporation to the Minister at least 30 days before the amalgamation, merger, liquidation or dissolution, as the case may be. (2) Where (a) an amount (other than inter"
+  },
+  {
+    "statute": "ITA",
+    "section": "204.92",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n respect of a month in a year shall, within 90 days after the end of the year, (a) file with the Minister a return for the year under this Part in prescribed form and containi"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.01",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "elected under subsection 207.05(4); and (d) notwithstanding any other provision of this Act, the designated amount is deemed to be (i) the proceeds of disposition to the transferor trust from the tran"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.01",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "orporation or mutual fund trust that derives all or substantially all its value from one or more mutual funds that are subject to, and substantially comply with, the requirements of National Ins"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.01",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "ed plan to its controlling individual within 90 days of receipt by the controlling individual of a notice issued by the Minister under subsection 207.06(4); (c) a benefit that"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Within 90 days after the end of each year, a taxpayer to whom this Part applies shall (a) file with the Minister a return for the year und"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "or 207.31 in respect of a year shall, within 90 days after the end of the year, (a) file with the Minister a return for the year under this Part in prescribed form and containi"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.05",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e later of April 2, 2013 and the day that is 90 days after the end of the taxation year; and (b) is not paid by way of transfer to another RRIF or RRSP of the individual."
+  },
+  {
+    "statute": "ITA",
+    "section": "207.06",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ed plan to the controlling individual within 90 days of receipt of the notice, the amount of which is not less than the amount of specified non-qualified investment income in re"
+  },
+  {
+    "statute": "ITA",
+    "section": "207.7",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ement compensation arrangement shall, within 90 days after the end of each taxation year of an RCA trust under the arrangement, (a) file with the Minister a return for the year"
+  },
+  {
+    "statute": "ITA",
+    "section": "209",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(a) a Canadian resource property where (i) all or substantially all of the amount that the person is or may become entitled to receive in respect of the property may reasonably be considered t"
+  },
+  {
+    "statute": "ITA",
+    "section": "210.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "n year of the trust ends, on the day that is 90 days after the end of the taxation year of the trust. (4) Where a taxpayer is a member of a partnership in respect of which an a"
+  },
+  {
+    "statute": "ITA",
+    "section": "211",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "premium after its due date, or no more than 30 days before its due date, as established on or before (i) in the case of an existing guaranteed life insurance policy, December"
+  },
+  {
+    "statute": "ITA",
+    "section": "211.8",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "areholder the amount of the tax; (b) within 30 days after the redemption, acquisition or cancellation, remit the amount of the tax to the Receiver General on behalf of the shar"
+  },
+  {
+    "statute": "ITA",
+    "section": "211.92",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "affected by extraordinary circumstances for all or substantially all of the project period, then no amount is payable by the taxpayer for the year under subsections (3) to (5) in respect of the"
+  },
+  {
+    "statute": "ITA",
+    "section": "211.92",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": ", and for each subsequent project period, is deemed to be nil; (b) the relevant project period for the particular recovery taxation year is deemed to include each subsequent project per"
+  },
+  {
+    "statute": "ITA",
+    "section": "211.93",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ect period in respect of the CCUS project is deemed to be nil until the taxpayer has filed in prescribed form, with each of its returns of income for taxation years that include any part"
+  },
+  {
+    "statute": "ITA",
+    "section": "212",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "iods not expected to exceed in the aggregate 90 days in any 12 month period, or (B) in any other case, if the payment is made pursuant to an agreement in writing entered into b"
+  },
+  {
+    "statute": "ITA",
+    "section": "212.3",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(ii) to make a loan or acquire a property, all or substantially all of the income from which is, or would be, if there were income from the loan or property, derived from amounts paid or payab"
+  },
+  {
+    "statute": "ITA",
+    "section": "212.3",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "or other transactions and repayments, within 180 days after the day on which the amount becomes owing, (ii) that is a pertinent loan or indebtedness immediately after the time o"
+  },
+  {
+    "statute": "ITA",
+    "section": "214",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "t was paid or credited, (B) the day that is 90 days after the end of the taxation year, and (C) if the taxation year is deemed by subparagraph 128.1(4)(a)(i) to end after July"
+  },
+  {
+    "statute": "ITA",
+    "section": "217",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "tion 114 applies to the person for the year, all or substantially all of the person’s income for the year is included in computing the person’s taxable income for the year; or (b) in any other"
+  },
+  {
+    "statute": "ITA",
+    "section": "218.2",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "siness in that country during the year. (4) Notwithstanding any other provision of this Act, the reference in subsection (1) to 25% shall, in respect of a taxation year of an authorized foreign bank t"
+  },
+  {
+    "statute": "ITA",
+    "section": "219",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "nsurer ceases in a taxation year to carry on all or substantially all of an insurance business in Canada, it shall, on or before its filing-due date for the year, pay a tax for the year equal to"
+  },
+  {
+    "statute": "ITA",
+    "section": "219.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "of the description of B in subsection (1) is deemed to be nil if (a) one or more shares of the emigrating corporation are, at the time the emigrating corporation ceases to be resident i"
+  },
+  {
+    "statute": "ITA",
+    "section": "219.2",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "Notwithstanding any other provision of this Act, where an agreement or convention between the Government of Canada and the government of another country that has the force"
+  },
+  {
+    "statute": "ITA",
+    "section": "220",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "hed by or on behalf of the individual within 90 days after the day of notification; and (c) any security accepted in accordance with paragraph (b) is deemed to have been accept"
+  },
+  {
+    "statute": "ITA",
+    "section": "222",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "yer, after March 3, 2004, on the day that is 90 days after the day on which the last one of those notices is sent or served, and (ii) if subparagraph (i) does not apply and the"
+  },
+  {
+    "statute": "ITA",
+    "section": "224",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "s the case may be, to the tax debtor. (1.2) Notwithstanding any other provision of this Act, the Bankruptcy and Insolvency Act, any other enactment of Canada, any enactment of a province or any law, b"
+  },
+  {
+    "statute": "ITA",
+    "section": "224",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "nister has knowledge or suspects that within 90 days (a) a bank, credit union, trust company or other similar person (in this section referred to as the “institution”) will len"
+  },
+  {
+    "statute": "ITA",
+    "section": "225",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "required by this Act, the Minister may give 30 days notice to the person by registered mail addressed to the person’s latest known address of the Minister’s intention to direct"
+  },
+  {
+    "statute": "ITA",
+    "section": "225.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "after that day; and (c) in any other case, 90 days after the day on which the notice of assessment was sent. (2) If a taxpayer has served a notice of objection under this Act"
+  },
+  {
+    "statute": "ITA",
+    "section": "225.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ubsection 225.2(8) shall be made (a) within 30 days from the day on which the authorization was served on the taxpayer in accordance with this section; or (b) within such furt"
+  },
+  {
+    "statute": "ITA",
+    "section": "226",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ount shall be paid forthwith by the taxpayer notwithstanding any other provision of this Act. (2) If a taxpayer fails to pay, as required, any tax, interest or penalties demanded under this section, t"
+  },
+  {
+    "statute": "ITA",
+    "section": "227",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "at the time provided under this Act. (4.1) Notwithstanding any other provision of this Act, the Bankruptcy and Insolvency Act (except sections 81.1 and 81.2 of that Act), any other enactment of Canada"
+  },
+  {
+    "statute": "ITA",
+    "section": "231.2",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act, the Minister may, subject to subsection (2), for any purpose related to the administration or enforcement of this Act (incl"
+  },
+  {
+    "statute": "ITA",
+    "section": "231.6",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "t payable under this Act by any person. (2) Notwithstanding any other provision of this Act, the Minister may, by notice sent or served in accordance with subsection (3.1), require that a person resid"
+  },
+  {
+    "statute": "ITA",
+    "section": "231.6",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "a reasonable period of time of not less than 90 days for the production of the information or document; (b) a description of the information or document being sought; and (c)"
+  },
+  {
+    "statute": "ITA",
+    "section": "233.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "it is filed with the Minister not more than 90 days after it becomes so available."
+  },
+  {
+    "statute": "ITA",
+    "section": "233.8",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "has been received by the constituent entity, 30 days after receipt of the notification, and (b) 12 months after the last day of the reporting fiscal year."
+  },
+  {
+    "statute": "ITA",
+    "section": "237.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "section 237.1(7.1); and (b) the day that is 30 days after the day of the discontinuance. (7.3) Every person required to file a return under subsection 237.1(7) shall, on or be"
+  },
+  {
+    "statute": "ITA",
+    "section": "237.3",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(b) on or before the particular day that is 90 days after the earliest of (i) the day on which the person becomes contractually obligated to enter into the reportable transact"
+  },
+  {
+    "statute": "ITA",
+    "section": "237.4",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "(b) on or before the particular day that is 90 days after the earliest of (i) the day on which the person becomes contractually obligated to enter into the notifiable transact"
+  },
+  {
+    "statute": "ITA",
+    "section": "244",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ess the person or partnership has requested, 30 days prior to that date, in a manner specified by the Minister, that the notice or other communication be sent by mail. (15) If"
+  },
+  {
+    "statute": "ITA",
+    "section": "245",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "1.11) with respect to that transaction. (7) Notwithstanding any other provision of this Act, the tax consequences to any person, following the application of this section, shall only be determined thr"
+  },
+  {
+    "statute": "ITA",
+    "section": "245",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e not limited to, any of the following: (a) all or substantially all of the opportunity for gain or profit and risk of loss of the taxpayer — taken together with those of all non-arm’s length t"
+  },
+  {
+    "statute": "ITA",
+    "section": "245",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "agraph (a) or (b)) shall be entitled, within 180 days after the day of sending of the notice, to request in writing that the Minister make an assessment, reassessment or addition"
+  },
+  {
+    "statute": "ITA",
+    "section": "247",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "aragraphs (a) and (b) to the Minister within 30 days after service, made personally or by registered or certified mail, of a written request therefor. (4.1) Subsection (4) does"
+  },
+  {
+    "statute": "ITA",
+    "section": "248",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 16,
+    "sample_excerpt": "n year in which it is acquired or leased, is all or substantially all for the transportation of goods, equipment or passengers in the course of gaining or producing income, or (iii) of a type c"
+  },
+  {
+    "statute": "ITA",
+    "section": "248",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 10,
+    "sample_excerpt": "r taxation year, and (C) in any other case, 90 days after the end of the calendar year that includes that time, and (ii) in any other case, the day that is 90 days after the e"
+  },
+  {
+    "statute": "ITA",
+    "section": "248",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "a net income stabilization account shall be deemed to be nil; (**société exploitant une petite entreprise**) **small business development bond**[Repealed, 2023, c. 26, s. 73] **specif"
+  },
+  {
+    "statute": "ITA",
+    "section": "249",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "If a fiscal period of a corporation exceeds 365 days and for that reason the corporation does not have a taxation year that ends in a particular calendar year, for the purposes"
+  },
+  {
+    "statute": "ITA",
+    "section": "250",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "anada or carried on business in Canada. (5) Notwithstanding any other provision of this Act (other than paragraph 126(1.1)(a)), a person is deemed not to be resident in Canada at a time if, at that ti"
+  },
+  {
+    "statute": "ITA",
+    "section": "250",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "in respect of income from any source (unless all or substantially all of the person’s income from all sources was not so exempt), because at that time the person was related to or a member of th"
+  },
+  {
+    "statute": "ITA",
+    "section": "250",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "period of, or periods the total of which is, 183 days or more; (b) was, at any time in the year, a member of the Canadian Forces; (c) was, at any time in the year, (i) an amba"
+  },
+  {
+    "statute": "ITA",
+    "section": "251.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "in paragraph 132(2.1)(a) to “the day that is 90 days after the end of the year” is to be read as “the balance-due day of the trust for the year”; (b) the reference in subsectio"
+  },
+  {
+    "statute": "ITA",
+    "section": "256",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "on year that includes the particular time is deemed to be nil. (2.1) For the purposes of this Act, where, in the case of two or more corporations, it may reasonably be considered that o"
+  },
+  {
+    "statute": "ITA",
+    "section": "257",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "be a negative amount or number, it shall be deemed to be nil."
+  },
+  {
+    "statute": "ITA",
+    "section": "259",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "ide notification of the election (i) within 30 days after making the election, to each person who held a unit in the qualified trust at any time in the period before the electi"
+  },
+  {
+    "statute": "ITA",
+    "section": "261",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "in respect of the specified transaction and notwithstanding any other provision of this Act, deemed not to have occurred. (22) For the purposes of this subsection and subsections (18) to (21), (a) if "
+  },
+  {
+    "statute": "ITA",
+    "section": "261",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "form and manner on or before the day that is 60 days after the first day of the particular taxation year; (c) there is a functional currency of the taxpayer for the first taxat"
+  },
+  {
+    "statute": "ITA",
+    "section": "265",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "account balance that has a negative value is deemed to be nil; and (b) the definition NFFE in subparagraph B(2) of that section VI is to be read as follows: > 2 **NFFE** > An **NFFE**"
+  },
+  {
+    "statute": "ITA",
+    "section": "270",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n subparagraphs (i) to (iii); (d) both (i) all or substantially all of the activities of the NFE consist of holding (in whole or in part) the outstanding stock of, or providing financing and s"
+  },
+  {
+    "statute": "ITA",
+    "section": "270",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "0,000 USD is refunded to the customer within 60 days; and (g) a prescribed account. (**compte exclu**) **exempt collective investment vehicle** means an investment entity that"
+  },
+  {
+    "statute": "ITA",
+    "section": "281",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "evant reportable jurisdiction not later than 90 days after the request was made and the TIN is provided to the reporting financial institution that requested it within 15 days a"
+  },
+  {
+    "statute": "ITA",
+    "section": "293",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "evant reportable jurisdiction not later than 90 days after the request was made and the TIN is provided to the reporting platform operator that requested it within 15 days after"
+  },
+  {
+    "statute": "ETA",
+    "section": "58",
+    "pattern": "SUPREME_NOTWITHSTANDING_COLLISION",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "(1) Notwithstanding any other provision of this Act other than subsections 52(5) and (6), for the purposes of this Part and Part III, where goods that were manufactured or prod"
+  },
+  {
+    "statute": "ETA",
+    "section": "68.4",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "han $20,000,000, each amount so allocated is deemed to be nil, and (ii) if the particular air carrier and all related air carriers fail to file an agreement under this paragraph for the"
+  },
+  {
+    "statute": "ETA",
+    "section": "68.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "aph (3)(a), the person shall, not later than 60 days after the end of the period, file with the Minister in prescribed manner a reconciliation report in prescribed form that ind"
+  },
+  {
+    "statute": "ETA",
+    "section": "72",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the day on which the application was received by the Minister and ending on the day on which the amount is paid. (8)"
+  },
+  {
+    "statute": "ETA",
+    "section": "74",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the day on which the application for the payment in respect of which the deduction was authorized was received by the"
+  },
+  {
+    "statute": "ETA",
+    "section": "79.02",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "es not exceed two dollars, those amounts are deemed to be nil. (2) If, at any time, the total of all amounts payable by the Minister to a person under this Act does not exceed two dolla"
+  },
+  {
+    "statute": "ETA",
+    "section": "81.18",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "respect of each day between the day that is 30 days after the day on which the application that is the subject of the reconsideration was received by the Minister and the day o"
+  },
+  {
+    "statute": "ETA",
+    "section": "81.38",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "respect of each day between the day that is 30 days after the day on which the application was received by the Minister and the day on which the payment was sent. (8.1) [Repea"
+  },
+  {
+    "statute": "ETA",
+    "section": "82",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "rson after March 3, 2004, on the day that is 90 days after the day on which the notice is sent or served, (ii) if no notice referred to in subparagraph (i) in respect of the ta"
+  },
+  {
+    "statute": "ETA",
+    "section": "88",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "d by the person beginning on the day that is 30 days after the day on which the Minister received a request in a manner satisfactory to the Minister to apply that subsection and"
+  },
+  {
+    "statute": "ETA",
+    "section": "106.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n, unless the person has requested, at least 30 days before that date, in a manner specified by the Minister, that such notices or other communications be sent by mail. (4) Eve"
+  },
+  {
+    "statute": "ETA",
+    "section": "123",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "person that is not a financial institution, all or substantially all of the consumption, use or supply of the property or service, and (b) in respect of the consumption, use or supply of prope"
+  },
+  {
+    "statute": "ETA",
+    "section": "125",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "be a negative amount or number, it shall be deemed to be nil."
+  },
+  {
+    "statute": "ETA",
+    "section": "141.02",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 8,
+    "sample_excerpt": "deemed to have had two fiscal years, each of 365 days, immediately preceding the first fiscal year of the new corporation; (b) the tax credit amount of the new corporation for t"
+  },
+  {
+    "statute": "ETA",
+    "section": "150",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ation of the election, which day is at least 365 days after the day specified in the election. (4.1) A revocation of an election made under subsection (1) by a member of a close"
+  },
+  {
+    "statute": "ETA",
+    "section": "153",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "consideration or that part thereof shall be deemed to be nil. (4) Where, at the time a supplier makes a supply of tangible personal property to a recipient, the supplier accepts, in fu"
+  },
+  {
+    "statute": "ETA",
+    "section": "156",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 10,
+    "sample_excerpt": "manufactured, produced, acquired or imported all or substantially all of its property (other than financial instruments and property having a nominal value) for consumption, use or supply exclus"
+  },
+  {
+    "statute": "ETA",
+    "section": "157",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "respect of the pension plan. (9) If, after 60 days after the day on which the notice of intent was sent by the Minister to the participating employer, the Minister is not sati"
+  },
+  {
+    "statute": "ETA",
+    "section": "162",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "farmor to the farmee under the agreement is deemed to be nil to the extent that the property or service is given as consideration for any of the following (each of which is referred to"
+  },
+  {
+    "statute": "ETA",
+    "section": "167",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "is acquiring ownership, possession or use of all or substantially all of the property that can reasonably be regarded as being necessary for the recipient to be capable of carrying on the busine"
+  },
+  {
+    "statute": "ETA",
+    "section": "167.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "is acquiring ownership, possession or use of all or substantially all of the property that can reasonably be regarded as being necessary for the recipient to be capable of carrying on the busine"
+  },
+  {
+    "statute": "ETA",
+    "section": "172.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "he pension plan on or before the day that is 30 days after the first day of the fiscal year. (9) For the purposes of this section, a particular participating employer of a pens"
+  },
+  {
+    "statute": "ETA",
+    "section": "174",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "e charity or institution for (iv) supplies all or substantially all of which are taxable supplies (other than zero-rated supplies) of property or services acquired in Canada by the employee, m"
+  },
+  {
+    "statute": "ETA",
+    "section": "177",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n respect of the particular supply, and (c) all or substantially all of the consideration for supplies made by auction on the particular day by the auctioneer on behalf of the principal is attr"
+  },
+  {
+    "statute": "ETA",
+    "section": "178",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "roughout a fiscal year of the person if (a) all or substantially all of the total of all consideration, included in determining the income from a business of the person for the fiscal year, for"
+  },
+  {
+    "statute": "ETA",
+    "section": "178.6",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ply. (**dernier acquéreur**) (2) Where (a) all or substantially all of the supplies of property and services made by a particular person in the ordinary course of the particular person’s busin"
+  },
+  {
+    "statute": "ETA",
+    "section": "179",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "portation and that exportation occurs within 60 days after the day on which the transfer takes place, that use of the rolling stock is deemed to take place entirely outside Cana"
+  },
+  {
+    "statute": "ETA",
+    "section": "181",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "he person is not a financial institution and all or substantially all of the activities in the course of which the payment is made are commercial activities; or (b) the person is a financial in"
+  },
+  {
+    "statute": "ETA",
+    "section": "181.3",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "rposes of this Part and despite section 155, deemed to be nil. (6) For the purposes of this Part, each of the following is deemed not to be a financial service: (a) the operation, main"
+  },
+  {
+    "statute": "ETA",
+    "section": "186",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "nership or trust if, at the particular time, all or substantially all of the property of the particular corporation is property that was last manufactured, produced, acquired or imported by the"
+  },
+  {
+    "statute": "ETA",
+    "section": "191",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "bstantially completed not later than the day all or substantially all of the residential units in the complex or addition are occupied after the construction or substantial renovation is begun."
+  },
+  {
+    "statute": "ETA",
+    "section": "191.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "nt or municipality, other than a corporation all or substantially all of whose activities are commercial activities or the supply of financial services or any combination thereof; (b) a band (w"
+  },
+  {
+    "statute": "ETA",
+    "section": "211.12",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "istered under subsection (2). (7) If, after 60 days after the particular day on which a notice of intent was sent by the Minister to a person, the person has not applied for re"
+  },
+  {
+    "statute": "ETA",
+    "section": "217",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "strument that is a derivative, provided that all or substantially all of the amount is (i) an error or profit margin, or employee compensation or benefits, that is reasonably attributable to th"
+  },
+  {
+    "statute": "ETA",
+    "section": "217.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "taxpayer, and (ii) it is not the case that all or substantially all of the duties performed outside Canada by the employee in the specified year are performed elsewhere than at such qualifying"
+  },
+  {
+    "statute": "ETA",
+    "section": "225",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "is a charity during the reporting period or all or substantially all of the supplies made by the person during either of the person’s two fiscal years immediately preceding the particular fisca"
+  },
+  {
+    "statute": "ETA",
+    "section": "225.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ies, in the ordinary course of a business or all or substantially all of whose supplies are taxable supplies elects not to determine its net tax in accordance with subsection (2), that subsectio"
+  },
+  {
+    "statute": "ETA",
+    "section": "225.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ied in the revocation, which day is at least 365 days after the day on which the election becomes effective. (6.2) If a particular selected listed financial institution has made"
+  },
+  {
+    "statute": "ETA",
+    "section": "225.3",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "bed manner on or before (i) the day that is 180 days before the first day of the fiscal year for which the application is made, or (ii) any later day that the Minister may allo"
+  },
+  {
+    "statute": "ETA",
+    "section": "226",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "ers; and (b) whose circumstance is not that all or substantially all of the supplies of used and empty returnable containers of that class that are gathered by the registrant at establishments"
+  },
+  {
+    "statute": "ETA",
+    "section": "229",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the later of the day the return in which the refund is claimed is filed with the Minister and the day following the la"
+  },
+  {
+    "statute": "ETA",
+    "section": "230",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the later of the day the return for the reporting period is filed with the Minister and the day following the last day"
+  },
+  {
+    "statute": "ETA",
+    "section": "236.5",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "year if the reference in that paragraph to “all or substantially all” were read as a reference to “at least 80%”. (4) In determining the net tax for the first reporting period of the network s"
+  },
+  {
+    "statute": "ETA",
+    "section": "236.5",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "reference to “at least 80%”; and (c) within 180 days after the beginning of the second variant year, the network seller requests in writing that the Minister revoke the approval"
+  },
+  {
+    "statute": "ETA",
+    "section": "237",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "reporting period is less than $3,000, it is deemed to be nil. (4) [Repealed, 1993, c. 27, s. 98] (5) For the purposes of subsection (1), where a person becomes a selected listed finan"
+  },
+  {
+    "statute": "ETA",
+    "section": "240",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "n that is acquiring, or proposes to acquire, all or substantially all of the issued and outstanding shares of the capital stock of another corporation, having full voting rights under all circum"
+  },
+  {
+    "statute": "ETA",
+    "section": "240",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "agraph (1.3)(b) must, before the day that is 30 days after the particular day, apply to the Minister to add the financial institution to the registration of the group; (c) the"
+  },
+  {
+    "statute": "ETA",
+    "section": "241",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "the purposes of this Part. (1.5) If, after 60 days after the particular day on which a notice of intent was sent by the Minister to a person, the person has not applied for re"
+  },
+  {
+    "statute": "ETA",
+    "section": "256",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "accordance with subsection (3), and (i) if all or substantially all of that tax was paid at the rate of 5%, $6,300, (ii) if all or substantially all of that tax was paid at the rate of 6%, $7"
+  },
+  {
+    "statute": "ETA",
+    "section": "259",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 3,
+    "sample_excerpt": "rsing care, and (D) it not be the case that all or substantially all of each calendar day or part during which the individual stays at the public hospital or qualifying facility is time during"
+  },
+  {
+    "statute": "ETA",
+    "section": "259.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "date of such a book; (b) an audio recording all or substantially all of which is a spoken reading of a printed book; or (c) a bound or unbound printed version of scripture of any religion. (**"
+  },
+  {
+    "statute": "ETA",
+    "section": "261.01",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "cial activities; and (b) in any other case, all or substantially all of the activities of the qualifying employer for the claim period are commercial activities. (8) An election made under sub"
+  },
+  {
+    "statute": "ETA",
+    "section": "272.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "artnership transfer to the other partnership all or substantially all of the property distributed to them in settlement of their capital interests in the predecessor partnership, except where t"
+  },
+  {
+    "statute": "ETA",
+    "section": "273",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "lier of February 1, 1991 and the day that is 30 days after receipt of the notice from the operator, advised the operator in writing that all property and services supplied, acqu"
+  },
+  {
+    "statute": "ETA",
+    "section": "274",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "a notice has been sent) is entitled, within 180 days after the day of sending of the notice, to request in writing that the Minister make an assessment, a reassessment or an add"
+  },
+  {
+    "statute": "ETA",
+    "section": "274.1",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "receives, one or more supplies that includes all or substantially all the property or service referred to in paragraph (a), (c) the supplier, the recipient and, where applicable, the other pers"
+  },
+  {
+    "statute": "ETA",
+    "section": "274.2",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "a notice has been sent) is entitled, within 180 days after the day on which the notice was sent, to request in writing that the Minister make an assessment, a reassessment or an"
+  },
+  {
+    "statute": "ETA",
+    "section": "274.11",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "receives, one or more supplies that includes all or substantially all the property or service referred to in paragraph (a), (c) the supplier, the recipient and, where applicable, the other pers"
+  },
+  {
+    "statute": "ETA",
+    "section": "292",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "under subsection (2), the person may, within 90 days after the day on which the notice is served or sent, apply to a judge for a review of the requirement. (5) On hearing an ap"
+  },
+  {
+    "statute": "ETA",
+    "section": "296",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 5,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the latest of (A) the particular day, (B) the day on which the return for the particular reporting period was filed,"
+  },
+  {
+    "statute": "ETA",
+    "section": "297",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "for the period beginning on the day that is 30 days after the day the application in which the rebate is claimed is filed with the Minister and ending on the day the rebate is"
+  },
+  {
+    "statute": "ETA",
+    "section": "297.1",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "es not exceed two dollars, those amounts are deemed to be nil. (2) If, at any time, the total of all amounts payable by the Minister to a person under this Part does not exceed two doll"
+  },
+  {
+    "statute": "ETA",
+    "section": "301",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "lied with in respect of the issue if, within 60 days after the request is made, the person submits the information in writing to the Minister. (1.4) Despite subsection (1.1), i"
+  },
+  {
+    "statute": "ETA",
+    "section": "322.1",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "w an authorization shall be made (a) within 30 days after the day on which the authorization was served on the person in accordance with this section; or (b) within such furth"
+  },
+  {
+    "statute": "ETA",
+    "section": "325",
+    "pattern": "DEEMED_NIL_TRUNCATION",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "that time of the property so transferred is deemed to be nil, but nothing in this subsection limits the liability of the individual under any provision of this Part. (5) For the purpos"
+  },
+  {
+    "statute": "ETA",
+    "section": "335",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 1,
+    "sample_excerpt": "n, unless the person has requested, at least 30 days before that date, in a manner specified by the Minister, that such notices or other communications be sent by mail. (11) If"
+  },
+  {
+    "statute": "ETA",
+    "section": "Schedule I",
+    "pattern": "DAY_COUNT_BINARY_WINDOW",
+    "occurrences_in_section": 4,
+    "sample_excerpt": "truck is provided for a period of less than 180 days, and (iv) is exported within 30 days after the importation. **9** (a) Unleaded gasoline and unleaded aviation gasoline, $"
+  },
+  {
+    "statute": "ETA",
+    "section": "Schedule IX",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 16,
+    "sample_excerpt": "property that relates to real property, (i) all or substantially all of the real property that is situated in Canada is situated in the province, or (ii) the place of negotiation of the supply"
+  },
+  {
+    "statute": "ETA",
+    "section": "Schedule V",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 14,
+    "sample_excerpt": "n respect of the property or parts of it and all or substantially all of those supplies (c) are exempt supplies included in section 6 or 7, or (d) are supplies that are made, or are reasonably"
+  },
+  {
+    "statute": "ETA",
+    "section": "Schedule VI",
+    "pattern": "ALL_OR_SUBSTANTIALLY_ALL_90PCT_CLIFF",
+    "occurrences_in_section": 2,
+    "sample_excerpt": "rages when sold at an establishment at which all or substantially all of the sales of food or beverages are sales of food or beverages included in any of paragraphs (a) to (p) except where (i)"
+  }
+]
