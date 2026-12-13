@@ -14,6 +14,12 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      - name: Refetch Live Justice Canada Bilingual LIMS XML & Verify Gate G1 Freshness
+        run: |
+          python3 ingest/scan_live_xml_hashes.py --fetch-live
+          git diff --exit-code CanTax/Generated/LiveXmlHashes.lean
       - uses: leanprover/lean-action@v1
-      - name: Run Canadian Tax Verifier Suite
-        run: ~/.elan/bin/lake exe canadian-tax
+      - name: Run Canadian Tax Verifier Suite (v1 & CanTax v2 CI Gates G1-G6)
+        run: |
+          ~/.elan/bin/lake exe canadian-tax
+          ~/.elan/bin/lake exe cantax-export

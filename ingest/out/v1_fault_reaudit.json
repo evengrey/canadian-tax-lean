@@ -1,0 +1,1015 @@
+{
+  "summary": {
+    "v1_reported_total": 67,
+    "verdict_breakdown": {
+      "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML": 32,
+      "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML": 31,
+      "RETRACTED_SECTION_NUMBER_MISMATCH_IN_A2AJ": 4
+    },
+    "all_ita_official_en_xml_paren_or_label_defects": 34
+  },
+  "official_ita_lims_xml_defects": [
+    {
+      "section": "3",
+      "element_lims_id_en": "279749",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 4,
+      "close_parens_en": 3,
+      "excerpt_en": "determine the amount, if any, by which the total determined under paragraph (a) plus the amount determined under paragraph (b) exceeds the total of the deductions permitted by Subdivision E in computing the taxpayer’s income for the year (except to the extent that those deduction",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "12.4",
+      "lims_id_en": "280791",
+      "defect_kind": "malformed_xml_label_tag",
+      "raw_xml_value_en": "(b",
+      "fr_balanced": true,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "18",
+      "element_lims_id_en": "281929",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 1,
+      "close_parens_en": 0,
+      "excerpt_en": "making a payment as consideration for an annuity the payment for which was deductible in computing the taxpayer’s income by virtue of paragraph 60(l;",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "55",
+      "element_lims_id_en": "285816",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 5,
+      "close_parens_en": 3,
+      "excerpt_en": "the property or any other property (other than property received by the transferee corporation on the (distribution) acquired by any person or partnership in substitution therefor was acquired (otherwise than on a permitted acquisition, permitted exchange or permitted redemption ",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "55",
+      "element_lims_id_en": "285816",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 1,
+      "excerpt_en": "control of a distributing corporation that made a distribution as part of the series or of a transferee corporation in relation to the distributing corporation was acquired (otherwise than as a result of a permitted acquisition, permitted exchange or permitted redemption in relat",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "56",
+      "element_lims_id_en": "286073",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 1,
+      "close_parens_en": 0,
+      "excerpt_en": "legal costs awarded to the taxpayer by a court on an appeal in relation to an assessment of any tax, interest or penalties referred to in paragraph 60(o,",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "58",
+      "element_lims_id_en": "286470",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 4,
+      "close_parens_en": 3,
+      "excerpt_en": "The amount remaining after deducting from the total of the annuity payments to which this section applies received in a taxation year the deductions permitted by subsection 58(1), 58(2) or 58(3) shall be deemed to be the annuity payment in respect of which the capital element is ",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "59.1",
+      "element_lims_id_en": "286557",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 1,
+      "close_parens_en": 0,
+      "excerpt_en": "the amount deducted under paragraph 59.1(a",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "59.1",
+      "element_lims_id_en": "286557",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 7,
+      "close_parens_en": 6,
+      "excerpt_en": "any Canadian exploration expense, Canadian development expense or Canadian oil and gas property expense made or incurred by the taxpayer and designated in the taxpayer’s return of income in accordance with subparagraph 59.1(b(ii) shall (except for the purposes of subsections 66(1",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 5,
+      "close_parens_en": 4,
+      "excerpt_en": "as a premium (within the meaning assigned by subsection 146(1)) under a registered retirement savings plan under which the taxpayer is the annuitant (within the meaning assigned by subsection 146(1)), other than the portion thereof designated for a taxation year for the purposes ",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 7,
+      "close_parens_en": 6,
+      "excerpt_en": "as a premium (within the meaning assigned by subsection 146(1)) under a registered retirement savings plan under which the taxpayer is the annuitant (within the meaning assigned by subsection 146(1)), other than the portion thereof that has been designated for the purposes of par",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 4,
+      "close_parens_en": 3,
+      "excerpt_en": "as a premium (within the meaning assigned by section 146) under a registered retirement savings plan under which the taxpayer is the annuitant (within the meaning assigned by section 146), other than the portion thereof that has been designated for the purposes of paragraph 60(j)",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 3,
+      "close_parens_en": 2,
+      "excerpt_en": "beginning not later than one year after the date of the payment referred to in clause 60(l(ii)(C), and",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 3,
+      "close_parens_en": 2,
+      "excerpt_en": "the amount paid by or on behalf of the taxpayer to acquire an annuity that would be described in subparagraph 60(l(ii) if that subparagraph were read without reference to clause (A) thereof,",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 1,
+      "excerpt_en": "as a result of the failure of the taxpayer to fulfil the condition referred to in subparagraph 60(q(ii) the taxpayer was required to repay the amount to the payer,",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60",
+      "element_lims_id_en": "286572",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 1,
+      "excerpt_en": "during the period for which the amount referred to in subparagraph 60(q(i) was paid the taxpayer did not provide other than occasional services to the payer as an officer or under a contract of employment, and",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "60.01",
+      "element_lims_id_en": "286831",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 7,
+      "close_parens_en": 6,
+      "excerpt_en": "the amount of any payment received by a taxpayer in a taxation year out of or under a foreign retirement arrangement and included in computing the taxpayer’s income because of clause 56(1)(a)(i)(C.1) (other than any portion thereof that is included in respect of the taxpayer for ",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "63",
+      "element_lims_id_en": "287270",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 4,
+      "close_parens_en": 3,
+      "excerpt_en": "Where the income for a taxation year of a taxpayer who has an eligible child for the year exceeds the income for that year of a supporting person of that child (on the assumption that both incomes are computed without reference to this section and paragraphs 60(v.1) and 60(w), th",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "63",
+      "element_lims_id_en": "287270",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 3,
+      "close_parens_en": 2,
+      "excerpt_en": "For the purposes of this section, where in any taxation year the income of a taxpayer who has an eligible child for the year and the income of a supporting person of the child are equal (on the assumption that both incomes are computed without reference to this section and paragr",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "63",
+      "element_lims_id_en": "287270",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 3,
+      "close_parens_en": 2,
+      "excerpt_en": "there is no supporting person of an eligible child of the taxpayer for the year or the income of the taxpayer for the year exceeds the income for the year of a supporting person of the child (on the assumption that both incomes are computed without reference to this section and p",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "63",
+      "element_lims_id_en": "287270",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 1,
+      "excerpt_en": "2/3 of the taxpayer’s income for the year computed without reference to this section and paragraphs 60(v.1) and 60(w,",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "66",
+      "element_lims_id_en": "287443",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 3,
+      "excerpt_en": "the total of all amounts each of which is a payment or loan referred to in paragraph (b) of the definition shareholder corporation in this subsection 66(15) except to the extent that the payment or loan was made by a shareholder corporation that was not a Canadian corporation and",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "81",
+      "element_lims_id_en": "290593",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 3,
+      "close_parens_en": 2,
+      "excerpt_en": "the portion of a taxable capital gain of the taxpayer for the year from the disposition of a vessel (as defined in subsection (13(21)), including the furniture, fittings, radiocommunication equipment and other equipment attached to the vessel, that can reasonably be considered to",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "88",
+      "element_lims_id_en": "291818",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 1,
+      "excerpt_en": "capital gains dividend account (within the meaning assigned by subsection 131(6), where the corporation is an investment corporation,",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "115",
+      "element_lims_id_en": "297489",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 2,
+      "close_parens_en": 1,
+      "excerpt_en": "incomes from businesses carried on by the non-resident person in Canada which, in the case of the Canadian banking business of an authorized foreign bank, is, subject to this Part, the profit from that business computed using the bank’s branch financial statements (within the mea",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "122.5",
+      "element_lims_id_en": "299455",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 4,
+      "close_parens_en": 3,
+      "excerpt_en": "Notwithstanding subsection (3.002), if an eligible individual is a shared-custody parent (within the meaning assigned by section 122.6, but with the words qualified dependant in that section having the meaning assigned by subsection (1) in respect of one or more qualified dependa",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "125.1",
+      "element_lims_id_en": "300231",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 6,
+      "close_parens_en": 5,
+      "excerpt_en": "is the amount, if any, that would, if the definition manufacturing or processing in subsection (3), and in subsection 1104(9) of the Income Tax Regulations, were read without reference to paragraph (h) of those definitions (other than for the purpose of applying section 5201 of t",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "137.1",
+      "element_lims_id_en": "303653",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 1,
+      "close_parens_en": 0,
+      "excerpt_en": "the cost amount to the corporation of its investment property was at least 50% of the cost amount to it of all its property (other than a debt obligation of, or a share of the capital stock of, a member institution issued by the member institution at a time when it was in financi",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "163",
+      "element_lims_id_en": "309944",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 3,
+      "close_parens_en": 2,
+      "excerpt_en": "5% of the greatest of all amounts each of which is the total of the cost amounts to the person or partnership at any time in the year or period of a specified foreign property (as defined by subsection 233.3(1)(a) of the person or partnership in respect of which the false stateme",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "250",
+      "element_lims_id_en": "318928",
+      "defect_kind": "unbalanced_parentheses_in_xml_text_node",
+      "open_parens_en": 8,
+      "close_parens_en": 9,
+      "excerpt_en": "Where at any time in a taxation year a person described in paragraph (1)b), (c) or (d) ceases to be a person so described, or a person described in paragraph (1)(d.1) ceases to be a member of the overseas Canadian Forces school staff, that person shall be deemed to have been resi",
+      "fr_section_parens_balanced": false,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "263",
+      "lims_id_en": "319969",
+      "defect_kind": "malformed_xml_label_tag",
+      "raw_xml_value_en": "g)",
+      "fr_balanced": true,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "265",
+      "lims_id_en": "320027",
+      "defect_kind": "malformed_xml_label_tag",
+      "raw_xml_value_en": "a)",
+      "fr_balanced": true,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "265",
+      "lims_id_en": "320027",
+      "defect_kind": "malformed_xml_label_tag",
+      "raw_xml_value_en": "b)",
+      "fr_balanced": true,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    },
+    {
+      "section": "265",
+      "lims_id_en": "320027",
+      "defect_kind": "malformed_xml_label_tag",
+      "raw_xml_value_en": "g)",
+      "fr_balanced": true,
+      "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
+    }
+  ],
+  "reaudited_v1_items": [
+    {
+      "statute": "ITA",
+      "section": "3",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 1274,
+      "excerpt": "the taxpayer’s income for the year (except to the extent that those deductions, if any, have been taken into account in determining the total referred to in paragraph (a)",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=279749); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "12",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 20(4.3)",
+      "char_offset": 132,
+      "excerpt": "t was deemed by that subsection or subsection 20(4.3) to be an allowable capital loss in respect of the debt;",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 12 cites ITA s. 20(4.3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "12.4",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 637,
+      "excerpt": "preceding taxation year exceeds (b the total of all amounts included under paragraph 12(1)(i) by the taxpayer in respect of the property in computing the taxpayer’s in",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=280791); bad_labels=['(b']"
+    },
+    {
+      "statute": "ITA",
+      "section": "18",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 68058,
+      "excerpt": "’s income by virtue of paragraph 60(l; (e) making a contribution to a retirement compensation arrangement where the contribution was deductible under paragraph 8(1)(m.2)",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=281929); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "18",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 37.1",
+      "char_offset": 24,
+      "excerpt": "(c) for the purposes of section 37.1, such portion of each qualified expenditure (within the meaning assigned by subsecti",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 18 cites ITA s. 37.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "39",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 85(4)",
+      "char_offset": 149,
+      "excerpt": "77 by virtue of the application of subsection 85(4) in the adjusted cost base to the taxpayer of the share or of any share (in this subp",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 39 cites ITA s. 85(4), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "55",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 27108,
+      "excerpt": "the property or any other property (other than property received by the transferee corporation on the (distribution) acquired by any person or partnership in substitution",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=285816); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "55",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 27266,
+      "excerpt": "substitution therefor was acquired (otherwise than on a permitted acquisition, permitted exchange or permitted redemption in relation to the (distribution) by a person (o",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=285816); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "55",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 27719,
+      "excerpt": "tributing corporation was acquired (otherwise than as a result of a permitted acquisition, permitted exchange or permitted redemption in relation to the (distribution) by",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=285816); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "55",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 20(4.3)",
+      "char_offset": 336,
+      "excerpt": "year because of the application of subsection 20(4.3), the amount determined by the formula",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 55 cites ITA s. 20(4.3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "55",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 20(4.3)",
+      "char_offset": 306,
+      "excerpt": "year because of the application of subsection 20(4.3), the amount determined by the formula",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 55 cites ITA s. 20(4.3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "56",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 8690,
+      "excerpt": "nalties referred to in paragraph 60(o, (ii) reimbursement of costs incurred in relation to a decision of the Canada Employment Insurance Commission under the Employment",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286073); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "56",
+      "category": "DANGLING_REPEALED_PARAGRAPH_REF",
+      "target": "ITA s. 60(c.1)",
+      "char_offset": 193,
+      "excerpt": "paragraph 60(b) or 60(c), or under paragraph 60(c.1) as it applies, in computing the taxpayer’s income for the year or a preceding taxati",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 56 cites ITA s. 60(c.1), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "58",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 2677,
+      "excerpt": "nt is deductible under paragraph 60(a. (5) Where a taxpayer and the taxpayer’s spouse or common-law partner each received annuity payments in respect of which they may d",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286470); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "59.1",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 1345,
+      "excerpt": "mount deducted under paragraph 59.1(a exceeds (ii) the total of such of the Canadian exploration expenses, Canadian development expenses and Canadian oil and gas proper",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286557); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "59.1",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 2231,
+      "excerpt": "n accordance with subparagraph 59.1(b(ii) shall (except for the purposes of subsections 66(12.1), 66(12.2), 66(12.3) and 66(12.5) and for the purpose of computing the tax",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286557); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 6282,
+      "excerpt": "ar for the purposes of paragraph 60(l, or (C) to or under a registered retirement income fund under which the taxpayer is the annuitant, as defined in subsection 146.3(1",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 8104,
+      "excerpt": "s of paragraph 60(j), 60(j.1) or 60(l, to the extent that it was not deducted in computing the taxpayer’s income for a preceding taxation year; (j.02) an amount equal t",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 13738,
+      "excerpt": "e purposes of paragraph 60(j) or 60(l, to the extent that it was not deducted in computing the taxpayer’s income for a preceding taxation year and for the purposes of t",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 17324,
+      "excerpt": "he payment referred to in clause 60(l(ii)(C), and (II) each of which is equal to all other such payments or not equal to all other such payments solely because of an adj",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 20333,
+      "excerpt": "uld be described in subparagraph 60(l(ii) if that subparagraph were read without reference to clause (A) thereof, (II) the amount (other than any portion of it that is i",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 29983,
+      "excerpt": "tion referred to in subparagraph 60(q(ii) the taxpayer was required to repay the amount to the payer, (iv) during the period for which the amount referred to in subparag",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 30125,
+      "excerpt": "ount referred to in subparagraph 60(q(i) was paid the taxpayer did not provide other than occasional services to the payer as an officer or under a contract of employment",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286572); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "60.01",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 270,
+      "excerpt": "because of clause 56(1)(a)(i)(C.1) (other than any portion thereof that is included in respect of the taxpayer for the year under subparagraph 60(j(i) or that is part of",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=286831); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "63",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 2278,
+      "excerpt": "a supporting person of that child (on the assumption that both incomes are computed without reference to this section and paragraphs 60(v.1) and 60(w), the amount that m",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=287270); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "63",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 5058,
+      "excerpt": "ting person of the child are equal (on the assumption that both incomes are computed without reference to this section and paragraphs 60(v.1) and 60(w), no deduction shal",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=287270); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "63",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 6185,
+      "excerpt": "f a supporting person of the child (on the assumption that both incomes are computed without reference to this section and paragraphs 60(v.1) and 60(w); and (c) a prescr",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=287270); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "63",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 7101,
+      "excerpt": "ction and paragraphs 60(v.1) and 60(w, (c) the amount determined by the formula A × C where **A** is the total of all amounts each of which is the periodic child care",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=287270); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "66",
+      "category": "STRAY_CLOSING_PARENTHESIS",
+      "target": ")",
+      "char_offset": 62310,
+      "excerpt": "rporation that was not a Canadian corporation) made by the shareholder corporation to the joint exploration corporation during the period it was a shareholder corporation",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=287443); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "81",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 1242,
+      "excerpt": "r from the disposition of a vessel (as defined in subsection (13(21)), including the furniture, fittings, radiocommunication equipment and other equipment attached to the",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=290593); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "87",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 37.1",
+      "char_offset": 67,
+      "excerpt": "aragraph, paragraph 87(2)(l.2) and section 37.1,",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 87 cites ITA s. 37.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "88",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 64514,
+      "excerpt": ".1) capital gains dividend account (within the meaning assigned by subsection 131(6), where the corporation is an investment corporation, (ii) capital gains dividend acc",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=291818); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "88",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 37.1",
+      "char_offset": 46,
+      "excerpt": "he purposes of this subsection and section 37.1, where the rules in subsection 88(1) applied to the winding-up of a subsidiary, for",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 88 cites ITA s. 37.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "89",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 20(4.3)",
+      "char_offset": 337,
+      "excerpt": "year because of the application of subsection 20(4.3), the amount determined by the formula",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 89 cites ITA s. 20(4.3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "89",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 20(4.3)",
+      "char_offset": 307,
+      "excerpt": "year because of the application of subsection 20(4.3), the amount determined by the formula",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 89 cites ITA s. 20(4.3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "96",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 34",
+      "char_offset": 471,
+      "excerpt": "(4), section 22, subsection 29(1), section 34, clause 37(8)(a)(ii)(B), subsections 44(1) and (6), 50(1) and 80(5) and (9) to (11),",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 96 cites ITA s. 34, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "110.6",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 110.6(3)",
+      "char_offset": 63,
+      "excerpt": "ase in the amount deductible under subsection 110.6(3) in computing the taxable income of the elector or a spouse or common-law partner of",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 110.6 cites ITA s. 110.6(3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "110.6",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 110.6(12)",
+      "char_offset": 11,
+      "excerpt": "(ii) where subsection 110.6(12) applies to the trust for the trust’s taxation year that includes that day, an increa",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 110.6 cites ITA s. 110.6(12), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "115",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 804,
+      "excerpt": "bank’s branch financial statements (within the meaning assigned by subsection 20.2(1), (iii) taxable capital gains from dispositions described in paragraph 115(1)(b), (",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=297489); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "122.5",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 15401,
+      "excerpt": "ividual is a shared-custody parent (within the meaning assigned by section 122.6, but with the words qualified dependant in that section having the meaning assigned by su",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=299455); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "125.1",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 2043,
+      "excerpt": "paragraph (h) of those definitions (other than for the purpose of applying section 5201 of those Regulations and if subsection (5) applied for the purpose of subsection (",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=300231); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "125.3",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 123.2",
+      "char_offset": 32,
+      "excerpt": "(i) the amount determined under section 123.2 in respect of the corporation for the year, and",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 125.3 cites ITA s. 123.2, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "125.3",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 123.2",
+      "char_offset": 61,
+      "excerpt": "ion of the amount determined under section 123.2 in respect of the corporation for the year, and",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 125.3 cites ITA s. 123.2, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "126",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 123.4(3)",
+      "char_offset": 283,
+      "excerpt": "der any of sections 121 and 122.3, subsection 123.4(3), and sections 124 to 127.41, and",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 126 cites ITA s. 123.4(3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "126",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 123.4(3)",
+      "char_offset": 276,
+      "excerpt": "der any of sections 121 and 122.3, subsection 123.4(3) and sections 124 to 127.41; (**impôt payable par ailleurs pour l’année en vertu de l",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 126 cites ITA s. 123.4(3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "127",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 37.1",
+      "char_offset": 277,
+      "excerpt": "taxpayer deducted an amount under section 37.1 in computing the taxpayer’s income for the year,",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 127 cites ITA s. 37.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "127.2",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 120.1",
+      "char_offset": 131,
+      "excerpt": "at would, but for this section and section 120.1, be the tax payable under this Part by the taxpayer.",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 127.2 cites ITA s. 120.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "127.3",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 120.1",
+      "char_offset": 131,
+      "excerpt": "at would, but for this section and section 120.1, be the tax payable under this Part by the taxpayer.",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 127.3 cites ITA s. 120.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "127.4",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 211.9",
+      "char_offset": 88,
+      "excerpt": "n of the share has been made under section 211.9, and",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 127.4 cites ITA s. 211.9, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "131",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 123.2",
+      "char_offset": 87,
+      "excerpt": "ar determined without reference to section 123.2, and",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 131 cites ITA s. 123.2, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "137.1",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 5917,
+      "excerpt": "t amount to it of all its property (other than a debt obligation of, or a share of the capital stock of, a member institution issued by the member institution at a time w",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=303653); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "138",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 138(7)",
+      "char_offset": 228,
+      "excerpt": "uld not have been payable by it if subsection 138(7) had not been enacted, and",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 138 cites ITA s. 138(7), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "139",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 138(7)",
+      "char_offset": 63,
+      "excerpt": "hall be deemed, for the purpose of subsection 138(7), to have been paid to shareholders or, for the purpose of section 84, to have been r",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 139 cites ITA s. 138(7), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "146",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ITA s. 146(13.1)",
+      "char_offset": 478,
+      "excerpt": "e purposes of this Act, subject to subsection 146(13.1), the following rules apply:",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 146 cites ITA s. 146(13.1), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "163",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 16097,
+      "excerpt": "od of a specified foreign property (as defined by subsection 233.3(1)(a) of the person or partnership in respect of which the false statement or omission is made; (d) wh",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=309944); bad_labels=[]"
+    },
+    {
+      "statute": "ITA",
+      "section": "194",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ITA s. 37.1",
+      "char_offset": 174,
+      "excerpt": "tely preceding taxation year under section 37.1 that can reasonably be considered to relate to expenditures that were included in de",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ITA s. 194 cites ITA s. 37.1, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ITA",
+      "section": "250",
+      "category": "STRAY_CLOSING_PARENTHESIS",
+      "target": ")",
+      "char_offset": 2082,
+      "excerpt": "ion year a person described in paragraph (1)b), (c) or (d) ceases to be a person so described, or a person described in paragraph (1)(d.1) ceases to be a member of the ov",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITA lims:id=318928); bad_labels=[]"
+    },
+    {
+      "statute": "ITR",
+      "section": "3100",
+      "category": "STRAY_CLOSING_PARENTHESIS",
+      "target": ")",
+      "char_offset": 4012,
+      "excerpt": "ubsection (1), for the purpose of paragraph b) of the definition **tax shelter** in subsection 237.1(1) of the Act, **prescribed benefit**, in respect of an interest in a",
+      "lims_xml_reaudit_verdict": "CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML",
+      "lims_xml_detail": "Confirmed directly in LIMS XML (ITR lims:id=589668); bad_labels=[]"
+    },
+    {
+      "statute": "ITR",
+      "section": "Schedule II",
+      "category": "UNCLOSED_PARENTHESIS",
+      "target": "(",
+      "char_offset": 16529,
+      "excerpt": "(g) a building or other structure (other than property described in paragraph (l) or (m) that would otherwise be included in Class 1, 3 or 6 and that was acquired for th",
+      "lims_xml_reaudit_verdict": "RETRACTED_SECTION_NUMBER_MISMATCH_IN_A2AJ",
+      "lims_xml_detail": "ITR s. Schedule II not present as top-level LIMS Section"
+    },
+    {
+      "statute": "ETA",
+      "section": "23",
+      "category": "DANGLING_REPEALED_SUBSECTION_REF",
+      "target": "ETA s. 59(3)",
+      "char_offset": 171,
+      "excerpt": "he Governor in Council pursuant to subsection 59(3) for a use by such person that renders the purchase exempt from a portion of the tax",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ETA s. 23 cites ETA s. 59(3), which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ETA",
+      "section": "42",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ETA s. 27",
+      "char_offset": 91,
+      "excerpt": "the excise tax payable pursuant to section 27,",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ETA s. 42 cites ETA s. 27, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ETA",
+      "section": "42",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ETA s. 27",
+      "char_offset": 171,
+      "excerpt": "the excise tax payable pursuant to section 27. (**prix de vente**)",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ETA s. 42 cites ETA s. 27, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ETA",
+      "section": "50",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ETA s. 27",
+      "char_offset": 112,
+      "excerpt": "y taxes payable on the goods under section 27, if they were imported by the licensed wholesaler, or",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ETA s. 50 cites ETA s. 27, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ETA",
+      "section": "50",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ETA s. 27",
+      "char_offset": 206,
+      "excerpt": "y taxes payable on the goods under section 27, if they were not imported by the licensed wholesaler.",
+      "lims_xml_reaudit_verdict": "CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML",
+      "lims_xml_detail": "Active ETA s. 50 cites ETA s. 27, which is marked <Repealed> in official LIMS XML"
+    },
+    {
+      "statute": "ETA",
+      "section": "Schedule VI",
+      "category": "DUPLICATE_SUBSECTION_NUMBER",
+      "target": "Schedule VI(2)",
+      "char_offset": 51861,
+      "excerpt": "last provided ends. (2) For the purposes of this Part, where in respect of a continuous freight movement several carriers supply freight transportation service",
+      "lims_xml_reaudit_verdict": "RETRACTED_SECTION_NUMBER_MISMATCH_IN_A2AJ",
+      "lims_xml_detail": "ETA s. Schedule VI not present as top-level LIMS Section"
+    },
+    {
+      "statute": "ETA",
+      "section": "Schedule VI",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ETA s. 33",
+      "char_offset": 46,
+      "excerpt": "purposes of this Part, other than section 33, a supply of property that is not designed for human use or for assisting an individ",
+      "lims_xml_reaudit_verdict": "RETRACTED_SECTION_NUMBER_MISMATCH_IN_A2AJ",
+      "lims_xml_detail": "ETA s. Schedule VI not present as top-level LIMS Section"
+    },
+    {
+      "statute": "ETA",
+      "section": "Schedule VI",
+      "category": "DANGLING_REPEALED_SECTION_REF",
+      "target": "ETA s. 25",
+      "char_offset": 204,
+      "excerpt": "ce or similar article described in section 25.",
+      "lims_xml_reaudit_verdict": "RETRACTED_SECTION_NUMBER_MISMATCH_IN_A2AJ",
+      "lims_xml_detail": "ETA s. Schedule VI not present as top-level LIMS Section"
+    }
+  ]
+}

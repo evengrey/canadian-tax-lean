@@ -1,0 +1,93 @@
+{
+  "auditor_model": "gpt-5.6-luna",
+  "protocol": "Blind French-only LIMS XML audit (zero English text or Lean code exposed to auditor)",
+  "all_checks_matched": false,
+  "comparator_matches": "7/7",
+  "golden_vector_matches": "4/5",
+  "comparators": [
+    {
+      "check": "prison_excluded_at_exactly_90_days",
+      "blind_fr_gpt": true,
+      "cantax_en_lean": true,
+      "match": true
+    },
+    {
+      "check": "student_excluded_at_exactly_13_weeks",
+      "blind_fr_gpt": false,
+      "cantax_en_lean": false,
+      "match": true
+    },
+    {
+      "check": "student_with_eligible_dependant_exempt_from_student_exclusion",
+      "blind_fr_gpt": true,
+      "cantax_en_lean": true,
+      "match": true
+    },
+    {
+      "check": "student_with_eligible_dependant_exempt_from_prison_exclusion",
+      "blind_fr_gpt": false,
+      "cantax_en_lean": false,
+      "match": true
+    },
+    {
+      "check": "disability_C_uses_individual_only_not_family_working_income",
+      "blind_fr_gpt": true,
+      "cantax_en_lean": true,
+      "match": true
+    },
+    {
+      "check": "equal_working_income_122_7_1_3_reduces_spouse_not_claimant",
+      "blind_fr_gpt": true,
+      "cantax_en_lean": true,
+      "match": true
+    },
+    {
+      "check": "dual_disabled_spouses_phase_out_rate_pct",
+      "blind_fr_gpt": 7.5,
+      "cantax_en_lean": 7.5,
+      "match": true
+    }
+  ],
+  "golden_vectors": [
+    {
+      "id": "FR_V1_single_10k",
+      "blind_fr_gpt_basic": 1395.0,
+      "cantax_lean_basic": 1395.0,
+      "blind_fr_gpt_disability": 720.0,
+      "cantax_lean_disability": 0.0,
+      "match": false
+    },
+    {
+      "id": "FR_V2_disabled_zero_own_wi_spouse_20k",
+      "blind_fr_gpt_basic": 2403.0,
+      "cantax_lean_basic": 2403.0,
+      "blind_fr_gpt_disability": 0.0,
+      "cantax_lean_disability": 0.0,
+      "match": true
+    },
+    {
+      "id": "FR_V3_couple_secondary_earner_exemption",
+      "blind_fr_gpt_basic": 1829.55,
+      "cantax_lean_basic": 1829.55,
+      "blind_fr_gpt_disability": 0.0,
+      "cantax_lean_disability": 0.0,
+      "match": true
+    },
+    {
+      "id": "FR_V4_equal_wi_15k_claimant_40k_spouse_0_ani",
+      "blind_fr_gpt_basic": 329.55,
+      "cantax_lean_basic": 329.55,
+      "blind_fr_gpt_disability": 0.0,
+      "cantax_lean_disability": 0.0,
+      "match": true
+    },
+    {
+      "id": "FR_V5_dual_dtc_couple_50k",
+      "blind_fr_gpt_basic": 929.55,
+      "cantax_lean_basic": 929.55,
+      "blind_fr_gpt_disability": 720.0,
+      "cantax_lean_disability": 720.0,
+      "match": true
+    }
+  ]
+}

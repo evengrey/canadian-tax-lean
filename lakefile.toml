@@ -1,7 +1,7 @@
 name = "canadian-tax-lean"
-version = "0.1.0"
+version = "0.2.0"
 keywords = ["math", "law", "tax", "canada"]
-defaultTargets = ["CanadianTaxLean", "canadian-tax"]
+defaultTargets = ["CanadianTaxLean", "CanTax", "canadian-tax", "cantax-export"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -17,6 +17,13 @@ rev = "v4.36.0"
 [[lean_lib]]
 name = "CanadianTaxLean"
 
+[[lean_lib]]
+name = "CanTax"
+
 [[lean_exe]]
 name = "canadian-tax"
 root = "Main"
+
+[[lean_exe]]
+name = "cantax-export"
+root = "CanTaxExport"

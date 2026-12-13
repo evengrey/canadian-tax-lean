@@ -1,0 +1,96 @@
+{
+  "baseline_snapshot": "2025-02-18 (commit 05d53246)",
+  "current_snapshot": "2026-11-12 (commit 37bd482b, post-Bill C-4 S.C. 2026, c. 2)",
+  "tracked_clauses": [
+    {
+      "clause_path": "3",
+      "lims_id_en": "279749",
+      "hash64_2025_02_18": 1379760645474058978,
+      "hash64_2026_11_12": 1379760645474058978,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2004-08-31",
+      "last_amended_2026": "2004-08-31"
+    },
+    {
+      "clause_path": "3(c)",
+      "lims_id_en": "279758",
+      "hash64_2025_02_18": 16794194105973082949,
+      "hash64_2026_11_12": 16794194105973082949,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2004-08-31",
+      "last_amended_2026": "2004-08-31"
+    },
+    {
+      "clause_path": "111(8)",
+      "lims_id_en": "297007",
+      "hash64_2025_02_18": 17794535244213855425,
+      "hash64_2026_11_12": 16750824818546770584,
+      "stale_after_amendment": true,
+      "last_amended_2025": "2018-01-01",
+      "last_amended_2026": "2018-01-01"
+    },
+    {
+      "clause_path": "117(2)",
+      "lims_id_en": "1559095",
+      "hash64_2025_02_18": 15036516839393601704,
+      "hash64_2026_11_12": 3794320170784871807,
+      "stale_after_amendment": true,
+      "last_amended_2025": "2016-12-15",
+      "last_amended_2026": "2026-03-12"
+    },
+    {
+      "clause_path": "117.1(1)",
+      "lims_id_en": "297762",
+      "hash64_2025_02_18": 3967680650880757170,
+      "hash64_2026_11_12": 3967680650880757170,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2019-01-01",
+      "last_amended_2026": "2019-01-01"
+    },
+    {
+      "clause_path": "118(1)",
+      "lims_id_en": "297785",
+      "hash64_2025_02_18": 9058585781093787684,
+      "hash64_2026_11_12": 9058585781093787684,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2018-06-21",
+      "last_amended_2026": "2018-06-21"
+    },
+    {
+      "clause_path": "122.7(1)",
+      "lims_id_en": "299728",
+      "hash64_2025_02_18": 4873140152234514680,
+      "hash64_2026_11_12": 4873140152234514680,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2019-01-01",
+      "last_amended_2026": "2019-01-01"
+    },
+    {
+      "clause_path": "122.7(2)",
+      "lims_id_en": "299755",
+      "hash64_2025_02_18": 7083076966788073153,
+      "hash64_2026_11_12": 7083076966788073153,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2019-01-01",
+      "last_amended_2026": "2019-01-01"
+    },
+    {
+      "clause_path": "122.7(3)",
+      "lims_id_en": "299765",
+      "hash64_2025_02_18": 11284954773858351421,
+      "hash64_2026_11_12": 11284954773858351421,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2019-01-01",
+      "last_amended_2026": "2019-01-01"
+    },
+    {
+      "clause_path": "257",
+      "lims_id_en": "319519",
+      "hash64_2025_02_18": 1537793202899094819,
+      "hash64_2026_11_12": 1537793202899094819,
+      "stale_after_amendment": false,
+      "last_amended_2025": "2004-08-31",
+      "last_amended_2026": "2004-08-31"
+    }
+  ]
+}

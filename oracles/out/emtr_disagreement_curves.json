@@ -1,0 +1,2521 @@
+{
+  "single_dtc_2025_ON": [
+    {
+      "income": 0,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 1000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 1500,
+      "cantax_total": 94.5,
+      "cantax_basic": 0.0,
+      "cantax_disability": 94.5,
+      "schedule6_cents_total": 94.5,
+      "policyengine_total": 94.5
+    },
+    {
+      "income": 2000,
+      "cantax_total": 229.5,
+      "cantax_basic": 0.0,
+      "cantax_disability": 229.5,
+      "schedule6_cents_total": 229.5,
+      "policyengine_total": 229.5
+    },
+    {
+      "income": 2500,
+      "cantax_total": 364.5,
+      "cantax_basic": 0.0,
+      "cantax_disability": 364.5,
+      "schedule6_cents_total": 364.5,
+      "policyengine_total": 364.5
+    },
+    {
+      "income": 3000,
+      "cantax_total": 499.5,
+      "cantax_basic": 0.0,
+      "cantax_disability": 499.5,
+      "schedule6_cents_total": 499.5,
+      "policyengine_total": 499.5
+    },
+    {
+      "income": 3500,
+      "cantax_total": 769.5,
+      "cantax_basic": 135.0,
+      "cantax_disability": 634.5,
+      "schedule6_cents_total": 769.5,
+      "policyengine_total": 769.5
+    },
+    {
+      "income": 4000,
+      "cantax_total": 1039.5,
+      "cantax_basic": 270.0,
+      "cantax_disability": 769.5,
+      "schedule6_cents_total": 1039.5,
+      "policyengine_total": 1039.5
+    },
+    {
+      "income": 4500,
+      "cantax_total": 1248.0,
+      "cantax_basic": 405.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1248.0,
+      "policyengine_total": 1248.0
+    },
+    {
+      "income": 5000,
+      "cantax_total": 1383.0,
+      "cantax_basic": 540.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1383.0,
+      "policyengine_total": 1383.0
+    },
+    {
+      "income": 5500,
+      "cantax_total": 1518.0,
+      "cantax_basic": 675.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1518.0,
+      "policyengine_total": 1518.0
+    },
+    {
+      "income": 6000,
+      "cantax_total": 1653.0,
+      "cantax_basic": 810.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1653.0,
+      "policyengine_total": 1653.0
+    },
+    {
+      "income": 6500,
+      "cantax_total": 1788.0,
+      "cantax_basic": 945.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1788.0,
+      "policyengine_total": 1788.0
+    },
+    {
+      "income": 7000,
+      "cantax_total": 1923.0,
+      "cantax_basic": 1080.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1923.0,
+      "policyengine_total": 1923.0
+    },
+    {
+      "income": 7500,
+      "cantax_total": 2058.0,
+      "cantax_basic": 1215.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2058.0,
+      "policyengine_total": 2058.0
+    },
+    {
+      "income": 8000,
+      "cantax_total": 2193.0,
+      "cantax_basic": 1350.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2193.0,
+      "policyengine_total": 2193.0
+    },
+    {
+      "income": 8500,
+      "cantax_total": 2328.0,
+      "cantax_basic": 1485.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2328.0,
+      "policyengine_total": 2328.0
+    },
+    {
+      "income": 9000,
+      "cantax_total": 2463.0,
+      "cantax_basic": 1620.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2463.0,
+      "policyengine_total": 2463.0
+    },
+    {
+      "income": 9500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 10000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 10500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 11000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 11500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 12000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 12500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 13000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 13500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 14000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 14500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 15000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 15500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 16000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 16500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 17000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 17500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 18000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 18500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 19000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 19500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 20000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 20500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 21000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 21500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 22000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 22500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 23000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 23500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 24000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 24500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 25000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 25500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 26000,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 26500,
+      "cantax_total": 2476.0,
+      "cantax_basic": 1633.0,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2476.0,
+      "policyengine_total": 2476.0
+    },
+    {
+      "income": 27000,
+      "cantax_total": 2454.25,
+      "cantax_basic": 1611.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2454.25,
+      "policyengine_total": 2454.25
+    },
+    {
+      "income": 27500,
+      "cantax_total": 2379.25,
+      "cantax_basic": 1536.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2379.25,
+      "policyengine_total": 2379.25
+    },
+    {
+      "income": 28000,
+      "cantax_total": 2304.25,
+      "cantax_basic": 1461.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2304.25,
+      "policyengine_total": 2304.25
+    },
+    {
+      "income": 28500,
+      "cantax_total": 2229.25,
+      "cantax_basic": 1386.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2229.25,
+      "policyengine_total": 2229.25
+    },
+    {
+      "income": 29000,
+      "cantax_total": 2154.25,
+      "cantax_basic": 1311.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2154.25,
+      "policyengine_total": 2154.25
+    },
+    {
+      "income": 29500,
+      "cantax_total": 2079.25,
+      "cantax_basic": 1236.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2079.25,
+      "policyengine_total": 2079.25
+    },
+    {
+      "income": 30000,
+      "cantax_total": 2004.25,
+      "cantax_basic": 1161.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 2004.25,
+      "policyengine_total": 2004.25
+    },
+    {
+      "income": 30500,
+      "cantax_total": 1929.25,
+      "cantax_basic": 1086.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1929.25,
+      "policyengine_total": 1929.25
+    },
+    {
+      "income": 31000,
+      "cantax_total": 1854.25,
+      "cantax_basic": 1011.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1854.25,
+      "policyengine_total": 1854.25
+    },
+    {
+      "income": 31500,
+      "cantax_total": 1779.25,
+      "cantax_basic": 936.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1779.25,
+      "policyengine_total": 1779.25
+    },
+    {
+      "income": 32000,
+      "cantax_total": 1704.25,
+      "cantax_basic": 861.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1704.25,
+      "policyengine_total": 1704.25
+    },
+    {
+      "income": 32500,
+      "cantax_total": 1629.25,
+      "cantax_basic": 786.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1629.25,
+      "policyengine_total": 1629.25
+    },
+    {
+      "income": 33000,
+      "cantax_total": 1554.25,
+      "cantax_basic": 711.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1554.25,
+      "policyengine_total": 1554.25
+    },
+    {
+      "income": 33500,
+      "cantax_total": 1479.25,
+      "cantax_basic": 636.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1479.25,
+      "policyengine_total": 1479.25
+    },
+    {
+      "income": 34000,
+      "cantax_total": 1404.25,
+      "cantax_basic": 561.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1404.25,
+      "policyengine_total": 1404.25
+    },
+    {
+      "income": 34500,
+      "cantax_total": 1329.25,
+      "cantax_basic": 486.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1329.25,
+      "policyengine_total": 1329.25
+    },
+    {
+      "income": 35000,
+      "cantax_total": 1254.25,
+      "cantax_basic": 411.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1254.25,
+      "policyengine_total": 1254.25
+    },
+    {
+      "income": 35500,
+      "cantax_total": 1179.25,
+      "cantax_basic": 336.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1179.25,
+      "policyengine_total": 1179.25
+    },
+    {
+      "income": 36000,
+      "cantax_total": 1104.25,
+      "cantax_basic": 261.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1104.25,
+      "policyengine_total": 1104.25
+    },
+    {
+      "income": 36500,
+      "cantax_total": 1029.25,
+      "cantax_basic": 186.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 1029.25,
+      "policyengine_total": 1029.25
+    },
+    {
+      "income": 37000,
+      "cantax_total": 954.25,
+      "cantax_basic": 111.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 954.25,
+      "policyengine_total": 954.25
+    },
+    {
+      "income": 37500,
+      "cantax_total": 879.25,
+      "cantax_basic": 36.25,
+      "cantax_disability": 843.0,
+      "schedule6_cents_total": 879.25,
+      "policyengine_total": 879.25
+    },
+    {
+      "income": 38000,
+      "cantax_total": 804.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 804.0,
+      "schedule6_cents_total": 804.0,
+      "policyengine_total": 804.0
+    },
+    {
+      "income": 38500,
+      "cantax_total": 729.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 729.0,
+      "schedule6_cents_total": 729.0,
+      "policyengine_total": 729.0
+    },
+    {
+      "income": 39000,
+      "cantax_total": 654.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 654.0,
+      "schedule6_cents_total": 654.0,
+      "policyengine_total": 654.0
+    },
+    {
+      "income": 39500,
+      "cantax_total": 579.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 579.0,
+      "schedule6_cents_total": 579.0,
+      "policyengine_total": 579.0
+    },
+    {
+      "income": 40000,
+      "cantax_total": 504.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 504.0,
+      "schedule6_cents_total": 504.0,
+      "policyengine_total": 504.0
+    },
+    {
+      "income": 40500,
+      "cantax_total": 429.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 429.0,
+      "schedule6_cents_total": 429.0,
+      "policyengine_total": 429.0
+    },
+    {
+      "income": 41000,
+      "cantax_total": 354.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 354.0,
+      "schedule6_cents_total": 354.0,
+      "policyengine_total": 354.0
+    },
+    {
+      "income": 41500,
+      "cantax_total": 279.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 279.0,
+      "schedule6_cents_total": 279.0,
+      "policyengine_total": 279.0
+    },
+    {
+      "income": 42000,
+      "cantax_total": 204.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 204.0,
+      "schedule6_cents_total": 204.0,
+      "policyengine_total": 204.0
+    },
+    {
+      "income": 42500,
+      "cantax_total": 129.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 129.0,
+      "schedule6_cents_total": 129.0,
+      "policyengine_total": 129.0
+    },
+    {
+      "income": 43000,
+      "cantax_total": 54.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 54.0,
+      "schedule6_cents_total": 54.0,
+      "policyengine_total": 54.0
+    },
+    {
+      "income": 43500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 44000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 44500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 45000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 45500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 46000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 46500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 47000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 47500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 48000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 48500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 49000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 49500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 50000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 50500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 51000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 51500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 52000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 52500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 53000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 53500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 54000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 54500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 55000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 55500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 56000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 56500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 57000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 57500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 58000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 58500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 59000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 59500,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    },
+    {
+      "income": 60000,
+      "cantax_total": 0.0,
+      "cantax_basic": 0.0,
+      "cantax_disability": 0.0,
+      "schedule6_cents_total": 0.0,
+      "policyengine_total": 0.0
+    }
+  ],
+  "dual_earner_couple_2025_ON_spouse15k": [
+    {
+      "primary_income": 0,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 1000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 1500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 2000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 2500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 3000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 3500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 4000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 4500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 5000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 5500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 6000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 6500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 7000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 7500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 8000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 8500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 9000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 9500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 10000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 10500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 11000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 11500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 12000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 12500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 13000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 13500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 14000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 14500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 15000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 15500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2813.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 16000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2758.85,
+      "pe_disagreement": 54.15
+    },
+    {
+      "primary_income": 16500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2683.85,
+      "pe_disagreement": 129.15
+    },
+    {
+      "primary_income": 17000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2608.85,
+      "pe_disagreement": 204.15
+    },
+    {
+      "primary_income": 17500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2533.85,
+      "pe_disagreement": 279.15
+    },
+    {
+      "primary_income": 18000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2458.85,
+      "pe_disagreement": 354.15
+    },
+    {
+      "primary_income": 18500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2383.85,
+      "pe_disagreement": 429.15
+    },
+    {
+      "primary_income": 19000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2308.85,
+      "pe_disagreement": 504.15
+    },
+    {
+      "primary_income": 19500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2233.85,
+      "pe_disagreement": 579.15
+    },
+    {
+      "primary_income": 20000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2158.85,
+      "pe_disagreement": 654.15
+    },
+    {
+      "primary_income": 20500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2083.85,
+      "pe_disagreement": 729.15
+    },
+    {
+      "primary_income": 21000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 2008.85,
+      "pe_disagreement": 804.15
+    },
+    {
+      "primary_income": 21500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1933.85,
+      "pe_disagreement": 879.15
+    },
+    {
+      "primary_income": 22000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1858.85,
+      "pe_disagreement": 954.15
+    },
+    {
+      "primary_income": 22500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1783.85,
+      "pe_disagreement": 1029.15
+    },
+    {
+      "primary_income": 23000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1708.85,
+      "pe_disagreement": 1104.15
+    },
+    {
+      "primary_income": 23500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1633.85,
+      "pe_disagreement": 1179.15
+    },
+    {
+      "primary_income": 24000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1558.85,
+      "pe_disagreement": 1254.15
+    },
+    {
+      "primary_income": 24500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1483.85,
+      "pe_disagreement": 1329.15
+    },
+    {
+      "primary_income": 25000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1408.85,
+      "pe_disagreement": 1404.15
+    },
+    {
+      "primary_income": 25500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1333.85,
+      "pe_disagreement": 1479.15
+    },
+    {
+      "primary_income": 26000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1258.85,
+      "pe_disagreement": 1554.15
+    },
+    {
+      "primary_income": 26500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1183.85,
+      "pe_disagreement": 1629.15
+    },
+    {
+      "primary_income": 27000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1108.85,
+      "pe_disagreement": 1704.15
+    },
+    {
+      "primary_income": 27500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 1033.85,
+      "pe_disagreement": 1779.15
+    },
+    {
+      "primary_income": 28000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 958.85,
+      "pe_disagreement": 1854.15
+    },
+    {
+      "primary_income": 28500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 883.85,
+      "pe_disagreement": 1929.15
+    },
+    {
+      "primary_income": 29000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 808.85,
+      "pe_disagreement": 2004.15
+    },
+    {
+      "primary_income": 29500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 733.85,
+      "pe_disagreement": 2079.15
+    },
+    {
+      "primary_income": 30000,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 658.85,
+      "pe_disagreement": 2154.15
+    },
+    {
+      "primary_income": 30500,
+      "spouse_income": 15000,
+      "cantax_basic": 2813.0,
+      "catax_basic": 2813.0,
+      "policyengine_basic": 583.85,
+      "pe_disagreement": 2229.15
+    },
+    {
+      "primary_income": 31000,
+      "spouse_income": 15000,
+      "cantax_basic": 2758.85,
+      "catax_basic": 2758.85,
+      "policyengine_basic": 508.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 31500,
+      "spouse_income": 15000,
+      "cantax_basic": 2683.85,
+      "catax_basic": 2683.85,
+      "policyengine_basic": 433.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 32000,
+      "spouse_income": 15000,
+      "cantax_basic": 2608.85,
+      "catax_basic": 2608.85,
+      "policyengine_basic": 358.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 32500,
+      "spouse_income": 15000,
+      "cantax_basic": 2533.85,
+      "catax_basic": 2533.85,
+      "policyengine_basic": 283.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 33000,
+      "spouse_income": 15000,
+      "cantax_basic": 2458.85,
+      "catax_basic": 2458.85,
+      "policyengine_basic": 208.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 33500,
+      "spouse_income": 15000,
+      "cantax_basic": 2383.85,
+      "catax_basic": 2383.85,
+      "policyengine_basic": 133.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 34000,
+      "spouse_income": 15000,
+      "cantax_basic": 2308.85,
+      "catax_basic": 2308.85,
+      "policyengine_basic": 58.85,
+      "pe_disagreement": 2250.0
+    },
+    {
+      "primary_income": 34500,
+      "spouse_income": 15000,
+      "cantax_basic": 2233.85,
+      "catax_basic": 2233.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 2233.85
+    },
+    {
+      "primary_income": 35000,
+      "spouse_income": 15000,
+      "cantax_basic": 2158.85,
+      "catax_basic": 2158.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 2158.85
+    },
+    {
+      "primary_income": 35500,
+      "spouse_income": 15000,
+      "cantax_basic": 2083.85,
+      "catax_basic": 2083.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 2083.85
+    },
+    {
+      "primary_income": 36000,
+      "spouse_income": 15000,
+      "cantax_basic": 2008.85,
+      "catax_basic": 2008.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 2008.85
+    },
+    {
+      "primary_income": 36500,
+      "spouse_income": 15000,
+      "cantax_basic": 1933.85,
+      "catax_basic": 1933.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1933.85
+    },
+    {
+      "primary_income": 37000,
+      "spouse_income": 15000,
+      "cantax_basic": 1858.85,
+      "catax_basic": 1858.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1858.85
+    },
+    {
+      "primary_income": 37500,
+      "spouse_income": 15000,
+      "cantax_basic": 1783.85,
+      "catax_basic": 1783.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1783.85
+    },
+    {
+      "primary_income": 38000,
+      "spouse_income": 15000,
+      "cantax_basic": 1708.85,
+      "catax_basic": 1708.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1708.85
+    },
+    {
+      "primary_income": 38500,
+      "spouse_income": 15000,
+      "cantax_basic": 1633.85,
+      "catax_basic": 1633.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1633.85
+    },
+    {
+      "primary_income": 39000,
+      "spouse_income": 15000,
+      "cantax_basic": 1558.85,
+      "catax_basic": 1558.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1558.85
+    },
+    {
+      "primary_income": 39500,
+      "spouse_income": 15000,
+      "cantax_basic": 1483.85,
+      "catax_basic": 1483.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1483.85
+    },
+    {
+      "primary_income": 40000,
+      "spouse_income": 15000,
+      "cantax_basic": 1408.85,
+      "catax_basic": 1408.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1408.85
+    },
+    {
+      "primary_income": 40500,
+      "spouse_income": 15000,
+      "cantax_basic": 1333.85,
+      "catax_basic": 1333.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1333.85
+    },
+    {
+      "primary_income": 41000,
+      "spouse_income": 15000,
+      "cantax_basic": 1258.85,
+      "catax_basic": 1258.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1258.85
+    },
+    {
+      "primary_income": 41500,
+      "spouse_income": 15000,
+      "cantax_basic": 1183.85,
+      "catax_basic": 1183.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1183.85
+    },
+    {
+      "primary_income": 42000,
+      "spouse_income": 15000,
+      "cantax_basic": 1108.85,
+      "catax_basic": 1108.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1108.85
+    },
+    {
+      "primary_income": 42500,
+      "spouse_income": 15000,
+      "cantax_basic": 1033.85,
+      "catax_basic": 1033.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 1033.85
+    },
+    {
+      "primary_income": 43000,
+      "spouse_income": 15000,
+      "cantax_basic": 958.85,
+      "catax_basic": 958.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 958.85
+    },
+    {
+      "primary_income": 43500,
+      "spouse_income": 15000,
+      "cantax_basic": 883.85,
+      "catax_basic": 883.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 883.85
+    },
+    {
+      "primary_income": 44000,
+      "spouse_income": 15000,
+      "cantax_basic": 808.85,
+      "catax_basic": 808.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 808.85
+    },
+    {
+      "primary_income": 44500,
+      "spouse_income": 15000,
+      "cantax_basic": 733.85,
+      "catax_basic": 733.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 733.85
+    },
+    {
+      "primary_income": 45000,
+      "spouse_income": 15000,
+      "cantax_basic": 658.85,
+      "catax_basic": 658.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 658.85
+    },
+    {
+      "primary_income": 45500,
+      "spouse_income": 15000,
+      "cantax_basic": 583.85,
+      "catax_basic": 583.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 583.85
+    },
+    {
+      "primary_income": 46000,
+      "spouse_income": 15000,
+      "cantax_basic": 508.85,
+      "catax_basic": 508.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 508.85
+    },
+    {
+      "primary_income": 46500,
+      "spouse_income": 15000,
+      "cantax_basic": 433.85,
+      "catax_basic": 433.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 433.85
+    },
+    {
+      "primary_income": 47000,
+      "spouse_income": 15000,
+      "cantax_basic": 358.85,
+      "catax_basic": 358.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 358.85
+    },
+    {
+      "primary_income": 47500,
+      "spouse_income": 15000,
+      "cantax_basic": 283.85,
+      "catax_basic": 283.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 283.85
+    },
+    {
+      "primary_income": 48000,
+      "spouse_income": 15000,
+      "cantax_basic": 208.85,
+      "catax_basic": 208.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 208.85
+    },
+    {
+      "primary_income": 48500,
+      "spouse_income": 15000,
+      "cantax_basic": 133.85,
+      "catax_basic": 133.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 133.85
+    },
+    {
+      "primary_income": 49000,
+      "spouse_income": 15000,
+      "cantax_basic": 58.85,
+      "catax_basic": 58.85,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 58.85
+    },
+    {
+      "primary_income": 49500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 50000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 50500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 51000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 51500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 52000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 52500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 53000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 53500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 54000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 54500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 55000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 55500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 56000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 56500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 57000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 57500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 58000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 58500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 59000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 59500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 60000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 60500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 61000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 61500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 62000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 62500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 63000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 63500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 64000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 64500,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    },
+    {
+      "primary_income": 65000,
+      "spouse_income": 15000,
+      "cantax_basic": 0.0,
+      "catax_basic": 0.0,
+      "policyengine_basic": 0.0,
+      "pe_disagreement": 0.0
+    }
+  ],
+  "provincial_single_2025_comparison": [
+    {
+      "income": 0,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 0.0
+    },
+    {
+      "income": 1000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 0.0
+    },
+    {
+      "income": 2000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 0.0
+    },
+    {
+      "income": 3000,
+      "ON_Fed": 0.0,
+      "AB": 64.8,
+      "QC": 186.0,
+      "NU": 0.0
+    },
+    {
+      "income": 4000,
+      "ON_Fed": 270.0,
+      "AB": 334.8,
+      "QC": 496.0,
+      "NU": 120.0
+    },
+    {
+      "income": 5000,
+      "ON_Fed": 540.0,
+      "AB": 604.8,
+      "QC": 806.0,
+      "NU": 240.0
+    },
+    {
+      "income": 6000,
+      "ON_Fed": 810.0,
+      "AB": 874.8,
+      "QC": 1116.0,
+      "NU": 360.0
+    },
+    {
+      "income": 7000,
+      "ON_Fed": 1080.0,
+      "AB": 1144.8,
+      "QC": 1426.0,
+      "NU": 480.0
+    },
+    {
+      "income": 8000,
+      "ON_Fed": 1350.0,
+      "AB": 1414.8,
+      "QC": 1736.0,
+      "NU": 600.0
+    },
+    {
+      "income": 9000,
+      "ON_Fed": 1620.0,
+      "AB": 1681.0,
+      "QC": 2046.0,
+      "NU": 720.0
+    },
+    {
+      "income": 10000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2356.0,
+      "NU": 840.0
+    },
+    {
+      "income": 11000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2666.0,
+      "NU": 960.0
+    },
+    {
+      "income": 12000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2976.0,
+      "NU": 1080.0
+    },
+    {
+      "income": 13000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 3286.0,
+      "NU": 1200.0
+    },
+    {
+      "income": 14000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 3596.0,
+      "NU": 1320.0
+    },
+    {
+      "income": 15000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 3646.0,
+      "NU": 1440.0
+    },
+    {
+      "income": 16000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 3446.0,
+      "NU": 1560.0
+    },
+    {
+      "income": 17000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 3246.0,
+      "NU": 1680.0
+    },
+    {
+      "income": 18000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 3046.0,
+      "NU": 1800.0
+    },
+    {
+      "income": 19000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2846.0,
+      "NU": 1920.0
+    },
+    {
+      "income": 20000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2646.0,
+      "NU": 2040.0
+    },
+    {
+      "income": 21000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2446.0,
+      "NU": 2160.0
+    },
+    {
+      "income": 22000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2246.0,
+      "NU": 2280.0
+    },
+    {
+      "income": 23000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 2046.0,
+      "NU": 2400.0
+    },
+    {
+      "income": 24000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 1846.0,
+      "NU": 2520.0
+    },
+    {
+      "income": 25000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 1646.0,
+      "NU": 2640.0
+    },
+    {
+      "income": 26000,
+      "ON_Fed": 1633.0,
+      "AB": 1681.0,
+      "QC": 1446.0,
+      "NU": 2760.0
+    },
+    {
+      "income": 27000,
+      "ON_Fed": 1611.25,
+      "AB": 1623.85,
+      "QC": 1246.0,
+      "NU": 2880.0
+    },
+    {
+      "income": 28000,
+      "ON_Fed": 1461.25,
+      "AB": 1473.85,
+      "QC": 1046.0,
+      "NU": 3000.0
+    },
+    {
+      "income": 29000,
+      "ON_Fed": 1311.25,
+      "AB": 1323.85,
+      "QC": 846.0,
+      "NU": 3120.0
+    },
+    {
+      "income": 30000,
+      "ON_Fed": 1161.25,
+      "AB": 1173.85,
+      "QC": 646.0,
+      "NU": 3240.0
+    },
+    {
+      "income": 31000,
+      "ON_Fed": 1011.25,
+      "AB": 1023.85,
+      "QC": 446.0,
+      "NU": 3251.0
+    },
+    {
+      "income": 32000,
+      "ON_Fed": 861.25,
+      "AB": 873.85,
+      "QC": 246.0,
+      "NU": 3183.05
+    },
+    {
+      "income": 33000,
+      "ON_Fed": 711.25,
+      "AB": 723.85,
+      "QC": 46.0,
+      "NU": 3093.05
+    },
+    {
+      "income": 34000,
+      "ON_Fed": 561.25,
+      "AB": 573.85,
+      "QC": 0.0,
+      "NU": 3003.05
+    },
+    {
+      "income": 35000,
+      "ON_Fed": 411.25,
+      "AB": 423.85,
+      "QC": 0.0,
+      "NU": 2913.05
+    },
+    {
+      "income": 36000,
+      "ON_Fed": 261.25,
+      "AB": 273.85,
+      "QC": 0.0,
+      "NU": 2823.05
+    },
+    {
+      "income": 37000,
+      "ON_Fed": 111.25,
+      "AB": 123.85,
+      "QC": 0.0,
+      "NU": 2733.05
+    },
+    {
+      "income": 38000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2643.05
+    },
+    {
+      "income": 39000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2553.05
+    },
+    {
+      "income": 40000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2463.05
+    },
+    {
+      "income": 41000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2373.05
+    },
+    {
+      "income": 42000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2283.05
+    },
+    {
+      "income": 43000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2193.05
+    },
+    {
+      "income": 44000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2103.05
+    },
+    {
+      "income": 45000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 2013.05
+    },
+    {
+      "income": 46000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1923.05
+    },
+    {
+      "income": 47000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1833.05
+    },
+    {
+      "income": 48000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1743.05
+    },
+    {
+      "income": 49000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1653.05
+    },
+    {
+      "income": 50000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1563.05
+    },
+    {
+      "income": 51000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1473.05
+    },
+    {
+      "income": 52000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1383.05
+    },
+    {
+      "income": 53000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1293.05
+    },
+    {
+      "income": 54000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1203.05
+    },
+    {
+      "income": 55000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1113.05
+    },
+    {
+      "income": 56000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 1023.05
+    },
+    {
+      "income": 57000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 933.05
+    },
+    {
+      "income": 58000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 843.05
+    },
+    {
+      "income": 59000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 753.05
+    },
+    {
+      "income": 60000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 663.05
+    },
+    {
+      "income": 61000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 573.05
+    },
+    {
+      "income": 62000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 483.05
+    },
+    {
+      "income": 63000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 393.05
+    },
+    {
+      "income": 64000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 303.05
+    },
+    {
+      "income": 65000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 213.05
+    },
+    {
+      "income": 66000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 123.05
+    },
+    {
+      "income": 67000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 33.05
+    },
+    {
+      "income": 68000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 0.0
+    },
+    {
+      "income": 69000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 0.0
+    },
+    {
+      "income": 70000,
+      "ON_Fed": 0.0,
+      "AB": 0.0,
+      "QC": 0.0,
+      "NU": 0.0
+    }
+  ]
+}

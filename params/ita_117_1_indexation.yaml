@@ -1,0 +1,61 @@
+# OpenFisca-style Dated & Sourced Parameter Series: ITA ss. 117(2) & 117.1
+# Every parameter is locked to a single TaxYear snapshot so cross-year parameter mixing
+# (e.g. pairing 2025 brackets with 2026's 14% rate) is impossible by type construction.
+
+metadata:
+  statute: Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.)
+  provisions:
+    - ITA s. 117(2) (as amended by Making Life More Affordable for Canadians Act, S.C. 2026, c. 2, s. 2)
+    - ITA s. 117.1(1), (3) (annual CPI indexation & whole-dollar rounding)
+  official_sources:
+    - CRA Indexation Adjustment for Personal Income Tax and Benefit Amounts (canada.ca, 2024-2026)
+    - CRA T4127 Payroll Deductions Formulas (119th, 120th, 121st editions)
+
+cpi_indexation_factors_milli:
+  # Statutory factor rounded to nearest 1/1000 under ITA s. 117.1(4)
+  2022: 1024  # +2.4%
+  2023: 1063  # +6.3%
+  2024: 1047  # +4.7%
+  2025: 1027  # +2.7%
+  2026: 1020  # +2.0%
+
+federal_brackets:
+  2024:
+    lowest_rate_bps: 1500   # 15.0% (ITA s. 117(2)(a) prior to S.C. 2026, c. 2)
+    rate2_bps: 2050         # 20.5%
+    rate3_bps: 2600         # 26.0%
+    rate4_bps: 2900         # 29.0%
+    rate5_bps: 3300         # 33.0%
+    threshold1_dollars: 55867
+    threshold2_dollars: 111733
+    threshold3_dollars: 173205
+    threshold4_dollars: 246752
+    bpa_min_dollars: 14156
+    bpa_max_dollars: 15705
+    source_ref: "CRA Indexation Chart 2024; ITA s. 117(2) in force 2024"
+  2025:
+    lowest_rate_bps: 1450   # 14.5% blended full-year rate (S.C. 2026, c. 2, s. 2(3))
+    rate2_bps: 2050
+    rate3_bps: 2600
+    rate4_bps: 2900
+    rate5_bps: 3300
+    threshold1_dollars: 57375
+    threshold2_dollars: 114750
+    threshold3_dollars: 177882
+    threshold4_dollars: 253414
+    bpa_min_dollars: 14538
+    bpa_max_dollars: 16129
+    source_ref: "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3)"
+  2026:
+    lowest_rate_bps: 1400   # 14.0% permanent rate from 2026 onward (S.C. 2026, c. 2, s. 2(2), (4))
+    rate2_bps: 2050
+    rate3_bps: 2600
+    rate4_bps: 2900
+    rate5_bps: 3300
+    threshold1_dollars: 58523
+    threshold2_dollars: 117045
+    threshold3_dollars: 181440
+    threshold4_dollars: 258482
+    bpa_min_dollars: 14829
+    bpa_max_dollars: 16452
+    source_ref: "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2)"

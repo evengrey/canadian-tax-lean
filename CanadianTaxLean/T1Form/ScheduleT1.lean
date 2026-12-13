@@ -18,11 +18,11 @@ for the **Canada Revenue Agency (`CRA`) T1 Income Tax and Benefit Return**
 2. **Agreement Theorem (`t1_agrees_with_ita_when_no_source_losses`)**: Proves that when business
    and rental lines are non-negative, CRA Form T1 `Line 23600` (Net Income) and `Line 26000`
    (Taxable Income) match Parliament's `ITA s. 3` and `ITA s. 2(2)` **identically**.
-3. **Form-vs-Statute Divergence Theorem (`cra_t1_naive_line15000_destroys_loss_carryforward`)**:
-   Proves a real structural discrepancy between naive T1 form line-order evaluation and
-   Parliament's `ITA s. 3(a) → 3(c) → 3(d)` + `s. 111(8)` algorithm! When a taxpayer has positive
-   employment income, Subdivision E deductions (e.g. childcare/moving expenses), AND a current-year
-   business/rental loss:
+3. **Single-Sheet vs. Off-Sheet Loss Routing**
+   (`cra_t1_naive_line15000_destroys_loss_carryforward`):
+   Shows why naive single-sheet T1 evaluation (netting business losses on `Line 15000` and clamping
+   `Line 23600` without linking CRA's off-sheet `Form T1A` loss worksheet; see `CanTax.Forms` for
+   the full linked `T1 + T1A` proof) diverges from `ITA s. 3(a) → 3(c) → 3(d)` + `s. 111(8)`:
    * Naive T1 `Line 15000` nets the business loss against employment income *before* Subdivision E
      is deducted on `Line 23600`, stranding Subdivision E deductions (which cannot become a
      `s. 111(8)` non-capital loss); whereas

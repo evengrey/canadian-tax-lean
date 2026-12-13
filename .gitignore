@@ -3,3 +3,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+/ingest/out/clauses.parquet
+/ingest/out/defined_terms.json
+/ingest/out/inbound_modifiers.json

@@ -1,0 +1,199 @@
+{
+  "households_fuzzed": 100000,
+  "years_covered": [
+    2024,
+    2025,
+    2026
+  ],
+  "dynamically_verified_diffTested_vars": [
+    "ita.s3.net_income",
+    "ita.s122_7.eligible_individual",
+    "ita.s122_7_1_3.effective_family_ani",
+    "ita.s122_7_2.basic_cwb",
+    "ita.s122_7_3.disability_cwb"
+  ],
+  "held_at_L1_structural_no_external_oracle": [
+    "ita.s111_8.non_capital_loss"
+  ],
+  "oracle_0_catax_s3_net_income": {
+    "scope_note": "Compares CanTax s3NetIncomeIR (ITA s. 3(a)-(f)) against lexifina/lean-tax-models CaTax.income.net over 100,000 synthetic returns with positive & negative self-employment/rental sources and Subdivision E deductions.",
+    "taxpayers_compared": 100000,
+    "exact_cent_matches": 100000,
+    "agreement_rate_pct": 100.0
+  },
+  "q_vs_schedule6_standalone_cents_refinement": {
+    "theoretical_errBound_dollars": 0.01,
+    "empirical_max_basic_drift_dollars": 0.0095,
+    "empirical_max_disability_drift_dollars": 0.008,
+    "bound_violations_over_100k": 0
+  },
+  "oracle_1_lean_canadian_law_2021_base_formulas": {
+    "scope_note": "Evaluates richardsondx/lean-canadian-law's verbatim 2021 unindexed CWB Expr rules (benefit2Single/Family, supp3Single/Family/SpouseDTC, deemedAniSpouse).",
+    "households_compared_at_2021_base": 100000,
+    "exact_rational_agreement": 100000,
+    "agreement_rate_pct": 100.0
+  },
+  "oracle_2_catax_lexifina_basic_cwb": {
+    "households_compared": 100000,
+    "raw_unfiltered_exact_cent_matches": 99581,
+    "raw_unfiltered_agreement_pct": 99.58,
+    "nonfiler_claimant_with_filer_spouse_household_routing_diffs": 419,
+    "documented_scope_differences": [
+      "CaTax models s. 122.7(2) basic CWB only (omits s. 122.7(3) disability supplement).",
+      "When claimant did not file a return (419 cases) while eligible spouse filed, CaTax computes household CWB on spouse's return whereas CanTax evaluates the specific claimant's return."
+    ]
+  },
+  "oracle_3_policyengine_canada": {
+    "households_compared_all": 100000,
+    "agreement_all_pct": 84.93,
+    "in_scope_households_without_student_prison_nonfiler_149": 79260,
+    "in_scope_agreement_count": 71407,
+    "in_scope_agreement_pct": 90.09,
+    "in_scope_formula_divergent_households": 7853,
+    "total_divergent_households": 15074,
+    "divergences_by_statutory_root_cause": {
+      "missing_secondary_earner_exemption_s122_7_1_3": 10964,
+      "disability_family_working_income_bug_s122_7_3_C": 238,
+      "ineligible_student_prison_or_nonfiler_gate_s122_7_1": 7221
+    },
+    "multilabel_attribution_note": "Counts are multi-label (a household can trigger both secondary-earner exemption and disability working-income divergences). `sample_counterexamples` shows strictly in-scope households (resident filers with no student/prison/149 flags).",
+    "sample_counterexamples": [
+      {
+        "household_index": 1,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 10778.11,
+        "ani_claimant": 30323.57,
+        "wi_spouse": 12009.88,
+        "ani_spouse": 23035.99,
+        "cantax_basic": 1021.63,
+        "cantax_disability": 0.0,
+        "policyengine_basic": 0.0,
+        "policyengine_disability": 0.0,
+        "dollar_discrepancy": 1021.63
+      },
+      {
+        "household_index": 26,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 37163.35,
+        "ani_claimant": 22629.92,
+        "wi_spouse": 16458.19,
+        "ani_spouse": 29126.75,
+        "cantax_basic": 2103.25,
+        "cantax_disability": 843.0,
+        "policyengine_basic": 0.0,
+        "policyengine_disability": 488.15,
+        "dollar_discrepancy": 2458.1
+      },
+      {
+        "household_index": 32,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 51662.21,
+        "ani_claimant": 36824.6,
+        "wi_spouse": 3290.87,
+        "ani_spouse": 10826.03,
+        "cantax_basic": 754.89,
+        "cantax_disability": 0.0,
+        "policyengine_basic": 261.26,
+        "policyengine_disability": 0.0,
+        "dollar_discrepancy": 493.63
+      },
+      {
+        "household_index": 34,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 50052.6,
+        "ani_claimant": 39156.44,
+        "wi_spouse": 10719.32,
+        "ani_spouse": 15434.9,
+        "cantax_basic": 828.05,
+        "cantax_disability": 0.0,
+        "policyengine_basic": 0.0,
+        "policyengine_disability": 0.0,
+        "dollar_discrepancy": 828.05
+      },
+      {
+        "household_index": 41,
+        "year": 2024,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 822.04,
+        "ani_claimant": 3945.39,
+        "wi_spouse": 56434.43,
+        "ani_spouse": 43441.12,
+        "cantax_basic": 229.28,
+        "cantax_disability": 0.0,
+        "policyengine_basic": 105.97,
+        "policyengine_disability": 0.0,
+        "dollar_discrepancy": 123.31
+      },
+      {
+        "household_index": 47,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 1863.91,
+        "ani_claimant": 3606.42,
+        "wi_spouse": 35468.43,
+        "ani_spouse": 43497.0,
+        "cantax_basic": 622.92,
+        "cantax_disability": 0.0,
+        "policyengine_basic": 343.34,
+        "policyengine_disability": 0.0,
+        "dollar_discrepancy": 279.59
+      },
+      {
+        "household_index": 60,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 5449.65,
+        "ani_claimant": 11760.58,
+        "wi_spouse": 15190.0,
+        "ani_spouse": 22693.07,
+        "cantax_basic": 2813.0,
+        "cantax_disability": 0.0,
+        "policyengine_basic": 2240.8,
+        "policyengine_disability": 0.0,
+        "dollar_discrepancy": 572.2
+      },
+      {
+        "household_index": 70,
+        "year": 2025,
+        "causes": [
+          "missing_s122_7_1_3_secondary_earner_exemption"
+        ],
+        "cause": "missing_s122_7_1_3_secondary_earner_exemption",
+        "wi_claimant": 18444.99,
+        "ani_claimant": 13063.89,
+        "wi_spouse": 14473.76,
+        "ani_spouse": 18008.96,
+        "cantax_basic": 2813.0,
+        "cantax_disability": 843.0,
+        "policyengine_basic": 2747.92,
+        "policyengine_disability": 843.0,
+        "dollar_discrepancy": 65.08
+      }
+    ]
+  }
+}
