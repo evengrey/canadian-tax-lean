@@ -360,16 +360,16 @@ def ita_s122_7_5 : ClauseRef :=
     lastAmended := "2019-01-01"
     xmlFormulaTerms := [] }
 
-/-- Official bilingual LIMS XML anchor for `ITA s. 122.72(1)` (`lims:id=1416077`). -/
-def ita_s122_72_1 : ClauseRef :=
+/-- Official bilingual LIMS XML anchor for `ITA s. 122.71` (`lims:id=299816`). -/
+def ita_s122_71 : ClauseRef :=
   { act := .ITA
-    clausePath := "122.72(1)"
-    limsIdEn := "1416077"
-    limsIdFr := "1405620"
-    hashEn := 10178496705900137550
-    hashFr := 14431431020047868725
-    inForceStart := "2023-06-22"
-    lastAmended := "2023-06-22"
+    clausePath := "122.71"
+    limsIdEn := "299816"
+    limsIdFr := "292299"
+    hashEn := 2715522573595981150
+    hashFr := 13626011883219384764
+    inForceStart := "2007-12-14"
+    lastAmended := "2007-12-14"
     xmlFormulaTerms := [] }
 
 /-- Official bilingual LIMS XML anchor for `ITA s. 257` (`lims:id=319519`). -/
@@ -390,7 +390,7 @@ def ita_s117_2_preBillC4_hashEn : UInt64 := 15036516839393601704
 
 /-- Complete list of active official LIMS XML anchors in the `CanTax v2` slice. -/
 def pilotClauseAnchors : List ClauseRef := [
-  ita_s3, ita_s3_a, ita_s3_b, ita_s3_c, ita_s3_d, ita_s3_e, ita_s3_f, ita_s12_4_b, ita_s111_8, ita_s111_8_ncl, ita_s117_2, ita_s117_1_1, ita_s117_1_3, ita_s122_7_1, ita_s122_7_1_ani, ita_s122_7_1_edep, ita_s122_7_1_eind, ita_s122_7_1_esp, ita_s122_7_1_wi, ita_s122_7_1_2, ita_s122_7_1_3, ita_s122_7_2, ita_s122_7_2_A, ita_s122_7_2_B, ita_s122_7_3, ita_s122_7_3_C, ita_s122_7_3_D, ita_s122_7_5, ita_s122_72_1, ita_s257
+  ita_s3, ita_s3_a, ita_s3_b, ita_s3_c, ita_s3_d, ita_s3_e, ita_s3_f, ita_s12_4_b, ita_s111_8, ita_s111_8_ncl, ita_s117_2, ita_s117_1_1, ita_s117_1_3, ita_s122_7_1, ita_s122_7_1_ani, ita_s122_7_1_edep, ita_s122_7_1_eind, ita_s122_7_1_esp, ita_s122_7_1_wi, ita_s122_7_1_2, ita_s122_7_1_3, ita_s122_7_2, ita_s122_7_2_A, ita_s122_7_2_B, ita_s122_7_3, ita_s122_7_3_C, ita_s122_7_3_D, ita_s122_7_5, ita_s122_71, ita_s257
 ]
 
 end CanTax.Generated

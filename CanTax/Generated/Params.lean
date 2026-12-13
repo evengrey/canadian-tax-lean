@@ -22,7 +22,7 @@ namespace CanTax.Generated
 
 open CanTax.Core
 
-/-- Single-year, single-jurisdiction statutory parameter vector (`ITA ss. 117(2), 117.1, 122.7, 122.72`). -/
+/-- Single-year, single-jurisdiction statutory parameter vector (`ITA ss. 117(2), 117.1, 122.7, 122.71`). -/
 structure DatedParams where
   year : TaxYear
   province : Province
@@ -40,7 +40,10 @@ structure DatedParams where
   cwbWorkFloorBasicDollars : ℤ
   cwbWorkFloorDisabilityDollars : ℤ
   cwbPhaseInRateBps : ℕ
+  cwbDisabilityPhaseInRateBps : ℕ
   cwbPhaseOutRateBps : ℕ
+  cwbPhaseOutFamilyRateBps : ℕ
+  cwbDisabilityPhaseOutRateBps : ℕ
   cwbPhaseOutDualDisBps : ℕ
   cwbMaxSingleDollars : ℤ
   cwbMaxFamilyDollars : ℤ
@@ -71,7 +74,10 @@ def params_2024_FedDefault : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1590
     cwbMaxFamilyDollars := 2739
@@ -101,7 +107,10 @@ def params_2024_ON : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1590
     cwbMaxFamilyDollars := 2739
@@ -131,7 +140,10 @@ def params_2024_BC : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1590
     cwbMaxFamilyDollars := 2739
@@ -161,7 +173,10 @@ def params_2024_AB : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1590
     cwbMaxFamilyDollars := 2739
@@ -191,7 +206,10 @@ def params_2024_QC : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1590
     cwbMaxFamilyDollars := 2739
@@ -221,7 +239,10 @@ def params_2024_NU : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1590
     cwbMaxFamilyDollars := 2739
@@ -251,7 +272,10 @@ def params_2025_FedDefault : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1633
     cwbMaxFamilyDollars := 2813
@@ -259,9 +283,9 @@ def params_2025_FedDefault : DatedParams :=
     cwbPhaseOutSingleDollars := 26855
     cwbPhaseOutFamilyDollars := 30639
     cwbDisabilityPhaseOutSingleDollars := 37740
-    cwbDisabilityPhaseOutFamilyDollars := 49391
+    cwbDisabilityPhaseOutFamilyDollars := 49389
     cwbSecondaryEarnerExemptionDollars := 16386
-    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Schedule 6 (5000-S6-25e) & CRA Indexation Chart 2025" }
+    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Form 5000-S6 E (25) Lines 14–38 & CRA Indexation Chart 2025" }
 
 /-- Official dated parameter snapshot for `(2025, ON)`. -/
 def params_2025_ON : DatedParams :=
@@ -281,7 +305,10 @@ def params_2025_ON : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1633
     cwbMaxFamilyDollars := 2813
@@ -289,9 +316,9 @@ def params_2025_ON : DatedParams :=
     cwbPhaseOutSingleDollars := 26855
     cwbPhaseOutFamilyDollars := 30639
     cwbDisabilityPhaseOutSingleDollars := 37740
-    cwbDisabilityPhaseOutFamilyDollars := 49391
+    cwbDisabilityPhaseOutFamilyDollars := 49389
     cwbSecondaryEarnerExemptionDollars := 16386
-    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Schedule 6 (5000-S6-25e) & CRA Indexation Chart 2025" }
+    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Form 5000-S6 E (25) Lines 14–38 & CRA Indexation Chart 2025" }
 
 /-- Official dated parameter snapshot for `(2025, BC)`. -/
 def params_2025_BC : DatedParams :=
@@ -311,7 +338,10 @@ def params_2025_BC : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1633
     cwbMaxFamilyDollars := 2813
@@ -319,9 +349,9 @@ def params_2025_BC : DatedParams :=
     cwbPhaseOutSingleDollars := 26855
     cwbPhaseOutFamilyDollars := 30639
     cwbDisabilityPhaseOutSingleDollars := 37740
-    cwbDisabilityPhaseOutFamilyDollars := 49391
+    cwbDisabilityPhaseOutFamilyDollars := 49389
     cwbSecondaryEarnerExemptionDollars := 16386
-    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Schedule 6 (5000-S6-25e) & CRA Indexation Chart 2025" }
+    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Form 5000-S6 E (25) Lines 14–38 & CRA Indexation Chart 2025" }
 
 /-- Official dated parameter snapshot for `(2025, AB)`. -/
 def params_2025_AB : DatedParams :=
@@ -339,19 +369,22 @@ def params_2025_AB : DatedParams :=
     bpaMinDollars := 14538
     bpaMaxDollars := 16129
     cwbWorkFloorBasicDollars := 2760
-    cwbWorkFloorDisabilityDollars := 1150
-    cwbPhaseInRateBps := 2700
+    cwbWorkFloorDisabilityDollars := 910
+    cwbPhaseInRateBps := 2100
+    cwbDisabilityPhaseInRateBps := 2600
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
-    cwbMaxSingleDollars := 1681
-    cwbMaxFamilyDollars := 2856
+    cwbMaxSingleDollars := 1750
+    cwbMaxFamilyDollars := 2619
     cwbMaxDisabilityDollars := 843
-    cwbPhaseOutSingleDollars := 26619
-    cwbPhaseOutFamilyDollars := 31192
+    cwbPhaseOutSingleDollars := 26159
+    cwbPhaseOutFamilyDollars := 32772
     cwbDisabilityPhaseOutSingleDollars := 37826
     cwbDisabilityPhaseOutFamilyDollars := 50232
     cwbSecondaryEarnerExemptionDollars := 16386
-    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA 5009-S6 (Alberta Schedule 6, 2025; upper cutoffs $37,826 single / $50,232 family)" }
+    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Form 5009-S6 E (25) (Alberta Schedule 6, 2025: 21%/26% phase-in, $1,750/$2,619 max, $37,826/$50,232 cutoffs)" }
 
 /-- Official dated parameter snapshot for `(2025, QC)`. -/
 def params_2025_QC : DatedParams :=
@@ -370,18 +403,21 @@ def params_2025_QC : DatedParams :=
     bpaMaxDollars := 16129
     cwbWorkFloorBasicDollars := 2400
     cwbWorkFloorDisabilityDollars := 1200
-    cwbPhaseInRateBps := 3100
+    cwbPhaseInRateBps := 3730
+    cwbDisabilityPhaseInRateBps := 4000
     cwbPhaseOutRateBps := 2000
+    cwbPhaseOutFamilyRateBps := 2000
+    cwbDisabilityPhaseOutRateBps := 2000
     cwbPhaseOutDualDisBps := 1000
-    cwbMaxSingleDollars := 3768
-    cwbMaxFamilyDollars := 5874
-    cwbMaxDisabilityDollars := 843
-    cwbPhaseOutSingleDollars := 14390
-    cwbPhaseOutFamilyDollars := 22134
+    cwbMaxSingleDollars := 3812
+    cwbMaxFamilyDollars := 5943
+    cwbMaxDisabilityDollars := 851
+    cwbPhaseOutSingleDollars := 14170
+    cwbPhaseOutFamilyDollars := 21787
     cwbDisabilityPhaseOutSingleDollars := 33230
     cwbDisabilityPhaseOutFamilyDollars := 51504
     cwbSecondaryEarnerExemptionDollars := 16386
-    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA 5005-S6 (Quebec Schedule 6, 2025; coordinated with Quebec Work Premium, single no-child cutoff ~$33,230)" }
+    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Form 5005-S6 E (25) (Quebec Schedule 6, 2025: 37.3% in, 20% out, $33,230.35 / $51,504.09 cutoffs)" }
 
 /-- Official dated parameter snapshot for `(2025, NU)`. -/
 def params_2025_NU : DatedParams :=
@@ -398,20 +434,23 @@ def params_2025_NU : DatedParams :=
     fedThreshold4Dollars := 253414
     bpaMinDollars := 14538
     bpaMaxDollars := 16129
-    cwbWorkFloorBasicDollars := 3000
-    cwbWorkFloorDisabilityDollars := 3000
-    cwbPhaseInRateBps := 1200
-    cwbPhaseOutRateBps := 900
-    cwbPhaseOutDualDisBps := 450
-    cwbMaxSingleDollars := 3251
-    cwbMaxFamilyDollars := 3251
-    cwbMaxDisabilityDollars := 843
-    cwbPhaseOutSingleDollars := 31245
-    cwbPhaseOutFamilyDollars := 31243
-    cwbDisabilityPhaseOutSingleDollars := 67367
+    cwbWorkFloorBasicDollars := 6000
+    cwbWorkFloorDisabilityDollars := 4800
+    cwbPhaseInRateBps := 1400
+    cwbDisabilityPhaseInRateBps := 2600
+    cwbPhaseOutRateBps := 400
+    cwbPhaseOutFamilyRateBps := 800
+    cwbDisabilityPhaseOutRateBps := 1200
+    cwbPhaseOutDualDisBps := 600
+    cwbMaxSingleDollars := 1621
+    cwbMaxFamilyDollars := 2435
+    cwbMaxDisabilityDollars := 936
+    cwbPhaseOutSingleDollars := 26832
+    cwbPhaseOutFamilyDollars := 36927
+    cwbDisabilityPhaseOutSingleDollars := 67357
     cwbDisabilityPhaseOutFamilyDollars := 67365
     cwbSecondaryEarnerExemptionDollars := 16386
-    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA 5014-S6 (Nunavut Schedule 6, 2025; extended high-cost-of-living phase-out ~$67,365)" }
+    sourceCitation := "CRA Indexation Chart 2025; S.C. 2026, c. 2, s. 2(3) | CRA Form 5014-S6 E (25) (Nunavut Schedule 6, 2025: $6,000 floor, 14% in, $1,621/$2,435 max, 4%/8% taper to $67,357/$67,365)" }
 
 /-- Official dated parameter snapshot for `(2026, FedDefault)`. -/
 def params_2026_FedDefault : DatedParams :=
@@ -431,17 +470,20 @@ def params_2026_FedDefault : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1665
     cwbMaxFamilyDollars := 2869
     cwbMaxDisabilityDollars := 860
     cwbPhaseOutSingleDollars := 27392
-    cwbPhaseOutFamilyDollars := 31252
-    cwbDisabilityPhaseOutSingleDollars := 38492
-    cwbDisabilityPhaseOutFamilyDollars := 50379
+    cwbPhaseOutFamilyDollars := 31251
+    cwbDisabilityPhaseOutSingleDollars := 38495
+    cwbDisabilityPhaseOutFamilyDollars := 50377
     cwbSecondaryEarnerExemptionDollars := 16714
-    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))" }
+    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)" }
 
 /-- Official dated parameter snapshot for `(2026, ON)`. -/
 def params_2026_ON : DatedParams :=
@@ -461,17 +503,20 @@ def params_2026_ON : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1665
     cwbMaxFamilyDollars := 2869
     cwbMaxDisabilityDollars := 860
     cwbPhaseOutSingleDollars := 27392
-    cwbPhaseOutFamilyDollars := 31252
-    cwbDisabilityPhaseOutSingleDollars := 38492
-    cwbDisabilityPhaseOutFamilyDollars := 50379
+    cwbPhaseOutFamilyDollars := 31251
+    cwbDisabilityPhaseOutSingleDollars := 38495
+    cwbDisabilityPhaseOutFamilyDollars := 50377
     cwbSecondaryEarnerExemptionDollars := 16714
-    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))" }
+    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)" }
 
 /-- Official dated parameter snapshot for `(2026, BC)`. -/
 def params_2026_BC : DatedParams :=
@@ -491,17 +536,20 @@ def params_2026_BC : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1665
     cwbMaxFamilyDollars := 2869
     cwbMaxDisabilityDollars := 860
     cwbPhaseOutSingleDollars := 27392
-    cwbPhaseOutFamilyDollars := 31252
-    cwbDisabilityPhaseOutSingleDollars := 38492
-    cwbDisabilityPhaseOutFamilyDollars := 50379
+    cwbPhaseOutFamilyDollars := 31251
+    cwbDisabilityPhaseOutSingleDollars := 38495
+    cwbDisabilityPhaseOutFamilyDollars := 50377
     cwbSecondaryEarnerExemptionDollars := 16714
-    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))" }
+    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)" }
 
 /-- Official dated parameter snapshot for `(2026, AB)`. -/
 def params_2026_AB : DatedParams :=
@@ -521,17 +569,20 @@ def params_2026_AB : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1665
     cwbMaxFamilyDollars := 2869
     cwbMaxDisabilityDollars := 860
     cwbPhaseOutSingleDollars := 27392
-    cwbPhaseOutFamilyDollars := 31252
-    cwbDisabilityPhaseOutSingleDollars := 38492
-    cwbDisabilityPhaseOutFamilyDollars := 50379
+    cwbPhaseOutFamilyDollars := 31251
+    cwbDisabilityPhaseOutSingleDollars := 38495
+    cwbDisabilityPhaseOutFamilyDollars := 50377
     cwbSecondaryEarnerExemptionDollars := 16714
-    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))" }
+    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)" }
 
 /-- Official dated parameter snapshot for `(2026, QC)`. -/
 def params_2026_QC : DatedParams :=
@@ -551,17 +602,20 @@ def params_2026_QC : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1665
     cwbMaxFamilyDollars := 2869
     cwbMaxDisabilityDollars := 860
     cwbPhaseOutSingleDollars := 27392
-    cwbPhaseOutFamilyDollars := 31252
-    cwbDisabilityPhaseOutSingleDollars := 38492
-    cwbDisabilityPhaseOutFamilyDollars := 50379
+    cwbPhaseOutFamilyDollars := 31251
+    cwbDisabilityPhaseOutSingleDollars := 38495
+    cwbDisabilityPhaseOutFamilyDollars := 50377
     cwbSecondaryEarnerExemptionDollars := 16714
-    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))" }
+    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)" }
 
 /-- Official dated parameter snapshot for `(2026, NU)`. -/
 def params_2026_NU : DatedParams :=
@@ -581,17 +635,20 @@ def params_2026_NU : DatedParams :=
     cwbWorkFloorBasicDollars := 3000
     cwbWorkFloorDisabilityDollars := 1150
     cwbPhaseInRateBps := 2700
+    cwbDisabilityPhaseInRateBps := 2700
     cwbPhaseOutRateBps := 1500
+    cwbPhaseOutFamilyRateBps := 1500
+    cwbDisabilityPhaseOutRateBps := 1500
     cwbPhaseOutDualDisBps := 750
     cwbMaxSingleDollars := 1665
     cwbMaxFamilyDollars := 2869
     cwbMaxDisabilityDollars := 860
     cwbPhaseOutSingleDollars := 27392
-    cwbPhaseOutFamilyDollars := 31252
-    cwbDisabilityPhaseOutSingleDollars := 38492
-    cwbDisabilityPhaseOutFamilyDollars := 50379
+    cwbPhaseOutFamilyDollars := 31251
+    cwbDisabilityPhaseOutSingleDollars := 38495
+    cwbDisabilityPhaseOutFamilyDollars := 50377
     cwbSecondaryEarnerExemptionDollars := 16714
-    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))" }
+    sourceCitation := "CRA Indexation Chart 2026 (+2.0% CPI); S.C. 2026, c. 2, s. 2(2) | CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)" }
 
 /-- Total dated parameter lookup for any `(TaxYear, Province)` pair (`2024–2026`). -/
 def lookupDatedParams (y : TaxYear) (p : Province) : DatedParams :=

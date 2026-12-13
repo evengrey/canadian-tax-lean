@@ -36,9 +36,9 @@ and every registered variable/form line carries fixed-statement certificates (`V
    spouse studying full-time `> 13` weeks with no eligible dependant is an *ineligible individual*,
    hence NOT an `"eligible spouse"`—excluding their `$60,000` income so the working claimant
    receives `$1,633` single CWB (`params_2025_ON`).
-5. **`s122_72_provincial_reconfiguration_spread_2025`**: Demonstrates `s. 122.72(1)` provincial
+5. **`s122_71_provincial_reconfiguration_spread_2025`**: Demonstrates `s. 122.71` provincial
    reconfiguration at `$35,000` single income across `QC` (`$0.00`), `ON` (`$411.25`),
-   `AB` (`$423.85`), and `NU` (`$2,913.05`).
+   `AB` (`$423.85`), and `NU` (`$1,294.28` on official CRA Form `5014-S6 E (25)`).
 -/
 
 set_option linter.style.longLine false
@@ -212,7 +212,7 @@ def witness_finding4 : NonVacuous IneligibleStudentSpouseShieldHyp :=
     env := workerWithFtStudentSpouse2025
     witness := s122_7_ineligible_student_spouse_excludes_income }
 
-/-! ### Finding 5: Provincial CWB Reconfiguration Spread (`ITA s. 122.72(1)`) -/
+/-! ### Finding 5: Provincial CWB Reconfiguration Spread (`ITA s. 122.71`) -/
 
 def singleWorker35k : CwbHousehold :=
   { claimant := stdEligibleAdult false false
@@ -226,9 +226,9 @@ def ProvincialSpreadHyp (pNu : DatedParams) (h : CwbHousehold) : Prop :=
   evalBasicCwbQ params_2025_QC .enactedStatute h = 0 ∧
   evalBasicCwbQ params_2025_ON .enactedStatute h = (41125 : ℚ) / 100 ∧
   evalBasicCwbQ params_2025_AB .enactedStatute h = (42385 : ℚ) / 100 ∧
-  evalBasicCwbQ pNu .enactedStatute h = (291305 : ℚ) / 100
+  evalBasicCwbQ pNu .enactedStatute h = (129428 : ℚ) / 100
 
-theorem s122_72_provincial_reconfiguration_spread_2025 :
+theorem s122_71_provincial_reconfiguration_spread_2025 :
     ProvincialSpreadHyp params_2025_NU singleWorker35k := by
   unfold ProvincialSpreadHyp singleWorker35k evalBasicCwbQ isEligibleSpouse stdEligibleAdult
     cwbBasicIR cwbTermA_IR cwbTermB_IR cwbEffectiveAniIR CwbHousehold.toEnvQ
@@ -240,7 +240,7 @@ theorem s122_72_provincial_reconfiguration_spread_2025 :
 def witness_finding5 : NonVacuous ProvincialSpreadHyp :=
   { params := params_2025_NU
     env := singleWorker35k
-    witness := s122_72_provincial_reconfiguration_spread_2025 }
+    witness := s122_71_provincial_reconfiguration_spread_2025 }
 
 /-- Non-vacuous witness for `s3_s111_8_complementary_slackness` on `params_2025_ON`. -/
 def S3LossDualityHyp (_ : DatedParams) (x : S3Inputs) : Prop :=
@@ -428,8 +428,8 @@ def pilotRegisteredVars : List RegisteredVar :=
           sourceClause := "122.7(5)", disposition := .consumed "CanTax.Props.equalWiPair2025" },
         { itemKind := "inboundModifier", label := "s. 117.1(1)/(3) annual CPI whole-dollar indexation",
           sourceClause := "117.1(1)", disposition := .consumed "CanTax.Props.s117_1_2025_cwb_indexation_chain" },
-        { itemKind := "inboundModifier", label := "s. 122.72(1) provincial reconfiguration agreements",
-          sourceClause := "122.72(1)", disposition := .consumed "CanTax.Generated.lookupDatedParams" },
+        { itemKind := "inboundModifier", label := "s. 122.71 provincial reconfiguration agreements",
+          sourceClause := "122.71", disposition := .consumed "CanTax.Generated.lookupDatedParams" },
         { itemKind := "inboundModifier", label := "s. 122.7(11)-(12) bankruptcy/post-June death rules",
           sourceClause := "122.7(11)", disposition := .waivedOutOfSlice "Full-year non-bankrupt alive households scoped for Phase 1" }
       ]
@@ -557,10 +557,10 @@ def cwbRegisteredFindings : List RegisteredFindingTheorem :=
       witnessProvince := .ON
       witnessNote := "cert_finding4 on params_2025_ON."
       witnessCert := cert_finding4 },
-    { theoremName := "CanTax.Props.s122_72_provincial_reconfiguration_spread_2025"
+    { theoremName := "CanTax.Props.s122_71_provincial_reconfiguration_spread_2025"
       hypDeclName := "CanTax.Props.ProvincialSpreadHyp"
       moduleName := "CanTax.Props.PilotTheorems"
-      summary := "ITA s. 122.72(1) provincial agreements produce $0.00 (QC), $411.25 (ON), $423.85 (AB), and $2,913.05 (NU) at identical $35,000 single income in 2025."
+      summary := "ITA s. 122.71 provincial agreements produce $0.00 (QC), $411.25 (ON), $423.85 (AB), and $1,294.28 (NU, Form 5014-S6) at identical $35,000 single income in 2025."
       dependsOnVars := ["ita.s122_7_2.basic_cwb"]
       witnessYear := .Y2025
       witnessProvince := .NU

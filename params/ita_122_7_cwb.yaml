@@ -1,37 +1,43 @@
-# OpenFisca-style Dated & Sourced Parameter Series: ITA ss. 122.7–122.72 (Canada Workers Benefit)
-# Anchored to LIMS XML `lims:id="299726"` (s. 122.7) and `lims:id="299790"` (s. 122.72).
+# OpenFisca-style Dated & Sourced Parameter Series: ITA ss. 122.7–122.71 (Canada Workers Benefit)
+# Anchored to LIMS XML `lims:id="299726"` (s. 122.7) and `lims:id="299816"` (s. 122.71).
 
 metadata:
   statute: Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.)
   provisions:
-    - ITA s. 122.7(1), (1.2), (2), (3), (4)
-    - ITA s. 122.72(1) (Provincial/Territorial reconfiguration agreements: AB, QC, NU)
-    - ITA s. 117.1(1)(b.1), (3) (CWB annual CPI indexation from 2021 statutory base)
+    - ITA s. 122.7(1), (1.2), (1.3), (2), (3), (5)
+    - ITA s. 122.71 (Modification for purposes of provincial program: AB, QC, NU)
+    - ITA s. 117.1(1), (3) (CWB annual unrounded-carryover CPI indexation from 2021 statutory base)
   official_sources:
-    - CRA Schedule 6 (Form 5000-S6, 2024 & 2025 editions)
-    - CRA RC201 Canada Workers Benefit Chart & Indexation Table (2024, 2025, 2026)
+    - CRA Schedule 6 (Forms 5000-S6, 5005-S6, 5009-S6, 5014-S6 — official 2025 PDFs from canada.ca)
+    - CRA Indexation Adjustment for Personal Income Tax and Benefit Amounts (2024, 2025, 2026)
 
 statutory_unindexed_base_2021:
-  # Enacted verbatim in ITA s. 122.7(1.2), (2), (3) (S.C. 2021, c. 23, s. 25)
+  # Enacted verbatim in ITA s. 122.7(1.3), (2), (3) (S.C. 2021, c. 23, s. 25)
   work_floor_basic_dollars: 3000        # NOT indexed under s. 117.1
   work_floor_disability_dollars: 1150   # NOT indexed under s. 117.1
   phase_in_rate_bps: 2700               # 27%
+  disability_phase_in_rate_bps: 2700    # 27%
   phase_out_rate_bps: 1500              # 15%
-  phase_out_dual_disability_bps: 750    # 7.5% when eligible spouse also DTC-eligible (s. 122.7(3) D(b)(ii))
+  phase_out_family_rate_bps: 1500       # 15%
+  disability_phase_out_rate_bps: 1500   # 15%
+  phase_out_dual_disability_bps: 750    # 7.5% when eligible spouse also DTC-eligible (s. 122.7(3) D(c))
   max_single_base_dollars: 1395         # Indexed from 2022 onward
   max_family_base_dollars: 2403         # Indexed from 2022 onward
-  max_disability_base_dollars: 720      # Indexed from 2022 onward
+  max_disability_base_dollars: 720      # Indexed from 2022 onward ($720 * 1.024 * 1.063 * 1.047 * 1.027 -> $843 in 2025)
   phase_out_single_base_dollars: 22944  # Indexed from 2022 onward
   phase_out_family_base_dollars: 26177  # Indexed from 2022 onward
   secondary_earner_base_dollars: 14000  # Indexed from 2022 onward
 
 federal_standard_schedule_by_year:
-  # Applies to FedDefault, ON, BC, and all provinces without a s. 122.72 reconfiguration agreement
+  # Applies to FedDefault, ON, BC, and all jurisdictions without an s. 122.71 reconfiguration agreement
   2024:
     work_floor_basic_dollars: 3000
     work_floor_disability_dollars: 1150
     phase_in_rate_bps: 2700
+    disability_phase_in_rate_bps: 2700
     phase_out_rate_bps: 1500
+    phase_out_family_rate_bps: 1500
+    disability_phase_out_rate_bps: 1500
     phase_out_dual_disability_bps: 750
     max_single_dollars: 1590
     max_family_dollars: 2739
@@ -39,7 +45,6 @@ federal_standard_schedule_by_year:
     phase_out_single_dollars: 26149
     phase_out_family_dollars: 29833
     secondary_earner_exemption_dollars: 15955
-    # ITA s. 122.7(3)[D] separately indexed disability phase-out thresholds ($32,244 & $42,197 base)
     sched6_disability_threshold_single_dollars: 36748
     sched6_disability_threshold_family_dollars: 48091
     source_ref: "CRA Schedule 6 (5000-S6-24e) & CRA Indexation Chart 2024"
@@ -47,7 +52,10 @@ federal_standard_schedule_by_year:
     work_floor_basic_dollars: 3000
     work_floor_disability_dollars: 1150
     phase_in_rate_bps: 2700
+    disability_phase_in_rate_bps: 2700
     phase_out_rate_bps: 1500
+    phase_out_family_rate_bps: 1500
+    disability_phase_out_rate_bps: 1500
     phase_out_dual_disability_bps: 750
     max_single_dollars: 1633
     max_family_dollars: 2813
@@ -56,68 +64,84 @@ federal_standard_schedule_by_year:
     phase_out_family_dollars: 30639
     secondary_earner_exemption_dollars: 16386
     sched6_disability_threshold_single_dollars: 37740
-    sched6_disability_threshold_family_dollars: 49391
-    source_ref: "CRA Schedule 6 (5000-S6-25e) & CRA Indexation Chart 2025"
+    sched6_disability_threshold_family_dollars: 49389
+    source_ref: "CRA Form 5000-S6 E (25) Lines 14–38 (Line 36 = $49,389) & CRA Indexation Chart 2025"
   2026:
     work_floor_basic_dollars: 3000
     work_floor_disability_dollars: 1150
     phase_in_rate_bps: 2700
+    disability_phase_in_rate_bps: 2700
     phase_out_rate_bps: 1500
+    phase_out_family_rate_bps: 1500
+    disability_phase_out_rate_bps: 1500
     phase_out_dual_disability_bps: 750
     max_single_dollars: 1665
     max_family_dollars: 2869
     max_disability_dollars: 860
     phase_out_single_dollars: 27392
-    phase_out_family_dollars: 31252
+    phase_out_family_dollars: 31251
     secondary_earner_exemption_dollars: 16714
-    sched6_disability_threshold_single_dollars: 38492
-    sched6_disability_threshold_family_dollars: 50379
-    source_ref: "CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))"
+    sched6_disability_threshold_single_dollars: 38495
+    sched6_disability_threshold_family_dollars: 50377
+    source_ref: "CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)"
 
 provincial_reconfigurations_2025:
-  # ITA s. 122.72(1) federal-provincial reconfiguration agreements (Schedule 6 AB / QC / NU)
+  # Official 2025 CRA Schedule 6 PDFs under ITA s. 122.71 reconfiguration agreements (AB / NU / QC)
   AB:
     work_floor_basic_dollars: 2760
-    work_floor_disability_dollars: 1150
-    phase_in_rate_bps: 2700
+    work_floor_disability_dollars: 910
+    phase_in_rate_bps: 2100
+    disability_phase_in_rate_bps: 2600
     phase_out_rate_bps: 1500
+    phase_out_family_rate_bps: 1500
+    disability_phase_out_rate_bps: 1500
     phase_out_dual_disability_bps: 750
-    max_single_dollars: 1681
-    max_family_dollars: 2856
+    max_single_dollars: 1750
+    max_family_dollars: 2619
     max_disability_dollars: 843
-    phase_out_single_dollars: 26619
-    phase_out_family_dollars: 31192
+    phase_out_single_dollars: 26159
+    phase_out_family_dollars: 32772
     secondary_earner_exemption_dollars: 16386
     sched6_disability_threshold_single_dollars: 37826
     sched6_disability_threshold_family_dollars: 50232
-    source_ref: "CRA 5009-S6 (Alberta Schedule 6, 2025; upper cutoffs $37,826 single / $50,232 family)"
+    source_ref: "CRA Form 5009-S6 E (25) (Alberta Schedule 6, 2025: 21%/26% phase-in, $1,750/$2,619 max, $37,826/$50,232 cutoffs)"
   NU:
-    work_floor_basic_dollars: 3000
-    work_floor_disability_dollars: 3000
-    phase_in_rate_bps: 1200
-    phase_out_rate_bps: 900
-    phase_out_dual_disability_bps: 450
-    max_single_dollars: 3251
-    max_family_dollars: 3251
-    max_disability_dollars: 843
-    phase_out_single_dollars: 31245
-    phase_out_family_dollars: 31243
+    work_floor_basic_dollars: 6000
+    work_floor_disability_dollars: 4800
+    phase_in_rate_bps: 1400
+    disability_phase_in_rate_bps: 2600
+    phase_out_rate_bps: 400
+    phase_out_family_rate_bps: 800
+    disability_phase_out_rate_bps: 1200
+    phase_out_dual_disability_bps: 600
+    max_single_dollars: 1621
+    max_family_dollars: 2435
+    max_disability_dollars: 936
+    phase_out_single_dollars: 26832
+    phase_out_family_dollars: 36927
     secondary_earner_exemption_dollars: 16386
-    sched6_disability_threshold_single_dollars: 67367
+    sched6_disability_threshold_single_dollars: 67357
     sched6_disability_threshold_family_dollars: 67365
-    source_ref: "CRA 5014-S6 (Nunavut Schedule 6, 2025; extended high-cost-of-living phase-out ~$67,365)"
+    source_ref: "CRA Form 5014-S6 E (25) (Nunavut Schedule 6, 2025: $6,000 floor, 14% in, $1,621/$2,435 max, 4%/8% taper to $67,357/$67,365)"
   QC:
+    # Whole-dollar table encodes single / couple-without-child rows of Form 5005-S6 E (25)
+    # (exact 5005-S6 cent values: $3,812.06 / $5,943.38 max, $14,170.05 / $21,787.19 threshold, $3,600 couple floor;
+    #  with-dependant sub-rows on 5005-S6: $2,044.00 @ 20% single-parent, $3,808.23 @ 23.9% couple-with-child).
     work_floor_basic_dollars: 2400
+    work_floor_family_basic_dollars: 3600
     work_floor_disability_dollars: 1200
-    phase_in_rate_bps: 3100
+    phase_in_rate_bps: 3730
+    disability_phase_in_rate_bps: 4000
     phase_out_rate_bps: 2000
+    phase_out_family_rate_bps: 2000
+    disability_phase_out_rate_bps: 2000
     phase_out_dual_disability_bps: 1000
-    max_single_dollars: 3768
-    max_family_dollars: 5874
-    max_disability_dollars: 843
-    phase_out_single_dollars: 14390
-    phase_out_family_dollars: 22134
+    max_single_dollars: 3812
+    max_family_dollars: 5943
+    max_disability_dollars: 851
+    phase_out_single_dollars: 14170
+    phase_out_family_dollars: 21787
     secondary_earner_exemption_dollars: 16386
     sched6_disability_threshold_single_dollars: 33230
     sched6_disability_threshold_family_dollars: 51504
-    source_ref: "CRA 5005-S6 (Quebec Schedule 6, 2025; coordinated with Quebec Work Premium, single no-child cutoff ~$33,230)"
+    source_ref: "CRA Form 5005-S6 E (25) (Quebec Schedule 6, 2025: 37.3% in, 20% out, $33,230.35 / $51,504.09 cutoffs)"

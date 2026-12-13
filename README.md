@@ -21,7 +21,7 @@ canadian-tax-lean/
 │   ├── Elab/Gates.lean                # Proof-carrying Gates G1–G6 (`conflictFreeCert`, `refinementCert`, `witnessCert`)
 │   ├── ITA/
 │   │   ├── S003_S111.lean             # ITA s. 3(a)–(f), s. 257, 8-term s. 111(8) NCL & EN/FR XML defect records
-│   │   └── S122_7_CWB.lean            # ITA ss. 122.7–122.72 CWB (6 Hasse edges, 1,024-state conflict-free proof)
+│   │   └── S122_7_CWB.lean            # ITA ss. 122.7–122.71 CWB (6 Hasse edges, 1,024-state conflict-free proof)
 │   ├── Forms/LinkedT1AndSched6.lean   # Standalone CRA T1 + Form T1A ($0.00 drift) & Schedule 6 Lines 10–42 (≤ $0.01)
 │   └── Props/PilotTheorems.lean       # s. 117.1 CPI chain, 5 NonVacuous-certified findings & `all_pilot_ci_gates_pass`
 ├── CanTaxExport.lean                  # `lake exe cantax-export` -> export/lean_verified_manifest.json
@@ -49,7 +49,7 @@ canadian-tax-lean/
 ## Key Proof-Carrying Results (`CanTax v2`)
 
 - **Fixed-Type Proof-Carrying CI Gates (`all_pilot_ci_gates_pass`)**: In CI, `ingest/scan_live_xml_hashes.py --fetch-live` refetches live English and French `I-3.3.xml` from `laws-lois.justice.gc.ca` into `LiveXmlHashes.lean` for `Gate G1`; `Gate G3` uses fixed-statement `VarEngineCert errBoundDollars` (`wellFormed`, universal `isUniqueOk`, `allVarsDeclared`, `hasOnlyExactGuards`, and `errBound`); `Gate G4` uses dependently indexed `FormRefinementCert maxCentDriftDollars` (`[Inhabited Ctx]`); `Gate G5` uses `NonTrivialWitnessCert` (positive + negative witnesses, ruling out both `False` and `True`); and `Gate G6` dynamically gates `L2_diffTested` via executed `≥ 100,000`-case external-oracle runs (`gateG6_holds_s111_finding_at_L1_structural` holds `ITA s. 111(8)` at `L1_structural` until an external `s. 111(8)` oracle is added).
-- **Standalone CRA Form Refinement**: Standalone line-by-line CRA `(T1 Line 23600, Form T1A Part 1)` agrees with `(ITA s. 3, s. 111(8))` to **`$0.00`**, and standalone line-by-line CRA **`Schedule 6 (Form 5000-S6)` (`Lines 10–42`)** agrees with `ITA s. 122.7(2)–(3)` within **`≤ $0.01`** across all `18` `(TaxYear, Province)` snapshots (`0` violations across `100,000` fuzzed cent-level returns; empirical max drift `$0.0095`).
+- **Standalone CRA Form Refinement**: Standalone line-by-line CRA `(T1 Line 23600, Form T1A Part 1)` agrees with `(ITA s. 3, s. 111(8))` to **`$0.00`**, and standalone line-by-line CRA **`Schedule 6 (Form 5000-S6)`** agrees with `ITA s. 122.7(2)–(3)` within **`≤ $0.01`** for every `DatedParams` schedule (`9` distinct schedules across `18` `(TaxYear, Province)` lookup entries; `0` violations across `100,000` fuzzed cent-level returns; empirical max drift `$0.0095`).
 - **`100,000`-Household 4-Oracle Comparison**:
   - `100,000 / 100,000` (`100.00%`) exact rational agreement with `richardsondx/lean-canadian-law`'s verbatim 2021 unindexed `Expr` formulas.
   - `99,581 / 100,000` (`99.58%`) raw unfiltered cent agreement with `lexifina/lean-tax-models` (`CaTax` Basic CWB; `419` cases reflect non-filer claimant vs. filer-spouse household routing).

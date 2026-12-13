@@ -12,10 +12,10 @@ public import CanTax.IR.Defeasible
 public import CanTax.IR.FormulaIR
 
 /-!
-# `ITA ss. 122.7–122.72` Canada Workers Benefit & `s. 117.1` Indexation (`CanTax.ITA.S122_7_CWB`)
+# `ITA ss. 122.7–122.71` Canada Workers Benefit & `s. 117.1` Indexation (`CanTax.ITA.S122_7_CWB`)
 
 End-to-end `CanTax v2` formalization of the Canada Workers Benefit (CWB), anchored clause-by-clause
-to official bilingual Justice Canada LIMS XML (`lims:id="299726"` .. `"299790"`):
+to official bilingual Justice Canada LIMS XML (`lims:id="299726"` and `lims:id="299816"`):
 1. **Non-monotonic Eligibility (`cwbPersonEligibleSpec`)**: 6-rule prioritized `DefeasibleSpec`
    modeling `s. 122.7(1)` `"eligible individual"` & `"ineligible individual"` exceptions (tax-exempt
    officers `s. 149(1)(a)/(b)`, `≥ 90`-day prison exclusion, `> 13`-week designated full-time
@@ -30,8 +30,9 @@ to official bilingual Justice Canada LIMS XML (`lims:id="299726"` .. `"299790"`)
 4. **Basic CWB (`s. 122.7(2)[A, B]`) & Disability Supplement (`s. 122.7(3)[C, D]`) in `FormulaIR`**:
    Matches XML `<FormulaTerm>` variables `[A, B]` and `[C, D]` 1-to-1, using *individual* working
    income for disability phase-in `C` (`lims:id="1310114"`) and `7.5%` dual-DTC phase-out `D(c)`.
-5. **Provincial Reconfiguration Hook (`s. 122.72(1)`)**: Parameterized over single-snapshot
-   `DatedParams` (`2024–2026` × `FedDefault, ON, BC, AB, QC, NU`).
+5. **Provincial Reconfiguration Hook (`s. 122.71`)**: Parameterized over single-snapshot
+   `DatedParams` (`9` distinct statutory schedules across `2024–2026` Federal/ON/BC + `2025`
+   `AB`, `QC`, `NU` `s. 122.71` reconfiguration schedules).
 -/
 
 set_option linter.style.longLine false
@@ -191,7 +192,8 @@ def cwbTermB_IR (p : DatedParams) (hasEligSpouse hasEligDep : Bool) : FormulaIR 
   let isFam := hasEligSpouse || hasEligDep
   let thrB := FormulaIR.litDollars
     (if isFam then p.cwbPhaseOutFamilyDollars else p.cwbPhaseOutSingleDollars)
-  .mulBps p.cwbPhaseOutRateBps (.excess (cwbEffectiveAniIR p hasEligSpouse) thrB)
+  let rateB := if isFam then p.cwbPhaseOutFamilyRateBps else p.cwbPhaseOutRateBps
+  .mulBps rateB (.excess (cwbEffectiveAniIR p hasEligSpouse) thrB)
 
 /-- `ITA s. 122.7(2)` (`lims:id="299755"`): Basic CWB formula `excess(A, B)` (`A - B` under `s. 257`). -/
 def cwbBasicIR (p : DatedParams) (hasEligSpouse hasEligDep : Bool) : FormulaIR :=
@@ -203,7 +205,8 @@ family working income! -/
 def cwbTermC_IR (p : DatedParams) : FormulaIR :=
   let wiIndiv := FormulaIR.max2 (.litDollars 0) (.var "wi_claimant")
   .min2 (.litDollars p.cwbMaxDisabilityDollars)
-    (.mulBps p.cwbPhaseInRateBps (.excess wiIndiv (.litDollars p.cwbWorkFloorDisabilityDollars)))
+    (.mulBps p.cwbDisabilityPhaseInRateBps
+      (.excess wiIndiv (.litDollars p.cwbWorkFloorDisabilityDollars)))
 
 /-- `ITA s. 122.7(3)[D]` (`lims:id="1310115"`): Disability supplement phase-out `D` (`15%` single
 or one-disabled family; `7.5%` under `D(c)` when eligible spouse is also `s. 118.3(1)` eligible). -/
@@ -211,7 +214,9 @@ def cwbTermD_IR (p : DatedParams) (hasEligSpouse hasEligDep spouseDtcEligible : 
   let isFam := hasEligSpouse || hasEligDep
   let thrD := FormulaIR.litDollars
     (if isFam then p.cwbDisabilityPhaseOutFamilyDollars else p.cwbDisabilityPhaseOutSingleDollars)
-  let rateD := if hasEligSpouse && spouseDtcEligible then p.cwbPhaseOutDualDisBps else p.cwbPhaseOutRateBps
+  let rateD :=
+    if hasEligSpouse && spouseDtcEligible then p.cwbPhaseOutDualDisBps
+    else p.cwbDisabilityPhaseOutRateBps
   .mulBps rateD (.excess (cwbEffectiveAniIR p hasEligSpouse) thrD)
 
 /-- `ITA s. 122.7(3)` (`lims:id="299765"`): CWB disability supplement `excess(C, D)` (`C - D`). -/

@@ -45,14 +45,14 @@
   },
   "oracle_3_policyengine_canada": {
     "households_compared_all": 100000,
-    "agreement_all_pct": 84.93,
+    "agreement_all_pct": 84.92,
     "in_scope_households_without_student_prison_nonfiler_149": 79260,
-    "in_scope_agreement_count": 71407,
+    "in_scope_agreement_count": 71406,
     "in_scope_agreement_pct": 90.09,
-    "in_scope_formula_divergent_households": 7853,
-    "total_divergent_households": 15074,
+    "in_scope_formula_divergent_households": 7854,
+    "total_divergent_households": 15075,
     "divergences_by_statutory_root_cause": {
-      "missing_secondary_earner_exemption_s122_7_1_3": 10964,
+      "missing_secondary_earner_exemption_s122_7_1_3": 10965,
       "disability_family_working_income_bug_s122_7_3_C": 238,
       "ineligible_student_prison_or_nonfiler_gate_s122_7_1": 7221
     },
@@ -89,8 +89,8 @@
         "cantax_basic": 2103.25,
         "cantax_disability": 843.0,
         "policyengine_basic": 0.0,
-        "policyengine_disability": 488.15,
-        "dollar_discrepancy": 2458.1
+        "policyengine_disability": 487.85,
+        "dollar_discrepancy": 2458.4
       },
       {
         "household_index": 32,

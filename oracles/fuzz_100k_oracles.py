@@ -97,7 +97,12 @@ def cantax_eval_q(params: dict[str, Any], hh: dict[str, Any]) -> tuple[Fraction,
         eff_ani = max(Fraction(0), ani_c - min(wi_c, ex)) + ani_s
 
     r_in = Fraction(params["phase_in_rate_bps"], 10000)
-    r_out = Fraction(params["phase_out_rate_bps"], 10000)
+    r_dis_in = Fraction(params.get("disability_phase_in_rate_bps", params["phase_in_rate_bps"]), 10000)
+    r_out_basic = Fraction(
+        params.get("phase_out_family_rate_bps", params["phase_out_rate_bps"]) if is_fam else params["phase_out_rate_bps"],
+        10000,
+    )
+    r_out_dis = Fraction(params.get("disability_phase_out_rate_bps", params["phase_out_rate_bps"]), 10000)
     r_dual = Fraction(params["phase_out_dual_disability_bps"], 10000)
 
     wi_tot = (wi_c + wi_s) if elig_sp else wi_c
@@ -105,7 +110,7 @@ def cantax_eval_q(params: dict[str, Any], hh: dict[str, Any]) -> tuple[Fraction,
     thr_b = Fraction(params["phase_out_family_dollars"] if is_fam else params["phase_out_single_dollars"])
 
     term_a = min(max_a, r_in * max(Fraction(0), wi_tot - Fraction(params["work_floor_basic_dollars"])))
-    term_b = r_out * max(Fraction(0), eff_ani - thr_b)
+    term_b = r_out_basic * max(Fraction(0), eff_ani - thr_b)
     basic = max(Fraction(0), term_a - term_b)
 
     if not c["dtc"]:
@@ -118,8 +123,8 @@ def cantax_eval_q(params: dict[str, Any], hh: dict[str, Any]) -> tuple[Fraction,
             else params["sched6_disability_threshold_single_dollars"]
         )
         sp_dtc = elig_sp and (sp is not None) and sp["dtc"]
-        rate_d = r_dual if sp_dtc else r_out
-        term_c = min(max_c, r_in * max(Fraction(0), wi_c - Fraction(params["work_floor_disability_dollars"])))
+        rate_d = r_dual if sp_dtc else r_out_dis
+        term_c = min(max_c, r_dis_in * max(Fraction(0), wi_c - Fraction(params["work_floor_disability_dollars"])))
         term_d = rate_d * max(Fraction(0), eff_ani - thr_d)
         dis = max(Fraction(0), term_c - term_d)
 
@@ -157,7 +162,12 @@ def schedule6_standalone_lines_cents(params: dict[str, Any], hh: dict[str, Any])
     line26 = round_half_up_bps(params["phase_in_rate_bps"], line25)
     line27 = min(100 * (params["max_family_dollars"] if is_fam else params["max_single_dollars"]), line26)
     line28 = max(0, line23_afni - 100 * (params["phase_out_family_dollars"] if is_fam else params["phase_out_single_dollars"]))
-    line29 = round_half_up_bps(params["phase_out_rate_bps"], line28)
+    bps_basic_out = (
+        params.get("phase_out_family_rate_bps", params["phase_out_rate_bps"])
+        if is_fam
+        else params["phase_out_rate_bps"]
+    )
+    line29 = round_half_up_bps(bps_basic_out, line28)
     line30_basic = max(0, line27 - line29)
 
     # Part 3: Disability supplement (Lines 31-43; uses Line 10 Col 1 individual working income!)
@@ -165,7 +175,8 @@ def schedule6_standalone_lines_cents(params: dict[str, Any], hh: dict[str, Any])
         line42_dis = 0
     else:
         line33 = max(0, line10_col1 - 100 * params["work_floor_disability_dollars"])
-        line34 = round_half_up_bps(params["phase_in_rate_bps"], line33)
+        bps_dis_in = params.get("disability_phase_in_rate_bps", params["phase_in_rate_bps"])
+        line34 = round_half_up_bps(bps_dis_in, line33)
         line35 = min(100 * params["max_disability_dollars"], line34)
         thr_d = 100 * (
             params["sched6_disability_threshold_family_dollars"]
@@ -174,7 +185,11 @@ def schedule6_standalone_lines_cents(params: dict[str, Any], hh: dict[str, Any])
         )
         line38 = max(0, line23_afni - thr_d)
         sp_dtc = elig_sp and (sp is not None) and sp["dtc"]
-        bps_d = params["phase_out_dual_disability_bps"] if sp_dtc else params["phase_out_rate_bps"]
+        bps_d = (
+            params["phase_out_dual_disability_bps"]
+            if sp_dtc
+            else params.get("disability_phase_out_rate_bps", params["phase_out_rate_bps"])
+        )
         line40 = round_half_up_bps(bps_d, line38)
         line42_dis = max(0, line35 - line40)
 

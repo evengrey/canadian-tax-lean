@@ -148,7 +148,7 @@ window.CANTAX_ATLAS_DATA = {
         "limsIdFr": "292248",
         "hashEn": "11284954773858351421",
         "hashFr": "15205813284572549556",
-        "exprHash": "12697966992637311937",
+        "exprHash": "8177478908776626830",
         "fidelity": "L2_diffTested",
         "formulaTerms": [
           "C",
@@ -289,10 +289,10 @@ window.CANTAX_ATLAS_DATA = {
         "publishableG5G6": true
       },
       {
-        "theoremName": "CanTax.Props.s122_72_provincial_reconfiguration_spread_2025",
+        "theoremName": "CanTax.Props.s122_71_provincial_reconfiguration_spread_2025",
         "hypDeclName": "CanTax.Props.ProvincialSpreadHyp",
         "moduleName": "CanTax.Props.PilotTheorems",
-        "summary": "ITA s. 122.72(1) provincial agreements produce $0.00 (QC), $411.25 (ON), $423.85 (AB), and $2,913.05 (NU) at identical $35,000 single income in 2025.",
+        "summary": "ITA s. 122.71 provincial agreements produce $0.00 (QC), $411.25 (ON), $423.85 (AB), and $1,294.28 (NU, Form 5014-S6) at identical $35,000 single income in 2025.",
         "dependsOnVars": [
           "ita.s122_7_2.basic_cwb"
         ],
@@ -372,7 +372,7 @@ window.CANTAX_ATLAS_DATA = {
       },
       {
         "caseId": "nunavut_35k_reconfiguration",
-        "description": "Single worker at $35,000 in Nunavut under s. 122.72(1) reconfiguration ($2,913.05 vs $411.25 ON / $0 QC)",
+        "description": "Single worker at $35,000 in Nunavut under s. 122.71 reconfiguration ($1,294.28 on Form 5014-S6 vs $411.25 ON / $0 QC)",
         "year": 2025,
         "province": "NU",
         "winningEligibilityRule": "r1_resident_adult_or_family",
@@ -380,7 +380,7 @@ window.CANTAX_ATLAS_DATA = {
           "r0_default_false"
         ],
         "hasEligibleSpouse": false,
-        "basicCwbDollars": "2913.05",
+        "basicCwbDollars": "1294.28",
         "disabilityCwbDollars": "0.00"
       }
     ]
@@ -9382,160 +9382,177 @@ window.CANTAX_ATLAS_DATA = {
   "officialXmlDefectsSample": [
     {
       "section": "3",
-      "element_lims_id_en": "279749",
+      "section_lims_id_en": "279749",
+      "element_lims_id_en": "279758",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 4,
       "close_parens_en": 3,
       "excerpt_en": "determine the amount, if any, by which the total determined under paragraph (a) plus the amount determined under paragraph (b) exceeds the total of the deductions permitted by Subdivision E in computing the taxpayer’s income for the year (except to the extent that those deduction",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "12.4",
-      "lims_id_en": "280791",
+      "section_lims_id_en": "280791",
+      "element_lims_id_en": "280795",
       "defect_kind": "malformed_xml_label_tag",
       "raw_xml_value_en": "(b",
+      "excerpt_en": "<Label>(b</Label>",
       "fr_balanced": true,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "18",
-      "element_lims_id_en": "281929",
+      "section_lims_id_en": "281929",
+      "element_lims_id_en": "282356",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 1,
       "close_parens_en": 0,
       "excerpt_en": "making a payment as consideration for an annuity the payment for which was deductible in computing the taxpayer’s income by virtue of paragraph 60(l;",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "55",
-      "element_lims_id_en": "285816",
+      "section_lims_id_en": "285816",
+      "element_lims_id_en": "285965",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 5,
       "close_parens_en": 3,
       "excerpt_en": "the property or any other property (other than property received by the transferee corporation on the (distribution) acquired by any person or partnership in substitution therefor was acquired (otherwise than on a permitted acquisition, permitted exchange or permitted redemption ",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "55",
-      "element_lims_id_en": "285816",
+      "section_lims_id_en": "285816",
+      "element_lims_id_en": "285966",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 2,
       "close_parens_en": 1,
       "excerpt_en": "control of a distributing corporation that made a distribution as part of the series or of a transferee corporation in relation to the distributing corporation was acquired (otherwise than as a result of a permitted acquisition, permitted exchange or permitted redemption in relat",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "56",
-      "element_lims_id_en": "286073",
+      "section_lims_id_en": "286073",
+      "element_lims_id_en": "286143",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 1,
       "close_parens_en": 0,
       "excerpt_en": "legal costs awarded to the taxpayer by a court on an appeal in relation to an assessment of any tax, interest or penalties referred to in paragraph 60(o,",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "58",
-      "element_lims_id_en": "286470",
+      "section_lims_id_en": "286470",
+      "element_lims_id_en": "286483",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 4,
       "close_parens_en": 3,
       "excerpt_en": "The amount remaining after deducting from the total of the annuity payments to which this section applies received in a taxation year the deductions permitted by subsection 58(1), 58(2) or 58(3) shall be deemed to be the annuity payment in respect of which the capital element is ",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "59.1",
-      "element_lims_id_en": "286557",
+      "section_lims_id_en": "286557",
+      "element_lims_id_en": "286564",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 1,
       "close_parens_en": 0,
       "excerpt_en": "the amount deducted under paragraph 59.1(a",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "59.1",
-      "element_lims_id_en": "286557",
+      "section_lims_id_en": "286557",
+      "element_lims_id_en": "286568",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 7,
       "close_parens_en": 6,
       "excerpt_en": "any Canadian exploration expense, Canadian development expense or Canadian oil and gas property expense made or incurred by the taxpayer and designated in the taxpayer’s return of income in accordance with subparagraph 59.1(b(ii) shall (except for the purposes of subsections 66(1",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "1483544",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 5,
       "close_parens_en": 4,
       "excerpt_en": "as a premium (within the meaning assigned by subsection 146(1)) under a registered retirement savings plan under which the taxpayer is the annuitant (within the meaning assigned by subsection 146(1)), other than the portion thereof designated for a taxation year for the purposes ",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "286629",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 7,
       "close_parens_en": 6,
       "excerpt_en": "as a premium (within the meaning assigned by subsection 146(1)) under a registered retirement savings plan under which the taxpayer is the annuitant (within the meaning assigned by subsection 146(1)), other than the portion thereof that has been designated for the purposes of par",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "286669",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 4,
       "close_parens_en": 3,
       "excerpt_en": "as a premium (within the meaning assigned by section 146) under a registered retirement savings plan under which the taxpayer is the annuitant (within the meaning assigned by section 146), other than the portion thereof that has been designated for the purposes of paragraph 60(j)",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "286692",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 3,
       "close_parens_en": 2,
       "excerpt_en": "beginning not later than one year after the date of the payment referred to in clause 60(l(ii)(C), and",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "286707",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 3,
       "close_parens_en": 2,
       "excerpt_en": "the amount paid by or on behalf of the taxpayer to acquire an annuity that would be described in subparagraph 60(l(ii) if that subparagraph were read without reference to clause (A) thereof,",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "286775",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 2,
       "close_parens_en": 1,
       "excerpt_en": "as a result of the failure of the taxpayer to fulfil the condition referred to in subparagraph 60(q(ii) the taxpayer was required to repay the amount to the payer,",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     },
     {
       "section": "60",
-      "element_lims_id_en": "286572",
+      "section_lims_id_en": "286572",
+      "element_lims_id_en": "286776",
       "defect_kind": "unbalanced_parentheses_in_xml_text_node",
       "open_parens_en": 2,
       "close_parens_en": 1,
       "excerpt_en": "during the period for which the amount referred to in subparagraph 60(q(i) was paid the taxpayer did not provide other than occasional services to the payer as an officer or under a contract of employment, and",
-      "fr_section_parens_balanced": false,
+      "fr_prose_parens_balanced": false,
       "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT"
     }
   ],
@@ -9586,14 +9603,14 @@ window.CANTAX_ATLAS_DATA = {
     },
     "oracle_3_policyengine_canada": {
       "households_compared_all": 100000,
-      "agreement_all_pct": 84.93,
+      "agreement_all_pct": 84.92,
       "in_scope_households_without_student_prison_nonfiler_149": 79260,
-      "in_scope_agreement_count": 71407,
+      "in_scope_agreement_count": 71406,
       "in_scope_agreement_pct": 90.09,
-      "in_scope_formula_divergent_households": 7853,
-      "total_divergent_households": 15074,
+      "in_scope_formula_divergent_households": 7854,
+      "total_divergent_households": 15075,
       "divergences_by_statutory_root_cause": {
-        "missing_secondary_earner_exemption_s122_7_1_3": 10964,
+        "missing_secondary_earner_exemption_s122_7_1_3": 10965,
         "disability_family_working_income_bug_s122_7_3_C": 238,
         "ineligible_student_prison_or_nonfiler_gate_s122_7_1": 7221
       },
@@ -9630,8 +9647,8 @@ window.CANTAX_ATLAS_DATA = {
           "cantax_basic": 2103.25,
           "cantax_disability": 843.0,
           "policyengine_basic": 0.0,
-          "policyengine_disability": 488.15,
-          "dollar_discrepancy": 2458.1
+          "policyengine_disability": 487.85,
+          "dollar_discrepancy": 2458.4
         },
         {
           "household_index": 32,
@@ -11784,457 +11801,457 @@ window.CANTAX_ATLAS_DATA = {
       {
         "income": 3000,
         "ON_Fed": 0.0,
-        "AB": 64.8,
-        "QC": 186.0,
+        "AB": 50.4,
+        "QC": 223.8,
         "NU": 0.0
       },
       {
         "income": 4000,
         "ON_Fed": 270.0,
-        "AB": 334.8,
-        "QC": 496.0,
-        "NU": 120.0
+        "AB": 260.4,
+        "QC": 596.8,
+        "NU": 0.0
       },
       {
         "income": 5000,
         "ON_Fed": 540.0,
-        "AB": 604.8,
-        "QC": 806.0,
-        "NU": 240.0
+        "AB": 470.4,
+        "QC": 969.8,
+        "NU": 0.0
       },
       {
         "income": 6000,
         "ON_Fed": 810.0,
-        "AB": 874.8,
-        "QC": 1116.0,
-        "NU": 360.0
+        "AB": 680.4,
+        "QC": 1342.8,
+        "NU": 0.0
       },
       {
         "income": 7000,
         "ON_Fed": 1080.0,
-        "AB": 1144.8,
-        "QC": 1426.0,
-        "NU": 480.0
+        "AB": 890.4,
+        "QC": 1715.8,
+        "NU": 140.0
       },
       {
         "income": 8000,
         "ON_Fed": 1350.0,
-        "AB": 1414.8,
-        "QC": 1736.0,
-        "NU": 600.0
+        "AB": 1100.4,
+        "QC": 2088.8,
+        "NU": 280.0
       },
       {
         "income": 9000,
         "ON_Fed": 1620.0,
-        "AB": 1681.0,
-        "QC": 2046.0,
-        "NU": 720.0
+        "AB": 1310.4,
+        "QC": 2461.8,
+        "NU": 420.0
       },
       {
         "income": 10000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
-        "QC": 2356.0,
-        "NU": 840.0
+        "AB": 1520.4,
+        "QC": 2834.8,
+        "NU": 560.0
       },
       {
         "income": 11000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
-        "QC": 2666.0,
-        "NU": 960.0
+        "AB": 1730.4,
+        "QC": 3207.8,
+        "NU": 700.0
       },
       {
         "income": 12000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
-        "QC": 2976.0,
-        "NU": 1080.0
+        "AB": 1750.0,
+        "QC": 3580.8,
+        "NU": 840.0
       },
       {
         "income": 13000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
-        "QC": 3286.0,
-        "NU": 1200.0
+        "AB": 1750.0,
+        "QC": 3812.0,
+        "NU": 980.0
       },
       {
         "income": 14000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
-        "QC": 3596.0,
-        "NU": 1320.0
+        "AB": 1750.0,
+        "QC": 3812.0,
+        "NU": 1120.0
       },
       {
         "income": 15000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 3646.0,
-        "NU": 1440.0
+        "NU": 1260.0
       },
       {
         "income": 16000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 3446.0,
-        "NU": 1560.0
+        "NU": 1400.0
       },
       {
         "income": 17000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 3246.0,
-        "NU": 1680.0
+        "NU": 1540.0
       },
       {
         "income": 18000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 3046.0,
-        "NU": 1800.0
+        "NU": 1621.0
       },
       {
         "income": 19000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 2846.0,
-        "NU": 1920.0
+        "NU": 1621.0
       },
       {
         "income": 20000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 2646.0,
-        "NU": 2040.0
+        "NU": 1621.0
       },
       {
         "income": 21000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 2446.0,
-        "NU": 2160.0
+        "NU": 1621.0
       },
       {
         "income": 22000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 2246.0,
-        "NU": 2280.0
+        "NU": 1621.0
       },
       {
         "income": 23000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 2046.0,
-        "NU": 2400.0
+        "NU": 1621.0
       },
       {
         "income": 24000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 1846.0,
-        "NU": 2520.0
+        "NU": 1621.0
       },
       {
         "income": 25000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 1646.0,
-        "NU": 2640.0
+        "NU": 1621.0
       },
       {
         "income": 26000,
         "ON_Fed": 1633.0,
-        "AB": 1681.0,
+        "AB": 1750.0,
         "QC": 1446.0,
-        "NU": 2760.0
+        "NU": 1621.0
       },
       {
         "income": 27000,
         "ON_Fed": 1611.25,
         "AB": 1623.85,
         "QC": 1246.0,
-        "NU": 2880.0
+        "NU": 1614.28
       },
       {
         "income": 28000,
         "ON_Fed": 1461.25,
         "AB": 1473.85,
         "QC": 1046.0,
-        "NU": 3000.0
+        "NU": 1574.28
       },
       {
         "income": 29000,
         "ON_Fed": 1311.25,
         "AB": 1323.85,
         "QC": 846.0,
-        "NU": 3120.0
+        "NU": 1534.28
       },
       {
         "income": 30000,
         "ON_Fed": 1161.25,
         "AB": 1173.85,
         "QC": 646.0,
-        "NU": 3240.0
+        "NU": 1494.28
       },
       {
         "income": 31000,
         "ON_Fed": 1011.25,
         "AB": 1023.85,
         "QC": 446.0,
-        "NU": 3251.0
+        "NU": 1454.28
       },
       {
         "income": 32000,
         "ON_Fed": 861.25,
         "AB": 873.85,
         "QC": 246.0,
-        "NU": 3183.05
+        "NU": 1414.28
       },
       {
         "income": 33000,
         "ON_Fed": 711.25,
         "AB": 723.85,
         "QC": 46.0,
-        "NU": 3093.05
+        "NU": 1374.28
       },
       {
         "income": 34000,
         "ON_Fed": 561.25,
         "AB": 573.85,
         "QC": 0.0,
-        "NU": 3003.05
+        "NU": 1334.28
       },
       {
         "income": 35000,
         "ON_Fed": 411.25,
         "AB": 423.85,
         "QC": 0.0,
-        "NU": 2913.05
+        "NU": 1294.28
       },
       {
         "income": 36000,
         "ON_Fed": 261.25,
         "AB": 273.85,
         "QC": 0.0,
-        "NU": 2823.05
+        "NU": 1254.28
       },
       {
         "income": 37000,
         "ON_Fed": 111.25,
         "AB": 123.85,
         "QC": 0.0,
-        "NU": 2733.05
+        "NU": 1214.28
       },
       {
         "income": 38000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2643.05
+        "NU": 1174.28
       },
       {
         "income": 39000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2553.05
+        "NU": 1134.28
       },
       {
         "income": 40000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2463.05
+        "NU": 1094.28
       },
       {
         "income": 41000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2373.05
+        "NU": 1054.28
       },
       {
         "income": 42000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2283.05
+        "NU": 1014.28
       },
       {
         "income": 43000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2193.05
+        "NU": 974.28
       },
       {
         "income": 44000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2103.05
+        "NU": 934.28
       },
       {
         "income": 45000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 2013.05
+        "NU": 894.28
       },
       {
         "income": 46000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1923.05
+        "NU": 854.28
       },
       {
         "income": 47000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1833.05
+        "NU": 814.28
       },
       {
         "income": 48000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1743.05
+        "NU": 774.28
       },
       {
         "income": 49000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1653.05
+        "NU": 734.28
       },
       {
         "income": 50000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1563.05
+        "NU": 694.28
       },
       {
         "income": 51000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1473.05
+        "NU": 654.28
       },
       {
         "income": 52000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1383.05
+        "NU": 614.28
       },
       {
         "income": 53000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1293.05
+        "NU": 574.28
       },
       {
         "income": 54000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1203.05
+        "NU": 534.28
       },
       {
         "income": 55000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1113.05
+        "NU": 494.28
       },
       {
         "income": 56000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 1023.05
+        "NU": 454.28
       },
       {
         "income": 57000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 933.05
+        "NU": 414.28
       },
       {
         "income": 58000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 843.05
+        "NU": 374.28
       },
       {
         "income": 59000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 753.05
+        "NU": 334.28
       },
       {
         "income": 60000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 663.05
+        "NU": 294.28
       },
       {
         "income": 61000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 573.05
+        "NU": 254.28
       },
       {
         "income": 62000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 483.05
+        "NU": 214.28
       },
       {
         "income": 63000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 393.05
+        "NU": 174.28
       },
       {
         "income": 64000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 303.05
+        "NU": 134.28
       },
       {
         "income": 65000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 213.05
+        "NU": 94.28
       },
       {
         "income": 66000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 123.05
+        "NU": 54.28
       },
       {
         "income": 67000,
         "ON_Fed": 0.0,
         "AB": 0.0,
         "QC": 0.0,
-        "NU": 33.05
+        "NU": 14.28
       },
       {
         "income": 68000,
@@ -12686,22 +12703,25 @@ window.CANTAX_ATLAS_DATA = {
     "metadata": {
       "statute": "Income Tax Act, R.S.C. 1985, c. 1 (5th Supp.)",
       "provisions": [
-        "ITA s. 122.7(1), (1.2), (2), (3), (4)",
+        "ITA s. 122.7(1), (1.2), (1.3), (2), (3), (5)",
         {
-          "ITA s. 122.72(1) (Provincial/Territorial reconfiguration agreements": "AB, QC, NU)"
+          "ITA s. 122.71 (Modification for purposes of provincial program": "AB, QC, NU)"
         },
-        "ITA s. 117.1(1)(b.1), (3) (CWB annual CPI indexation from 2021 statutory base)"
+        "ITA s. 117.1(1), (3) (CWB annual unrounded-carryover CPI indexation from 2021 statutory base)"
       ],
       "official_sources": [
-        "CRA Schedule 6 (Form 5000-S6, 2024 & 2025 editions)",
-        "CRA RC201 Canada Workers Benefit Chart & Indexation Table (2024, 2025, 2026)"
+        "CRA Schedule 6 (Forms 5000-S6, 5005-S6, 5009-S6, 5014-S6 — official 2025 PDFs from canada.ca)",
+        "CRA Indexation Adjustment for Personal Income Tax and Benefit Amounts (2024, 2025, 2026)"
       ]
     },
     "statutory_unindexed_base_2021": {
       "work_floor_basic_dollars": 3000,
       "work_floor_disability_dollars": 1150,
       "phase_in_rate_bps": 2700,
+      "disability_phase_in_rate_bps": 2700,
       "phase_out_rate_bps": 1500,
+      "phase_out_family_rate_bps": 1500,
+      "disability_phase_out_rate_bps": 1500,
       "phase_out_dual_disability_bps": 750,
       "max_single_base_dollars": 1395,
       "max_family_base_dollars": 2403,
@@ -12715,7 +12735,10 @@ window.CANTAX_ATLAS_DATA = {
         "work_floor_basic_dollars": 3000,
         "work_floor_disability_dollars": 1150,
         "phase_in_rate_bps": 2700,
+        "disability_phase_in_rate_bps": 2700,
         "phase_out_rate_bps": 1500,
+        "phase_out_family_rate_bps": 1500,
+        "disability_phase_out_rate_bps": 1500,
         "phase_out_dual_disability_bps": 750,
         "max_single_dollars": 1590,
         "max_family_dollars": 2739,
@@ -12731,7 +12754,10 @@ window.CANTAX_ATLAS_DATA = {
         "work_floor_basic_dollars": 3000,
         "work_floor_disability_dollars": 1150,
         "phase_in_rate_bps": 2700,
+        "disability_phase_in_rate_bps": 2700,
         "phase_out_rate_bps": 1500,
+        "phase_out_family_rate_bps": 1500,
+        "disability_phase_out_rate_bps": 1500,
         "phase_out_dual_disability_bps": 750,
         "max_single_dollars": 1633,
         "max_family_dollars": 2813,
@@ -12740,74 +12766,87 @@ window.CANTAX_ATLAS_DATA = {
         "phase_out_family_dollars": 30639,
         "secondary_earner_exemption_dollars": 16386,
         "sched6_disability_threshold_single_dollars": 37740,
-        "sched6_disability_threshold_family_dollars": 49391,
-        "source_ref": "CRA Schedule 6 (5000-S6-25e) & CRA Indexation Chart 2025"
+        "sched6_disability_threshold_family_dollars": 49389,
+        "source_ref": "CRA Form 5000-S6 E (25) Lines 14–38 (Line 36 = $49,389) & CRA Indexation Chart 2025"
       },
       "2026": {
         "work_floor_basic_dollars": 3000,
         "work_floor_disability_dollars": 1150,
         "phase_in_rate_bps": 2700,
+        "disability_phase_in_rate_bps": 2700,
         "phase_out_rate_bps": 1500,
+        "phase_out_family_rate_bps": 1500,
+        "disability_phase_out_rate_bps": 1500,
         "phase_out_dual_disability_bps": 750,
         "max_single_dollars": 1665,
         "max_family_dollars": 2869,
         "max_disability_dollars": 860,
         "phase_out_single_dollars": 27392,
-        "phase_out_family_dollars": 31252,
+        "phase_out_family_dollars": 31251,
         "secondary_earner_exemption_dollars": 16714,
-        "sched6_disability_threshold_single_dollars": 38492,
-        "sched6_disability_threshold_family_dollars": 50379,
-        "source_ref": "CRA Indexation Chart 2026 (+2.0% CPI chained under ITA s. 117.1(1))"
+        "sched6_disability_threshold_single_dollars": 38495,
+        "sched6_disability_threshold_family_dollars": 50377,
+        "source_ref": "CRA Indexation Chart 2026 (+2.0% unrounded s. 117.1(1) CPI chain)"
       }
     },
     "provincial_reconfigurations_2025": {
       "AB": {
         "work_floor_basic_dollars": 2760,
-        "work_floor_disability_dollars": 1150,
-        "phase_in_rate_bps": 2700,
+        "work_floor_disability_dollars": 910,
+        "phase_in_rate_bps": 2100,
+        "disability_phase_in_rate_bps": 2600,
         "phase_out_rate_bps": 1500,
+        "phase_out_family_rate_bps": 1500,
+        "disability_phase_out_rate_bps": 1500,
         "phase_out_dual_disability_bps": 750,
-        "max_single_dollars": 1681,
-        "max_family_dollars": 2856,
+        "max_single_dollars": 1750,
+        "max_family_dollars": 2619,
         "max_disability_dollars": 843,
-        "phase_out_single_dollars": 26619,
-        "phase_out_family_dollars": 31192,
+        "phase_out_single_dollars": 26159,
+        "phase_out_family_dollars": 32772,
         "secondary_earner_exemption_dollars": 16386,
         "sched6_disability_threshold_single_dollars": 37826,
         "sched6_disability_threshold_family_dollars": 50232,
-        "source_ref": "CRA 5009-S6 (Alberta Schedule 6, 2025; upper cutoffs $37,826 single / $50,232 family)"
+        "source_ref": "CRA Form 5009-S6 E (25) (Alberta Schedule 6, 2025: 21%/26% phase-in, $1,750/$2,619 max, $37,826/$50,232 cutoffs)"
       },
       "NU": {
-        "work_floor_basic_dollars": 3000,
-        "work_floor_disability_dollars": 3000,
-        "phase_in_rate_bps": 1200,
-        "phase_out_rate_bps": 900,
-        "phase_out_dual_disability_bps": 450,
-        "max_single_dollars": 3251,
-        "max_family_dollars": 3251,
-        "max_disability_dollars": 843,
-        "phase_out_single_dollars": 31245,
-        "phase_out_family_dollars": 31243,
+        "work_floor_basic_dollars": 6000,
+        "work_floor_disability_dollars": 4800,
+        "phase_in_rate_bps": 1400,
+        "disability_phase_in_rate_bps": 2600,
+        "phase_out_rate_bps": 400,
+        "phase_out_family_rate_bps": 800,
+        "disability_phase_out_rate_bps": 1200,
+        "phase_out_dual_disability_bps": 600,
+        "max_single_dollars": 1621,
+        "max_family_dollars": 2435,
+        "max_disability_dollars": 936,
+        "phase_out_single_dollars": 26832,
+        "phase_out_family_dollars": 36927,
         "secondary_earner_exemption_dollars": 16386,
-        "sched6_disability_threshold_single_dollars": 67367,
+        "sched6_disability_threshold_single_dollars": 67357,
         "sched6_disability_threshold_family_dollars": 67365,
-        "source_ref": "CRA 5014-S6 (Nunavut Schedule 6, 2025; extended high-cost-of-living phase-out ~$67,365)"
+        "source_ref": "CRA Form 5014-S6 E (25) (Nunavut Schedule 6, 2025: $6,000 floor, 14% in, $1,621/$2,435 max, 4%/8% taper to $67,357/$67,365)"
       },
       "QC": {
         "work_floor_basic_dollars": 2400,
+        "work_floor_family_basic_dollars": 3600,
         "work_floor_disability_dollars": 1200,
-        "phase_in_rate_bps": 3100,
+        "phase_in_rate_bps": 3730,
+        "disability_phase_in_rate_bps": 4000,
         "phase_out_rate_bps": 2000,
+        "phase_out_family_rate_bps": 2000,
+        "disability_phase_out_rate_bps": 2000,
         "phase_out_dual_disability_bps": 1000,
-        "max_single_dollars": 3768,
-        "max_family_dollars": 5874,
-        "max_disability_dollars": 843,
-        "phase_out_single_dollars": 14390,
-        "phase_out_family_dollars": 22134,
+        "max_single_dollars": 3812,
+        "max_family_dollars": 5943,
+        "max_disability_dollars": 851,
+        "phase_out_single_dollars": 14170,
+        "phase_out_family_dollars": 21787,
         "secondary_earner_exemption_dollars": 16386,
         "sched6_disability_threshold_single_dollars": 33230,
         "sched6_disability_threshold_family_dollars": 51504,
-        "source_ref": "CRA 5005-S6 (Quebec Schedule 6, 2025; coordinated with Quebec Work Premium, single no-child cutoff ~$33,230)"
+        "source_ref": "CRA Form 5005-S6 E (25) (Quebec Schedule 6, 2025: 37.3% in, 20% out, $33,230.35 / $51,504.09 cutoffs)"
       }
     }
   },
@@ -15578,9 +15617,9 @@ window.CANTAX_ATLAS_DATA = {
         "limsIdFr": ""
       },
       {
-        "id": "thm:s122_72_provincial_reconfiguration_spread_2025",
+        "id": "thm:s122_71_provincial_reconfiguration_spread_2025",
         "nodeType": "Theorem",
-        "label": "s122_72_provincial_reconfiguration_spread_2025",
+        "label": "s122_71_provincial_reconfiguration_spread_2025",
         "section": "Theorems",
         "navCluster": "Witnessed Finding Theorems",
         "fidelity": "L2_diffTested",
@@ -15720,7 +15759,7 @@ window.CANTAX_ATLAS_DATA = {
         "edgeType": "dependsOn"
       },
       {
-        "source": "thm:s122_72_provincial_reconfiguration_spread_2025",
+        "source": "thm:s122_71_provincial_reconfiguration_spread_2025",
         "target": "var:ita.s122_7_2.basic_cwb",
         "edgeType": "dependsOn"
       },
@@ -16040,86 +16079,194 @@ window.CANTAX_ATLAS_DATA = {
     "clusters": [
       {
         "id": 0,
-        "name": "Core Charging & Net Income (s.1–4)",
+        "name": "Core Charging & Net Income (Div. A & s.1–4)",
         "color": "#38bdf8",
         "cx": 0,
-        "cy": -40
+        "cy": -35
       },
       {
         "id": 1,
-        "name": "Employment & Business (s.5–37)",
+        "name": "Employment, Business & Property (s.5–37.3)",
         "color": "#4ade80",
-        "cx": -470,
+        "cx": -475,
         "cy": -250
       },
       {
         "id": 2,
         "name": "Capital Gains & Dispositions (s.38–55)",
         "color": "#fbbf24",
-        "cx": -560,
-        "cy": 80
+        "cx": -575,
+        "cy": 55
       },
       {
         "id": 3,
-        "name": "Subdiv. E Deductions & Attribution (s.56–79)",
+        "name": "Other Income, Subdiv. E & Rules (s.56–80.6)",
         "color": "#a78bfa",
-        "cx": -340,
+        "cx": -380,
         "cy": 330
       },
       {
         "id": 4,
-        "name": "Corporations, Partnerships & Trusts (s.80–109)",
+        "name": "Corporations, Partnerships & Trusts (s.81–109)",
         "color": "#60a5fa",
-        "cx": 40,
-        "cy": -370
+        "cx": -60,
+        "cy": -375
       },
       {
         "id": 5,
-        "name": "Losses, Tax & CWB/CCB Credits (s.110–127.5)",
+        "name": "Losses, Tax & CWB/CCB (Div. C/E/E.1: s.110–127.55)",
         "color": "#2dd4bf",
-        "cx": 420,
-        "cy": -190
+        "cx": 380,
+        "cy": -240
       },
       {
         "id": 6,
-        "name": "Registered Plans & OAS (s.146/180/207)",
+        "name": "Registered Plans & OAS (s.146–147.5, 180.2, 204–207.7)",
         "color": "#f472b6",
-        "cx": 560,
-        "cy": 140
+        "cx": 575,
+        "cy": 40
       },
       {
         "id": 7,
-        "name": "Special Entities & Non-Residents (s.128–229)",
+        "name": "Non-Residents & Special Entities (s.115–116, 128–219)",
         "color": "#fb923c",
-        "cx": 290,
-        "cy": 370
+        "cx": 420,
+        "cy": 330
       },
       {
         "id": 8,
-        "name": "GAAR & Enforcement (s.230–247)",
-        "color": "#f43f5e",
-        "cx": -20,
-        "cy": 380
+        "name": "Returns, Assessments, Appeals & Admin (s.150–180, 220–244)",
+        "color": "#818cf8",
+        "cx": 85,
+        "cy": 385
       },
       {
         "id": 9,
-        "name": "Global Definitions & s.257 Rules (s.248–262)",
+        "name": "GAAR & Transfer Pricing (Part XVI, s.245–247)",
+        "color": "#f43f5e",
+        "cx": -145,
+        "cy": 215
+      },
+      {
+        "id": 10,
+        "name": "Interpretation, FATCA/CRS & Schedules (s.248–295)",
         "color": "#eab308",
-        "cx": 150,
-        "cy": 100
+        "cx": 165,
+        "cy": 75
       }
     ],
     "nodes": [
       {
         "id": 0,
+        "s": "5",
+        "c": 1,
+        "x": -476.1,
+        "y": -277.8,
+        "inDeg": 12,
+        "tcc": 1479,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Income from office or employment",
+        "tFr": "Revenu tiré d’une charge ou d’un emploi",
+        "part": "PART I — Income Tax",
+        "lidEn": "279781",
+        "snipEn": "5(1)Subject to this Part, a taxpayer’s income for a taxation year from an office or employment is the salary, wages and other remuneration, including gratuities, received by the taxpayer in the year.(2)A taxpay",
+        "snipFr": "5(1)Sous réserve des autres dispositions de la présente partie, le revenu d’un contribuable, pour une année d’imposition, tiré d’une charge ou d’un emploi est le traitement, le salaire et toute autre rémunérati",
+        "r": 19.2
+      },
+      {
+        "id": 1,
+        "s": "6",
+        "c": 1,
+        "x": -477.2,
+        "y": -247.6,
+        "inDeg": 31,
+        "tcc": 1177,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Amounts to be included as income from office or employment",
+        "tFr": "Éléments à inclure à titre de revenu tiré d’une charge ou d’un emploi",
+        "part": "PART I — Income Tax",
+        "lidEn": "279789",
+        "snipEn": "6(1)There shall be included in computing the income of a taxpayer for a taxation year as income from an office or employment such of the following amounts as are applicable(a)the value of board, lodging and oth",
+        "snipFr": "6(1)Sont à inclure dans le calcul du revenu d’un contribuable tiré, pour une année d’imposition, d’une charge ou d’un emploi, ceux des éléments suivants qui sont applicables :a)la valeur de la pension, du logem",
+        "r": 19.2
+      },
+      {
+        "id": 2,
+        "s": "3",
+        "c": 0,
+        "x": 23.5,
+        "y": -43.2,
+        "inDeg": 34,
+        "tcc": 1119,
+        "lean": 3,
+        "defect": 1,
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=279758): determine the amount, if any, by which the total determined under paragraph (a) plus the amount determine",
+        "tEn": "Income for taxation year",
+        "tFr": "Revenu pour l’année d’imposition",
+        "part": "PART I — Income Tax",
+        "lidEn": "279749",
+        "snipEn": "3The income of a taxpayer for a taxation year for the purposes of this Part is the taxpayer’s income for the year determined by the following rules:(a)determine the total of all amounts each of which is the tax",
+        "snipFr": "3Pour déterminer le revenu d’un contribuable pour une année d’imposition, pour l’application de la présente partie, les calculs suivants sont à effectuer :a)le calcul du total des sommes qui constituent chacune",
+        "r": 21.4
+      },
+      {
+        "id": 3,
+        "s": "2",
+        "c": 0,
+        "x": -18.2,
+        "y": -26.1,
+        "inDeg": 33,
+        "tcc": 940,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Tax payable by persons resident in Canada",
+        "tFr": "Impôt payable par les personnes résidant au Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "279734",
+        "snipEn": "2(1)An income tax shall be paid, as required by this Act, on the taxable income for each taxation year of every person resident in Canada at any time in the year.(2)The taxable income of a taxpayer for a taxati",
+        "snipFr": "2(1)Un impôt sur le revenu doit être payé, ainsi qu’il est prévu par la présente loi, pour chaque année d’imposition, sur le revenu imposable de toute personne résidant au Canada à un moment donné au cours de l",
+        "r": 19.2
+      },
+      {
+        "id": 4,
+        "s": "18",
+        "c": 1,
+        "x": -482.4,
+        "y": -305.0,
+        "inDeg": 36,
+        "tcc": 915,
+        "lean": 1,
+        "defect": 1,
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=282356): making a payment as consideration for an annuity the payment for which was deductible in computing the ta",
+        "tEn": "General limitations",
+        "tFr": "Exceptions d’ordre général",
+        "part": "PART I — Income Tax",
+        "lidEn": "281929",
+        "snipEn": "18(1)In computing the income of a taxpayer from a business or property no deduction shall be made in respect of(a)an outlay or expense except to the extent that it was made or incurred by the taxpayer for the p",
+        "snipFr": "18(1)Dans le calcul du revenu du contribuable tiré d’une entreprise ou d’un bien, les éléments suivants ne sont pas déductibles :a)les dépenses, sauf dans la mesure où elles ont été engagées ou effectuées par l",
+        "r": 19.2
+      },
+      {
+        "id": 5,
         "s": "152",
-        "c": 7,
-        "x": 303.9,
-        "y": 300.0,
+        "c": 8,
+        "x": 111.5,
+        "y": 378.3,
         "inDeg": 85,
-        "tcc": 0,
+        "tcc": 772,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Assessment",
         "tFr": "Cotisation",
@@ -16127,18 +16274,139 @@ window.CANTAX_ATLAS_DATA = {
         "lidEn": "308993",
         "snipEn": "152(1)The Minister shall, with all due dispatch, examine a taxpayer’s return of income for a taxation year, assess the tax for the year, the interest and penalties, if any, payable and determine(a)the amount of",
         "snipFr": "152(1)Le ministre, avec diligence, examine la déclaration de revenu d’un contribuable pour une année d’imposition, fixe l’impôt pour l’année, ainsi que les intérêts et les pénalités éventuels payables et déterm",
-        "r": 17.7
+        "r": 19.2
       },
       {
-        "id": 1,
-        "s": "20",
+        "id": 6,
+        "s": "12",
         "c": 1,
-        "x": -456.6,
-        "y": -256.2,
-        "inDeg": 78,
-        "tcc": 0,
+        "x": -444.1,
+        "y": -218.5,
+        "inDeg": 60,
+        "tcc": 804,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Income inclusions",
+        "tFr": "Sommes à inclure dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "280536",
+        "snipEn": "12(1)There shall be included in computing the income of a taxpayer for a taxation year as income from a business or property such of the following amounts as are applicable(a)any amount received by the taxpayer",
+        "snipFr": "12(1)Sont à inclure dans le calcul du revenu tiré par un contribuable d’une entreprise ou d’un bien, au cours d’une année d’imposition, celles des sommes suivantes qui sont applicables :a)les sommes reçues au c",
+        "r": 19.2
+      },
+      {
+        "id": 7,
+        "s": "8",
+        "c": 1,
+        "x": -495.6,
+        "y": -238.2,
+        "inDeg": 21,
+        "tcc": 874,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Deductions allowed",
+        "tFr": "Éléments déductibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "280186",
+        "snipEn": "8(1)In computing a taxpayer’s income for a taxation year from an office or employment, there may be deducted such of the following amounts as are wholly applicable to that source or such part of the following a",
+        "snipFr": "8(1)Sont déductibles dans le calcul du revenu d’un contribuable tiré, pour une année d’imposition, d’une charge ou d’un emploi ceux des éléments suivants qui se rapportent entièrement à cette source de revenus,",
+        "r": 19.2
+      },
+      {
+        "id": 8,
+        "s": "248",
+        "c": 10,
+        "x": 171.3,
+        "y": 70.2,
+        "inDeg": 68,
+        "tcc": 736,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "317485",
+        "snipEn": "248(1)In this Act,absorbed capacity has the same meaning as in subsection 18.2(1); (capacité absorbée)active business, in relation to any business carried on by a taxpayer resident in Canada, means any business",
+        "snipFr": "248(1)Les définitions qui suivent s’appliquent à la présente loi.abri fiscal S’entend au sens du paragraphe 237.1(1). (tax shelter)accord de séparation Est comprise parmi les accords de séparation la convention",
+        "r": 19.2
+      },
+      {
+        "id": 9,
+        "s": "9",
+        "c": 1,
+        "x": -463.1,
+        "y": -260.2,
+        "inDeg": 5,
+        "tcc": 855,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Income",
+        "tFr": "Revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "280415",
+        "snipEn": "9(1)Subject to this Part, a taxpayer’s income for a taxation year from a business or property is the taxpayer’s profit from that business or property for the year.(2)Subject to section 31, a taxpayer’s loss for",
+        "snipFr": "9(1)Sous réserve des autres dispositions de la présente partie, le revenu qu’un contribuable tire d’une entreprise ou d’un bien pour une année d’imposition est le bénéfice qu’il en tire pour cette année.(2)Sous",
+        "r": 19.2
+      },
+      {
+        "id": 10,
+        "s": "15",
+        "c": 1,
+        "x": -467.4,
+        "y": -210.9,
+        "inDeg": 18,
+        "tcc": 794,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Benefit conferred on shareholder",
+        "tFr": "Avantages aux actionnaires",
+        "part": "PART I — Income Tax",
+        "lidEn": "281365",
+        "snipEn": "15(1)If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation, on a member of a partnership that is a shareholder of the corporation or on a contemplated shareholder of the c",
+        "snipFr": "15(1)La valeur de l’avantage qu’une société confère, à un moment donné, à son actionnaire, à un associé d’une société de personnes qui compte parmi ses actionnaires ou à son actionnaire pressenti est incluse da",
+        "r": 19.2
+      },
+      {
+        "id": 11,
+        "s": "7",
+        "c": 1,
+        "x": -501.6,
+        "y": -273.2,
+        "inDeg": 27,
+        "tcc": 762,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Agreement to issue securities to employees",
+        "tFr": "Émission de titres en faveur d’employés",
+        "part": "PART I — Income Tax",
+        "lidEn": "280051",
+        "snipEn": "7(1)Subject to subsection (1.1), where a particular qualifying person has agreed to sell or issue securities of the particular qualifying person (or of a qualifying person with which the particular qualifying p",
+        "snipFr": "7(1)Sous réserve du paragraphe (1.1), lorsqu’une personne admissible donnée est convenue d’émettre ou de vendre de ses titres, ou des titres d’une personne admissible avec laquelle elle a un lien de dépendance,",
+        "r": 19.2
+      },
+      {
+        "id": 12,
+        "s": "20",
+        "c": 1,
+        "x": -443.0,
+        "y": -240.3,
+        "inDeg": 78,
+        "tcc": 643,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deductions permitted in computing income from business or property",
         "tFr": "Déductions admises dans le calcul du revenu tiré d’une entreprise ou d’un bien",
@@ -16146,18 +16414,359 @@ window.CANTAX_ATLAS_DATA = {
         "lidEn": "282777",
         "snipEn": "20(1)Notwithstanding paragraphs 18(1)(a), 18(1)(b) and 18(1)(h), in computing a taxpayer’s income for a taxation year from a business or property, there may be deducted such of the following amounts as are whol",
         "snipFr": "20(1)Malgré les alinéas 18(1)a), b) et h), sont déductibles dans le calcul du revenu tiré par un contribuable d’une entreprise ou d’un bien pour une année d’imposition celles des sommes suivantes qui se rapport",
-        "r": 17.4
+        "r": 19.2
       },
       {
-        "id": 2,
+        "id": 13,
+        "s": "4",
+        "c": 0,
+        "x": -13.1,
+        "y": -66.4,
+        "inDeg": 7,
+        "tcc": 758,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Income or loss from a source or from sources in a place",
+        "tFr": "Revenu ou perte provenant d’une source déterminée ou de sources situées dans un endroit déterminé",
+        "part": "PART I — Income Tax",
+        "lidEn": "279765",
+        "snipEn": "4(1)For the purposes of this Act,(a)a taxpayer’s income or loss for a taxation year from an office, employment, business, property or other source, or from sources in a particular place, is the taxpayer’s incom",
+        "snipFr": "4(1)Les règles suivants s’appliquent à la présente loi :a)le revenu ou la perte d’un contribuable pour une année d’imposition provenant d’une charge, d’un emploi, d’une entreprise, de biens ou d’une autre sourc",
+        "r": 19.2
+      },
+      {
+        "id": 14,
+        "s": "10",
+        "c": 1,
+        "x": -527.5,
+        "y": -227.1,
+        "inDeg": 13,
+        "tcc": 744,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Valuation of inventory",
+        "tFr": "Évaluation des biens figurant à l’inventaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "280424",
+        "snipEn": "10(1)For the purpose of computing a taxpayer’s income for a taxation year from a business that is not an adventure or concern in the nature of trade, property described in an inventory shall be valued at the en",
+        "snipFr": "10(1)Pour le calcul du revenu d’un contribuable pour une année d’imposition tiré d’une entreprise qui n’est pas un projet comportant un risque ou une affaire de caractère commercial, les biens figurant à l’inve",
+        "r": 19.2
+      },
+      {
+        "id": 15,
+        "s": "163",
+        "c": 8,
+        "x": 61.0,
+        "y": 380.4,
+        "inDeg": 5,
+        "tcc": 756,
+        "lean": 0,
+        "defect": 1,
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=310055): 5% of the greatest of all amounts each of which is the total of the cost amounts to the person or partner",
+        "tEn": "Repeated failure to report income",
+        "tFr": "Omission répétée de déclarer un revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "309944",
+        "snipEn": "163(1)Every person is liable to a penalty who(a)fails to report an amount, equal to or greater than $500, required to be included in computing the person’s income in a return filed under section 150 for a taxat",
+        "snipFr": "163(1)Est passible d’une pénalité toute personne qui, à la fois :a)ne déclare pas un montant, égal ou supérieur à 500 $, à inclure dans le calcul de son revenu dans une déclaration produite conformément à l’art",
+        "r": 19.2
+      },
+      {
+        "id": 16,
+        "s": "13",
+        "c": 1,
+        "x": -445.4,
+        "y": -291.0,
+        "inDeg": 56,
+        "tcc": 604,
+        "lean": 1,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Recaptured depreciation",
+        "tFr": "Récupération de l’amortissement",
+        "part": "PART I — Income Tax",
+        "lidEn": "280876",
+        "snipEn": "13(1)If, at the end of a taxation year, the total of the amounts determined for E to K in the definition undepreciated capital cost in subsection (21) in respect of a taxpayer’s depreciable property of a partic",
+        "snipFr": "13(1)Tout contribuable doit inclure, dans le calcul de son revenu pour une année d’imposition, l’excédent à la fin de l’année du total des valeurs des éléments E à K de la formule figurant à la définition de fr",
+        "r": 19.2
+      },
+      {
+        "id": 17,
+        "s": "169",
+        "c": 8,
+        "x": 97.9,
+        "y": 345.1,
+        "inDeg": 8,
+        "tcc": 623,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Appeal",
+        "tFr": "Appel",
+        "part": "PART I — Income Tax",
+        "lidEn": "310528",
+        "snipEn": "169(1)Where a taxpayer has served notice of objection to an assessment under section 165, the taxpayer may appeal to the Tax Court of Canada to have the assessment vacated or varied after either(a)the Minister ",
+        "snipFr": "169(1)Lorsqu’un contribuable a signifié un avis d’opposition à une cotisation, prévu à l’article 165, il peut interjeter appel auprès de la Cour canadienne de l’impôt pour faire annuler ou modifier la cotisatio",
+        "r": 19.2
+      },
+      {
+        "id": 18,
+        "s": "11",
+        "c": 1,
+        "x": -447.1,
+        "y": -158.2,
+        "inDeg": 3,
+        "tcc": 586,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Proprietor of business",
+        "tFr": "Propriétaire d’une entreprise",
+        "part": "PART I — Income Tax",
+        "lidEn": "280528",
+        "snipEn": "11(1)Subject to section 34.1, if an individual is a proprietor of a business, the individual’s income from the business for a taxation year is deemed to be the individual’s income from the business for the fisc",
+        "snipFr": "11(1)Sous réserve de l’article 34.1, le revenu qu’un particulier propriétaire d’une entreprise tire de son entreprise pour une année d’imposition est réputé être le revenu qu’il en tire au cours des exercices d",
+        "r": 19.2
+      },
+      {
+        "id": 19,
+        "s": "1",
+        "c": 0,
+        "x": 13.7,
+        "y": -0.9,
+        "inDeg": 4,
+        "tcc": 574,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Short Title",
+        "tFr": "Titre abrégé",
+        "part": "Short Title",
+        "lidEn": "279728",
+        "snipEn": "1This Act may be cited as the Income Tax Act.",
+        "snipFr": "1Loi de l’impôt sur le revenu.",
+        "r": 19.2
+      },
+      {
+        "id": 20,
+        "s": "56",
+        "c": 3,
+        "x": -349.7,
+        "y": 327.8,
+        "inDeg": 51,
+        "tcc": 438,
+        "lean": 1,
+        "defect": 1,
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=286143): legal costs awarded to the taxpayer by a court on an appeal in relation to an assessment of any tax, inte",
+        "tEn": "Amounts to be included in income for year",
+        "tFr": "Sommes à inclure dans le revenu de l’année",
+        "part": "PART I — Income Tax",
+        "lidEn": "286073",
+        "snipEn": "56(1)Without restricting the generality of section 3, there shall be included in computing the income of a taxpayer for a taxation year,(a)any amount received by the taxpayer in the year as, on account or in li",
+        "snipFr": "56(1)Sans préjudice de la portée générale de l’article 3, sont à inclure dans le calcul du revenu d’un contribuable pour une année d’imposition :a)toute somme reçue par le contribuable au cours de l’année au ti",
+        "r": 19.2
+      },
+      {
+        "id": 21,
+        "s": "165",
+        "c": 8,
+        "x": 120.8,
+        "y": 412.3,
+        "inDeg": 12,
+        "tcc": 481,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Objections to assessment",
+        "tFr": "Opposition à la cotisation",
+        "part": "PART I — Income Tax",
+        "lidEn": "310377",
+        "snipEn": "165(1)A taxpayer who objects to an assessment under this Part may serve on the Minister a notice of objection, in writing, setting out the reasons for the objection and all relevant facts,(a)if the assessment i",
+        "snipFr": "165(1)Le contribuable qui s’oppose à une cotisation prévue par la présente partie peut signifier au ministre, par écrit, un avis d’opposition exposant les motifs de son opposition et tous les faits pertinents, ",
+        "r": 19.2
+      },
+      {
+        "id": 22,
+        "s": "14",
+        "c": 1,
+        "x": -550.4,
+        "y": -286.8,
+        "inDeg": 8,
+        "tcc": 464,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 14",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "281362",
+        "snipEn": "14[Repealed, 2016, c. 12, s. 4]",
+        "snipFr": "14[Abrogé, 2016, ch. 12, art. 4]",
+        "r": 19.2
+      },
+      {
+        "id": 23,
+        "s": "16",
+        "c": 1,
+        "x": -408.4,
+        "y": -262.8,
+        "inDeg": 4,
+        "tcc": 461,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Income and capital combined",
+        "tFr": "Revenu et capital réunis",
+        "part": "PART I — Income Tax",
+        "lidEn": "281686",
+        "snipEn": "16(1)Where, under a contract or other arrangement, an amount can reasonably be regarded as being in part interest or other amount of an income nature and in part an amount of a capital nature, the following rul",
+        "snipFr": "16(1)Les règles suivantes s’appliquent dans le cas où, selon un contrat ou un autre arrangement, il est raisonnable de considérer un montant en partie comme des intérêts ou comme un autre montant ayant un carac",
+        "r": 19.2
+      },
+      {
+        "id": 24,
+        "s": "60",
+        "c": 3,
+        "x": -400.3,
+        "y": 336.0,
+        "inDeg": 39,
+        "tcc": 387,
+        "lean": 1,
+        "defect": 1,
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=286776): during the period for which the amount referred to in subparagraph 60(q(i) was paid the taxpayer did not ",
+        "tEn": "Other deductions",
+        "tFr": "Autres déductions",
+        "part": "PART I — Income Tax",
+        "lidEn": "286572",
+        "snipEn": "60There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable(a)the capital element of each annuity payment included by virtue of paragraph 56(1)(d",
+        "snipFr": "60Peuvent être déduites dans le calcul du revenu d’un contribuable pour une année d’imposition les sommes suivantes qui sont appropriées :a)la partie représentant le capital de chaque versement de rente inclus,",
+        "r": 19.2
+      },
+      {
+        "id": 25,
+        "s": "123",
+        "c": 5,
+        "x": 438.1,
+        "y": -241.1,
+        "inDeg": 7,
+        "tcc": 446,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Rate for corporations",
+        "tFr": "Taux afférents aux sociétés",
+        "part": "PART I — Income Tax",
+        "lidEn": "299919",
+        "snipEn": "123(1)The tax payable under this Part for a taxation year by a corporation on its taxable income or taxable income earned in Canada, as the case may be, (in this section referred to as its “amount taxable”) for",
+        "snipFr": "123(1)L’impôt payable par une société en vertu de la présente partie sur son revenu imposable ou sur son revenu imposable gagné au Canada, selon le cas (appelé le « montant imposable » au présent article), pour",
+        "r": 19.2
+      },
+      {
+        "id": 26,
+        "s": "17",
+        "c": 1,
+        "x": -493.2,
+        "y": -215.9,
+        "inDeg": 7,
+        "tcc": 440,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Amount owing by non-resident",
+        "tFr": "Somme due par un non-résident",
+        "part": "PART I — Income Tax",
+        "lidEn": "281787",
+        "snipEn": "17(1)If this subsection applies to a corporation resident in Canada in respect of an amount owing to the corporation (in this subsection referred to as the “debt”), the corporation shall include in computing it",
+        "snipFr": "17(1)Si le présent paragraphe s’applique à une société résidant au Canada relativement à une somme qui lui est due (appelée « dette » au présent paragraphe), la société est tenue d’inclure dans le calcul de son",
+        "r": 19.2
+      },
+      {
+        "id": 27,
+        "s": "103",
+        "c": 4,
+        "x": -53.7,
+        "y": -365.1,
+        "inDeg": 0,
+        "tcc": 415,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Agreement to share income, etc., so as to reduce or postpone tax otherwise payable",
+        "tFr": "Entente au sujet du partage des revenus, etc. visant à réduire l’impôt ou en différer le paiement",
+        "part": "PART I — Income Tax",
+        "lidEn": "295279",
+        "snipEn": "103(1)Where the members of a partnership have agreed to share, in a specified proportion, any income or loss of the partnership from any source or from sources in a particular place, as the case may be, or any ",
+        "snipFr": "103(1)Lorsque les associés d’une société de personnes sont convenus de partager en proportions déterminées tout revenu ou perte de la société de personnes provenant d’une source donnée ou de sources situées dan",
+        "r": 19.2
+      },
+      {
+        "id": 28,
+        "s": "28",
+        "c": 1,
+        "x": -486.8,
+        "y": -344.0,
+        "inDeg": 13,
+        "tcc": 373,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Farming or fishing business",
+        "tFr": "Entreprise agricole ou de pêche",
+        "part": "PART I — Income Tax",
+        "lidEn": "283511",
+        "snipEn": "28(1)For the purpose of computing the income of a taxpayer for a taxation year from a farming or fishing business, the income from the business for that year may, if the taxpayer so elects, be computed in accor",
+        "snipFr": "28(1)Dans le calcul du revenu d’un contribuable, pour une année d’imposition, tiré d’une entreprise agricole ou d’une entreprise de pêche, le revenu de cette entreprise pour cette année peut être déterminé, au ",
+        "r": 19.2
+      },
+      {
+        "id": 29,
+        "s": "19",
+        "c": 1,
+        "x": -406.4,
+        "y": -193.0,
+        "inDeg": 1,
+        "tcc": 371,
+        "lean": 0,
+        "defect": 0,
+        "amended": 0,
+        "defectNote": "",
+        "tEn": "Limitation re advertising expense — newspapers",
+        "tFr": "Restriction — frais de publicité — journaux",
+        "part": "PART I — Income Tax",
+        "lidEn": "282676",
+        "snipEn": "19(1)In computing income, no deduction shall be made in respect of an otherwise deductible outlay or expense of a taxpayer for advertising space in an issue of a newspaper for an advertisement directed primaril",
+        "snipFr": "19(1)La dépense, déductible par ailleurs, qu’un contribuable engage ou effectue pour obtenir un espace publicitaire dans un numéro d’un journal en vue de la publication d’une annonce destinée principalement au ",
+        "r": 19.2
+      },
+      {
+        "id": 30,
         "s": "104",
         "c": 4,
-        "x": 47.5,
-        "y": -368.3,
+        "x": -71.8,
+        "y": -356.4,
         "inDeg": 68,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reference to trust or estate",
         "tFr": "Fiducie ou succession",
@@ -16168,15 +16777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 17.0
       },
       {
-        "id": 3,
+        "id": 31,
         "s": "150",
-        "c": 7,
-        "x": 236.1,
-        "y": 406.1,
+        "c": 8,
+        "x": 81.8,
+        "y": 374.5,
         "inDeg": 68,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Filing returns of income — general rule",
         "tFr": "Déclarations — règle générale",
@@ -16187,72 +16797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 17.0
       },
       {
-        "id": 4,
-        "s": "248",
-        "c": 9,
-        "x": 160.4,
-        "y": 92.9,
-        "inDeg": 68,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Definitions",
-        "tFr": "Définitions",
-        "part": "PART XVII — Interpretation",
-        "lidEn": "317485",
-        "snipEn": "248(1)In this Act,absorbed capacity has the same meaning as in subsection 18.2(1); (capacité absorbée)active business, in relation to any business carried on by a taxpayer resident in Canada, means any business",
-        "snipFr": "248(1)Les définitions qui suivent s’appliquent à la présente loi.abri fiscal S’entend au sens du paragraphe 237.1(1). (tax shelter)accord de séparation Est comprise parmi les accords de séparation la convention",
-        "r": 17.0
-      },
-      {
-        "id": 5,
-        "s": "12",
-        "c": 1,
-        "x": -486.0,
-        "y": -230.8,
-        "inDeg": 60,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Income inclusions",
-        "tFr": "Sommes à inclure dans le revenu",
-        "part": "PART I — Income Tax",
-        "lidEn": "280536",
-        "snipEn": "12(1)There shall be included in computing the income of a taxpayer for a taxation year as income from a business or property such of the following amounts as are applicable(a)any amount received by the taxpayer",
-        "snipFr": "12(1)Sont à inclure dans le calcul du revenu tiré par un contribuable d’une entreprise ou d’un bien, au cours d’une année d’imposition, celles des sommes suivantes qui sont applicables :a)les sommes reçues au c",
-        "r": 16.7
-      },
-      {
-        "id": 6,
-        "s": "13",
-        "c": 1,
-        "x": -474.8,
-        "y": -280.4,
-        "inDeg": 56,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Recaptured depreciation",
-        "tFr": "Récupération de l’amortissement",
-        "part": "PART I — Income Tax",
-        "lidEn": "280876",
-        "snipEn": "13(1)If, at the end of a taxation year, the total of the amounts determined for E to K in the definition undepreciated capital cost in subsection (21) in respect of a taxpayer’s depreciable property of a partic",
-        "snipFr": "13(1)Tout contribuable doit inclure, dans le calcul de son revenu pour une année d’imposition, l’excédent à la fin de l’année du total des valeurs des éléments E à K de la formule figurant à la définition de fr",
-        "r": 16.4
-      },
-      {
-        "id": 7,
+        "id": 32,
         "s": "70",
         "c": 3,
-        "x": -332.5,
-        "y": 324.4,
+        "x": -380.1,
+        "y": 298.6,
         "inDeg": 56,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Death of a taxpayer",
         "tFr": "Décès du contribuable",
@@ -16263,15 +16817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 16.4
       },
       {
-        "id": 8,
+        "id": 33,
         "s": "149",
         "c": 7,
-        "x": 281.0,
-        "y": 314.3,
+        "x": 463.0,
+        "y": 370.1,
         "inDeg": 53,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Miscellaneous exemptions",
         "tFr": "Exemptions diverses",
@@ -16282,15 +16837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 16.3
       },
       {
-        "id": 9,
+        "id": 34,
         "s": "53",
         "c": 2,
-        "x": -556.3,
-        "y": 78.8,
+        "x": -572.1,
+        "y": 53.7,
         "inDeg": 52,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Adjustments to cost base",
         "tFr": "Rajustements du prix de base",
@@ -16301,34 +16857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 16.2
       },
       {
-        "id": 10,
-        "s": "56",
-        "c": 3,
-        "x": -351.2,
-        "y": 346.3,
-        "inDeg": 51,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
-        "tEn": "Amounts to be included in income for year",
-        "tFr": "Sommes à inclure dans le revenu de l’année",
-        "part": "PART I — Income Tax",
-        "lidEn": "286073",
-        "snipEn": "56(1)Without restricting the generality of section 3, there shall be included in computing the income of a taxpayer for a taxation year,(a)any amount received by the taxpayer in the year as, on account or in li",
-        "snipFr": "56(1)Sans préjudice de la portée générale de l’article 3, sont à inclure dans le calcul du revenu d’un contribuable pour une année d’imposition :a)toute somme reçue par le contribuable au cours de l’année au ti",
-        "r": 16.2
-      },
-      {
-        "id": 11,
+        "id": 35,
         "s": "111",
         "c": 5,
-        "x": 376.7,
-        "y": -202.8,
+        "x": 396.7,
+        "y": -245.7,
         "inDeg": 49,
         "tcc": 0,
         "lean": 2,
-        "defect": 3,
+        "defect": 0,
+        "amended": 2,
         "defectNote": "",
         "tEn": "Losses deductible",
         "tFr": "Pertes déductibles",
@@ -16339,15 +16877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 18.3
       },
       {
-        "id": 12,
+        "id": 36,
         "s": "87",
         "c": 4,
-        "x": 33.4,
-        "y": -355.7,
+        "x": -60.4,
+        "y": -392.3,
         "inDeg": 45,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amalgamations",
         "tFr": "Fusions",
@@ -16358,16 +16897,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.8
       },
       {
-        "id": 13,
+        "id": 37,
         "s": "88",
         "c": 4,
-        "x": 39.1,
-        "y": -392.3,
+        "x": -38.4,
+        "y": -343.9,
         "inDeg": 42,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=292097): capital gains dividend account (within the meaning assigned by subsection 131(6), where the corporation i",
         "tEn": "Winding-up",
         "tFr": "Liquidation",
         "part": "PART I — Income Tax",
@@ -16377,15 +16917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.6
       },
       {
-        "id": 14,
+        "id": 38,
         "s": "146",
         "c": 6,
-        "x": 562.6,
-        "y": 133.5,
+        "x": 582.5,
+        "y": 34.2,
         "inDeg": 42,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16396,16 +16937,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.6
       },
       {
-        "id": 15,
+        "id": 39,
         "s": "66",
         "c": 3,
-        "x": -341.7,
-        "y": 305.7,
+        "x": -380.8,
+        "y": 343.1,
         "inDeg": 40,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=287771): the total of all amounts each of which is a payment or loan referred to in paragraph (b) of the definitio",
         "tEn": "Exploration and development expenses of principal-business corporations",
         "tFr": "Frais d’exploration et d’aménagement d’une société exploitant une entreprise principale",
         "part": "PART I — Income Tax",
@@ -16415,34 +16957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.5
       },
       {
-        "id": 16,
-        "s": "60",
-        "c": 3,
-        "x": -328.8,
-        "y": 345.0,
-        "inDeg": 39,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
-        "tEn": "Other deductions",
-        "tFr": "Autres déductions",
-        "part": "PART I — Income Tax",
-        "lidEn": "286572",
-        "snipEn": "60There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable(a)the capital element of each annuity payment included by virtue of paragraph 56(1)(d",
-        "snipFr": "60Peuvent être déduites dans le calcul du revenu d’un contribuable pour une année d’imposition les sommes suivantes qui sont appropriées :a)la partie représentant le capital de chaque versement de rente inclus,",
-        "r": 15.4
-      },
-      {
-        "id": 17,
+        "id": 40,
         "s": "128.1",
         "c": 7,
-        "x": 330.7,
-        "y": 384.4,
+        "x": 378.2,
+        "y": 382.0,
         "inDeg": 39,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Immigration",
         "tFr": "Immigration",
@@ -16453,15 +16977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.4
       },
       {
-        "id": 18,
+        "id": 41,
         "s": "112",
         "c": 5,
-        "x": 399.8,
-        "y": -181.2,
+        "x": 379.6,
+        "y": -286.3,
         "inDeg": 38,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction of taxable dividends received by corporation resident in Canada",
         "tFr": "Déduction des dividendes imposables reçus par une société résidant au Canada",
@@ -16472,15 +16997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.3
       },
       {
-        "id": 19,
+        "id": 42,
         "s": "127",
         "c": 5,
-        "x": 418.2,
-        "y": -243.7,
+        "x": 406.9,
+        "y": -197.5,
         "inDeg": 38,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Logging tax deduction",
         "tFr": "Déduction relative à l’impôt sur les opérations forestières",
@@ -16491,15 +17017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.3
       },
       {
-        "id": 20,
+        "id": 43,
         "s": "251",
-        "c": 9,
-        "x": 143.3,
-        "y": 112.9,
+        "c": 10,
+        "x": 151.4,
+        "y": 92.8,
         "inDeg": 38,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Arm’s length",
         "tFr": "Lien de dépendance",
@@ -16510,34 +17037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.3
       },
       {
-        "id": 21,
-        "s": "18",
-        "c": 1,
-        "x": -465.0,
-        "y": -230.5,
-        "inDeg": 36,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
-        "tEn": "General limitations",
-        "tFr": "Exceptions d’ordre général",
-        "part": "PART I — Income Tax",
-        "lidEn": "281929",
-        "snipEn": "18(1)In computing the income of a taxpayer from a business or property no deduction shall be made in respect of(a)an outlay or expense except to the extent that it was made or incurred by the taxpayer for the p",
-        "snipFr": "18(1)Dans le calcul du revenu du contribuable tiré d’une entreprise ou d’un bien, les éléments suivants ne sont pas déductibles :a)les dépenses, sauf dans la mesure où elles ont été engagées ou effectuées par l",
-        "r": 15.1
-      },
-      {
-        "id": 22,
+        "id": 44,
         "s": "40",
         "c": 2,
-        "x": -576.7,
-        "y": 93.6,
+        "x": -592.8,
+        "y": 70.0,
         "inDeg": 36,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General rules",
         "tFr": "Règles générales",
@@ -16548,15 +17057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.1
       },
       {
-        "id": 23,
+        "id": 45,
         "s": "161",
-        "c": 7,
-        "x": 321.0,
-        "y": 440.8,
+        "c": 8,
+        "x": 85.7,
+        "y": 372.8,
         "inDeg": 36,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General",
         "tFr": "Disposition générale",
@@ -16567,15 +17077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.1
       },
       {
-        "id": 24,
+        "id": 46,
         "s": "162",
-        "c": 7,
-        "x": 238.3,
-        "y": 327.0,
+        "c": 8,
+        "x": 69.0,
+        "y": 426.9,
         "inDeg": 36,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Failure to file return of income",
         "tFr": "Défaut de déclaration de revenu",
@@ -16586,34 +17097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.1
       },
       {
-        "id": 25,
-        "s": "3",
-        "c": 0,
-        "x": 19.7,
-        "y": -45.7,
-        "inDeg": 34,
-        "tcc": 0,
-        "lean": 2,
-        "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
-        "tEn": "Income for taxation year",
-        "tFr": "Revenu pour l’année d’imposition",
-        "part": "PART I — Income Tax",
-        "lidEn": "279749",
-        "snipEn": "3The income of a taxpayer for a taxation year for the purposes of this Part is the taxpayer’s income for the year determined by the following rules:(a)determine the total of all amounts each of which is the tax",
-        "snipFr": "3Pour déterminer le revenu d’un contribuable pour une année d’imposition, pour l’application de la présente partie, les calculs suivants sont à effectuer :a)le calcul du total des sommes qui constituent chacune",
-        "r": 17.2
-      },
-      {
-        "id": 26,
+        "id": 47,
         "s": "96",
         "c": 4,
-        "x": 52.9,
-        "y": -348.7,
+        "x": -79.0,
+        "y": -382.8,
         "inDeg": 34,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General Rules",
         "tFr": "Règles générales",
@@ -16624,15 +17117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.0
       },
       {
-        "id": 27,
+        "id": 48,
         "s": "126",
         "c": 5,
-        "x": 412.4,
-        "y": -129.0,
+        "x": 345.6,
+        "y": -236.1,
         "inDeg": 34,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Foreign tax deduction",
         "tFr": "Déduction pour impôt étranger",
@@ -16643,34 +17137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 15.0
       },
       {
-        "id": 28,
-        "s": "2",
-        "c": 0,
-        "x": -14.3,
-        "y": -32.4,
-        "inDeg": 33,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Tax payable by persons resident in Canada",
-        "tFr": "Impôt payable par les personnes résidant au Canada",
-        "part": "PART I — Income Tax",
-        "lidEn": "279734",
-        "snipEn": "2(1)An income tax shall be paid, as required by this Act, on the taxable income for each taxation year of every person resident in Canada at any time in the year.(2)The taxable income of a taxpayer for a taxati",
-        "snipFr": "2(1)Un impôt sur le revenu doit être payé, ainsi qu’il est prévu par la présente loi, pour chaque année d’imposition, sur le revenu imposable de toute personne résidant au Canada à un moment donné au cours de l",
-        "r": 14.9
-      },
-      {
-        "id": 29,
+        "id": 49,
         "s": "84",
         "c": 4,
-        "x": 23.8,
-        "y": -373.2,
+        "x": -42.3,
+        "y": -388.8,
         "inDeg": 33,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed dividend",
         "tFr": "Dividende réputé versé et reçu",
@@ -16681,15 +17157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.9
       },
       {
-        "id": 30,
+        "id": 50,
         "s": "95",
         "c": 4,
-        "x": 55.0,
-        "y": -388.9,
+        "x": -59.6,
+        "y": -333.8,
         "inDeg": 33,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions for this Subdivision",
         "tFr": "Définitions applicables à la présente sous-section",
@@ -16700,15 +17177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.9
       },
       {
-        "id": 31,
+        "id": 51,
         "s": "80",
-        "c": 4,
-        "x": 33.9,
-        "y": -331.0,
+        "c": 3,
+        "x": -387.6,
+        "y": 325.1,
         "inDeg": 32,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16719,15 +17197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.8
       },
       {
-        "id": 32,
+        "id": 52,
         "s": "110.6",
         "c": 5,
-        "x": 432.9,
-        "y": -179.6,
+        "x": 391.3,
+        "y": -248.0,
         "inDeg": 32,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16738,34 +17217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.8
       },
       {
-        "id": 33,
-        "s": "6",
-        "c": 1,
-        "x": -478.2,
-        "y": -246.3,
-        "inDeg": 31,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Amounts to be included as income from office or employment",
-        "tFr": "Éléments à inclure à titre de revenu tiré d’une charge ou d’un emploi",
-        "part": "PART I — Income Tax",
-        "lidEn": "279789",
-        "snipEn": "6(1)There shall be included in computing the income of a taxpayer for a taxation year as income from an office or employment such of the following amounts as are applicable(a)the value of board, lodging and oth",
-        "snipFr": "6(1)Sont à inclure dans le calcul du revenu d’un contribuable tiré, pour une année d’imposition, d’une charge ou d’un emploi, ceux des éléments suivants qui sont applicables :a)la valeur de la pension, du logem",
-        "r": 14.7
-      },
-      {
-        "id": 34,
+        "id": 53,
         "s": "110",
         "c": 5,
-        "x": 435.8,
-        "y": -220.9,
+        "x": 372.6,
+        "y": -195.1,
         "inDeg": 31,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16776,15 +17237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.7
       },
       {
-        "id": 35,
+        "id": 54,
         "s": "118",
         "c": 5,
-        "x": 420.0,
-        "y": -147.8,
+        "x": 383.1,
+        "y": -270.6,
         "inDeg": 30,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Personal credits",
         "tFr": "Crédits d’impôt personnels",
@@ -16795,15 +17257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.6
       },
       {
-        "id": 36,
+        "id": 55,
         "s": "138",
         "c": 7,
-        "x": 278.1,
-        "y": 431.0,
+        "x": 393.3,
+        "y": 269.3,
         "inDeg": 30,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Insurance corporations",
         "tFr": "Compagnies d’assurance",
@@ -16814,15 +17277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.6
       },
       {
-        "id": 37,
+        "id": 56,
         "s": "108",
         "c": 4,
-        "x": 19.9,
-        "y": -396.4,
+        "x": -81.5,
+        "y": -411.8,
         "inDeg": 29,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16833,34 +17297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.5
       },
       {
-        "id": 38,
-        "s": "7",
-        "c": 1,
-        "x": -456.6,
-        "y": -269.3,
-        "inDeg": 27,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Agreement to issue securities to employees",
-        "tFr": "Émission de titres en faveur d’employés",
-        "part": "PART I — Income Tax",
-        "lidEn": "280051",
-        "snipEn": "7(1)Subject to subsection (1.1), where a particular qualifying person has agreed to sell or issue securities of the particular qualifying person (or of a qualifying person with which the particular qualifying p",
-        "snipFr": "7(1)Sous réserve du paragraphe (1.1), lorsqu’une personne admissible donnée est convenue d’émettre ou de vendre de ses titres, ou des titres d’une personne admissible avec laquelle elle a un lien de dépendance,",
-        "r": 14.3
-      },
-      {
-        "id": 39,
+        "id": 57,
         "s": "85",
         "c": 4,
-        "x": 63.2,
-        "y": -368.0,
+        "x": -31.3,
+        "y": -366.8,
         "inDeg": 27,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfer of property to corporation by shareholders",
         "tFr": "Transfert d’un bien par un actionnaire à une société",
@@ -16871,15 +17317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 14.3
       },
       {
-        "id": 40,
+        "id": 58,
         "s": "54",
         "c": 2,
-        "x": -556.4,
-        "y": 52.6,
+        "x": -571.3,
+        "y": 27.3,
         "inDeg": 23,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16890,15 +17337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.8
       },
       {
-        "id": 41,
+        "id": 59,
         "s": "66.1",
         "c": 3,
-        "x": -350.0,
-        "y": 330.3,
+        "x": -361.5,
+        "y": 323.4,
         "inDeg": 23,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amount to be included in income",
         "tFr": "Sommes à inclure dans le revenu",
@@ -16909,15 +17357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.8
       },
       {
-        "id": 42,
+        "id": 60,
         "s": "66.2",
         "c": 3,
-        "x": -323.1,
-        "y": 317.2,
+        "x": -378.3,
+        "y": 365.6,
         "inDeg": 23,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amount to be included in income",
         "tFr": "Sommes à inclure dans le revenu",
@@ -16928,15 +17377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.8
       },
       {
-        "id": 43,
+        "id": 61,
         "s": "118.3",
         "c": 5,
-        "x": 391.1,
-        "y": -221.8,
+        "x": 370.3,
+        "y": -249.4,
         "inDeg": 23,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Credit for mental or physical impairment",
         "tFr": "Crédit d’impôt pour déficience mentale ou physique",
@@ -16947,15 +17397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.8
       },
       {
-        "id": 44,
+        "id": 62,
         "s": "147",
         "c": 6,
-        "x": 543.5,
-        "y": 162.1,
+        "x": 566.9,
+        "y": 52.3,
         "inDeg": 23,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -16966,15 +17417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.8
       },
       {
-        "id": 45,
+        "id": 63,
         "s": "91",
         "c": 4,
-        "x": 5.3,
-        "y": -359.0,
+        "x": -100.9,
+        "y": -364.0,
         "inDeg": 22,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amounts to be included in respect of share of foreign affiliate",
         "tFr": "Sommes à inclure au titre d’une action dans une société étrangère affiliée",
@@ -16985,15 +17437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.7
       },
       {
-        "id": 46,
+        "id": 64,
         "s": "146.3",
         "c": 6,
-        "x": 560.8,
-        "y": 122.2,
+        "x": 576.5,
+        "y": 18.7,
         "inDeg": 22,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17004,15 +17457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.7
       },
       {
-        "id": 47,
+        "id": 65,
         "s": "147.1",
         "c": 6,
-        "x": 562.7,
-        "y": 145.1,
+        "x": 585.4,
+        "y": 59.2,
         "inDeg": 22,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17023,15 +17477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.7
       },
       {
-        "id": 48,
+        "id": 66,
         "s": "212",
         "c": 7,
-        "x": 260.9,
-        "y": 377.3,
+        "x": 368.8,
+        "y": 346.0,
         "inDeg": 22,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax",
         "tFr": "Impôt",
@@ -17042,34 +17497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.7
       },
       {
-        "id": 49,
-        "s": "8",
-        "c": 1,
-        "x": -471.5,
-        "y": -217.2,
-        "inDeg": 21,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Deductions allowed",
-        "tFr": "Éléments déductibles",
-        "part": "PART I — Income Tax",
-        "lidEn": "280186",
-        "snipEn": "8(1)In computing a taxpayer’s income for a taxation year from an office or employment, there may be deducted such of the following amounts as are wholly applicable to that source or such part of the following a",
-        "snipFr": "8(1)Sont déductibles dans le calcul du revenu d’un contribuable tiré, pour une année d’imposition, d’une charge ou d’un emploi ceux des éléments suivants qui se rapportent entièrement à cette source de revenus,",
-        "r": 13.6
-      },
-      {
-        "id": 50,
+        "id": 67,
         "s": "118.1",
         "c": 5,
-        "x": 430.6,
-        "y": -182.0,
+        "x": 318.8,
+        "y": -227.5,
         "inDeg": 21,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17080,15 +17517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.6
       },
       {
-        "id": 51,
+        "id": 68,
         "s": "125",
         "c": 5,
-        "x": 418.4,
-        "y": -188.9,
+        "x": 404.8,
+        "y": -298.0,
         "inDeg": 21,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Small business deduction",
         "tFr": "Déduction accordée aux petites entreprises",
@@ -17099,15 +17537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.6
       },
       {
-        "id": 52,
+        "id": 69,
         "s": "51",
         "c": 2,
-        "x": -541.3,
-        "y": 102.8,
+        "x": -556.6,
+        "y": 77.5,
         "inDeg": 20,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Convertible property",
         "tFr": "Bien convertible",
@@ -17118,15 +17557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.4
       },
       {
-        "id": 53,
+        "id": 70,
         "s": "66.4",
         "c": 3,
-        "x": -341.6,
-        "y": 358.5,
+        "x": -394.4,
+        "y": 310.0,
         "inDeg": 20,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Recovery of costs",
         "tFr": "Recouvrement des frais",
@@ -17137,15 +17577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.4
       },
       {
-        "id": 54,
+        "id": 71,
         "s": "89",
         "c": 4,
-        "x": 67.2,
-        "y": -413.2,
+        "x": -38.4,
+        "y": -413.7,
         "inDeg": 20,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17156,16 +17597,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.4
       },
       {
-        "id": 55,
+        "id": 72,
         "s": "115",
-        "c": 5,
-        "x": 442.5,
-        "y": -222.4,
+        "c": 7,
+        "x": 437.9,
+        "y": 289.5,
         "inDeg": 20,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=297494): incomes from businesses carried on by the non-resident person in Canada which, in the case of the Canadia",
         "tEn": "Non-resident’s taxable income in Canada",
         "tFr": "Revenu imposable au Canada des non-résidents",
         "part": "PART I — Income Tax",
@@ -17175,15 +17617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.4
       },
       {
-        "id": 56,
+        "id": 73,
         "s": "37",
         "c": 1,
-        "x": -487.2,
-        "y": -269.2,
+        "x": -515.8,
+        "y": -256.6,
         "inDeg": 19,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Scientific research and experimental development",
         "tFr": "Activités de recherche scientifique et de développement expérimental",
@@ -17194,15 +17637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 57,
+        "id": 74,
         "s": "38",
         "c": 2,
-        "x": -592.9,
-        "y": 77.7,
+        "x": -607.5,
+        "y": 53.1,
         "inDeg": 19,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable capital gain and allowable capital loss",
         "tFr": "Sens de gain en capital imposable et de perte en capital déductible",
@@ -17213,15 +17657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 58,
+        "id": 75,
         "s": "59",
         "c": 3,
-        "x": -359.3,
-        "y": 311.1,
+        "x": -356.5,
+        "y": 343.2,
         "inDeg": 19,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Consideration for foreign resource property",
         "tFr": "Contrepartie pour un avoir minier étranger",
@@ -17232,15 +17677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 59,
+        "id": 76,
         "s": "69",
         "c": 3,
-        "x": -317.2,
-        "y": 341.0,
+        "x": -414.7,
+        "y": 342.5,
         "inDeg": 19,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Inadequate considerations",
         "tFr": "Contreparties insuffisantes",
@@ -17251,15 +17697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 60,
+        "id": 77,
         "s": "83",
         "c": 4,
-        "x": 53.3,
-        "y": -317.0,
+        "x": -40.4,
+        "y": -311.5,
         "inDeg": 19,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Qualifying dividends",
         "tFr": "Dividendes admissibles",
@@ -17270,15 +17717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 61,
+        "id": 78,
         "s": "94",
         "c": 4,
-        "x": -5.2,
-        "y": -397.9,
+        "x": -103.7,
+        "y": -404.3,
         "inDeg": 19,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17289,15 +17737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 62,
+        "id": 79,
         "s": "110.1",
         "c": 5,
-        "x": 452.2,
-        "y": -153.3,
+        "x": 375.0,
+        "y": -207.7,
         "inDeg": 19,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction for gifts",
         "tFr": "Déductions pour dons applicables aux sociétés",
@@ -17308,15 +17757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 63,
+        "id": 80,
         "s": "127.44",
         "c": 5,
-        "x": 395.1,
-        "y": -198.5,
+        "x": 363.1,
+        "y": -254.6,
         "inDeg": 19,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17327,34 +17777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.3
       },
       {
-        "id": 64,
-        "s": "15",
-        "c": 1,
-        "x": -451.8,
-        "y": -239.1,
-        "inDeg": 18,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Benefit conferred on shareholder",
-        "tFr": "Avantages aux actionnaires",
-        "part": "PART I — Income Tax",
-        "lidEn": "281365",
-        "snipEn": "15(1)If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation, on a member of a partnership that is a shareholder of the corporation or on a contemplated shareholder of the c",
-        "snipFr": "15(1)La valeur de l’avantage qu’une société confère, à un moment donné, à son actionnaire, à un associé d’une société de personnes qui compte parmi ses actionnaires ou à son actionnaire pressenti est incluse da",
-        "r": 13.1
-      },
-      {
-        "id": 65,
+        "id": 81,
         "s": "149.1",
         "c": 7,
-        "x": 259.9,
-        "y": 366.5,
+        "x": 476.7,
+        "y": 328.7,
         "inDeg": 18,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17365,15 +17797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.1
       },
       {
-        "id": 66,
+        "id": 82,
         "s": "21",
         "c": 1,
-        "x": -505.1,
-        "y": -240.4,
+        "x": -429.4,
+        "y": -281.7,
         "inDeg": 17,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Cost of borrowed money",
         "tFr": "Coût des emprunts",
@@ -17384,15 +17817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.0
       },
       {
-        "id": 67,
+        "id": 83,
         "s": "142.2",
         "c": 7,
-        "x": 318.6,
-        "y": 361.7,
+        "x": 417.7,
+        "y": 313.3,
         "inDeg": 17,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17403,15 +17837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.0
       },
       {
-        "id": 68,
+        "id": 84,
         "s": "164",
-        "c": 7,
-        "x": 317.0,
-        "y": 327.4,
+        "c": 8,
+        "x": 62.8,
+        "y": 369.8,
         "inDeg": 17,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Refunds",
         "tFr": "Remboursement",
@@ -17422,15 +17857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.0
       },
       {
-        "id": 69,
+        "id": 85,
         "s": "129",
         "c": 7,
-        "x": 327.8,
-        "y": 407.2,
+        "x": 421.8,
+        "y": 380.9,
         "inDeg": 16,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Dividend refund to private corporation",
         "tFr": "Remboursement au titre de dividendes à une société privée",
@@ -17441,15 +17877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.8
       },
       {
-        "id": 70,
+        "id": 86,
         "s": "131",
         "c": 7,
-        "x": 260.1,
-        "y": 409.1,
+        "x": 420.5,
+        "y": 345.6,
         "inDeg": 16,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Election re capital gains dividend",
         "tFr": "Choix concernant les dividendes sur les gains en capital",
@@ -17460,15 +17897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.8
       },
       {
-        "id": 71,
+        "id": 87,
         "s": "138.1",
         "c": 7,
-        "x": 277.3,
-        "y": 360.8,
+        "x": 396.6,
+        "y": 305.6,
         "inDeg": 16,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Rules relating to segregated funds",
         "tFr": "Règles concernant les fonds réservés",
@@ -17479,15 +17917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.8
       },
       {
-        "id": 72,
+        "id": 88,
         "s": "143.2",
         "c": 7,
-        "x": 277.3,
-        "y": 374.4,
+        "x": 469.7,
+        "y": 303.5,
         "inDeg": 16,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17498,15 +17937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.8
       },
       {
-        "id": 73,
+        "id": 89,
         "s": "148",
-        "c": 6,
-        "x": 553.3,
-        "y": 140.8,
+        "c": 7,
+        "x": 454.2,
+        "y": 362.8,
         "inDeg": 16,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amounts included in computing policyholder’s income",
         "tFr": "Calcul du revenu du titulaire d’une police",
@@ -17517,15 +17957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.8
       },
       {
-        "id": 74,
+        "id": 90,
         "s": "39",
         "c": 2,
-        "x": -534.2,
-        "y": 62.2,
+        "x": -549.4,
+        "y": 36.8,
         "inDeg": 15,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Meaning of capital gain and capital loss",
         "tFr": "Sens de gain en capital et de perte en capital",
@@ -17536,15 +17977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.6
       },
       {
-        "id": 75,
+        "id": 91,
         "s": "73",
         "c": 3,
-        "x": -374.8,
-        "y": 342.8,
+        "x": -366.8,
+        "y": 294.1,
         "inDeg": 15,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Inter vivos transfers by individuals",
         "tFr": "Transfert de biens entre vifs par un particulier",
@@ -17555,16 +17997,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.6
       },
       {
-        "id": 76,
+        "id": 92,
         "s": "81",
         "c": 4,
-        "x": 89.9,
-        "y": -377.5,
+        "x": -10.9,
+        "y": -386.0,
         "inDeg": 15,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=1568459): the portion of a taxable capital gain of the taxpayer for the year from the disposition of a vessel (as d",
         "tEn": "Amounts not included in income",
         "tFr": "Sommes à exclure du revenu",
         "part": "PART I — Income Tax",
@@ -17574,15 +18017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.6
       },
       {
-        "id": 77,
+        "id": 93,
         "s": "107",
         "c": 4,
-        "x": 10.6,
-        "y": -339.3,
+        "x": -99.4,
+        "y": -342.0,
         "inDeg": 15,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition by taxpayer of capital interest",
         "tFr": "Disposition par un contribuable d’une participation au capital",
@@ -17593,15 +18037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.6
       },
       {
-        "id": 78,
+        "id": 94,
         "s": "128",
         "c": 7,
-        "x": 259.5,
-        "y": 385.6,
+        "x": 399.5,
+        "y": 337.2,
         "inDeg": 15,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Where corporation bankrupt",
         "tFr": "Faillite d’une société",
@@ -17612,15 +18057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.6
       },
       {
-        "id": 79,
+        "id": 95,
         "s": "204",
         "c": 6,
-        "x": 577.0,
-        "y": 130.6,
+        "x": 565.2,
+        "y": 39.3,
         "inDeg": 15,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17631,15 +18077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.6
       },
       {
-        "id": 80,
+        "id": 96,
         "s": "82",
         "c": 4,
-        "x": 45.4,
-        "y": -414.3,
+        "x": -61.8,
+        "y": -421.7,
         "inDeg": 14,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable dividends received",
         "tFr": "Dividendes imposables reçus",
@@ -17650,15 +18097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.4
       },
       {
-        "id": 81,
+        "id": 97,
         "s": "85.1",
         "c": 4,
-        "x": 78.7,
-        "y": -345.7,
+        "x": -13.9,
+        "y": -346.4,
         "inDeg": 14,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Share for share exchange",
         "tFr": "Échange d’actions",
@@ -17669,15 +18117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.4
       },
       {
-        "id": 82,
+        "id": 98,
         "s": "113",
         "c": 5,
-        "x": 458.6,
-        "y": -202.0,
+        "x": 425.4,
+        "y": -242.5,
         "inDeg": 14,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction in respect of dividend received from foreign affiliate",
         "tFr": "Déduction au titre d’un dividende reçu d’une société étrangère affiliée",
@@ -17688,15 +18137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.4
       },
       {
-        "id": 83,
+        "id": 99,
         "s": "153",
-        "c": 7,
-        "x": 305.4,
-        "y": 404.1,
+        "c": 8,
+        "x": 88.5,
+        "y": 396.8,
         "inDeg": 14,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Withholding",
         "tFr": "Retenue",
@@ -17707,15 +18157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.4
       },
       {
-        "id": 84,
+        "id": 100,
         "s": "186",
         "c": 7,
-        "x": 279.7,
-        "y": 363.8,
+        "x": 436.2,
+        "y": 330.7,
         "inDeg": 14,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on assessable dividends",
         "tFr": "Impôt sur les dividendes imposables déterminés",
@@ -17726,34 +18177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.4
       },
       {
-        "id": 85,
-        "s": "10",
-        "c": 1,
-        "x": -444.7,
-        "y": -294.5,
-        "inDeg": 13,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Valuation of inventory",
-        "tFr": "Évaluation des biens figurant à l’inventaire",
-        "part": "PART I — Income Tax",
-        "lidEn": "280424",
-        "snipEn": "10(1)For the purpose of computing a taxpayer’s income for a taxation year from a business that is not an adventure or concern in the nature of trade, property described in an inventory shall be valued at the en",
-        "snipFr": "10(1)Pour le calcul du revenu d’un contribuable pour une année d’imposition tiré d’une entreprise qui n’est pas un projet comportant un risque ou une affaire de caractère commercial, les biens figurant à l’inve",
-        "r": 12.2
-      },
-      {
-        "id": 86,
+        "id": 101,
         "s": "18.2",
         "c": 1,
-        "x": -451.2,
-        "y": -197.0,
+        "x": -480.2,
+        "y": -174.6,
         "inDeg": 13,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17764,34 +18197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 87,
-        "s": "28",
-        "c": 1,
-        "x": -510.3,
-        "y": -277.3,
-        "inDeg": 13,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Farming or fishing business",
-        "tFr": "Entreprise agricole ou de pêche",
-        "part": "PART I — Income Tax",
-        "lidEn": "283511",
-        "snipEn": "28(1)For the purpose of computing the income of a taxpayer for a taxation year from a farming or fishing business, the income from the business for that year may, if the taxpayer so elects, be computed in accor",
-        "snipFr": "28(1)Dans le calcul du revenu d’un contribuable, pour une année d’imposition, tiré d’une entreprise agricole ou d’une entreprise de pêche, le revenu de cette entreprise pour cette année peut être déterminé, au ",
-        "r": 12.2
-      },
-      {
-        "id": 88,
+        "id": 102,
         "s": "29",
         "c": 1,
-        "x": -434.2,
-        "y": -254.1,
+        "x": -522.6,
+        "y": -304.6,
         "inDeg": 13,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition of animal of basic herd class",
         "tFr": "Disposition d’un animal appartenant à une catégorie de troupeau de base",
@@ -17802,15 +18217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 89,
+        "id": 103,
         "s": "79",
         "c": 3,
-        "x": -324.9,
-        "y": 295.2,
+        "x": -367.6,
+        "y": 384.3,
         "inDeg": 13,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17821,15 +18237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 90,
+        "id": 104,
         "s": "98",
         "c": 4,
-        "x": -10.7,
-        "y": -375.0,
+        "x": -112.8,
+        "y": -380.1,
         "inDeg": 13,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition of partnership property",
         "tFr": "Disposition de biens d’une société de personnes",
@@ -17840,15 +18257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 91,
+        "id": 105,
         "s": "118.2",
         "c": 5,
-        "x": 415.8,
-        "y": -169.2,
+        "x": 373.7,
+        "y": -220.3,
         "inDeg": 13,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Medical expense credit",
         "tFr": "Crédit d’impôt pour frais médicaux",
@@ -17859,15 +18277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 92,
+        "id": 106,
         "s": "122.6",
         "c": 5,
-        "x": 419.7,
-        "y": -209.2,
+        "x": 364.9,
+        "y": -288.8,
         "inDeg": 13,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -17878,15 +18297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 93,
+        "id": 107,
         "s": "181.1",
         "c": 7,
-        "x": 306.3,
-        "y": 342.8,
+        "x": 397.6,
+        "y": 362.4,
         "inDeg": 13,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable",
         "tFr": "Impôt payable",
@@ -17897,15 +18317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 94,
+        "id": 108,
         "s": "245",
-        "c": 8,
-        "x": -13.5,
-        "y": 378.8,
+        "c": 9,
+        "x": -131.3,
+        "y": 218.6,
         "inDeg": 13,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Preamble",
         "tFr": "Préambule",
@@ -17916,15 +18337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 95,
+        "id": 109,
         "s": "251.1",
-        "c": 9,
-        "x": 148.9,
-        "y": 77.2,
+        "c": 10,
+        "x": 163.5,
+        "y": 44.2,
         "inDeg": 13,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -17935,35 +18357,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.2
       },
       {
-        "id": 96,
-        "s": "5",
-        "c": 1,
-        "x": -496.3,
-        "y": -216.4,
-        "inDeg": 12,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Income from office or employment",
-        "tFr": "Revenu tiré d’une charge ou d’un emploi",
-        "part": "PART I — Income Tax",
-        "lidEn": "279781",
-        "snipEn": "5(1)Subject to this Part, a taxpayer’s income for a taxation year from an office or employment is the salary, wages and other remuneration, including gratuities, received by the taxpayer in the year.(2)A taxpay",
-        "snipFr": "5(1)Sous réserve des autres dispositions de la présente partie, le revenu d’un contribuable, pour une année d’imposition, tiré d’une charge ou d’un emploi est le traitement, le salaire et toute autre rémunérati",
-        "r": 12.0
-      },
-      {
-        "id": 97,
+        "id": 110,
         "s": "55",
         "c": 2,
-        "x": -562.6,
-        "y": 109.3,
+        "x": -577.6,
+        "y": 84.5,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=285966): control of a distributing corporation that made a distribution as part of the series or of a transferee c",
         "tEn": "Definitions",
         "tFr": "Définitions",
         "part": "PART I — Income Tax",
@@ -17973,15 +18377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 98,
+        "id": 111,
         "s": "64",
         "c": 3,
-        "x": -325.2,
-        "y": 382.4,
+        "x": -415.9,
+        "y": 305.6,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disability supports deduction",
         "tFr": "Déduction pour produits et services de soutien aux personnes handicapées",
@@ -17992,15 +18397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 99,
+        "id": 112,
         "s": "86",
         "c": 4,
-        "x": 81.3,
-        "y": -396.6,
+        "x": -17.8,
+        "y": -407.6,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exchange of shares by a shareholder in course of reorganization of capital",
         "tFr": "Échange d’actions par un actionnaire dans le cadre d’un remaniement du capital",
@@ -18011,15 +18417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 100,
+        "id": 113,
         "s": "120",
         "c": 5,
-        "x": 443.8,
-        "y": -194.6,
+        "x": 390.3,
+        "y": -228.1,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Income not earned in a province",
         "tFr": "Revenu non gagné dans une province",
@@ -18030,15 +18437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 101,
+        "id": 114,
         "s": "132",
         "c": 7,
-        "x": 299.7,
-        "y": 403.2,
+        "x": 425.5,
+        "y": 328.4,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Capital gains refund to mutual fund trust",
         "tFr": "Remboursement au titre des gains en capital à une fiducie de fonds commun de placement",
@@ -18049,15 +18457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 102,
+        "id": 115,
         "s": "136",
         "c": 7,
-        "x": 252.0,
-        "y": 339.6,
+        "x": 422.0,
+        "y": 352.6,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Cooperative not private corporation",
         "tFr": "Société coopérative – règle spéciale",
@@ -18068,15 +18477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 103,
+        "id": 116,
         "s": "144",
-        "c": 6,
-        "x": 557.6,
-        "y": 165.1,
+        "c": 7,
+        "x": 361.6,
+        "y": 294.1,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18087,15 +18497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 104,
+        "id": 117,
         "s": "146.1",
         "c": 6,
-        "x": 547.5,
-        "y": 118.7,
+        "x": 593.5,
+        "y": 26.4,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18106,15 +18517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 105,
+        "id": 118,
         "s": "147.5",
         "c": 6,
-        "x": 580.4,
-        "y": 153.3,
+        "x": 574.0,
+        "y": 66.2,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18125,34 +18537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 106,
-        "s": "165",
-        "c": 7,
-        "x": 309.9,
-        "y": 359.1,
-        "inDeg": 12,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Objections to assessment",
-        "tFr": "Opposition à la cotisation",
-        "part": "PART I — Income Tax",
-        "lidEn": "310377",
-        "snipEn": "165(1)A taxpayer who objects to an assessment under this Part may serve on the Minister a notice of objection, in writing, setting out the reasons for the objection and all relevant facts,(a)if the assessment i",
-        "snipFr": "165(1)Le contribuable qui s’oppose à une cotisation prévue par la présente partie peut signifier au ministre, par écrit, un avis d’opposition exposant les motifs de son opposition et tous les faits pertinents, ",
-        "r": 12.0
-      },
-      {
-        "id": 107,
+        "id": 119,
         "s": "237.1",
         "c": 8,
-        "x": -25.4,
-        "y": 390.2,
+        "x": 68.4,
+        "y": 391.0,
         "inDeg": 12,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18163,15 +18557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.0
       },
       {
-        "id": 108,
+        "id": 120,
         "s": "65",
         "c": 3,
-        "x": -386.1,
-        "y": 304.2,
+        "x": -333.3,
+        "y": 318.2,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Allowance for oil or gas well, mine or timber limit",
         "tFr": "Déduction pour puits de pétrole ou de gaz, mine ou concession forestière",
@@ -18182,15 +18577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 109,
+        "id": 121,
         "s": "66.21",
         "c": 3,
-        "x": -298.6,
-        "y": 319.1,
+        "x": -393.9,
+        "y": 358.1,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18201,15 +18597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 110,
+        "id": 122,
         "s": "66.7",
         "c": 3,
-        "x": -363.7,
-        "y": 360.2,
+        "x": -388.6,
+        "y": 289.2,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Successor of Canadian exploration and development expenses",
         "tFr": "Frais d’exploration et d’aménagement au Canada des sociétés remplaçantes",
@@ -18220,15 +18617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 111,
+        "id": 123,
         "s": "97",
         "c": 4,
-        "x": 31.5,
-        "y": -297.5,
+        "x": -71.0,
+        "y": -304.2,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Contribution of property to partnership",
         "tFr": "Apport de biens dans une société de personnes",
@@ -18239,15 +18637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 112,
+        "id": 124,
         "s": "120.4",
         "c": 5,
-        "x": 362.1,
-        "y": -179.6,
+        "x": 348.3,
+        "y": -234.3,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18258,15 +18657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 113,
+        "id": 125,
         "s": "127.48",
         "c": 5,
-        "x": 444.3,
-        "y": -209.1,
+        "x": 409.8,
+        "y": -255.0,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18277,15 +18677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 114,
+        "id": 126,
         "s": "135",
         "c": 7,
-        "x": 265.8,
-        "y": 371.7,
+        "x": 441.6,
+        "y": 293.9,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction in computing income",
         "tFr": "Déduction dans le calcul du revenu",
@@ -18296,15 +18697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 115,
+        "id": 127,
         "s": "142.6",
         "c": 7,
-        "x": 296.7,
-        "y": 362.4,
+        "x": 428.5,
+        "y": 363.9,
         "inDeg": 11,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Becoming or ceasing to be a financial institution",
         "tFr": "Institution financière nouvelle ou ancienne",
@@ -18315,15 +18717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 116,
+        "id": 128,
         "s": "207.01",
         "c": 6,
-        "x": 528.6,
-        "y": 147.9,
+        "x": 561.8,
+        "y": 18.6,
         "inDeg": 11,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18334,15 +18737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.7
       },
       {
-        "id": 117,
+        "id": 129,
         "s": "74.1",
         "c": 3,
-        "x": -348.8,
-        "y": 280.2,
+        "x": -333.8,
+        "y": 359.3,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfers and loans to spouse or common-law partner",
         "tFr": "Transfert ou prêt à l’époux ou au conjoint de fait",
@@ -18353,15 +18757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 118,
+        "id": 130,
         "s": "116",
-        "c": 5,
-        "x": 422.7,
-        "y": -148.0,
+        "c": 7,
+        "x": 403.5,
+        "y": 310.7,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition by non-resident person of certain property",
         "tFr": "Disposition par une personne non-résidente",
@@ -18372,15 +18777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 119,
+        "id": 131,
         "s": "119",
         "c": 5,
-        "x": 388.7,
-        "y": -223.7,
+        "x": 372.1,
+        "y": -180.5,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Former resident — credit for tax paid",
         "tFr": "Ancien résident — crédit pour impôt payé",
@@ -18391,15 +18797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 120,
+        "id": 132,
         "s": "127.45",
         "c": 5,
-        "x": 468.7,
-        "y": -179.1,
+        "x": 333.3,
+        "y": -271.7,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18410,15 +18817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 121,
+        "id": 133,
         "s": "144.1",
-        "c": 6,
-        "x": 573.8,
-        "y": 109.9,
+        "c": 7,
+        "x": 426.0,
+        "y": 330.7,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18429,15 +18837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 122,
+        "id": 134,
         "s": "146.2",
         "c": 6,
-        "x": 571.1,
-        "y": 188.0,
+        "x": 590.8,
+        "y": 46.0,
         "inDeg": 10,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18448,15 +18857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 123,
+        "id": 135,
         "s": "227",
-        "c": 7,
-        "x": 335.0,
-        "y": 420.2,
+        "c": 8,
+        "x": 98.5,
+        "y": 374.1,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Withholding taxes",
         "tFr": "Retenue des impôts",
@@ -18467,15 +18877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 124,
+        "id": 136,
         "s": "233.4",
         "c": 8,
-        "x": -17.8,
-        "y": 364.7,
+        "x": 96.4,
+        "y": 428.2,
         "inDeg": 10,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reporting entity",
         "tFr": "Déclarant",
@@ -18486,15 +18897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.5
       },
       {
-        "id": 125,
+        "id": 137,
         "s": "12.2",
         "c": 1,
-        "x": -480.5,
-        "y": -302.3,
+        "x": -407.5,
+        "y": -244.0,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amount to be included",
         "tFr": "Montant à inclure dans le revenu",
@@ -18505,16 +18917,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 126,
+        "id": 138,
         "s": "63",
         "c": 3,
-        "x": -298.5,
-        "y": 359.9,
+        "x": -419.0,
+        "y": 327.8,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=287313): 2/3 of the taxpayer’s income for the year computed without reference to this section and paragraphs 60(v.",
         "tEn": "Child care expenses",
         "tFr": "Frais de garde d’enfants.",
         "part": "PART I — Income Tax",
@@ -18524,15 +18937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 127,
+        "id": 139,
         "s": "80.4",
-        "c": 4,
-        "x": -0.7,
-        "y": -418.7,
+        "c": 3,
+        "x": -350.7,
+        "y": 304.0,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Loans",
         "tFr": "Prêts",
@@ -18543,15 +18957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 128,
+        "id": 140,
         "s": "84.1",
         "c": 4,
-        "x": 93.9,
-        "y": -357.4,
+        "x": -111.9,
+        "y": -429.1,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-arm’s length sale of shares",
         "tFr": "Vente d’actions en cas de lien de dépendance",
@@ -18562,15 +18977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 129,
+        "id": 141,
         "s": "117",
         "c": 5,
-        "x": 395.0,
-        "y": -182.3,
+        "x": 405.7,
+        "y": -237.9,
         "inDeg": 9,
         "tcc": 0,
         "lean": 2,
-        "defect": 3,
+        "defect": 0,
+        "amended": 1,
         "defectNote": "",
         "tEn": "Tax payable under this Part",
         "tFr": "Impôt payable en vertu de la présente partie",
@@ -18581,15 +18997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.4
       },
       {
-        "id": 130,
+        "id": 142,
         "s": "118.01",
         "c": 5,
-        "x": 423.2,
-        "y": -229.0,
+        "x": 343.5,
+        "y": -223.0,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18600,15 +19017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 131,
+        "id": 143,
         "s": "122",
         "c": 5,
-        "x": 443.5,
-        "y": -165.8,
+        "x": 386.3,
+        "y": -269.9,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable by trust",
         "tFr": "Impôt payable par une fiducie",
@@ -18619,15 +19037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 132,
+        "id": 144,
         "s": "122.1",
         "c": 5,
-        "x": 372.5,
-        "y": -195.1,
+        "x": 403.7,
+        "y": -206.3,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18638,15 +19057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 133,
+        "id": 145,
         "s": "122.61",
         "c": 5,
-        "x": 467.8,
-        "y": -204.5,
+        "x": 333.3,
+        "y": -251.3,
         "inDeg": 9,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed overpayment",
         "tFr": "Paiement en trop réputé",
@@ -18657,15 +19077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 134,
+        "id": 146,
         "s": "123.4",
         "c": 5,
-        "x": 405.8,
-        "y": -155.2,
+        "x": 432.7,
+        "y": -262.2,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18676,15 +19097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 135,
+        "id": 147,
         "s": "127.491",
         "c": 5,
-        "x": 398.2,
-        "y": -234.7,
+        "x": 363.0,
+        "y": -205.7,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18695,15 +19117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 136,
+        "id": 148,
         "s": "142.4",
         "c": 7,
-        "x": 259.4,
-        "y": 333.2,
+        "x": 401.1,
+        "y": 354.7,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18714,15 +19137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 137,
+        "id": 149,
         "s": "146.01",
         "c": 6,
-        "x": 527.9,
-        "y": 116.4,
+        "x": 546.5,
+        "y": 47.9,
         "inDeg": 9,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18733,15 +19157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 138,
+        "id": 150,
         "s": "146.4",
         "c": 6,
-        "x": 590.8,
-        "y": 136.3,
+        "x": 594.4,
+        "y": 8.4,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18752,15 +19177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 139,
+        "id": 151,
         "s": "146.6",
         "c": 6,
-        "x": 538.7,
-        "y": 173.0,
+        "x": 587.0,
+        "y": 86.3,
         "inDeg": 9,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18771,15 +19197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 140,
+        "id": 152,
         "s": "225.1",
-        "c": 7,
-        "x": 344.4,
-        "y": 339.9,
+        "c": 8,
+        "x": 43.9,
+        "y": 358.8,
         "inDeg": 9,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Collection restrictions",
         "tFr": "Restrictions au recouvrement",
@@ -18790,34 +19217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 11.2
       },
       {
-        "id": 141,
-        "s": "14",
-        "c": 1,
-        "x": -432.1,
-        "y": -227.2,
-        "inDeg": 8,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "ITA s. 14",
-        "tFr": "",
-        "part": "PART I — Income Tax",
-        "lidEn": "281362",
-        "snipEn": "14[Repealed, 2016, c. 12, s. 4]",
-        "snipFr": "14[Abrogé, 2016, ch. 12, art. 4]",
-        "r": 10.9
-      },
-      {
-        "id": 142,
+        "id": 153,
         "s": "32",
         "c": 1,
-        "x": -512.0,
-        "y": -254.7,
+        "x": -522.7,
+        "y": -205.9,
         "inDeg": 8,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Insurance agents and brokers",
         "tFr": "Agents ou courtiers d’assurance",
@@ -18828,15 +19237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 143,
+        "id": 154,
         "s": "107.4",
         "c": 4,
-        "x": -15.4,
-        "y": -334.3,
+        "x": 0.2,
+        "y": -367.8,
         "inDeg": 8,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Qualifying disposition",
         "tFr": "Disposition admissible",
@@ -18847,15 +19257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 144,
+        "id": 155,
         "s": "110.61",
         "c": 5,
-        "x": 464.5,
-        "y": -167.0,
+        "x": 351.4,
+        "y": -279.5,
         "inDeg": 8,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Capital gains deduction for qualifying business transfer – conditions",
         "tFr": "Déduction pour gains en capital pour le transfert admissible d’entreprise — conditions",
@@ -18866,15 +19277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 145,
+        "id": 156,
         "s": "127.47",
         "c": 5,
-        "x": 370.8,
-        "y": -170.0,
+        "x": 424.7,
+        "y": -219.8,
         "inDeg": 8,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -18885,15 +19297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 146,
+        "id": 157,
         "s": "130.1",
         "c": 7,
-        "x": 273.8,
-        "y": 388.9,
+        "x": 429.7,
+        "y": 312.9,
         "inDeg": 8,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction from tax",
         "tFr": "Déduction de l’impôt",
@@ -18904,34 +19317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 147,
-        "s": "169",
-        "c": 7,
-        "x": 291.4,
-        "y": 338.6,
-        "inDeg": 8,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Appeal",
-        "tFr": "Appel",
-        "part": "PART I — Income Tax",
-        "lidEn": "310528",
-        "snipEn": "169(1)Where a taxpayer has served notice of objection to an assessment under section 165, the taxpayer may appeal to the Tax Court of Canada to have the assessment vacated or varied after either(a)the Minister ",
-        "snipFr": "169(1)Lorsqu’un contribuable a signifié un avis d’opposition à une cotisation, prévu à l’article 165, il peut interjeter appel auprès de la Cour canadienne de l’impôt pour faire annuler ou modifier la cotisatio",
-        "r": 10.9
-      },
-      {
-        "id": 148,
+        "id": 158,
         "s": "192",
         "c": 7,
-        "x": 311.9,
-        "y": 372.4,
+        "x": 442.7,
+        "y": 355.8,
         "inDeg": 8,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Corporation to pay tax",
         "tFr": "Impôt payable par la société",
@@ -18942,16 +19337,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 149,
+        "id": 159,
         "s": "250",
-        "c": 9,
-        "x": 160.7,
-        "y": 116.1,
+        "c": 10,
+        "x": 181.1,
+        "y": 90.4,
         "inDeg": 8,
         "tcc": 0,
         "lean": 1,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=318942): Where at any time in a taxation year a person described in paragraph (1)b), (c) or (d) ceases to be a per",
         "tEn": "Person deemed resident",
         "tFr": "Personne réputée résider au Canada",
         "part": "PART XVII — Interpretation",
@@ -18961,15 +19357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.9
       },
       {
-        "id": 150,
+        "id": 160,
         "s": "257",
-        "c": 9,
-        "x": 136.2,
-        "y": 100.9,
+        "c": 10,
+        "x": 149.1,
+        "y": 75.4,
         "inDeg": 8,
         "tcc": 0,
-        "lean": 2,
+        "lean": 3,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Negative amounts",
         "tFr": "Résultats négatifs",
@@ -18980,53 +19377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 13.1
       },
       {
-        "id": 151,
-        "s": "4",
-        "c": 0,
-        "x": -7.7,
-        "y": -60.1,
-        "inDeg": 7,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Income or loss from a source or from sources in a place",
-        "tFr": "Revenu ou perte provenant d’une source déterminée ou de sources situées dans un endroit déterminé",
-        "part": "PART I — Income Tax",
-        "lidEn": "279765",
-        "snipEn": "4(1)For the purposes of this Act,(a)a taxpayer’s income or loss for a taxation year from an office, employment, business, property or other source, or from sources in a particular place, is the taxpayer’s incom",
-        "snipFr": "4(1)Les règles suivants s’appliquent à la présente loi :a)le revenu ou la perte d’un contribuable pour une année d’imposition provenant d’une charge, d’un emploi, d’une entreprise, de biens ou d’une autre sourc",
-        "r": 10.5
-      },
-      {
-        "id": 152,
-        "s": "17",
-        "c": 1,
-        "x": -432.4,
-        "y": -273.9,
-        "inDeg": 7,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Amount owing by non-resident",
-        "tFr": "Somme due par un non-résident",
-        "part": "PART I — Income Tax",
-        "lidEn": "281787",
-        "snipEn": "17(1)If this subsection applies to a corporation resident in Canada in respect of an amount owing to the corporation (in this subsection referred to as the “debt”), the corporation shall include in computing it",
-        "snipFr": "17(1)Si le présent paragraphe s’applique à une société résidant au Canada relativement à une somme qui lui est due (appelée « dette » au présent paragraphe), la société est tenue d’inclure dans le calcul de son",
-        "r": 10.5
-      },
-      {
-        "id": 153,
+        "id": 161,
         "s": "23",
         "c": 1,
-        "x": -467.2,
-        "y": -191.5,
+        "x": -467.9,
+        "y": -300.6,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Sale of inventory",
         "tFr": "Vente de biens à porter à l’inventaire",
@@ -19037,15 +19397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 154,
+        "id": 162,
         "s": "34.2",
         "c": 1,
-        "x": -515.2,
-        "y": -293.8,
+        "x": -454.4,
+        "y": -194.3,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19056,15 +19417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 155,
+        "id": 163,
         "s": "39.1",
         "c": 2,
-        "x": -577.0,
-        "y": 60.0,
+        "x": -592.0,
+        "y": 34.9,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19075,15 +19437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 156,
+        "id": 164,
         "s": "41",
         "c": 2,
-        "x": -530.5,
-        "y": 86.7,
+        "x": -545.9,
+        "y": 61.6,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable net gain from disposition of listed personal property",
         "tFr": "Sens de gain net imposable tiré de la disposition de biens meubles déterminés",
@@ -19094,15 +19457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 157,
+        "id": 165,
         "s": "49",
         "c": 2,
-        "x": -605.6,
-        "y": 97.2,
+        "x": -621.3,
+        "y": 72.0,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Granting of options",
         "tFr": "Octroi d’options",
@@ -19113,15 +19477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 158,
+        "id": 166,
         "s": "61.3",
         "c": 3,
-        "x": -376.5,
-        "y": 326.9,
+        "x": -379.5,
+        "y": 390.8,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction for insolvency with respect to resident corporations",
         "tFr": "Déduction pour insolvabilité — sociétés résidant au Canada",
@@ -19132,15 +19497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 159,
+        "id": 167,
         "s": "90",
         "c": 4,
-        "x": 51.8,
-        "y": -441.7,
+        "x": -124.9,
+        "y": -332.5,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Dividend from non-resident corporation",
         "tFr": "Dividendes de sociétés non-résidentes",
@@ -19151,15 +19517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 160,
+        "id": 168,
         "s": "93",
         "c": 4,
-        "x": 72.1,
-        "y": -325.2,
+        "x": -44.9,
+        "y": -444.4,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Election re disposition of share of foreign affiliate",
         "tFr": "Choix relatif à la disposition de l’action d’une société étrangère affiliée",
@@ -19170,15 +19537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 161,
+        "id": 169,
         "s": "118.5",
         "c": 5,
-        "x": 458.8,
-        "y": -222.7,
+        "x": 326.3,
+        "y": -235.6,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tuition credit",
         "tFr": "Crédit d’impôt pour frais de scolarité",
@@ -19189,34 +19557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 162,
-        "s": "123",
-        "c": 5,
-        "x": 435.2,
-        "y": -120.7,
-        "inDeg": 7,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Rate for corporations",
-        "tFr": "Taux afférents aux sociétés",
-        "part": "PART I — Income Tax",
-        "lidEn": "299919",
-        "snipEn": "123(1)The tax payable under this Part for a taxation year by a corporation on its taxable income or taxable income earned in Canada, as the case may be, (in this section referred to as its “amount taxable”) for",
-        "snipFr": "123(1)L’impôt payable par une société en vertu de la présente partie sur son revenu imposable ou sur son revenu imposable gagné au Canada, selon le cas (appelé le « montant imposable » au présent article), pour",
-        "r": 10.5
-      },
-      {
-        "id": 163,
+        "id": 170,
         "s": "124",
         "c": 5,
-        "x": 372.9,
-        "y": -215.2,
+        "x": 408.2,
+        "y": -278.9,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction from corporation tax",
         "tFr": "Déduction de l’impôt des sociétés",
@@ -19227,15 +19577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 164,
+        "id": 171,
         "s": "127.1",
         "c": 5,
-        "x": 472.2,
-        "y": -190.2,
+        "x": 386.5,
+        "y": -189.6,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Refundable investment tax credit",
         "tFr": "Crédit d’impôt à l’investissement remboursable",
@@ -19246,15 +19597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 165,
+        "id": 172,
         "s": "130",
         "c": 7,
-        "x": 225.7,
-        "y": 375.2,
+        "x": 367.8,
+        "y": 327.7,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction from tax",
         "tFr": "Crédit d’impôt applicable aux sociétés de placement",
@@ -19265,15 +19617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 166,
+        "id": 173,
         "s": "139.1",
         "c": 7,
-        "x": 320.7,
-        "y": 365.9,
+        "x": 448.1,
+        "y": 312.2,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19284,15 +19637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 167,
+        "id": 174,
         "s": "143",
         "c": 7,
-        "x": 312.0,
-        "y": 412.7,
+        "x": 390.4,
+        "y": 375.3,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Communal organizations",
         "tFr": "Organismes communautaires",
@@ -19303,15 +19657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 168,
+        "id": 175,
         "s": "146.5",
         "c": 6,
-        "x": 552.7,
-        "y": 98.9,
+        "x": 541.1,
+        "y": 18.3,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19322,15 +19677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 169,
+        "id": 176,
         "s": "147.2",
         "c": 6,
-        "x": 599.7,
-        "y": 166.4,
+        "x": 609.9,
+        "y": 32.8,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Pension contributions deductible — employer contributions",
         "tFr": "Cotisations patronales déductibles",
@@ -19341,15 +19697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 170,
+        "id": 177,
         "s": "181.2",
         "c": 7,
-        "x": 277.5,
-        "y": 335.0,
+        "x": 396.1,
+        "y": 285.1,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable capital employed in Canada",
         "tFr": "Capital imposable utilisé au Canada",
@@ -19360,15 +19717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 171,
+        "id": 178,
         "s": "190.1",
         "c": 7,
-        "x": 348.0,
-        "y": 371.9,
+        "x": 465.4,
+        "y": 336.1,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable",
         "tFr": "Impôt payable",
@@ -19379,15 +19737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 172,
+        "id": 179,
         "s": "204.81",
         "c": 6,
-        "x": 525.3,
-        "y": 136.7,
+        "x": 554.9,
+        "y": 65.3,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Conditions for registration",
         "tFr": "Conditions d’agrément",
@@ -19398,15 +19757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 173,
+        "id": 180,
         "s": "212.3",
         "c": 7,
-        "x": 248.2,
-        "y": 399.7,
+        "x": 389.2,
+        "y": 322.0,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Foreign affiliate dumping — conditions for application",
         "tFr": "Opérations de transfert de sociétés étrangères affiliées — conditions d’application",
@@ -19417,15 +19777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 174,
+        "id": 181,
         "s": "215",
         "c": 7,
-        "x": 302.3,
-        "y": 335.5,
+        "x": 456.1,
+        "y": 278.6,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Withholding and remittance of tax",
         "tFr": "Déduction et paiement de l’impôt",
@@ -19436,15 +19797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 175,
+        "id": 182,
         "s": "219",
         "c": 7,
-        "x": 321.1,
-        "y": 386.7,
+        "x": 428.9,
+        "y": 390.1,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Additional tax",
         "tFr": "Impôt supplémentaire",
@@ -19455,15 +19817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 176,
+        "id": 183,
         "s": "230",
         "c": 8,
-        "x": -7.6,
-        "y": 397.0,
+        "x": 112.6,
+        "y": 375.5,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Records and books",
         "tFr": "Livres de comptes et registres",
@@ -19474,15 +19837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 177,
+        "id": 184,
         "s": "233.2",
         "c": 8,
-        "x": -33.6,
-        "y": 377.3,
+        "x": 72.8,
+        "y": 414.2,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19493,15 +19857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 178,
+        "id": 185,
         "s": "233.3",
         "c": 8,
-        "x": 0.0,
-        "y": 368.9,
+        "x": 76.2,
+        "y": 356.0,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19512,15 +19877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 179,
+        "id": 186,
         "s": "256",
-        "c": 9,
-        "x": 176.6,
-        "y": 86.1,
+        "c": 10,
+        "x": 190.5,
+        "y": 62.7,
         "inDeg": 7,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Associated corporations",
         "tFr": "Sociétés associées",
@@ -19531,15 +19897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.5
       },
       {
-        "id": 180,
+        "id": 187,
         "s": "10.1",
         "c": 1,
-        "x": -419.6,
-        "y": -241.2,
+        "x": -540.2,
+        "y": -270.0,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Mark-to-market election",
         "tFr": "Évaluation à la valeur du marché — choix",
@@ -19550,15 +19917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 181,
+        "id": 188,
         "s": "18.4",
         "c": 1,
-        "x": -512.3,
-        "y": -223.3,
+        "x": -405.2,
+        "y": -292.9,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Hybrid mismatch arrangements — definitions",
         "tFr": "Dispositifs hybrides — définitions",
@@ -19569,15 +19937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 182,
+        "id": 189,
         "s": "26",
         "c": 1,
-        "x": -461.0,
-        "y": -297.8,
+        "x": -497.9,
+        "y": -186.7,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Banks — inclusions in income",
         "tFr": "Banques — éléments à inclure dans le revenu",
@@ -19588,15 +19957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 183,
+        "id": 190,
         "s": "37.1",
         "c": 1,
-        "x": -442.3,
-        "y": -210.8,
+        "x": -498.9,
+        "y": -293.6,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 37.1",
         "tFr": "",
@@ -19607,15 +19977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 184,
+        "id": 191,
         "s": "62",
         "c": 3,
-        "x": -304.0,
-        "y": 296.6,
+        "x": -423.3,
+        "y": 289.2,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Moving expenses",
         "tFr": "Frais de déménagement",
@@ -19626,15 +19997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 185,
+        "id": 192,
         "s": "80.01",
-        "c": 4,
-        "x": -35.4,
-        "y": -386.1,
+        "c": 3,
+        "x": -338.7,
+        "y": 333.6,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19645,15 +20017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 186,
+        "id": 193,
         "s": "94.1",
         "c": 4,
-        "x": 107.1,
-        "y": -403.6,
+        "x": -20.0,
+        "y": -320.5,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Offshore investment fund property",
         "tFr": "Bien d’un fonds de placement non-résident",
@@ -19664,15 +20037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 187,
+        "id": 194,
         "s": "100",
         "c": 4,
-        "x": 15.0,
-        "y": -316.7,
+        "x": -134.9,
+        "y": -395.2,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition of interest in partnership",
         "tFr": "Disposition d’une participation dans une société de personnes",
@@ -19683,15 +20057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 188,
+        "id": 195,
         "s": "105",
         "c": 4,
-        "x": 21.9,
-        "y": -421.0,
+        "x": 8.9,
+        "y": -405.8,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Benefits under trust",
         "tFr": "Avantages provenant de fiducies",
@@ -19702,15 +20077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 189,
+        "id": 196,
         "s": "114",
         "c": 5,
-        "x": 390.0,
-        "y": -150.1,
+        "x": 333.3,
+        "y": -264.7,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Individual resident in Canada for only part of year",
         "tFr": "Particulier résidant au Canada pendant une partie de l’année seulement",
@@ -19721,15 +20097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 190,
+        "id": 197,
         "s": "117.1",
         "c": 5,
-        "x": 424.8,
-        "y": -256.5,
+        "x": 433.2,
+        "y": -236.9,
         "inDeg": 6,
         "tcc": 0,
-        "lean": 2,
+        "lean": 3,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Annual adjustment",
         "tFr": "Ajustement annuel",
@@ -19740,15 +20117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.3
       },
       {
-        "id": 191,
+        "id": 198,
         "s": "122.7",
         "c": 5,
-        "x": 466.4,
-        "y": -143.8,
+        "x": 338.4,
+        "y": -190.8,
         "inDeg": 6,
         "tcc": 0,
-        "lean": 2,
+        "lean": 3,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19759,15 +20137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 12.3
       },
       {
-        "id": 192,
+        "id": 199,
         "s": "125.4",
         "c": 5,
-        "x": 351.0,
-        "y": -201.6,
+        "x": 378.3,
+        "y": -301.0,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19778,15 +20157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 193,
+        "id": 200,
         "s": "125.7",
         "c": 5,
-        "x": 475.5,
-        "y": -230.3,
+        "x": 419.0,
+        "y": -203.8,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19797,15 +20177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 194,
+        "id": 201,
         "s": "127.2",
         "c": 5,
-        "x": 404.3,
-        "y": -129.0,
+        "x": 306.2,
+        "y": -244.2,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Share-purchase tax credit",
         "tFr": "Crédit d’impôt à l’achat d’actions",
@@ -19816,15 +20197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 195,
+        "id": 202,
         "s": "127.4",
         "c": 5,
-        "x": 379.9,
-        "y": -249.3,
+        "x": 434.7,
+        "y": -281.0,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19835,15 +20217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 196,
+        "id": 203,
         "s": "127.49",
         "c": 5,
-        "x": 485.4,
-        "y": -172.8,
+        "x": 354.3,
+        "y": -187.6,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19854,15 +20237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 197,
+        "id": 204,
         "s": "127.51",
         "c": 5,
-        "x": 351.2,
-        "y": -155.1,
+        "x": 339.7,
+        "y": -302.7,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Minimum amount determined",
         "tFr": "Taux de l’impôt minimum",
@@ -19873,15 +20257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 198,
+        "id": 205,
         "s": "133",
         "c": 7,
-        "x": 254.4,
-        "y": 362.5,
+        "x": 388.7,
+        "y": 303.8,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Computation of income",
         "tFr": "Calcul du revenu",
@@ -19892,15 +20277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 199,
+        "id": 206,
         "s": "142.5",
         "c": 7,
-        "x": 342.0,
-        "y": 340.1,
+        "x": 465.4,
+        "y": 324.5,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Income treatment for profits and losses",
         "tFr": "Traitement des bénéfices et pertes",
@@ -19911,15 +20297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 200,
+        "id": 207,
         "s": "143.1",
         "c": 7,
-        "x": 279.6,
-        "y": 411.3,
+        "x": 398.0,
+        "y": 333.0,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19930,15 +20317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 201,
+        "id": 208,
         "s": "147.3",
         "c": 6,
-        "x": 588.1,
-        "y": 114.9,
+        "x": 568.2,
+        "y": -2.0,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfer — money purchase to money purchase, RRSP or RRIF",
         "tFr": "Transfert entre cotisations déterminées ou à un REER ou un FERR",
@@ -19949,15 +20337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 202,
+        "id": 209,
         "s": "155",
-        "c": 7,
-        "x": 247.9,
-        "y": 306.8,
+        "c": 8,
+        "x": 115.3,
+        "y": 405.4,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Farmers and fishermen",
         "tFr": "Agriculteurs et pêcheurs",
@@ -19968,15 +20357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 203,
+        "id": 210,
         "s": "207.5",
         "c": 6,
-        "x": 559.6,
-        "y": 193.5,
+        "x": 606.4,
+        "y": 60.6,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -19987,15 +20377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 204,
+        "id": 211,
         "s": "241",
         "c": 8,
-        "x": -21.5,
-        "y": 406.2,
+        "x": 51.7,
+        "y": 387.5,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provision of information",
         "tFr": "Communication de renseignements",
@@ -20006,15 +20397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 205,
+        "id": 212,
         "s": "251.2",
-        "c": 9,
-        "x": 150.3,
-        "y": 129.7,
+        "c": 10,
+        "x": 164.2,
+        "y": 97.7,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20025,15 +20417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 206,
+        "id": 213,
         "s": "260",
-        "c": 9,
-        "x": 133.7,
-        "y": 78.4,
+        "c": 10,
+        "x": 151.8,
+        "y": 53.3,
         "inDeg": 6,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20044,34 +20437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 10.1
       },
       {
-        "id": 207,
-        "s": "9",
-        "c": 1,
-        "x": -529.6,
-        "y": -268.6,
-        "inDeg": 5,
-        "tcc": 0,
-        "lean": 1,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Income",
-        "tFr": "Revenu",
-        "part": "PART I — Income Tax",
-        "lidEn": "280415",
-        "snipEn": "9(1)Subject to this Part, a taxpayer’s income for a taxation year from a business or property is the taxpayer’s profit from that business or property for the year.(2)Subject to section 31, a taxpayer’s loss for",
-        "snipFr": "9(1)Sous réserve des autres dispositions de la présente partie, le revenu qu’un contribuable tire d’une entreprise ou d’un bien pour une année d’imposition est le bénéfice qu’il en tire pour cette année.(2)Sous",
-        "r": 9.6
-      },
-      {
-        "id": 208,
+        "id": 214,
         "s": "18.1",
         "c": 1,
-        "x": -412.0,
-        "y": -274.4,
+        "x": -420.4,
+        "y": -221.6,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20082,15 +20457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 209,
+        "id": 215,
         "s": "24",
         "c": 1,
-        "x": -486.6,
-        "y": -199.0,
+        "x": -542.0,
+        "y": -244.6,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 24",
         "tFr": "",
@@ -20101,15 +20477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 210,
+        "id": 216,
         "s": "34",
         "c": 1,
-        "x": -494.9,
-        "y": -295.0,
+        "x": -428.3,
+        "y": -322.6,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 34",
         "tFr": "",
@@ -20120,15 +20497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 211,
+        "id": 217,
         "s": "44",
         "c": 2,
-        "x": -535.8,
-        "y": 37.5,
+        "x": -550.7,
+        "y": 12.2,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exchanges of property",
         "tFr": "Échanges de biens",
@@ -20139,15 +20517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 212,
+        "id": 218,
         "s": "56.1",
         "c": 3,
-        "x": -339.7,
-        "y": 387.4,
+        "x": -418.0,
+        "y": 359.1,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Support",
         "tFr": "Pension alimentaire",
@@ -20158,15 +20537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 213,
+        "id": 219,
         "s": "60.03",
         "c": 3,
-        "x": -379.5,
-        "y": 289.6,
+        "x": -373.0,
+        "y": 280.6,
         "inDeg": 5,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20177,15 +20557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 214,
+        "id": 220,
         "s": "66.8",
         "c": 3,
-        "x": -294.5,
-        "y": 337.1,
+        "x": -359.3,
+        "y": 363.1,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Resource expenses of limited partner",
         "tFr": "Frais relatifs à des ressources d’un commanditaire",
@@ -20196,15 +20577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 215,
+        "id": 221,
         "s": "75",
         "c": 3,
-        "x": -381.7,
-        "y": 357.7,
+        "x": -438.8,
+        "y": 313.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Trusts",
         "tFr": "Fiducies",
@@ -20215,15 +20597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 216,
+        "id": 222,
         "s": "80.04",
-        "c": 4,
-        "x": 107.9,
-        "y": -336.2,
+        "c": 3,
+        "x": -327.9,
+        "y": 301.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20234,15 +20617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 217,
+        "id": 223,
         "s": "110.5",
         "c": 5,
-        "x": 441.0,
-        "y": -239.6,
+        "x": 451.4,
+        "y": -222.3,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Additions for foreign tax deductions",
         "tFr": "Ajout concernant la déduction pour impôt étranger",
@@ -20253,15 +20637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 218,
+        "id": 224,
         "s": "110.62",
         "c": 5,
-        "x": 445.2,
-        "y": -146.9,
+        "x": 331.0,
+        "y": -209.3,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction for qualifying cooperative conversion — conditions",
         "tFr": "Déduction pour la conversion admissible de coopérative — conditions",
@@ -20272,15 +20657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 219,
+        "id": 225,
         "s": "118.6",
         "c": 5,
-        "x": 352.6,
-        "y": -224.6,
+        "x": 395.8,
+        "y": -287.9,
         "inDeg": 5,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20291,15 +20677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 220,
+        "id": 226,
         "s": "118.8",
         "c": 5,
-        "x": 487.9,
-        "y": -208.2,
+        "x": 409.8,
+        "y": -186.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfer of unused credits to spouse or common-law partner",
         "tFr": "Transfert à l’époux ou au conjoint de fait de certains crédits d’impôt inutilisés",
@@ -20310,16 +20697,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 221,
+        "id": 227,
         "s": "122.5",
         "c": 5,
-        "x": 372.5,
-        "y": -125.7,
+        "x": 312.1,
+        "y": -269.5,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=1377808): Notwithstanding subsection (3.002), if an eligible individual is a shared-custody parent (within the mean",
         "tEn": "Definitions",
         "tFr": "Définitions",
         "part": "PART I — Income Tax",
@@ -20329,15 +20717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 222,
+        "id": 228,
         "s": "123.3",
         "c": 5,
-        "x": 406.8,
-        "y": -248.7,
+        "x": 448.1,
+        "y": -256.9,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Refundable tax — CCPC or substantive CCPC",
         "tFr": "Impôt remboursable — SPCC ou SPCC en substance",
@@ -20348,15 +20737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 223,
+        "id": 229,
         "s": "125.3",
         "c": 5,
-        "x": 479.7,
-        "y": -152.3,
+        "x": 345.0,
+        "y": -164.7,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction of Part I.3 tax",
         "tFr": "Déduction de l’impôt de la partie I.3",
@@ -20367,15 +20757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 224,
+        "id": 230,
         "s": "127.3",
         "c": 5,
-        "x": 354.6,
-        "y": -179.8,
+        "x": 364.7,
+        "y": -302.7,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Scientific research and experimental development tax credit",
         "tFr": "Crédit d’impôt pour des activités de recherche scientifique et de développement expérimental",
@@ -20386,15 +20777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 225,
+        "id": 231,
         "s": "132.2",
         "c": 7,
-        "x": 333.0,
-        "y": 373.9,
+        "x": 406.5,
+        "y": 293.3,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions re qualifying exchange of mutual funds",
         "tFr": "Définitions — échange admissible de fonds communs de placement",
@@ -20405,16 +20797,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 226,
+        "id": 232,
         "s": "137.1",
         "c": 7,
-        "x": 251.3,
-        "y": 377.1,
+        "x": 450.9,
+        "y": 343.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=303697): the cost amount to the corporation of its investment property was at least 50% of the cost amount to it o",
         "tEn": "Amounts included in income of deposit insurance corporation",
         "tFr": "Somme incluse dans le revenu d’une compagnie d’assurance-dépôts",
         "part": "PART I — Income Tax",
@@ -20424,15 +20817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 227,
+        "id": 233,
         "s": "145",
-        "c": 6,
-        "x": 520.8,
-        "y": 102.4,
+        "c": 7,
+        "x": 379.4,
+        "y": 334.5,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20443,15 +20837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 228,
+        "id": 234,
         "s": "157",
-        "c": 7,
-        "x": 314.2,
-        "y": 325.7,
+        "c": 8,
+        "x": 122.5,
+        "y": 355.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Payment by corporation",
         "tFr": "Versements par les sociétés",
@@ -20462,34 +20857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 229,
-        "s": "163",
-        "c": 7,
-        "x": 299.8,
-        "y": 400.8,
-        "inDeg": 5,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
-        "tEn": "Repeated failure to report income",
-        "tFr": "Omission répétée de déclarer un revenu",
-        "part": "PART I — Income Tax",
-        "lidEn": "309944",
-        "snipEn": "163(1)Every person is liable to a penalty who(a)fails to report an amount, equal to or greater than $500, required to be included in computing the person’s income in a return filed under section 150 for a taxat",
-        "snipFr": "163(1)Est passible d’une pénalité toute personne qui, à la fois :a)ne déclare pas un montant, égal ou supérieur à 500 $, à inclure dans le calcul de son revenu dans une déclaration produite conformément à l’art",
-        "r": 9.6
-      },
-      {
-        "id": 230,
+        "id": 235,
         "s": "163.2",
-        "c": 7,
-        "x": 250.1,
-        "y": 351.5,
+        "c": 8,
+        "x": 92.6,
+        "y": 444.4,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20500,15 +20877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 231,
+        "id": 236,
         "s": "168",
-        "c": 7,
-        "x": 337.8,
-        "y": 357.9,
+        "c": 8,
+        "x": 47.3,
+        "y": 345.9,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Notice of intention to revoke registration",
         "tFr": "Avis d’intention de révoquer l’enregistrement",
@@ -20519,15 +20897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 232,
+        "id": 237,
         "s": "172",
-        "c": 7,
-        "x": 259.0,
-        "y": 404.3,
+        "c": 8,
+        "x": 123.0,
+        "y": 385.5,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Appeal from refusal to register, revocation of registration, etc.",
         "tFr": "Appel relatif à un refus d’enregistrement, à une révocation d’enregistrement, etc.",
@@ -20538,15 +20917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 233,
+        "id": 238,
         "s": "181",
         "c": 7,
-        "x": 283.6,
-        "y": 317.2,
+        "x": 461.5,
+        "y": 300.6,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20557,15 +20937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 234,
+        "id": 239,
         "s": "188.1",
         "c": 7,
-        "x": 330.1,
-        "y": 394.2,
+        "x": 415.7,
+        "y": 366.1,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Penalty — carrying on business",
         "tFr": "Pénalités — activités d’entreprise",
@@ -20576,15 +20957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 235,
+        "id": 240,
         "s": "191",
         "c": 7,
-        "x": 231.4,
-        "y": 400.6,
+        "x": 389.3,
+        "y": 290.5,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20595,15 +20977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 236,
+        "id": 241,
         "s": "194",
         "c": 7,
-        "x": 318.8,
-        "y": 345.3,
+        "x": 464.0,
+        "y": 347.2,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Corporation to pay tax",
         "tFr": "Impôt payable par une société",
@@ -20614,15 +20997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 237,
+        "id": 242,
         "s": "207.05",
         "c": 6,
-        "x": 608.8,
-        "y": 143.4,
+        "x": 535.0,
+        "y": 38.4,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable in respect of advantage",
         "tFr": "Impôt à payer relativement à un avantage",
@@ -20633,15 +21017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 238,
+        "id": 243,
         "s": "212.1",
         "c": 7,
-        "x": 288.7,
-        "y": 418.6,
+        "x": 365.9,
+        "y": 350.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-arm’s length sales of shares by non-residents",
         "tFr": "Non-résidents avec lien de dépendance — vente d’actions",
@@ -20652,15 +21037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 239,
+        "id": 244,
         "s": "214",
         "c": 7,
-        "x": 242.9,
-        "y": 338.4,
+        "x": 425.4,
+        "y": 290.7,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "No deductions",
         "tFr": "Aucune déduction",
@@ -20671,15 +21057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 240,
+        "id": 245,
         "s": "223",
-        "c": 7,
-        "x": 354.1,
-        "y": 375.1,
+        "c": 8,
+        "x": 43.4,
+        "y": 406.1,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Sens de",
@@ -20690,15 +21077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 241,
+        "id": 246,
         "s": "231",
         "c": 8,
-        "x": -35.4,
-        "y": 359.2,
+        "x": 100.5,
+        "y": 330.0,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -20709,15 +21097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 242,
+        "id": 247,
         "s": "249.1",
-        "c": 9,
-        "x": 175.9,
-        "y": 106.8,
+        "c": 10,
+        "x": 193.2,
+        "y": 82.7,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -20728,15 +21117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 243,
+        "id": 248,
         "s": "252",
-        "c": 9,
-        "x": 117.7,
-        "y": 112.7,
+        "c": 10,
+        "x": 130.0,
+        "y": 87.3,
         "inDeg": 5,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Extended meaning of",
         "tFr": "Extension du sens d’",
@@ -20747,53 +21137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.6
       },
       {
-        "id": 244,
-        "s": "1",
-        "c": 0,
-        "x": 8.8,
-        "y": -18.3,
-        "inDeg": 4,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Short Title",
-        "tFr": "Titre abrégé",
-        "part": "Short Title",
-        "lidEn": "279728",
-        "snipEn": "1This Act may be cited as the Income Tax Act.",
-        "snipFr": "1Loi de l’impôt sur le revenu.",
-        "r": 9.1
-      },
-      {
-        "id": 245,
-        "s": "16",
-        "c": 1,
-        "x": -413.0,
-        "y": -223.0,
-        "inDeg": 4,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Income and capital combined",
-        "tFr": "Revenu et capital réunis",
-        "part": "PART I — Income Tax",
-        "lidEn": "281686",
-        "snipEn": "16(1)Where, under a contract or other arrangement, an amount can reasonably be regarded as being in part interest or other amount of an income nature and in part an amount of a capital nature, the following rul",
-        "snipFr": "16(1)Les règles suivantes s’appliquent dans le cas où, selon un contrat ou un autre arrangement, il est raisonnable de considérer un montant en partie comme des intérêts ou comme un autre montant ayant un carac",
-        "r": 9.1
-      },
-      {
-        "id": 246,
+        "id": 249,
         "s": "17.1",
         "c": 1,
-        "x": -527.0,
-        "y": -234.1,
+        "x": -475.1,
+        "y": -153.2,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed interest income — sections 15 and 212.3",
         "tFr": "Revenu d’intérêts réputé — articles 15 et 212.3",
@@ -20804,15 +21157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 247,
+        "id": 250,
         "s": "19.1",
         "c": 1,
-        "x": -428.4,
-        "y": -293.5,
+        "x": -547.1,
+        "y": -318.5,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Limitation re advertising expense on broadcasting undertaking",
         "tFr": "Limitation des frais de publicité des entreprises de radiodiffusion",
@@ -20823,15 +21177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 248,
+        "id": 251,
         "s": "31",
         "c": 1,
-        "x": -453.9,
-        "y": -172.4,
+        "x": -379.6,
+        "y": -255.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Restricted farm loss",
         "tFr": "Perte agricole restreinte",
@@ -20842,15 +21197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 249,
+        "id": 252,
         "s": "34.1",
         "c": 1,
-        "x": -533.3,
-        "y": -289.9,
+        "x": -540.3,
+        "y": -185.4,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Additional Business Income",
         "tFr": "Revenu d’entreprise supplémentaire",
@@ -20861,15 +21217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 250,
+        "id": 253,
         "s": "50",
         "c": 2,
-        "x": -546.3,
-        "y": 129.0,
+        "x": -560.8,
+        "y": 103.8,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Debts established to be bad debts and shares of bankrupt corporation",
         "tFr": "Créances reconnues comme irrécouvrables et actions d’une société en faillite",
@@ -20880,15 +21237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 251,
+        "id": 254,
         "s": "52",
         "c": 2,
-        "x": -600.0,
-        "y": 51.0,
+        "x": -614.3,
+        "y": 25.9,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Cost of certain property the value of which included in income",
         "tFr": "Coût de certains biens dont la valeur est incluse dans le revenu",
@@ -20899,15 +21257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 252,
+        "id": 255,
         "s": "60.011",
         "c": 3,
-        "x": -332.7,
-        "y": 279.3,
+        "x": -398.2,
+        "y": 384.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Meaning of",
         "tFr": "Définition de",
@@ -20918,15 +21277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 253,
+        "id": 256,
         "s": "78",
         "c": 3,
-        "x": -318.1,
-        "y": 367.0,
+        "x": -406.3,
+        "y": 281.5,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Unpaid amounts",
         "tFr": "Sommes impayées",
@@ -20937,15 +21297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 254,
+        "id": 257,
         "s": "92",
         "c": 4,
-        "x": -18.3,
-        "y": -354.8,
+        "x": -82.7,
+        "y": -326.8,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Adjusted cost base of share of foreign affiliate",
         "tFr": "Prix de base rajusté d’une action d’une société étrangère affiliée",
@@ -20956,15 +21317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 255,
+        "id": 258,
         "s": "93.1",
         "c": 4,
-        "x": 84.8,
-        "y": -434.8,
+        "x": -79.4,
+        "y": -441.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Shares held by partnership",
         "tFr": "Actions détenues par une société de personnes",
@@ -20975,15 +21337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 256,
+        "id": 259,
         "s": "121",
         "c": 5,
-        "x": 473.7,
-        "y": -246.9,
+        "x": 440.0,
+        "y": -199.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction for taxable dividends",
         "tFr": "Déduction pour dividendes imposables",
@@ -20994,15 +21357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 257,
+        "id": 260,
         "s": "125.6",
         "c": 5,
-        "x": 420.2,
-        "y": -124.0,
+        "x": 305.6,
+        "y": -230.9,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21013,15 +21377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 258,
+        "id": 261,
         "s": "132.1",
         "c": 7,
-        "x": 242.6,
-        "y": 389.1,
+        "x": 447.2,
+        "y": 366.2,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amounts designated by mutual fund trust",
         "tFr": "Montants attribués par une fiducie de fonds commun de placement",
@@ -21032,15 +21397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 259,
+        "id": 262,
         "s": "135.1",
         "c": 7,
-        "x": 301.2,
-        "y": 315.1,
+        "x": 374.9,
+        "y": 311.7,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21051,15 +21417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 260,
+        "id": 263,
         "s": "137",
         "c": 7,
-        "x": 322.3,
-        "y": 407.5,
+        "x": 478.2,
+        "y": 317.5,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Payments pursuant to allocations in proportion to borrowing",
         "tFr": "Paiements faits conformément à des répartitions proportionnelles à l’importance des emprunts",
@@ -21070,15 +21437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 261,
+        "id": 264,
         "s": "150.1",
-        "c": 7,
-        "x": 236.1,
-        "y": 361.3,
+        "c": 8,
+        "x": 98.2,
+        "y": 416.3,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Transmission électronique",
@@ -21089,15 +21457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 262,
+        "id": 265,
         "s": "156.1",
-        "c": 7,
-        "x": 346.2,
-        "y": 345.0,
+        "c": 8,
+        "x": 42.7,
+        "y": 368.4,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21108,15 +21477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 263,
+        "id": 266,
         "s": "188",
         "c": 7,
-        "x": 273.6,
-        "y": 428.5,
+        "x": 387.7,
+        "y": 367.7,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed year-end on notice of revocation",
         "tFr": "Fin d’année réputée en cas d’avis de révocation",
@@ -21127,15 +21497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 264,
+        "id": 267,
         "s": "190",
         "c": 7,
-        "x": 267.0,
-        "y": 326.6,
+        "x": 411.2,
+        "y": 274.3,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21146,15 +21517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 265,
+        "id": 268,
         "s": "191.1",
         "c": 7,
-        "x": 347.4,
-        "y": 388.3,
+        "x": 474.5,
+        "y": 360.8,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on taxable dividends",
         "tFr": "Impôt sur les dividendes d’actions privilégiées imposables",
@@ -21165,15 +21537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 266,
+        "id": 269,
         "s": "198",
         "c": 7,
-        "x": 232.4,
-        "y": 378.9,
+        "x": 360.6,
+        "y": 342.7,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on non-qualified investments and use of assets as security",
         "tFr": "Impôt sur les placements non admissibles et utilisation de l’actif comme garantie",
@@ -21184,15 +21557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 267,
+        "id": 270,
         "s": "202",
         "c": 7,
-        "x": 324.6,
-        "y": 332.6,
+        "x": 458.3,
+        "y": 285.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Returns and payment of estimated tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -21203,15 +21577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 268,
+        "id": 271,
         "s": "204.82",
         "c": 6,
-        "x": 525.8,
-        "y": 161.1,
+        "x": 610.0,
+        "y": 10.6,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Recovery of credit",
         "tFr": "Recouvrement du crédit",
@@ -21222,15 +21597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 269,
+        "id": 272,
         "s": "207.6",
         "c": 6,
-        "x": 567.7,
-        "y": 96.5,
+        "x": 574.2,
+        "y": 92.4,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Creation of trust",
         "tFr": "Fiducie réputée constituée",
@@ -21241,15 +21617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 270,
+        "id": 273,
         "s": "210",
         "c": 7,
-        "x": 315.7,
-        "y": 433.7,
+        "x": 417.9,
+        "y": 382.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21260,15 +21637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 271,
+        "id": 274,
         "s": "231.1",
         "c": 8,
-        "x": 1.2,
-        "y": 385.6,
+        "x": 130.8,
+        "y": 364.7,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information gathering",
         "tFr": "Collecte de renseignements",
@@ -21279,15 +21657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 272,
+        "id": 275,
         "s": "237.3",
         "c": 8,
-        "x": -48.1,
-        "y": 388.4,
+        "x": 60.9,
+        "y": 427.0,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21298,15 +21677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 273,
+        "id": 276,
         "s": "247",
-        "c": 8,
-        "x": -6.1,
-        "y": 351.4,
+        "c": 9,
+        "x": -156.2,
+        "y": 220.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21317,15 +21697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 274,
+        "id": 277,
         "s": "283",
-        "c": 9,
-        "x": 165.9,
-        "y": 71.3,
+        "c": 10,
+        "x": 179.2,
+        "y": 50.1,
         "inDeg": 4,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Excluded seller",
         "tFr": "Vendeur exclu",
@@ -21336,35 +21717,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 9.1
       },
       {
-        "id": 275,
-        "s": "11",
-        "c": 1,
-        "x": -409.0,
-        "y": -255.3,
-        "inDeg": 3,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Proprietor of business",
-        "tFr": "Propriétaire d’une entreprise",
-        "part": "PART I — Income Tax",
-        "lidEn": "280528",
-        "snipEn": "11(1)Subject to section 34.1, if an individual is a proprietor of a business, the individual’s income from the business for a taxation year is deemed to be the individual’s income from the business for the fisc",
-        "snipFr": "11(1)Sous réserve de l’article 34.1, le revenu qu’un particulier propriétaire d’une entreprise tire de son entreprise pour une année d’imposition est réputé être le revenu qu’il en tire au cours des exercices d",
-        "r": 8.4
-      },
-      {
-        "id": 276,
+        "id": 278,
         "s": "12.4",
         "c": 1,
-        "x": -519.7,
-        "y": -197.7,
+        "x": -457.7,
+        "y": -336.7,
         "inDeg": 3,
         "tcc": 0,
         "lean": 1,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML malformed_xml_label_tag (lims:id=280795): <Label>(b</Label>",
         "tEn": "Bad debt inclusion",
         "tFr": "Inclusion des créances irrécouvrables",
         "part": "PART I — Income Tax",
@@ -21374,15 +21737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 277,
+        "id": 279,
         "s": "12.5",
         "c": 1,
-        "x": -469.7,
-        "y": -322.9,
+        "x": -421.2,
+        "y": -171.1,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21393,15 +21757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 278,
+        "id": 280,
         "s": "16.1",
         "c": 1,
-        "x": -420.5,
-        "y": -205.4,
+        "x": -565.8,
+        "y": -248.2,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Leasing properties",
         "tFr": "Biens de location",
@@ -21412,15 +21777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 279,
+        "id": 281,
         "s": "18.21",
         "c": 1,
-        "x": -537.0,
-        "y": -251.8,
+        "x": -408.9,
+        "y": -315.1,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Group ratio — definitions",
         "tFr": "Ratio de groupe — définitions",
@@ -21431,15 +21797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 280,
+        "id": 282,
         "s": "20.01",
         "c": 1,
-        "x": -408.2,
-        "y": -295.4,
+        "x": -502.8,
+        "y": -162.6,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "PHSP premiums",
         "tFr": "Primes versées a un régime privé d’assurance-maladie",
@@ -21450,15 +21817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 281,
+        "id": 283,
         "s": "20.2",
         "c": 1,
-        "x": -487.0,
-        "y": -175.5,
+        "x": -520.9,
+        "y": -328.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Interest — authorized foreign bank — interpretation",
         "tFr": "Intérêts — banque étrangère autorisée — définitions",
@@ -21469,15 +21837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 282,
+        "id": 284,
         "s": "30",
         "c": 1,
-        "x": -511.2,
-        "y": -316.6,
+        "x": -384.8,
+        "y": -228.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Improving land for farming",
         "tFr": "Défrichement, nivellement et installation d’un système de drainage",
@@ -21488,15 +21857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 283,
+        "id": 285,
         "s": "35",
         "c": 1,
-        "x": -395.9,
-        "y": -236.0,
+        "x": -555.8,
+        "y": -210.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Prospectors and grubstakers",
         "tFr": "Prospecteurs et commanditaires en prospection",
@@ -21507,15 +21877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 284,
+        "id": 286,
         "s": "43",
         "c": 2,
-        "x": -510.3,
-        "y": 76.0,
+        "x": -525.6,
+        "y": 51.1,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General rule for part dispositions",
         "tFr": "Disposition partielle d’un bien — règle générale",
@@ -21526,15 +21897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 285,
+        "id": 287,
         "s": "45",
         "c": 2,
-        "x": -586.2,
-        "y": 116.9,
+        "x": -601.4,
+        "y": 93.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Property with more than one use",
         "tFr": "Bien affecté à plus d’un usage",
@@ -21545,15 +21917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 286,
+        "id": 288,
         "s": "48",
         "c": 2,
-        "x": -569.1,
-        "y": 28.1,
+        "x": -584.1,
+        "y": 2.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 48",
         "tFr": "",
@@ -21564,15 +21937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 287,
+        "id": 289,
         "s": "56.4",
         "c": 3,
-        "x": -393.7,
-        "y": 321.3,
+        "x": -323.2,
+        "y": 348.6,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21583,15 +21957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 288,
+        "id": 290,
         "s": "60.02",
         "c": 3,
-        "x": -291.2,
-        "y": 305.5,
+        "x": -435.5,
+        "y": 343.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21602,15 +21977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 289,
+        "id": 291,
         "s": "61.4",
         "c": 3,
-        "x": -356.7,
-        "y": 378.3,
+        "x": -342.8,
+        "y": 284.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reserve for debt forgiveness for corporations and others",
         "tFr": "Provision pour remise de dette — sociétés et autres",
@@ -21621,15 +21997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 290,
+        "id": 292,
         "s": "66.3",
         "c": 3,
-        "x": -362.1,
-        "y": 285.6,
+        "x": -364.7,
+        "y": 407.6,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exploration and development shares",
         "tFr": "Actions relatives à l’exploration et à l’aménagement",
@@ -21640,15 +22017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 291,
+        "id": 293,
         "s": "74.4",
         "c": 3,
-        "x": -284.3,
-        "y": 353.9,
+        "x": -434.0,
+        "y": 297.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21659,15 +22037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 292,
+        "id": 294,
         "s": "74.5",
         "c": 3,
-        "x": -396.4,
-        "y": 341.1,
+        "x": -317.4,
+        "y": 325.2,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfers for fair market consideration",
         "tFr": "Transfert avec contrepartie à la juste valeur marchande",
@@ -21678,15 +22057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 293,
+        "id": 295,
         "s": "80.3",
-        "c": 4,
-        "x": 63.3,
-        "y": -292.0,
+        "c": 3,
+        "x": -430.6,
+        "y": 380.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21697,15 +22077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 294,
+        "id": 296,
         "s": "86.1",
         "c": 4,
-        "x": -22.3,
-        "y": -415.3,
+        "x": 11.3,
+        "y": -343.6,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Eligible distribution not included in income",
         "tFr": "Distribution admissible non comprise dans le revenu",
@@ -21716,15 +22097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 295,
+        "id": 297,
         "s": "93.4",
         "c": 4,
-        "x": 111.7,
-        "y": -376.3,
+        "x": -128.9,
+        "y": -359.0,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21735,15 +22117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 296,
+        "id": 298,
         "s": "94.2",
         "c": 4,
-        "x": -9.9,
-        "y": -319.1,
+        "x": -16.2,
+        "y": -432.6,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Investments in non-resident commercial trusts",
         "tFr": "Placements dans des fiducies commerciales non-résidentes",
@@ -21754,15 +22137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 297,
+        "id": 299,
         "s": "98.1",
         "c": 4,
-        "x": 35.5,
-        "y": -440.5,
+        "x": -53.0,
+        "y": -292.2,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Residual interest in partnership",
         "tFr": "Participation résiduelle dans la société de personnes",
@@ -21773,15 +22157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 298,
+        "id": 300,
         "s": "102",
         "c": 4,
-        "x": 93.2,
-        "y": -313.9,
+        "x": -127.4,
+        "y": -415.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -21792,15 +22177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 299,
+        "id": 301,
         "s": "106",
         "c": 4,
-        "x": -37.9,
-        "y": -369.2,
+        "x": 15.4,
+        "y": -384.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Income interest in trust",
         "tFr": "Participation au revenu d’une fiducie",
@@ -21811,15 +22197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 300,
+        "id": 302,
         "s": "107.3",
         "c": 4,
-        "x": 99.1,
-        "y": -419.5,
+        "x": -104.5,
+        "y": -317.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Treatment of beneficiaries under qualifying environmental trusts",
         "tFr": "Régime applicable aux bénéficiaires de fiducies pour l’environnement admissibles",
@@ -21830,15 +22217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 301,
+        "id": 303,
         "s": "114.2",
         "c": 5,
-        "x": 372.3,
-        "y": -232.9,
+        "x": 432.1,
+        "y": -302.3,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deductions in separate returns",
         "tFr": "Déductions dans des déclarations distinctes",
@@ -21849,15 +22237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 302,
+        "id": 304,
         "s": "122.51",
         "c": 5,
-        "x": 492.4,
-        "y": -187.5,
+        "x": 385.5,
+        "y": -168.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21868,15 +22257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 303,
+        "id": 305,
         "s": "122.8",
         "c": 5,
-        "x": 373.5,
-        "y": -154.0,
+        "x": 336.2,
+        "y": -285.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -21887,15 +22277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 304,
+        "id": 306,
         "s": "122.91",
         "c": 5,
-        "x": 435.4,
-        "y": -256.3,
+        "x": 460.6,
+        "y": -232.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Claimed amount",
         "tFr": "Montant demandé",
@@ -21906,15 +22297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 305,
+        "id": 307,
         "s": "123.2",
         "c": 5,
-        "x": 460.8,
-        "y": -130.5,
+        "x": 323.7,
+        "y": -192.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 123.2",
         "tFr": "",
@@ -21925,16 +22317,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 306,
+        "id": 308,
         "s": "125.1",
         "c": 5,
-        "x": 345.3,
-        "y": -209.5,
+        "x": 395.5,
+        "y": -304.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=300243): is the amount, if any, that would, if the definition manufacturing or processing in subsection (3), and i",
         "tEn": "Manufacturing and processing profits deductions",
         "tFr": "Déductions pour bénéfices de fabrication et de transformation",
         "part": "PART I — Income Tax",
@@ -21944,15 +22337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 307,
+        "id": 309,
         "s": "127.52",
         "c": 5,
-        "x": 486.6,
-        "y": -223.4,
+        "x": 422.3,
+        "y": -179.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Adjusted taxable income determined",
         "tFr": "Revenu imposable modifié",
@@ -21963,15 +22357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 308,
+        "id": 310,
         "s": "132.11",
         "c": 7,
-        "x": 227.7,
-        "y": 341.3,
+        "x": 371.0,
+        "y": 285.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxation year of mutual fund trust",
         "tFr": "Année d’imposition d’une fiducie de fonds commun de placement",
@@ -21982,15 +22377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 309,
+        "id": 311,
         "s": "135.2",
         "c": 7,
-        "x": 360.2,
-        "y": 355.5,
+        "x": 480.4,
+        "y": 334.7,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22001,15 +22397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 310,
+        "id": 312,
         "s": "142.3",
         "c": 7,
-        "x": 243.6,
-        "y": 418.4,
+        "x": 370.1,
+        "y": 358.7,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Amounts to be included and deducted",
         "tFr": "Montants à inclure et à déduire",
@@ -22020,15 +22417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 311,
+        "id": 313,
         "s": "146.02",
         "c": 6,
-        "x": 578.3,
-        "y": 169.4,
+        "x": 537.3,
+        "y": 5.4,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22039,15 +22437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 312,
+        "id": 314,
         "s": "148.1",
-        "c": 6,
-        "x": 507.8,
-        "y": 124.9,
+        "c": 7,
+        "x": 435.0,
+        "y": 272.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22058,15 +22457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 313,
+        "id": 315,
         "s": "160",
-        "c": 7,
-        "x": 277.8,
-        "y": 303.6,
+        "c": 8,
+        "x": 65.7,
+        "y": 341.1,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Interpretation",
         "tFr": "Interprétation",
@@ -22077,15 +22477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 314,
+        "id": 316,
         "s": "160.1",
-        "c": 7,
-        "x": 349.8,
-        "y": 401.6,
+        "c": 8,
+        "x": 133.8,
+        "y": 406.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Where excess refunded",
         "tFr": "Remboursement en trop",
@@ -22096,15 +22497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 315,
+        "id": 317,
         "s": "187.2",
         "c": 7,
-        "x": 221.5,
-        "y": 360.9,
+        "x": 461.4,
+        "y": 382.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on dividends on taxable preferred shares",
         "tFr": "Impôt sur les dividendes des actions privilégiées imposables",
@@ -22115,15 +22517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 316,
+        "id": 318,
         "s": "188.2",
         "c": 7,
-        "x": 346.9,
-        "y": 327.9,
+        "x": 361.5,
+        "y": 318.1,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Notice of suspension with assessment",
         "tFr": "Avis de suspension avec cotisation",
@@ -22134,15 +22537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 317,
+        "id": 319,
         "s": "191.2",
         "c": 7,
-        "x": 280.3,
-        "y": 436.2,
+        "x": 474.3,
+        "y": 303.0,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Election",
         "tFr": "Choix",
@@ -22153,15 +22557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 318,
+        "id": 320,
         "s": "191.3",
         "c": 7,
-        "x": 248.6,
-        "y": 312.4,
+        "x": 404.1,
+        "y": 388.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Agreement respecting liability for tax",
         "tFr": "Solidarité conventionnelle",
@@ -22172,15 +22577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 319,
+        "id": 321,
         "s": "197",
         "c": 7,
-        "x": 369.8,
-        "y": 382.4,
+        "x": 387.4,
+        "y": 266.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22191,15 +22597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 320,
+        "id": 322,
         "s": "207.02",
         "c": 6,
-        "x": 607.3,
-        "y": 117.8,
+        "x": 618.7,
+        "y": 48.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable on excess TFSA amount",
         "tFr": "Impôt à payer sur l’excédent CÉLI",
@@ -22210,15 +22617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 321,
+        "id": 323,
         "s": "207.61",
         "c": 6,
-        "x": 541.4,
-        "y": 187.1,
+        "x": 535.5,
+        "y": 63.3,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable on prohibited investment",
         "tFr": "Impôt payable sur les placements interdits",
@@ -22229,15 +22637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 322,
+        "id": 324,
         "s": "207.7",
         "c": 6,
-        "x": 537.7,
-        "y": 97.2,
+        "x": 583.5,
+        "y": -4.0,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable",
         "tFr": "Impôt payable",
@@ -22248,15 +22657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 323,
+        "id": 325,
         "s": "210.2",
         "c": 7,
-        "x": 229.3,
-        "y": 403.1,
+        "x": 490.0,
+        "y": 355.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on income of trust",
         "tFr": "Impôt payable par les fiducies",
@@ -22267,15 +22677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 324,
+        "id": 326,
         "s": "211.92",
         "c": 7,
-        "x": 309.4,
-        "y": 306.0,
+        "x": 348.1,
+        "y": 355.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22286,15 +22697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 325,
+        "id": 327,
         "s": "216",
         "c": 7,
-        "x": 326.1,
-        "y": 426.2,
+        "x": 448.5,
+        "y": 276.7,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Alternatives re rents and timber royalties",
         "tFr": "Choix relatif aux loyers et redevances forestières",
@@ -22305,15 +22717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 326,
+        "id": 328,
         "s": "218.3",
         "c": 7,
-        "x": 223.6,
-        "y": 343.3,
+        "x": 442.1,
+        "y": 386.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22324,15 +22737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 327,
+        "id": 329,
         "s": "219.1",
         "c": 7,
-        "x": 369.4,
-        "y": 339.6,
+        "x": 355.4,
+        "y": 293.9,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Corporate emigration",
         "tFr": "Société quittant le Canada",
@@ -22343,15 +22757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 328,
+        "id": 330,
         "s": "220",
-        "c": 7,
-        "x": 260.6,
-        "y": 424.5,
+        "c": 8,
+        "x": 36.3,
+        "y": 398.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Minister’s duty",
         "tFr": "Fonctions du ministre",
@@ -22362,15 +22777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 329,
+        "id": 331,
         "s": "232",
         "c": 8,
-        "x": -9.2,
-        "y": 421.6,
+        "x": 110.3,
+        "y": 349.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22381,15 +22797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 330,
+        "id": 332,
         "s": "233.8",
         "c": 8,
-        "x": -53.9,
-        "y": 360.6,
+        "x": 106.0,
+        "y": 462.2,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Country-by-country report — definitions",
         "tFr": "Déclaration pays par pays — définitions",
@@ -22400,15 +22817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 331,
+        "id": 333,
         "s": "249",
-        "c": 9,
-        "x": 160.3,
-        "y": 144.3,
+        "c": 10,
+        "x": 176.8,
+        "y": 113.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Sens de",
@@ -22419,15 +22837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 332,
+        "id": 334,
         "s": "254",
-        "c": 9,
-        "x": 114.0,
-        "y": 81.2,
+        "c": 10,
+        "x": 128.8,
+        "y": 58.6,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Contract under pension plan",
         "tFr": "Contrat conclu en vertu d’un régime de pension",
@@ -22438,15 +22857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 333,
+        "id": 335,
         "s": "261",
-        "c": 9,
-        "x": 189.5,
-        "y": 93.6,
+        "c": 10,
+        "x": 205.9,
+        "y": 68.5,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22457,15 +22877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 334,
+        "id": 336,
         "s": "284",
-        "c": 9,
-        "x": 123.5,
-        "y": 125.8,
+        "c": 10,
+        "x": 137.8,
+        "y": 113.8,
         "inDeg": 3,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Seller information – individual",
         "tFr": "Données sur les vendeurs – non entités",
@@ -22476,15 +22897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 8.4
       },
       {
-        "id": 335,
+        "id": 337,
         "s": "12.7",
         "c": 1,
-        "x": -536.4,
-        "y": -214.8,
+        "x": -454.9,
+        "y": -315.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Hybrid mismatch arrangements — definitions",
         "tFr": "Dispositifs hybrides — définitions",
@@ -22495,15 +22917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 336,
+        "id": 338,
         "s": "20.1",
         "c": 1,
-        "x": -443.5,
-        "y": -319.9,
+        "x": -434.2,
+        "y": -184.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Borrowed money used to earn income from property",
         "tFr": "Argent emprunté pour tirer un revenu d’un bien",
@@ -22514,15 +22937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 337,
+        "id": 339,
         "s": "22",
         "c": 1,
-        "x": -435.2,
-        "y": -180.7,
+        "x": -564.4,
+        "y": -269.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Sale of accounts receivable",
         "tFr": "Vente de créances",
@@ -22533,15 +22957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 338,
+        "id": 340,
         "s": "32.1",
         "c": 1,
-        "x": -548.4,
-        "y": -278.1,
+        "x": -381.0,
+        "y": -273.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Employee benefit plan deductions",
         "tFr": "Déductions relatives à un régime de prestations aux employés",
@@ -22552,15 +22977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 339,
+        "id": 341,
         "s": "33.1",
         "c": 1,
-        "x": -390.8,
-        "y": -265.8,
+        "x": -521.6,
+        "y": -185.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 33.1",
         "tFr": "",
@@ -22571,15 +22997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 340,
+        "id": 342,
         "s": "44.1",
         "c": 2,
-        "x": -518.9,
-        "y": 106.4,
+        "x": -534.3,
+        "y": 81.4,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22590,15 +23017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 341,
+        "id": 343,
         "s": "47",
         "c": 2,
-        "x": -616.0,
-        "y": 80.1,
+        "x": -630.8,
+        "y": 54.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Identical properties",
         "tFr": "Biens identiques",
@@ -22609,15 +23037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 342,
+        "id": 344,
         "s": "48.1",
         "c": 2,
-        "x": -517.6,
-        "y": 43.5,
+        "x": -532.6,
+        "y": 18.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Gain when small business corporation becomes public",
         "tFr": "Gain lorsqu’une société exploitant une petite entreprise devient une société publique",
@@ -22628,15 +23057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 343,
+        "id": 345,
         "s": "56.3",
         "c": 3,
-        "x": -306.0,
-        "y": 282.7,
+        "x": -379.7,
+        "y": 261.9,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reserve claimed for debt forgiveness",
         "tFr": "Provision pour remise de dette — contribuables",
@@ -22647,16 +23077,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 344,
+        "id": 346,
         "s": "59.1",
         "c": 3,
-        "x": -329.2,
-        "y": 404.1,
+        "x": -337.5,
+        "y": 368.4,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=286568): any Canadian exploration expense, Canadian development expense or Canadian oil and gas property expense m",
         "tEn": "Involuntary disposition of resource property",
         "tFr": "Disposition involontaire d’un avoir minier",
         "part": "PART I — Income Tax",
@@ -22666,15 +23097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 345,
+        "id": 347,
         "s": "60.1",
         "c": 3,
-        "x": -395.9,
-        "y": 287.6,
+        "x": -441.3,
+        "y": 326.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Support",
         "tFr": "Pension alimentaire",
@@ -22685,15 +23117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 346,
+        "id": 348,
         "s": "61.1",
         "c": 3,
-        "x": -278.6,
-        "y": 329.0,
+        "x": -312.7,
+        "y": 283.4,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Where income-averaging annuity contract ceases to be such",
         "tFr": "Cessation d’un contrat de rente à versements invariables",
@@ -22704,15 +23137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 347,
+        "id": 349,
         "s": "61.2",
         "c": 3,
-        "x": -388.4,
-        "y": 380.3,
+        "x": -406.0,
+        "y": 403.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reserve for debt forgiveness for resident individuals",
         "tFr": "Provision pour remise de dette — particuliers résidant au Canada",
@@ -22723,15 +23157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 348,
+        "id": 350,
         "s": "66.5",
         "c": 3,
-        "x": -340.0,
-        "y": 258.2,
+        "x": -418.7,
+        "y": 264.8,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deduction from income",
         "tFr": "Déduction dans le calcul du revenu",
@@ -22742,15 +23177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 349,
+        "id": 351,
         "s": "67.2",
         "c": 3,
-        "x": -289.9,
-        "y": 381.0,
+        "x": -302.0,
+        "y": 353.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Interest on money borrowed for certain vehicles",
         "tFr": "Intérêts sur l’argent emprunté pour certaines voitures",
@@ -22761,15 +23197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 350,
+        "id": 352,
         "s": "67.5",
         "c": 3,
-        "x": -412.5,
-        "y": 329.2,
+        "x": -433.9,
+        "y": 358.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-deductibility of illegal payments",
         "tFr": "Non-déductibilité des paiements illégaux",
@@ -22780,15 +23217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 351,
+        "id": 353,
         "s": "74.2",
         "c": 3,
-        "x": -279.9,
-        "y": 287.6,
+        "x": -357.9,
+        "y": 272.9,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Gain or loss deemed that of lender or transferor",
         "tFr": "Gain ou perte réputé du prêteur ou de l’auteur du transfert",
@@ -22799,15 +23237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 352,
+        "id": 354,
         "s": "79.1",
         "c": 3,
-        "x": -359.3,
-        "y": 399.5,
+        "x": -349.4,
+        "y": 380.8,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22818,15 +23257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 353,
+        "id": 355,
         "s": "99",
         "c": 4,
-        "x": 11.8,
-        "y": -294.2,
+        "x": -63.0,
+        "y": -448.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Fiscal period of terminated partnership",
         "tFr": "Exercice d’une société de personnes ayant cessé d’exister",
@@ -22837,15 +23277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 354,
+        "id": 356,
         "s": "118.06",
         "c": 5,
-        "x": 387.7,
-        "y": -127.7,
+        "x": 314.6,
+        "y": -255.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -22856,15 +23297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 355,
+        "id": 357,
         "s": "120.1",
         "c": 5,
-        "x": 389.5,
-        "y": -258.2,
+        "x": 448.3,
+        "y": -270.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 120.1",
         "tFr": "",
@@ -22875,15 +23317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 356,
+        "id": 358,
         "s": "122.72",
         "c": 5,
-        "x": 498.9,
-        "y": -159.6,
+        "x": 355.8,
+        "y": -150.3,
         "inDeg": 2,
         "tcc": 0,
-        "lean": 2,
+        "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Advance payment",
         "tFr": "Paiement anticipé",
@@ -22891,18 +23334,19 @@ window.CANTAX_ATLAS_DATA = {
         "lidEn": "1416075",
         "snipEn": "122.72(1)Subject to subsection (5), an individual in relation to a month specified for a taxation year who is an eligible individual for the preceding taxation year who files a return of income for the precedin",
         "snipFr": "122.72(1)Sous réserve du paragraphe (5), le particulier par rapport à un mois déterminé d’une année d’imposition qui est un particulier admissible pour l’année d’imposition antérieure et qui produit une déclara",
-        "r": 9.7
+        "r": 7.5
       },
       {
-        "id": 357,
+        "id": 359,
         "s": "125.5",
         "c": 5,
-        "x": 346.6,
-        "y": -165.7,
+        "x": 347.8,
+        "y": -309.3,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -22913,15 +23357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 358,
+        "id": 360,
         "s": "127.54",
         "c": 5,
-        "x": 455.8,
-        "y": -242.6,
+        "x": 450.4,
+        "y": -210.3,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions applicables au crédit spécial pour impôts étrangers",
@@ -22932,15 +23377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 359,
+        "id": 361,
         "s": "142",
         "c": 7,
-        "x": 273.0,
-        "y": 310.4,
+        "x": 488.3,
+        "y": 315.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 142",
         "tFr": "",
@@ -22951,15 +23397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 360,
+        "id": 362,
         "s": "149.2",
         "c": 7,
-        "x": 359.3,
-        "y": 409.8,
+        "x": 374.2,
+        "y": 384.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Material and insignificant interests",
         "tFr": "Participations notables et négligeables",
@@ -22970,15 +23417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 361,
+        "id": 363,
         "s": "158",
-        "c": 7,
-        "x": 219.5,
-        "y": 384.3,
+        "c": 8,
+        "x": 34.8,
+        "y": 348.4,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Payment of remainder",
         "tFr": "Paiement du solde",
@@ -22989,15 +23437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 362,
+        "id": 364,
         "s": "159",
-        "c": 7,
-        "x": 336.3,
-        "y": 323.6,
+        "c": 8,
+        "x": 143.6,
+        "y": 381.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Person acting for another",
         "tFr": "Personne agissant pour le compte d’autrui",
@@ -23008,15 +23457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 363,
+        "id": 365,
         "s": "163.1",
-        "c": 7,
-        "x": 299.3,
-        "y": 428.6,
+        "c": 8,
+        "x": 49.2,
+        "y": 417.4,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Penalty for late or deficient instalments",
         "tFr": "Acomptes provisionnels en retard ou insuffisants",
@@ -23027,15 +23477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 364,
+        "id": 366,
         "s": "181.5",
         "c": 7,
-        "x": 228.9,
-        "y": 332.6,
+        "x": 420.3,
+        "y": 267.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Capital deduction",
         "tFr": "Abattement de capital",
@@ -23046,15 +23497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 365,
+        "id": 367,
         "s": "187",
         "c": 7,
-        "x": 357.8,
-        "y": 371.1,
+        "x": 467.5,
+        "y": 374.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information return",
         "tFr": "Déclaration de renseignements",
@@ -23065,15 +23517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 366,
+        "id": 368,
         "s": "189",
         "c": 7,
-        "x": 237.6,
-        "y": 418.5,
+        "x": 352.2,
+        "y": 329.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax regarding non-qualified investment",
         "tFr": "Impôt : placements non admissibles",
@@ -23084,15 +23537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 367,
+        "id": 369,
         "s": "190.14",
         "c": 7,
-        "x": 288.3,
-        "y": 300.1,
+        "x": 479.3,
+        "y": 284.3,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Investment in related institutions",
         "tFr": "Placement dans des institutions liées",
@@ -23103,15 +23557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 368,
+        "id": 370,
         "s": "191.5",
         "c": 7,
-        "x": 346.7,
-        "y": 415.3,
+        "x": 411.1,
+        "y": 407.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition",
         "tFr": "Définition",
@@ -23122,15 +23577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 369,
+        "id": 371,
         "s": "193",
         "c": 7,
-        "x": 206.1,
-        "y": 360.4,
+        "x": 376.2,
+        "y": 273.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Corporation to file return",
         "tFr": "Production d’une déclaration",
@@ -23141,15 +23597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 370,
+        "id": 372,
         "s": "204.2",
         "c": 6,
-        "x": 609.9,
-        "y": 160.3,
+        "x": 598.2,
+        "y": 77.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Excédent au titre des REER",
@@ -23160,15 +23617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 371,
+        "id": 373,
         "s": "204.4",
         "c": 6,
-        "x": 508.6,
-        "y": 151.3,
+        "x": 519.1,
+        "y": 27.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -23179,15 +23637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 372,
+        "id": 374,
         "s": "204.8",
         "c": 6,
-        "x": 596.0,
-        "y": 95.6,
+        "x": 623.9,
+        "y": 17.0,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23198,15 +23657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 373,
+        "id": 375,
         "s": "204.83",
         "c": 6,
-        "x": 577.6,
-        "y": 210.9,
+        "x": 559.3,
+        "y": 84.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Refunds for federally registered LSVCCs",
         "tFr": "Remboursements aux sociétés à capital de risque de travailleurs sous régime fédéral",
@@ -23217,15 +23677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 374,
+        "id": 376,
         "s": "204.85",
         "c": 6,
-        "x": 509.7,
-        "y": 111.3,
+        "x": 552.5,
+        "y": -2.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Dissolution of federally registered LSVCCs",
         "tFr": "Dissolution de sociétés à capital de risque de travailleurs sous régime fédéral",
@@ -23236,15 +23697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 375,
+        "id": 377,
         "s": "204.9",
         "c": 6,
-        "x": 616.6,
-        "y": 130.2,
+        "x": 631.3,
+        "y": 63.0,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23255,15 +23717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 376,
+        "id": 378,
         "s": "207.021",
         "c": 6,
-        "x": 518.5,
-        "y": 177.8,
+        "x": 523.3,
+        "y": 53.3,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable on excess FHSA amount",
         "tFr": "Impôt à payer sur l’excédent de CELIAPP",
@@ -23274,15 +23737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 377,
+        "id": 379,
         "s": "207.04",
         "c": 6,
-        "x": 562.0,
-        "y": 74.7,
+        "x": 610.8,
+        "y": -8.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable on prohibited or non-qualified investment",
         "tFr": "Impôt à payer sur les placements interdits ou non admissibles",
@@ -23293,15 +23757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 378,
+        "id": 380,
         "s": "207.06",
         "c": 6,
-        "x": 604.9,
-        "y": 185.2,
+        "x": 582.5,
+        "y": 110.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Waiver of tax payable",
         "tFr": "Renonciation",
@@ -23312,15 +23777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 379,
+        "id": 381,
         "s": "207.31",
         "c": 6,
-        "x": 503.1,
-        "y": 137.7,
+        "x": 519.2,
+        "y": 0.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Ecological gift — tax payable",
         "tFr": "Don de biens écosensibles — impôt payable",
@@ -23331,15 +23797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 380,
+        "id": 382,
         "s": "209",
         "c": 7,
-        "x": 350.9,
-        "y": 336.3,
+        "x": 490.1,
+        "y": 342.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23350,15 +23817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 381,
+        "id": 383,
         "s": "210.3",
         "c": 7,
-        "x": 271.5,
-        "y": 442.0,
+        "x": 351.1,
+        "y": 365.1,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Where no designated beneficiaries",
         "tFr": "Exemption sur attestation",
@@ -23369,15 +23837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 382,
+        "id": 384,
         "s": "211.8",
         "c": 7,
-        "x": 247.7,
-        "y": 294.6,
+        "x": 443.7,
+        "y": 261.4,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition of approved share",
         "tFr": "Disposition d’une action approuvée",
@@ -23388,15 +23857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 383,
+        "id": 385,
         "s": "216.1",
         "c": 7,
-        "x": 363.1,
-        "y": 391.5,
+        "x": 451.2,
+        "y": 399.0,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Alternative re: acting services",
         "tFr": "Services d’acteur",
@@ -23407,15 +23877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 384,
+        "id": 386,
         "s": "221",
-        "c": 7,
-        "x": 214.2,
-        "y": 407.5,
+        "c": 8,
+        "x": 86.0,
+        "y": 336.9,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Regulations",
         "tFr": "Règlements",
@@ -23426,15 +23897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 385,
+        "id": 387,
         "s": "224",
-        "c": 7,
-        "x": 320.9,
-        "y": 307.2,
+        "c": 8,
+        "x": 127.3,
+        "y": 427.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Garnishment",
         "tFr": "Saisie-arrêt",
@@ -23445,15 +23917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 386,
+        "id": 388,
         "s": "225",
-        "c": 7,
-        "x": 324.4,
-        "y": 446.4,
+        "c": 8,
+        "x": 35.8,
+        "y": 381.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Seizure of goods, chattels or movable property",
         "tFr": "Saisie de biens meubles ou personnels",
@@ -23464,15 +23937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 387,
+        "id": 389,
         "s": "227.1",
-        "c": 7,
-        "x": 205.7,
-        "y": 336.8,
+        "c": 8,
+        "x": 138.7,
+        "y": 352.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Liability of directors for failure to deduct",
         "tFr": "Responsabilité des administrateurs pour défaut d’effectuer les retenues",
@@ -23483,15 +23957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 388,
+        "id": 390,
         "s": "231.2",
         "c": 8,
-        "x": 17.7,
-        "y": 375.2,
+        "x": 77.7,
+        "y": 439.9,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Requirement to provide documents or information",
         "tFr": "Production de documents ou fourniture de renseignements",
@@ -23502,15 +23977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 389,
+        "id": 391,
         "s": "233",
         "c": 8,
-        "x": -41.6,
-        "y": 401.1,
+        "x": 53.6,
+        "y": 332.5,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information return",
         "tFr": "Déclaration de renseignements",
@@ -23521,15 +23997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 390,
+        "id": 392,
         "s": "233.1",
         "c": 8,
-        "x": -23.2,
-        "y": 345.0,
+        "x": 138.5,
+        "y": 395.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23540,15 +24017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 391,
+        "id": 393,
         "s": "235",
         "c": 8,
-        "x": 12.8,
-        "y": 401.1,
+        "x": 24.9,
+        "y": 408.7,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Penalty for failing to file corporate returns",
         "tFr": "Pénalité pour non-production de déclaration",
@@ -23559,15 +24037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 392,
+        "id": 394,
         "s": "238",
         "c": 8,
-        "x": -57.2,
-        "y": 377.7,
+        "x": 114.6,
+        "y": 334.6,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Offences and punishment",
         "tFr": "Infractions et peines",
@@ -23578,15 +24057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 393,
+        "id": 395,
         "s": "258",
-        "c": 9,
-        "x": 143.9,
-        "y": 55.8,
+        "c": 10,
+        "x": 157.8,
+        "y": 21.3,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed dividend on term preferred share",
         "tFr": "Montant réputé constituer un dividende sur une action privilégiée à terme",
@@ -23597,15 +24077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 394,
+        "id": 396,
         "s": "264",
-        "c": 9,
-        "x": 181.5,
-        "y": 123.1,
+        "c": 10,
+        "x": 198.5,
+        "y": 99.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Designation of account",
         "tFr": "Désignation de comptes",
@@ -23616,15 +24097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 395,
+        "id": 397,
         "s": "270",
-        "c": 9,
-        "x": 111.4,
-        "y": 97.7,
+        "c": 10,
+        "x": 124.5,
+        "y": 74.0,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23635,15 +24117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 396,
+        "id": 398,
         "s": "271",
-        "c": 9,
-        "x": 181.9,
-        "y": 70.3,
+        "c": 10,
+        "x": 196.6,
+        "y": 45.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General reporting requirements",
         "tFr": "Déclarations — règles générales",
@@ -23654,15 +24137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 397,
+        "id": 399,
         "s": "272",
-        "c": 9,
-        "x": 144.7,
-        "y": 153.4,
+        "c": 10,
+        "x": 166.0,
+        "y": 122.8,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General due diligence rules",
         "tFr": "Diligence raisonnable — règles générales",
@@ -23673,15 +24157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 398,
+        "id": 400,
         "s": "277",
-        "c": 9,
-        "x": 117.6,
-        "y": 64.3,
+        "c": 10,
+        "x": 134.7,
+        "y": 44.2,
         "inDeg": 2,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Special due diligence rules",
         "tFr": "Diligence raisonnable — règles spéciales",
@@ -23692,15 +24177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 7.5
       },
       {
-        "id": 399,
+        "id": 401,
         "s": "18.3",
         "c": 1,
-        "x": -505.5,
-        "y": -194.7,
+        "x": -503.7,
+        "y": -323.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23711,34 +24197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 400,
-        "s": "19",
-        "c": 1,
-        "x": -486.3,
-        "y": -323.1,
-        "inDeg": 1,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Limitation re advertising expense — newspapers",
-        "tFr": "Restriction — frais de publicité — journaux",
-        "part": "PART I — Income Tax",
-        "lidEn": "282676",
-        "snipEn": "19(1)In computing income, no deduction shall be made in respect of an otherwise deductible outlay or expense of a taxpayer for advertising space in an issue of a newspaper for an advertisement directed primaril",
-        "snipFr": "19(1)La dépense, déductible par ailleurs, qu’un contribuable engage ou effectue pour obtenir un espace publicitaire dans un numéro d’un journal en vue de la publication d’une annonce destinée principalement au ",
-        "r": 6.3
-      },
-      {
-        "id": 401,
+        "id": 402,
         "s": "20.4",
         "c": 1,
-        "x": -403.8,
-        "y": -205.5,
+        "x": -398.1,
+        "y": -215.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -23749,15 +24217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 402,
+        "id": 403,
         "s": "27",
         "c": 1,
-        "x": -549.9,
-        "y": -239.2,
+        "x": -562.8,
+        "y": -233.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of Part I to Crown corporation",
         "tFr": "Application de la partie I aux sociétés d’État",
@@ -23768,15 +24237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 403,
+        "id": 404,
         "s": "36",
         "c": 1,
-        "x": -419.2,
-        "y": -312.0,
+        "x": -422.6,
+        "y": -302.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 36",
         "tFr": "",
@@ -23787,15 +24257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 404,
+        "id": 405,
         "s": "38.1",
         "c": 2,
-        "x": -563.7,
-        "y": 133.6,
+        "x": -578.1,
+        "y": 108.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax-deferred transaction — flow-through shares",
         "tFr": "Opération à imposition différée — actions accréditives",
@@ -23806,15 +24277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 405,
+        "id": 406,
         "s": "42",
         "c": 2,
-        "x": -587.6,
-        "y": 38.1,
+        "x": -602.4,
+        "y": 13.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Dispositions subject to warranty",
         "tFr": "Disposition avec garantie",
@@ -23825,15 +24297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 406,
+        "id": 407,
         "s": "43.1",
         "c": 2,
-        "x": -508.9,
-        "y": 92.0,
+        "x": -524.3,
+        "y": 67.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Life estates in real property",
         "tFr": "Domaine viager sur un bien réel",
@@ -23844,15 +24317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 407,
+        "id": 408,
         "s": "46",
         "c": 2,
-        "x": -602.6,
-        "y": 115.3,
+        "x": -617.0,
+        "y": 89.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Personal-use property",
         "tFr": "Bien à usage personnel",
@@ -23863,15 +24337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 408,
+        "id": 409,
         "s": "49.1",
         "c": 2,
-        "x": -551.1,
-        "y": 28.7,
+        "x": -566.2,
+        "y": 3.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "No disposition where obligation satisfied",
         "tFr": "Aucune disposition en cas d’exécution d’obligation",
@@ -23882,15 +24357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 409,
+        "id": 410,
         "s": "51.1",
         "c": 2,
-        "x": -529.1,
-        "y": 122.1,
+        "x": -543.8,
+        "y": 96.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Conversion of debt obligation",
         "tFr": "Conversion d’un titre de créance",
@@ -23901,15 +24377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 410,
+        "id": 411,
         "s": "54.1",
         "c": 2,
-        "x": -612.5,
-        "y": 62.9,
+        "x": -626.9,
+        "y": 37.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exception to principal residence rules",
         "tFr": "Exception aux règles de la résidence principale",
@@ -23920,15 +24397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 411,
+        "id": 412,
         "s": "54.2",
         "c": 2,
-        "x": -510.5,
-        "y": 59.5,
+        "x": -525.6,
+        "y": 34.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Certain shares deemed to be capital property",
         "tFr": "Actions réputées être des immobilisations",
@@ -23939,15 +24417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 412,
+        "id": 413,
         "s": "56.2",
         "c": 3,
-        "x": -378.1,
-        "y": 268.6,
+        "x": -453.5,
+        "y": 301.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reserve claimed for debt forgiveness",
         "tFr": "Provision pour remise de dette — particuliers",
@@ -23958,15 +24437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 413,
+        "id": 414,
         "s": "57",
         "c": 3,
-        "x": -269.8,
-        "y": 343.9,
+        "x": -313.1,
+        "y": 311.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Certain superannuation or pension benefits",
         "tFr": "Régime de retraite ou de pension",
@@ -23977,16 +24457,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 414,
+        "id": 415,
         "s": "60.01",
         "c": 3,
-        "x": -401.3,
-        "y": 361.7,
+        "x": -412.1,
+        "y": 372.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=286833): the amount of any payment received by a taxpayer in a taxation year out of or under a foreign retirement ",
         "tEn": "Eligible amount",
         "tFr": "Montant admissible",
         "part": "PART I — Income Tax",
@@ -23996,15 +24477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 415,
+        "id": 416,
         "s": "60.022",
         "c": 3,
-        "x": -316.6,
-        "y": 269.0,
+        "x": -395.1,
+        "y": 270.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Additions to clause 60(l)(v)(B.2) for 2015",
         "tFr": "Libellé de la div. 60l)(v)(B.2) pour 2015",
@@ -24015,15 +24497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 416,
+        "id": 417,
         "s": "60.2",
         "c": 3,
-        "x": -304.9,
-        "y": 390.0,
+        "x": -321.7,
+        "y": 371.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Refund of undeducted past service AVCs",
         "tFr": "Remboursement de cotisations facultatives non déduites",
@@ -24034,15 +24517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 417,
+        "id": 418,
         "s": "61",
         "c": 3,
-        "x": -405.5,
-        "y": 306.9,
+        "x": -456.6,
+        "y": 340.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Payment made as consideration for income-averaging annuity",
         "tFr": "Paiement effectué en contrepartie d’une rente à versements invariables",
@@ -24053,15 +24537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 418,
+        "id": 419,
         "s": "67",
         "c": 3,
-        "x": -274.5,
-        "y": 311.7,
+        "x": -330.2,
+        "y": 267.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "General limitation re expenses",
         "tFr": "Restriction générale relative aux dépenses",
@@ -24072,15 +24557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 419,
+        "id": 420,
         "s": "67.1",
         "c": 3,
-        "x": -373.5,
-        "y": 379.7,
+        "x": -380.9,
+        "y": 413.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Expenses for food, etc.",
         "tFr": "Frais de représentation",
@@ -24091,15 +24577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 420,
+        "id": 421,
         "s": "67.3",
         "c": 3,
-        "x": -356.2,
-        "y": 259.0,
+        "x": -440.9,
+        "y": 279.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Limitation re cost of leasing passenger vehicle",
         "tFr": "Limitation du coût de location d’une voiture de tourisme",
@@ -24110,15 +24597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 421,
+        "id": 422,
         "s": "67.7",
         "c": 3,
-        "x": -278.1,
-        "y": 370.6,
+        "x": -311.1,
+        "y": 337.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24129,15 +24617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 422,
+        "id": 423,
         "s": "68",
         "c": 3,
-        "x": -418.8,
-        "y": 343.6,
+        "x": -443.9,
+        "y": 376.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Allocation of amounts in consideration for property, services or restrictive covenants",
         "tFr": "Contrepartie mixte",
@@ -24148,15 +24637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 423,
+        "id": 424,
         "s": "75.1",
         "c": 3,
-        "x": -290.9,
-        "y": 275.3,
+        "x": -368.3,
+        "y": 257.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Gain or loss deemed that of transferor",
         "tFr": "Gain ou perte présumés pour l’auteur du transfert",
@@ -24167,15 +24657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 424,
+        "id": 425,
         "s": "75.2",
         "c": 3,
-        "x": -345.9,
-        "y": 407.3,
+        "x": -333.4,
+        "y": 391.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Rules applicable with respect to “qualifying trust annuity”",
         "tFr": "Règles applicables aux rentes admissibles de fiducie",
@@ -24186,15 +24677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 425,
+        "id": 426,
         "s": "76",
         "c": 3,
-        "x": -392.1,
-        "y": 272.4,
+        "x": -460.0,
+        "y": 314.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Security in satisfaction of income debt",
         "tFr": "Titres en acquittement de dette",
@@ -24205,15 +24697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 426,
+        "id": 427,
         "s": "76.1",
         "c": 3,
-        "x": -258.8,
-        "y": 332.8,
+        "x": -306.0,
+        "y": 297.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-resident moving debt from Canadian business",
         "tFr": "Retrait d’une dette d’une entreprise canadienne par un non-résident",
@@ -24224,15 +24717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 427,
+        "id": 428,
         "s": "80.02",
-        "c": 4,
-        "x": 6.3,
-        "y": -435.3,
+        "c": 3,
+        "x": -418.2,
+        "y": 396.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24243,15 +24737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 428,
+        "id": 429,
         "s": "80.03",
-        "c": 4,
-        "x": 118.0,
-        "y": -351.3,
+        "c": 3,
+        "x": -406.8,
+        "y": 256.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24262,15 +24757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 429,
+        "id": 430,
         "s": "80.1",
-        "c": 4,
-        "x": -33.8,
-        "y": -340.1,
+        "c": 3,
+        "x": -310.3,
+        "y": 364.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Expropriation assets acquired as compensation for, or as consideration for sale of, foreign property taken by or sold to foreign issuer",
         "tFr": "Contre-valeurs de biens expropriés acquises en compensation ou en contrepartie de la vente de biens étrangers pris ou achetés par l’émetteur étranger",
@@ -24281,15 +24777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 430,
+        "id": 431,
         "s": "80.2",
-        "c": 4,
-        "x": 67.4,
-        "y": -437.6,
+        "c": 3,
+        "x": -452.6,
+        "y": 351.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application",
         "tFr": "Application",
@@ -24300,15 +24797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 431,
+        "id": 432,
         "s": "84.2",
         "c": 4,
-        "x": 77.2,
-        "y": -304.2,
+        "x": -1.3,
+        "y": -327.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Computation of paid-up capital in respect of particular class of shares",
         "tFr": "Calcul du capital versé d’une catégorie donnée d’actions",
@@ -24319,15 +24817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 432,
+        "id": 433,
         "s": "88.1",
         "c": 4,
-        "x": -30.9,
-        "y": -401.3,
+        "x": -135.8,
+        "y": -375.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application",
         "tFr": "Application",
@@ -24338,15 +24837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 433,
+        "id": 434,
         "s": "98.2",
         "c": 4,
-        "x": 116.6,
-        "y": -390.5,
+        "x": -0.4,
+        "y": -423.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfer of interest on death",
         "tFr": "Transfert d’une participation en cas de décès",
@@ -24357,15 +24857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 434,
+        "id": 435,
         "s": "101",
         "c": 4,
-        "x": -3.2,
-        "y": -303.2,
+        "x": -88.7,
+        "y": -308.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposition of farmland by partnership",
         "tFr": "Disposition d’un fonds de terre utilisé dans une exploitation agricole d’une société de personnes",
@@ -24376,15 +24877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 435,
+        "id": 436,
         "s": "107.1",
         "c": 4,
-        "x": 19.4,
-        "y": -444.8,
+        "x": -94.4,
+        "y": -433.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Distribution by certain employment-related trusts",
         "tFr": "Distribution par certaines fiducies liées à l’emploi",
@@ -24395,15 +24897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 436,
+        "id": 437,
         "s": "110.2",
         "c": 5,
-        "x": 442.9,
-        "y": -125.3,
+        "x": 318.0,
+        "y": -216.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24414,15 +24917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 437,
+        "id": 438,
         "s": "110.7",
         "c": 5,
-        "x": 353.9,
-        "y": -234.5,
+        "x": 419.0,
+        "y": -292.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Residing in prescribed zone",
         "tFr": "Habitants des régions visées par règlement",
@@ -24433,15 +24937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 438,
+        "id": 439,
         "s": "118.02",
         "c": 5,
-        "x": 497.5,
-        "y": -200.1,
+        "x": 403.3,
+        "y": -162.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24452,15 +24957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 439,
+        "id": 440,
         "s": "118.04",
         "c": 5,
-        "x": 368.3,
-        "y": -134.5,
+        "x": 318.1,
+        "y": -279.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24471,15 +24977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 440,
+        "id": 441,
         "s": "118.07",
         "c": 5,
-        "x": 414.0,
-        "y": -277.3,
+        "x": 458.5,
+        "y": -249.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24490,15 +24997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 441,
+        "id": 442,
         "s": "118.4",
         "c": 5,
-        "x": 485.2,
-        "y": -127.3,
+        "x": 320.8,
+        "y": -175.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Nature of impairment",
         "tFr": "Déficience grave et prolongée",
@@ -24509,15 +25017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 442,
+        "id": 443,
         "s": "118.61",
         "c": 5,
-        "x": 345.6,
-        "y": -192.0,
+        "x": 376.0,
+        "y": -317.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Unused tuition, textbook and education tax credits",
         "tFr": "Crédits d’impôt inutilisés pour études, frais de scolarité et manuels",
@@ -24528,15 +25037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 443,
+        "id": 444,
         "s": "118.62",
         "c": 5,
-        "x": 485.6,
-        "y": -246.3,
+        "x": 437.0,
+        "y": -189.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Credit for interest on student loan",
         "tFr": "Crédit pour intérêts sur les prêts aux étudiants",
@@ -24547,15 +25057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 444,
+        "id": 445,
         "s": "118.7",
         "c": 5,
-        "x": 409.9,
-        "y": -104.8,
+        "x": 287.7,
+        "y": -238.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Credit for EI and QPIP premiums and CPP contributions",
         "tFr": "Crédit pour cotisations à l’A-E, au RQAP et au RPC",
@@ -24566,15 +25077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 445,
+        "id": 446,
         "s": "118.94",
         "c": 5,
-        "x": 362.2,
-        "y": -261.0,
+        "x": 448.9,
+        "y": -296.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable by non-residents (credits restricted)",
         "tFr": "Impôt payable par les non-résidents",
@@ -24585,15 +25097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 446,
+        "id": 447,
         "s": "120.2",
         "c": 5,
-        "x": 499.7,
-        "y": -177.3,
+        "x": 368.7,
+        "y": -160.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Minimum tax carry-over",
         "tFr": "Report de l’impôt minimum",
@@ -24604,15 +25117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 447,
+        "id": 448,
         "s": "120.3",
         "c": 5,
-        "x": 355.8,
-        "y": -144.8,
+        "x": 321.1,
+        "y": -308.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "CPP/QPP disability benefits for previous years",
         "tFr": "Prestations d’invalidité du RPC/RRQ pour années antérieures",
@@ -24623,15 +25137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 448,
+        "id": 449,
         "s": "120.31",
         "c": 5,
-        "x": 450.0,
-        "y": -269.6,
+        "x": 470.0,
+        "y": -217.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24642,15 +25157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 449,
+        "id": 450,
         "s": "122.2",
         "c": 5,
-        "x": 454.4,
-        "y": -111.5,
+        "x": 304.1,
+        "y": -203.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 122.2",
         "tFr": "",
@@ -24661,15 +25177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 450,
+        "id": 451,
         "s": "122.3",
         "c": 5,
-        "x": 331.4,
-        "y": -223.4,
+        "x": 409.6,
+        "y": -319.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Overseas employment tax credit",
         "tFr": "Crédit d’impôt pour emploi à l’étranger",
@@ -24680,15 +25197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 451,
+        "id": 452,
         "s": "122.62",
         "c": 5,
-        "x": 506.1,
-        "y": -220.3,
+        "x": 417.2,
+        "y": -163.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Eligible individuals",
         "tFr": "Particuliers admissibles",
@@ -24699,15 +25217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 452,
+        "id": 453,
         "s": "122.63",
         "c": 5,
-        "x": 376.7,
-        "y": -110.8,
+        "x": 294.5,
+        "y": -274.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Agreement",
         "tFr": "Accord",
@@ -24718,15 +25237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 453,
+        "id": 454,
         "s": "122.9",
         "c": 5,
-        "x": 396.8,
-        "y": -276.5,
+        "x": 465.8,
+        "y": -273.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24737,15 +25257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 454,
+        "id": 455,
         "s": "122.93",
         "c": 5,
-        "x": 503.6,
-        "y": -139.1,
+        "x": 329.2,
+        "y": -161.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24756,15 +25277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 455,
+        "id": 456,
         "s": "123.1",
         "c": 5,
-        "x": 330.1,
-        "y": -174.1,
+        "x": 352.2,
+        "y": -326.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Corporation surtax",
         "tFr": "Surtaxe des sociétés",
@@ -24775,15 +25297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 456,
+        "id": 457,
         "s": "125.2",
         "c": 5,
-        "x": 466.6,
-        "y": -264.8,
+        "x": 459.7,
+        "y": -194.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24794,15 +25317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 457,
+        "id": 458,
         "s": "126.1",
         "c": 5,
-        "x": 432.7,
-        "y": -100.8,
+        "x": 291.4,
+        "y": -212.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 126.1",
         "tFr": "",
@@ -24813,15 +25337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 458,
+        "id": 459,
         "s": "127.41",
         "c": 5,
-        "x": 348.1,
-        "y": -251.0,
+        "x": 424.4,
+        "y": -317.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Part XII.4 tax credit",
         "tFr": "Crédit d’impôt de la partie XII.4",
@@ -24832,15 +25357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 459,
+        "id": 460,
         "s": "127.43",
         "c": 5,
-        "x": 514.5,
-        "y": -196.4,
+        "x": 395.4,
+        "y": -150.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24851,15 +25377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 460,
+        "id": 461,
         "s": "127.46",
         "c": 5,
-        "x": 350.0,
-        "y": -128.8,
+        "x": 308.8,
+        "y": -296.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -24870,15 +25397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 461,
+        "id": 462,
         "s": "127.5",
         "c": 5,
-        "x": 427.8,
-        "y": -278.4,
+        "x": 475.3,
+        "y": -247.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Obligation to pay minimum tax",
         "tFr": "Assujettissement à l’impôt minimum",
@@ -24889,15 +25417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 462,
+        "id": 463,
         "s": "127.531",
         "c": 5,
-        "x": 475.3,
-        "y": -120.2,
+        "x": 306.9,
+        "y": -179.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Basic minimum tax credit determined",
         "tFr": "Crédit d’impôt minimum de base",
@@ -24908,15 +25437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 463,
+        "id": 464,
         "s": "127.55",
         "c": 5,
-        "x": 328.5,
-        "y": -197.6,
+        "x": 386.6,
+        "y": -323.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of s. 127.5",
         "tFr": "Impôt minimum inapplicable",
@@ -24927,15 +25457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 464,
+        "id": 465,
         "s": "134.1",
         "c": 7,
-        "x": 369.2,
-        "y": 351.1,
+        "x": 352.6,
+        "y": 308.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "NRO — transition",
         "tFr": "Sociétés de placement appartenant à des non-résidents — transition",
@@ -24946,15 +25477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 465,
+        "id": 466,
         "s": "138.2",
         "c": 7,
-        "x": 249.7,
-        "y": 431.0,
+        "x": 493.5,
+        "y": 306.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Qualifying transfer of funds",
         "tFr": "Transfert admissible d’organismes de placement collectif",
@@ -24965,15 +25497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 466,
+        "id": 467,
         "s": "139.2",
         "c": 7,
-        "x": 273.2,
-        "y": 293.4,
+        "x": 385.4,
+        "y": 390.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Mutual holding corporations",
         "tFr": "Sociétés mutuelles de portefeuille",
@@ -24984,15 +25517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 467,
+        "id": 468,
         "s": "140",
         "c": 7,
-        "x": 358.6,
-        "y": 415.4,
+        "x": 402.6,
+        "y": 265.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deductions in computing income",
         "tFr": "Déduction dans le calcul du revenu",
@@ -25003,15 +25537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 468,
+        "id": 469,
         "s": "141.1",
         "c": 7,
-        "x": 211.4,
-        "y": 377.8,
+        "x": 488.6,
+        "y": 370.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed not to be a private corporation",
         "tFr": "Compagnie d’assurance réputée ne pas être une société privée",
@@ -25022,15 +25557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 469,
+        "id": 470,
         "s": "142.51",
         "c": 7,
-        "x": 346.3,
-        "y": 313.1,
+        "x": 340.0,
+        "y": 341.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25041,15 +25577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 470,
+        "id": 471,
         "s": "143.4",
         "c": 7,
-        "x": 285.7,
-        "y": 445.2,
+        "x": 468.6,
+        "y": 268.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25060,15 +25597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 471,
+        "id": 472,
         "s": "147.4",
         "c": 6,
-        "x": 607.7,
-        "y": 103.9,
+        "x": 632.1,
+        "y": 40.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "RPP annuity contract",
         "tFr": "Contrat de rente acquis dans le cadre d’un RPA",
@@ -25079,15 +25617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 472,
+        "id": 473,
         "s": "151",
-        "c": 7,
-        "x": 231.6,
-        "y": 313.8,
+        "c": 8,
+        "x": 115.2,
+        "y": 428.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Estimate of tax",
         "tFr": "Estimation de l’impôt",
@@ -25098,15 +25637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 473,
+        "id": 474,
         "s": "156",
-        "c": 7,
-        "x": 381.8,
-        "y": 376.7,
+        "c": 8,
+        "x": 25.3,
+        "y": 358.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Other individuals",
         "tFr": "Autres particuliers",
@@ -25117,15 +25657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 474,
+        "id": 475,
         "s": "157.1",
-        "c": 7,
-        "x": 218.7,
-        "y": 418.2,
+        "c": 8,
+        "x": 143.3,
+        "y": 370.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Instalment deferral for January, February and March 2002 - definitions",
         "tFr": "Report des acomptes provisionnels de janvier, février et mars 2002 — définitions",
@@ -25136,15 +25677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 475,
+        "id": 476,
         "s": "160.01",
-        "c": 7,
-        "x": 311.6,
-        "y": 290.3,
+        "c": 8,
+        "x": 46.4,
+        "y": 435.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25155,15 +25697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 476,
+        "id": 477,
         "s": "160.4",
-        "c": 7,
-        "x": 338.5,
-        "y": 439.9,
+        "c": 8,
+        "x": 74.5,
+        "y": 328.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Liability in respect of transfers by insolvent corporations",
         "tFr": "Responsabilité en cas de transfert par des sociétés insolvables",
@@ -25174,15 +25717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 477,
+        "id": 478,
         "s": "160.5",
-        "c": 7,
-        "x": 208.4,
-        "y": 354.5,
+        "c": 8,
+        "x": 135.5,
+        "y": 416.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25193,15 +25737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 478,
+        "id": 479,
         "s": "163.3",
-        "c": 7,
-        "x": 376.5,
-        "y": 326.5,
+        "c": 8,
+        "x": 23.3,
+        "y": 390.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25212,15 +25757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 479,
+        "id": 480,
         "s": "164.1",
-        "c": 7,
-        "x": 253.2,
-        "y": 441.4,
+        "c": 8,
+        "x": 134.6,
+        "y": 344.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 164.1",
         "tFr": "",
@@ -25231,15 +25777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 480,
+        "id": 481,
         "s": "166",
-        "c": 7,
-        "x": 256.6,
-        "y": 295.9,
+        "c": 8,
+        "x": 86.6,
+        "y": 460.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Irregularities",
         "tFr": "Irrégularités",
@@ -25250,15 +25797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 481,
+        "id": 482,
         "s": "166.1",
-        "c": 7,
-        "x": 376.7,
-        "y": 406.5,
+        "c": 8,
+        "x": 25.6,
+        "y": 333.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Extension of time by Minister",
         "tFr": "Prorogation du délai par le ministre",
@@ -25269,15 +25817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 482,
+        "id": 483,
         "s": "173",
-        "c": 7,
-        "x": 203.7,
-        "y": 389.8,
+        "c": 8,
+        "x": 154.4,
+        "y": 389.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "References to Tax Court of Canada",
         "tFr": "Renvoi des questions de droit, etc. à la Cour canadienne de l’impôt",
@@ -25288,15 +25837,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 483,
+        "id": 484,
         "s": "174",
-        "c": 7,
-        "x": 333.0,
-        "y": 303.3,
+        "c": 8,
+        "x": 37.2,
+        "y": 429.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Common questions",
         "tFr": "Questions communes",
@@ -25307,15 +25857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 484,
+        "id": 485,
         "s": "180",
-        "c": 6,
-        "x": 540.5,
-        "y": 207.1,
+        "c": 8,
+        "x": 89.8,
+        "y": 323.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Appeals to Federal Court of Appeal",
         "tFr": "Appels à la Cour d’appel fédérale",
@@ -25326,15 +25877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 485,
+        "id": 486,
         "s": "180.01",
-        "c": 6,
-        "x": 523.9,
-        "y": 81.5,
+        "c": 8,
+        "x": 122.5,
+        "y": 440.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Election — special tax and relief for deferral of stock option benefits",
         "tFr": "Choix — impôt spécial et allègement pour report des avantages liés aux options d’achat d’actions",
@@ -25345,15 +25897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 486,
+        "id": 487,
         "s": "181.3",
         "c": 7,
-        "x": 299.5,
-        "y": 446.7,
+        "x": 429.9,
+        "y": 402.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable capital employed in Canada of financial institution",
         "tFr": "Capital imposable utilisé au Canada d’une institution financière",
@@ -25364,15 +25917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 487,
+        "id": 488,
         "s": "181.4",
         "c": 7,
-        "x": 215.5,
-        "y": 324.4,
+        "x": 361.2,
+        "y": 285.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable capital employed in Canada of non-resident",
         "tFr": "Capital imposable utilisé au Canada d’un non-résident",
@@ -25383,15 +25937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 488,
+        "id": 489,
         "s": "182",
         "c": 7,
-        "x": 375.3,
-        "y": 361.5,
+        "x": 496.7,
+        "y": 326.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 182",
         "tFr": "",
@@ -25402,15 +25957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 489,
+        "id": 490,
         "s": "184",
         "c": 7,
-        "x": 227.8,
-        "y": 437.1,
+        "x": 367.6,
+        "y": 374.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on excessive elections",
         "tFr": "Impôt sur les excédents résultant d’un choix",
@@ -25421,15 +25977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 490,
+        "id": 491,
         "s": "185.1",
         "c": 7,
-        "x": 291.8,
-        "y": 287.2,
+        "x": 421.1,
+        "y": 251.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on excessive eligible dividend designations",
         "tFr": "Impôt sur les désignations excessives de dividendes déterminés",
@@ -25440,15 +25997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 491,
+        "id": 492,
         "s": "185.2",
         "c": 7,
-        "x": 349.8,
-        "y": 431.4,
+        "x": 471.1,
+        "y": 388.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration",
@@ -25459,15 +26017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 492,
+        "id": 493,
         "s": "187.3",
         "c": 7,
-        "x": 192.7,
-        "y": 367.1,
+        "x": 341.8,
+        "y": 321.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on dividends on taxable RFI shares",
         "tFr": "Impôt sur les dividendes des actions particulières aux institutions financières",
@@ -25478,15 +26037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 493,
+        "id": 494,
         "s": "190.23",
         "c": 7,
-        "x": 358.1,
-        "y": 318.3,
+        "x": 482.1,
+        "y": 288.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 190.23",
         "tFr": "",
@@ -25497,15 +26057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 494,
+        "id": 495,
         "s": "196",
         "c": 7,
-        "x": 273.7,
-        "y": 455.4,
+        "x": 401.1,
+        "y": 405.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax in respect of cumulative offset account",
         "tFr": "Impôt payable",
@@ -25516,15 +26077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 495,
+        "id": 496,
         "s": "201",
         "c": 7,
-        "x": 241.7,
-        "y": 304.2,
+        "x": 374.8,
+        "y": 252.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax where inadequate consideration on purchase or sale",
         "tFr": "Impôt en cas de contrepartie insuffisante pour l’achat ou la vente",
@@ -25535,15 +26097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 496,
+        "id": 497,
         "s": "203",
         "c": 7,
-        "x": 383.6,
-        "y": 391.2,
+        "x": 506.9,
+        "y": 355.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application to other taxes",
         "tFr": "Imputation à d’autres impôts",
@@ -25554,15 +26117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 497,
+        "id": 498,
         "s": "204.6",
         "c": 6,
-        "x": 628.5,
-        "y": 156.4,
+        "x": 533.7,
+        "y": 78.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable",
         "tFr": "Impôt payable",
@@ -25573,15 +26137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 498,
+        "id": 499,
         "s": "204.7",
         "c": 6,
-        "x": 507.6,
-        "y": 161.9,
+        "x": 576.8,
+        "y": -22.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -25592,15 +26157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 499,
+        "id": 500,
         "s": "204.841",
         "c": 6,
-        "x": 583.1,
-        "y": 89.8,
+        "x": 612.9,
+        "y": 77.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Penalty tax where venture capital business discontinued",
         "tFr": "Pénalité — abandon d’une entreprise à capital de risque",
@@ -25611,15 +26177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 500,
+        "id": 501,
         "s": "204.91",
         "c": 6,
-        "x": 586.7,
-        "y": 189.3,
+        "x": 512.2,
+        "y": 38.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable by subscribers",
         "tFr": "Impôt payable par le souscripteur",
@@ -25630,15 +26197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 501,
+        "id": 502,
         "s": "205",
         "c": 6,
-        "x": 491.4,
-        "y": 113.7,
+        "x": 632.9,
+        "y": 2.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25649,15 +26217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 502,
+        "id": 503,
         "s": "206",
         "c": 6,
-        "x": 630.7,
-        "y": 119.3,
+        "x": 555.9,
+        "y": 103.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -25668,15 +26237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 503,
+        "id": 504,
         "s": "207",
         "c": 6,
-        "x": 523.3,
-        "y": 190.2,
+        "x": 538.0,
+        "y": -15.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 207",
         "tFr": "",
@@ -25687,15 +26257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 504,
+        "id": 505,
         "s": "207.061",
         "c": 6,
-        "x": 547.8,
-        "y": 80.8,
+        "x": 642.1,
+        "y": 50.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Income inclusion",
         "tFr": "Somme à inclure dans le revenu",
@@ -25706,15 +26277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 505,
+        "id": 506,
         "s": "207.3",
         "c": 6,
-        "x": 617.0,
-        "y": 177.2,
+        "x": 516.3,
+        "y": 69.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax Payable by institution or public authority",
         "tFr": "Impôt payable par un établissement ou une administration",
@@ -25725,15 +26297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 506,
+        "id": 507,
         "s": "207.71",
         "c": 6,
-        "x": 488.9,
-        "y": 150.1,
+        "x": 597.1,
+        "y": -15.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25744,15 +26317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 507,
+        "id": 508,
         "s": "207.8",
         "c": 6,
-        "x": 610.9,
-        "y": 86.6,
+        "x": 604.7,
+        "y": 95.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Excess EPSP amount",
         "tFr": "Excédent RPEB",
@@ -25763,15 +26337,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 508,
+        "id": 509,
         "s": "211",
         "c": 7,
-        "x": 199.7,
-        "y": 411.4,
+        "x": 330.1,
+        "y": 366.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25782,15 +26357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 509,
+        "id": 510,
         "s": "211.1",
         "c": 7,
-        "x": 319.0,
-        "y": 287.8,
+        "x": 460.7,
+        "y": 248.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable",
         "tFr": "Impôt payable",
@@ -25801,15 +26377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 510,
+        "id": 511,
         "s": "211.6",
         "c": 7,
-        "x": 333.1,
-        "y": 463.5,
+        "x": 451.6,
+        "y": 418.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25820,15 +26397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 511,
+        "id": 512,
         "s": "211.9",
         "c": 7,
-        "x": 192.4,
-        "y": 327.7,
+        "x": 343.4,
+        "y": 298.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 211.9",
         "tFr": "",
@@ -25839,15 +26417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 512,
+        "id": 513,
         "s": "211.91",
         "c": 7,
-        "x": 379.5,
-        "y": 344.4,
+        "x": 506.5,
+        "y": 310.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax imposed",
         "tFr": "Assujettissement",
@@ -25858,15 +26437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 513,
+        "id": 514,
         "s": "219.2",
         "c": 7,
-        "x": 243.5,
-        "y": 445.1,
+        "x": 372.8,
+        "y": 403.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Limitation on rate of branch tax",
         "tFr": "Restriction au taux de l’impôt de succursale",
@@ -25877,15 +26457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 514,
+        "id": 515,
         "s": "222",
-        "c": 7,
-        "x": 265.5,
-        "y": 276.0,
+        "c": 8,
+        "x": 18.1,
+        "y": 379.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -25896,15 +26477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 515,
+        "id": 516,
         "s": "224.3",
-        "c": 7,
-        "x": 371.8,
-        "y": 424.3,
+        "c": 8,
+        "x": 150.0,
+        "y": 352.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Payment of moneys seized from tax debtor",
         "tFr": "Fonds saisis entre les mains d’un débiteur fiscal",
@@ -25915,15 +26497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 516,
+        "id": 517,
         "s": "225.2",
-        "c": 7,
-        "x": 193.9,
-        "y": 389.4,
+        "c": 8,
+        "x": 59.8,
+        "y": 438.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -25934,15 +26517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 517,
+        "id": 518,
         "s": "226",
-        "c": 7,
-        "x": 351.5,
-        "y": 296.0,
+        "c": 8,
+        "x": 57.2,
+        "y": 316.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxpayer leaving Canada",
         "tFr": "Contribuable quittant le Canada",
@@ -25953,15 +26537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 518,
+        "id": 519,
         "s": "231.3",
         "c": 8,
-        "x": 9.4,
-        "y": 353.6,
+        "x": 150.2,
+        "y": 409.7,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Search warrant",
         "tFr": "Requête pour mandat de perquisition",
@@ -25972,15 +26557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 519,
+        "id": 520,
         "s": "231.32",
         "c": 8,
-        "x": -24.7,
-        "y": 427.8,
+        "x": 13.4,
+        "y": 409.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Things seized",
         "tFr": "Choses saisies",
@@ -25991,15 +26577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 520,
+        "id": 521,
         "s": "231.7",
         "c": 8,
-        "x": -52.2,
-        "y": 345.0,
+        "x": 121.6,
+        "y": 315.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Compliance order",
         "tFr": "Ordonnance",
@@ -26010,15 +26597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 521,
+        "id": 522,
         "s": "233.5",
         "c": 8,
-        "x": 21.4,
-        "y": 389.6,
+        "x": 102.5,
+        "y": 444.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence exception",
         "tFr": "Exception",
@@ -26029,15 +26617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 522,
+        "id": 523,
         "s": "233.6",
         "c": 8,
-        "x": -58.2,
-        "y": 405.0,
+        "x": 16.2,
+        "y": 349.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Returns respecting distributions from non-resident trusts",
         "tFr": "Déclaration lorsqu’une distribution est effectuée par une fiducie non-résidente",
@@ -26048,15 +26637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 523,
+        "id": 524,
         "s": "234",
         "c": 8,
-        "x": -9.9,
-        "y": 334.2,
+        "x": 158.8,
+        "y": 376.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Ownership certificates",
         "tFr": "Certificats de propriété",
@@ -26067,15 +26657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 524,
+        "id": 525,
         "s": "237.4",
         "c": 8,
-        "x": 4.3,
-        "y": 413.7,
+        "x": 29.9,
+        "y": 443.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26086,15 +26677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 525,
+        "id": 526,
         "s": "237.5",
         "c": 8,
-        "x": -73.6,
-        "y": 369.0,
+        "x": 80.9,
+        "y": 309.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26105,15 +26697,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 526,
+        "id": 527,
         "s": "239",
         "c": 8,
-        "x": 23.3,
-        "y": 360.3,
+        "x": 145.3,
+        "y": 435.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Other offences and punishment",
         "tFr": "Autres infractions et peines",
@@ -26124,15 +26717,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 527,
+        "id": 528,
         "s": "244",
         "c": 8,
-        "x": -36.2,
-        "y": 416.1,
+        "x": 5.6,
+        "y": 384.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information or complaint",
         "tFr": "Dénonciation ou plainte",
@@ -26143,15 +26737,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 528,
+        "id": 529,
         "s": "244.1",
         "c": 8,
-        "x": -38.2,
-        "y": 340.8,
+        "x": 147.4,
+        "y": 332.6,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26162,15 +26757,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 529,
+        "id": 530,
         "s": "244.2",
         "c": 8,
-        "x": 30.5,
-        "y": 404.7,
+        "x": 72.8,
+        "y": 454.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Electronic funds transfer",
         "tFr": "Télévirement",
@@ -26181,15 +26777,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 530,
+        "id": 531,
         "s": "246",
-        "c": 8,
-        "x": -67.3,
-        "y": 392.4,
+        "c": 9,
+        "x": -147.3,
+        "y": 203.1,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Benefit conferred on a person",
         "tFr": "Avantage conféré à un contribuable",
@@ -26200,15 +26797,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 531,
+        "id": 532,
         "s": "256.1",
-        "c": 9,
-        "x": 200.2,
-        "y": 106.0,
+        "c": 10,
+        "x": 216.3,
+        "y": 80.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26219,15 +26817,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 532,
+        "id": 533,
         "s": "262",
-        "c": 9,
-        "x": 106.6,
-        "y": 131.2,
+        "c": 10,
+        "x": 128.1,
+        "y": 101.4,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Authority to designate stock exchange",
         "tFr": "Pouvoir de désignation",
@@ -26238,16 +26837,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 533,
+        "id": 534,
         "s": "263",
-        "c": 9,
-        "x": 157.3,
-        "y": 60.6,
+        "c": 10,
+        "x": 178.7,
+        "y": 34.3,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML malformed_xml_label_tag (lims:id=319998): <Label>g)</Label>",
         "tEn": "Definitions",
         "tFr": "Définitions",
         "part": "PART XVIII — Enhanced International Information Reporting",
@@ -26257,15 +26857,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 534,
+        "id": 535,
         "s": "273",
-        "c": 9,
-        "x": 171.2,
-        "y": 134.6,
+        "c": 10,
+        "x": 189.3,
+        "y": 111.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence for preexisting individual accounts",
         "tFr": "Diligence raisonnable — compte de particulier préexistant",
@@ -26276,15 +26877,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 535,
+        "id": 536,
         "s": "275",
-        "c": 9,
-        "x": 94.9,
-        "y": 87.0,
+        "c": 10,
+        "x": 108.8,
+        "y": 61.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence – preexisting entity accounts",
         "tFr": "Diligence raisonnable — comptes d’entités préexistants",
@@ -26295,15 +26897,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 536,
+        "id": 537,
         "s": "281",
-        "c": 9,
-        "x": 196.9,
-        "y": 78.8,
+        "c": 10,
+        "x": 211.1,
+        "y": 53.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Production of TIN",
         "tFr": "Communication du NIF",
@@ -26314,15 +26917,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 537,
+        "id": 538,
         "s": "282",
-        "c": 9,
-        "x": 136.3,
-        "y": 137.5,
+        "c": 10,
+        "x": 152.5,
+        "y": 112.5,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26333,15 +26937,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 538,
+        "id": 539,
         "s": "286",
-        "c": 9,
-        "x": 131.7,
-        "y": 58.1,
+        "c": 10,
+        "x": 147.2,
+        "y": 33.8,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Residence",
         "tFr": "Résidence",
@@ -26352,15 +26957,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 539,
+        "id": 540,
         "s": "287",
-        "c": 9,
-        "x": 194.4,
-        "y": 120.6,
+        "c": 10,
+        "x": 211.9,
+        "y": 96.0,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Rented immovable property",
         "tFr": "Biens immobiliers loués",
@@ -26371,15 +26977,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 540,
+        "id": 541,
         "s": "288",
-        "c": 9,
-        "x": 100.6,
-        "y": 111.3,
+        "c": 10,
+        "x": 109.7,
+        "y": 87.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence",
         "tFr": "Diligence raisonnable",
@@ -26390,15 +26997,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 541,
+        "id": 542,
         "s": "291",
-        "c": 9,
-        "x": 178.7,
-        "y": 52.7,
+        "c": 10,
+        "x": 192.9,
+        "y": 27.9,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reporting to Minister",
         "tFr": "Déclaration au ministre",
@@ -26409,15 +27017,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 542,
+        "id": 543,
         "s": "292",
-        "c": 9,
-        "x": 171.4,
-        "y": 159.5,
+        "c": 10,
+        "x": 177.2,
+        "y": 133.2,
         "inDeg": 1,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information reported",
         "tFr": "Informations à déclarer",
@@ -26428,15 +27037,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 6.3
       },
       {
-        "id": 543,
+        "id": 544,
         "s": "12.1",
         "c": 1,
-        "x": -472.3,
-        "y": -172.1,
+        "x": -465.4,
+        "y": -181.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Cash bonus on Canada Savings Bonds",
         "tFr": "Primes en argent comptant sur les obligations d’épargne du Canada",
@@ -26447,15 +27057,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 544,
+        "id": 545,
         "s": "12.3",
         "c": 1,
-        "x": -526.7,
-        "y": -304.2,
+        "x": -533.3,
+        "y": -308.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 12.3",
         "tFr": "",
@@ -26466,15 +27077,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 545,
+        "id": 546,
         "s": "12.6",
         "c": 1,
-        "x": -392.7,
-        "y": -250.4,
+        "x": -391.3,
+        "y": -243.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26485,15 +27097,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 546,
+        "id": 547,
         "s": "15.1",
         "c": 1,
-        "x": -523.0,
-        "y": -210.5,
+        "x": -541.7,
+        "y": -201.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 15.1",
         "tFr": "",
@@ -26504,15 +27117,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 547,
+        "id": 548,
         "s": "15.2",
         "c": 1,
-        "x": -457.6,
-        "y": -313.9,
+        "x": -467.6,
+        "y": -321.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 15.2",
         "tFr": "",
@@ -26523,15 +27137,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 548,
+        "id": 549,
         "s": "19.01",
         "c": 1,
-        "x": -431.1,
-        "y": -195.7,
+        "x": -434.1,
+        "y": -199.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26542,15 +27157,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 549,
+        "id": 550,
         "s": "20.3",
         "c": 1,
-        "x": -549.0,
-        "y": -262.6,
+        "x": -554.2,
+        "y": -258.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Weak currency debt — interpretation",
         "tFr": "Dette en devise faible — définitions",
@@ -26561,15 +27177,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 550,
+        "id": 551,
         "s": "24.1",
         "c": 1,
-        "x": -397.1,
-        "y": -283.5,
+        "x": -393.2,
+        "y": -286.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 24.1",
         "tFr": "",
@@ -26580,15 +27197,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 551,
+        "id": 552,
         "s": "25",
         "c": 1,
-        "x": -498.9,
-        "y": -182.2,
+        "x": -512.9,
+        "y": -172.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Fiscal period of business disposed of by individual",
         "tFr": "Exercice d’une entreprise dont il a été disposé",
@@ -26599,15 +27217,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 552,
+        "id": 553,
         "s": "27.1",
         "c": 1,
-        "x": -495.6,
-        "y": -311.9,
+        "x": -503.4,
+        "y": -309.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Emissions allowances",
         "tFr": "Droits d’émissions",
@@ -26618,15 +27237,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 553,
+        "id": 554,
         "s": "34.3",
         "c": 1,
-        "x": -395.0,
-        "y": -221.3,
+        "x": -403.8,
+        "y": -228.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -26637,15 +27257,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 554,
+        "id": 555,
         "s": "37.2",
         "c": 1,
-        "x": -542.8,
-        "y": -226.7,
+        "x": -550.9,
+        "y": -226.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 37.2",
         "tFr": "",
@@ -26656,15 +27277,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 555,
+        "id": 556,
         "s": "37.3",
         "c": 1,
-        "x": -433.4,
-        "y": -310.2,
+        "x": -442.3,
+        "y": -320.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 37.3",
         "tFr": "",
@@ -26675,15 +27297,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 556,
+        "id": 557,
         "s": "38.2",
         "c": 2,
-        "x": -575.7,
-        "y": 125.7,
+        "x": -590.1,
+        "y": 101.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Allocation of gain re certain gifts",
         "tFr": "Attribution du gain provenant de certains dons",
@@ -26694,15 +27317,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 557,
+        "id": 558,
         "s": "47.1",
         "c": 2,
-        "x": -574.4,
-        "y": 43.3,
+        "x": -589.1,
+        "y": 18.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 47.1",
         "tFr": "",
@@ -26713,16 +27337,17 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 558,
+        "id": 559,
         "s": "58",
         "c": 3,
-        "x": -397.1,
-        "y": 372.4,
+        "x": -344.4,
+        "y": 266.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML unbalanced_parentheses_in_xml_text_node (lims:id=286483): The amount remaining after deducting from the total of the annuity payments to which this section applies",
         "tEn": "Government annuities and like annuities",
         "tFr": "Rentes sur l’État et rentes similaires",
         "part": "PART I — Income Tax",
@@ -26732,15 +27357,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 559,
+        "id": 560,
         "s": "60.001",
         "c": 3,
-        "x": -326.7,
-        "y": 260.5,
+        "x": -355.1,
+        "y": 397.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 60.001",
         "tFr": "",
@@ -26751,15 +27377,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 560,
+        "id": 561,
         "s": "60.021",
         "c": 3,
-        "x": -305.5,
-        "y": 376.0,
+        "x": -450.4,
+        "y": 288.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Additions to clause 60(l)(v)(B.2) for 2008",
         "tFr": "Libellé de la div. 60l)(v)(B.2) pour 2008",
@@ -26770,15 +27397,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 561,
+        "id": 562,
         "s": "60.11",
         "c": 3,
-        "x": -412.9,
-        "y": 317.7,
+        "x": -302.2,
+        "y": 319.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 60.11",
         "tFr": "",
@@ -26789,15 +27417,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 562,
+        "id": 563,
         "s": "64.01",
         "c": 3,
-        "x": -273.3,
-        "y": 299.0,
+        "x": -418.2,
+        "y": 382.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "COVID-19 – disability supports deduction",
         "tFr": "COVID-19 – coûts de soutien pour personnes handicapées",
@@ -26808,15 +27437,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 563,
+        "id": 564,
         "s": "64.1",
         "c": 3,
-        "x": -370.0,
-        "y": 393.4,
+        "x": -392.7,
+        "y": 254.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Individuals absent from Canada",
         "tFr": "Particulier absent du Canada",
@@ -26827,15 +27457,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 564,
+        "id": 565,
         "s": "66.6",
         "c": 3,
-        "x": -364.8,
-        "y": 270.4,
+        "x": -327.4,
+        "y": 379.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Acquisition from tax-exempt",
         "tFr": "Acquisition des avoirs d’une personne exonérée",
@@ -26846,15 +27477,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 565,
+        "id": 566,
         "s": "67.4",
         "c": 3,
-        "x": -266.6,
-        "y": 357.0,
+        "x": -457.0,
+        "y": 328.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "More than one owner or lessee",
         "tFr": "Propriété conjointe ou location conjointe",
@@ -26865,15 +27497,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 566,
+        "id": 567,
         "s": "67.41",
         "c": 3,
-        "x": -407.7,
-        "y": 352.6,
+        "x": -327.2,
+        "y": 281.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "More than one owner",
         "tFr": "Propriété conjointe",
@@ -26884,15 +27517,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 567,
+        "id": 568,
         "s": "67.6",
         "c": 3,
-        "x": -303.9,
-        "y": 265.5,
+        "x": -392.2,
+        "y": 401.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-deductibility of fines and penalties",
         "tFr": "Non-déductibilité des amendes et pénalités",
@@ -26903,15 +27537,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 568,
+        "id": 569,
         "s": "72",
         "c": 3,
-        "x": -315.2,
-        "y": 399.0,
+        "x": -429.0,
+        "y": 271.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reserves, etc., for year of death",
         "tFr": "Provisions, etc. pour l’année du décès",
@@ -26922,15 +27557,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 569,
+        "id": 570,
         "s": "74.3",
         "c": 3,
-        "x": -406.9,
-        "y": 294.7,
+        "x": -296.9,
+        "y": 338.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfers or loans to a trust",
         "tFr": "Transfert ou prêt à une fiducie.",
@@ -26941,15 +27577,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 570,
+        "id": 571,
         "s": "77",
         "c": 3,
-        "x": -264.5,
-        "y": 319.7,
+        "x": -450.0,
+        "y": 365.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 77",
         "tFr": "",
@@ -26960,15 +27597,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 571,
+        "id": 572,
         "s": "80.5",
-        "c": 4,
-        "x": 92.8,
-        "y": -330.2,
+        "c": 3,
+        "x": -354.0,
+        "y": 256.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed interest",
         "tFr": "Intérêts réputés",
@@ -26979,15 +27617,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 572,
+        "id": 573,
         "s": "80.6",
-        "c": 4,
-        "x": -37.4,
-        "y": -353.9,
+        "c": 3,
+        "x": -342.8,
+        "y": 396.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Synthetic disposition",
         "tFr": "Disposition factice",
@@ -26998,15 +27637,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 573,
+        "id": 574,
         "s": "93.2",
         "c": 4,
-        "x": 82.9,
-        "y": -416.9,
+        "x": 16.3,
+        "y": -359.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27017,15 +27657,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 574,
+        "id": 575,
         "s": "93.3",
         "c": 4,
-        "x": 48.4,
-        "y": -298.9,
+        "x": -116.9,
+        "y": -348.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -27036,34 +27677,16 @@ window.CANTAX_ATLAS_DATA = {
         "r": 4.2
       },
       {
-        "id": 575,
-        "s": "103",
-        "c": 4,
-        "x": -16.0,
-        "y": -428.4,
-        "inDeg": 0,
-        "tcc": 0,
-        "lean": 0,
-        "defect": 0,
-        "defectNote": "",
-        "tEn": "Agreement to share income, etc., so as to reduce or postpone tax otherwise payable",
-        "tFr": "Entente au sujet du partage des revenus, etc. visant à réduire l’impôt ou en différer le paiement",
-        "part": "PART I — Income Tax",
-        "lidEn": "295279",
-        "snipEn": "103(1)Where the members of a partnership have agreed to share, in a specified proportion, any income or loss of the partnership from any source or from sources in a particular place, as the case may be, or any ",
-        "snipFr": "103(1)Lorsque les associés d’une société de personnes sont convenus de partager en proportions déterminées tout revenu ou perte de la société de personnes provenant d’une source donnée ou de sources situées dan",
-        "r": 4.2
-      },
-      {
         "id": 576,
         "s": "107.2",
         "c": 4,
-        "x": 112.0,
-        "y": -364.2,
+        "x": -32.4,
+        "y": -434.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Distribution by a retirement compensation arrangement",
         "tFr": "Montant provenant d’une fiducie de convention de retraite",
@@ -27077,12 +27700,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 577,
         "s": "110.4",
         "c": 5,
-        "x": 494.2,
-        "y": -239.8,
+        "x": 442.2,
+        "y": -175.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 110.4",
         "tFr": "",
@@ -27096,12 +27720,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 578,
         "s": "111.1",
         "c": 5,
-        "x": 401.3,
-        "y": -112.0,
+        "x": 289.3,
+        "y": -251.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Order of applying provisions",
         "tFr": "Ordre d’application",
@@ -27115,12 +27740,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 579,
         "s": "114.1",
         "c": 5,
-        "x": 374.7,
-        "y": -266.5,
+        "x": 446.3,
+        "y": -283.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 114.1",
         "tFr": "",
@@ -27133,13 +27759,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 580,
         "s": "115.1",
-        "c": 5,
-        "x": 512.0,
-        "y": -169.1,
+        "c": 7,
+        "x": 411.1,
+        "y": 255.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Competent authority agreements",
         "tFr": "Conventions entre autorités compétentes",
@@ -27152,13 +27779,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 581,
         "s": "115.2",
-        "c": 5,
-        "x": 335.7,
-        "y": -151.7,
+        "c": 7,
+        "x": 481.3,
+        "y": 379.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27172,12 +27800,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 582,
         "s": "118.03",
         "c": 5,
-        "x": 455.6,
-        "y": -255.5,
+        "x": 359.5,
+        "y": -167.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 118.03",
         "tFr": "",
@@ -27191,12 +27820,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 583,
         "s": "118.031",
         "c": 5,
-        "x": 443.2,
-        "y": -109.3,
+        "x": 335.4,
+        "y": -318.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 118.031",
         "tFr": "",
@@ -27210,12 +27840,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 584,
         "s": "118.041",
         "c": 5,
-        "x": 339.9,
-        "y": -236.4,
+        "x": 466.1,
+        "y": -206.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27229,12 +27860,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 585,
         "s": "118.05",
         "c": 5,
-        "x": 509.4,
-        "y": -208.9,
+        "x": 305.0,
+        "y": -215.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27248,12 +27880,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 586,
         "s": "118.81",
         "c": 5,
-        "x": 361.3,
-        "y": -121.3,
+        "x": 415.4,
+        "y": -306.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tuition tax credit transferred",
         "tFr": "Transfert du crédit d’impôt pour frais de scolarité",
@@ -27267,12 +27900,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 587,
         "s": "118.9",
         "c": 5,
-        "x": 404.8,
-        "y": -265.2,
+        "x": 401.7,
+        "y": -175.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Transfer to parent or grandparent",
         "tFr": "Transfert à l’un des parents ou grands-parents",
@@ -27286,12 +27920,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 588,
         "s": "118.91",
         "c": 5,
-        "x": 489.4,
-        "y": -138.9,
+        "x": 303.4,
+        "y": -283.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Part-year residents",
         "tFr": "Particulier résidant au Canada pendant une partie de l’année seulement",
@@ -27305,12 +27940,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 589,
         "s": "118.92",
         "c": 5,
-        "x": 333.4,
-        "y": -185.6,
+        "x": 468.1,
+        "y": -259.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Ordering of credits",
         "tFr": "Ordre d’application des crédits",
@@ -27324,12 +27960,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 590,
         "s": "118.93",
         "c": 5,
-        "x": 480.5,
-        "y": -258.4,
+        "x": 334.9,
+        "y": -174.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Credits in separate returns",
         "tFr": "Crédits dans des déclarations de revenu distinctes",
@@ -27343,12 +27980,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 591,
         "s": "118.95",
         "c": 5,
-        "x": 420.8,
-        "y": -107.7,
+        "x": 366.3,
+        "y": -323.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Credits in year of bankruptcy",
         "tFr": "Crédits au cours de l’année de la faillite",
@@ -27362,12 +28000,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 592,
         "s": "119.1",
         "c": 5,
-        "x": 361.8,
-        "y": -246.6,
+        "x": 451.3,
+        "y": -184.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 119.1",
         "tFr": "",
@@ -27381,12 +28020,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 593,
         "s": "122.64",
         "c": 5,
-        "x": 513.1,
-        "y": -183.0,
+        "x": 287.6,
+        "y": -225.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 122.64",
         "tFr": "",
@@ -27400,12 +28040,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 594,
         "s": "122.71",
         "c": 5,
-        "x": 339.7,
-        "y": -138.9,
+        "x": 445.3,
+        "y": -309.7,
         "inDeg": 0,
         "tcc": 0,
-        "lean": 2,
+        "lean": 3,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Modification for purposes of provincial program",
         "tFr": "Programme provincial",
@@ -27419,12 +28060,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 595,
         "s": "122.92",
         "c": 5,
-        "x": 441.3,
-        "y": -273.6,
+        "x": 380.9,
+        "y": -153.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27438,12 +28080,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 596,
         "s": "123.5",
         "c": 5,
-        "x": 463.8,
-        "y": -111.8,
+        "x": 322.6,
+        "y": -294.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on personal services business income",
         "tFr": "Entreprise de prestation de services personnels – impôt",
@@ -27457,12 +28100,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 597,
         "s": "123.6",
         "c": 5,
-        "x": 328.8,
-        "y": -210.7,
+        "x": 475.6,
+        "y": -230.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition",
         "tFr": "Définition",
@@ -27476,12 +28120,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 598,
         "s": "125.11",
         "c": 5,
-        "x": 503.2,
-        "y": -231.5,
+        "x": 307.7,
+        "y": -193.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 125.11",
         "tFr": "",
@@ -27495,12 +28140,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 599,
         "s": "125.21",
         "c": 5,
-        "x": 389.0,
-        "y": -112.1,
+        "x": 400.8,
+        "y": -324.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Part XIII tax — eligible bank affiliate",
         "tFr": "Impôt de la partie XIII — filiale bancaire admissible",
@@ -27514,12 +28160,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 600,
         "s": "127.42",
         "c": 5,
-        "x": 384.1,
-        "y": -274.5,
+        "x": 431.3,
+        "y": -166.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27533,12 +28180,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 601,
         "s": "127.421",
         "c": 5,
-        "x": 512.8,
-        "y": -148.1,
+        "x": 296.7,
+        "y": -261.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27552,12 +28200,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 602,
         "s": "127.53",
         "c": 5,
-        "x": 330.9,
-        "y": -162.3,
+        "x": 458.5,
+        "y": -285.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 127.53",
         "tFr": "",
@@ -27571,12 +28220,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 603,
         "s": "128.2",
         "c": 7,
-        "x": 297.4,
-        "y": 456.5,
+        "x": 336.8,
+        "y": 333.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Cross-border mergers",
         "tFr": "Unifications transfrontalières — Société résident",
@@ -27590,12 +28240,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 604,
         "s": "128.3",
         "c": 7,
-        "x": 226.2,
-        "y": 319.8,
+        "x": 476.0,
+        "y": 276.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Former resident — replaced shares",
         "tFr": "Ancien résident — actions remplacées",
@@ -27609,12 +28260,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 605,
         "s": "134",
         "c": 7,
-        "x": 369.8,
-        "y": 370.8,
+        "x": 420.1,
+        "y": 398.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-resident-owned corporation not a Canadian corporation, etc.",
         "tFr": "Absence de qualité de société canadienne, etc.",
@@ -27628,12 +28280,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 606,
         "s": "134.2",
         "c": 7,
-        "x": 223.8,
-        "y": 427.3,
+        "x": 362.2,
+        "y": 271.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Revocation",
         "tFr": "Révocation",
@@ -27647,12 +28300,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 607,
         "s": "137.2",
         "c": 7,
-        "x": 302.0,
-        "y": 289.1,
+        "x": 504.1,
+        "y": 335.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Computation of income for 1975 and subsequent years",
         "tFr": "Calcul du revenu pour les années 1975 et suivantes",
@@ -27666,12 +28320,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 608,
         "s": "139",
         "c": 7,
-        "x": 339.2,
-        "y": 427.5,
+        "x": 354.8,
+        "y": 378.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Conversion of insurance corporations into mutual corporations",
         "tFr": "Conversion en mutuelle d’une compagnie d’assurance",
@@ -27685,12 +28340,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 609,
         "s": "141",
         "c": 7,
-        "x": 197.8,
-        "y": 355.3,
+        "x": 434.4,
+        "y": 256.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27704,12 +28360,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 610,
         "s": "142.1",
         "c": 7,
-        "x": 361.3,
-        "y": 327.6,
+        "x": 461.5,
+        "y": 397.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 142.1",
         "tFr": "",
@@ -27723,12 +28380,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 611,
         "s": "142.7",
         "c": 7,
-        "x": 261.9,
-        "y": 451.4,
+        "x": 337.5,
+        "y": 310.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27742,12 +28400,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 612,
         "s": "143.3",
         "c": 7,
-        "x": 261.7,
-        "y": 304.5,
+        "x": 495.4,
+        "y": 294.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27761,12 +28420,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 613,
         "s": "149.01",
         "c": 7,
-        "x": 374.3,
-        "y": 394.9,
+        "x": 387.9,
+        "y": 401.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 149.01",
         "tFr": "",
@@ -27779,13 +28439,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 614,
         "s": "154",
-        "c": 7,
-        "x": 208.6,
-        "y": 399.4,
+        "c": 8,
+        "x": 40.2,
+        "y": 332.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Agreements providing for tax transfer payments",
         "tFr": "Accords relatifs aux transferts d’impôt",
@@ -27798,13 +28459,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 615,
         "s": "160.2",
-        "c": 7,
-        "x": 330.7,
-        "y": 291.6,
+        "c": 8,
+        "x": 156.7,
+        "y": 398.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Joint and several liability in respect of amounts received out of or under RRSP",
         "tFr": "Responsabilité solidaire à l’égard des sommes reçues dans le cadre d’un régime enregistré d’épargne-retraite",
@@ -27817,13 +28479,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 616,
         "s": "160.21",
-        "c": 7,
-        "x": 316.0,
-        "y": 449.4,
+        "c": 8,
+        "x": 31.0,
+        "y": 416.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Joint and several liability — registered disability savings plan",
         "tFr": "Responsabilité solidaire à l’égard d’un régime enregistré d’épargne-invalidité",
@@ -27836,13 +28499,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 617,
         "s": "160.3",
-        "c": 7,
-        "x": 209.3,
-        "y": 331.5,
+        "c": 8,
+        "x": 109.6,
+        "y": 323.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Liability in respect of amounts received out of or under RCA trust",
         "tFr": "Responsabilité pour les montants provenant d’une fiducie de convention de retraite",
@@ -27855,13 +28519,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 618,
         "s": "161.1",
-        "c": 7,
-        "x": 384.1,
-        "y": 355.4,
+        "c": 8,
+        "x": 115.6,
+        "y": 445.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -27874,13 +28539,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 619,
         "s": "161.2",
-        "c": 7,
-        "x": 239.2,
-        "y": 434.8,
+        "c": 8,
+        "x": 23.8,
+        "y": 369.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Period where interest not payable",
         "tFr": "Intérêts non payables",
@@ -27893,13 +28559,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 620,
         "s": "161.3",
-        "c": 7,
-        "x": 277.9,
-        "y": 287.9,
+        "c": 8,
+        "x": 154.0,
+        "y": 363.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Interest and penalty amounts of $25 or less",
         "tFr": "Intérêts et pénalités de 25 $ ou moins",
@@ -27912,13 +28579,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 621,
         "s": "161.4",
-        "c": 7,
-        "x": 360.9,
-        "y": 428.4,
+        "c": 8,
+        "x": 50.0,
+        "y": 445.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxpayer",
         "tFr": "Contribuable",
@@ -27931,13 +28599,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 622,
         "s": "166.2",
-        "c": 7,
-        "x": 200.0,
-        "y": 376.4,
+        "c": 8,
+        "x": 69.2,
+        "y": 318.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Extension of time by Tax Court",
         "tFr": "Prorogation du délai par la Cour canadienne de l’impôt",
@@ -27950,13 +28619,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 623,
         "s": "167",
-        "c": 7,
-        "x": 354.5,
-        "y": 309.6,
+        "c": 8,
+        "x": 146.7,
+        "y": 419.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Extension of time to appeal",
         "tFr": "Prorogation du délai d’appel",
@@ -27969,13 +28639,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 624,
         "s": "168.1",
-        "c": 7,
-        "x": 283.9,
-        "y": 456.5,
+        "c": 8,
+        "x": 15.2,
+        "y": 396.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Date of designation",
         "tFr": "Date de la désignation",
@@ -27988,13 +28659,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 625,
         "s": "170",
-        "c": 7,
-        "x": 229.4,
-        "y": 301.9,
+        "c": 8,
+        "x": 125.2,
+        "y": 333.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Notice to Deputy Minister",
         "tFr": "Avis au sous-ministre",
@@ -28007,13 +28679,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 626,
         "s": "171",
-        "c": 7,
-        "x": 386.7,
-        "y": 380.4,
+        "c": 8,
+        "x": 95.0,
+        "y": 467.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Disposal of Appeal",
         "tFr": "Règlement d’un appel",
@@ -28026,13 +28699,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 627,
         "s": "175",
-        "c": 7,
-        "x": 209.1,
-        "y": 419.9,
+        "c": 8,
+        "x": 16.7,
+        "y": 336.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Institution of appeals",
         "tFr": "Appels",
@@ -28045,13 +28719,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 628,
         "s": "176",
-        "c": 7,
-        "x": 312.6,
-        "y": 276.3,
+        "c": 8,
+        "x": 165.5,
+        "y": 384.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 176",
         "tFr": "",
@@ -28064,13 +28739,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 629,
         "s": "179",
-        "c": 7,
-        "x": 333.8,
-        "y": 446.5,
+        "c": 8,
+        "x": 20.7,
+        "y": 435.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Hearings",
         "tFr": "Huis clos",
@@ -28083,13 +28759,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 630,
         "s": "179.1",
-        "c": 7,
-        "x": 193.9,
-        "y": 343.4,
+        "c": 8,
+        "x": 89.8,
+        "y": 305.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "No reasonable grounds for appeal",
         "tFr": "Appel non fondé",
@@ -28102,13 +28779,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 631,
         "s": "180.1",
-        "c": 6,
-        "x": 563.4,
-        "y": 206.9,
+        "c": 8,
+        "x": 133.6,
+        "y": 440.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 180.1",
         "tFr": "",
@@ -28122,12 +28800,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 632,
         "s": "180.2",
         "c": 6,
-        "x": 505.4,
-        "y": 94.7,
+        "x": 522.3,
+        "y": 16.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 1,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -28141,12 +28820,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 633,
         "s": "181.6",
         "c": 7,
-        "x": 382.7,
-        "y": 332.2,
+        "x": 392.0,
+        "y": 251.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration",
@@ -28160,12 +28840,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 634,
         "s": "181.7",
         "c": 7,
-        "x": 247.5,
-        "y": 458.0,
+        "x": 495.9,
+        "y": 365.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable to Part",
         "tFr": "Dispositions applicables",
@@ -28179,12 +28860,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 635,
         "s": "181.71",
         "c": 7,
-        "x": 256.7,
-        "y": 287.8,
+        "x": 338.4,
+        "y": 352.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable — Crown corporations",
         "tFr": "Disposition applicable aux sociétés d’État",
@@ -28198,12 +28880,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 636,
         "s": "181.8",
         "c": 7,
-        "x": 374.4,
-        "y": 412.4,
+        "x": 455.7,
+        "y": 264.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 181.8",
         "tFr": "",
@@ -28217,12 +28900,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 637,
         "s": "181.9",
         "c": 7,
-        "x": 183.3,
-        "y": 396.2,
+        "x": 443.1,
+        "y": 405.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 181.9",
         "tFr": "",
@@ -28236,12 +28920,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 638,
         "s": "183",
         "c": 7,
-        "x": 342.9,
-        "y": 295.8,
+        "x": 347.2,
+        "y": 281.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 183",
         "tFr": "",
@@ -28255,12 +28940,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 639,
         "s": "183.1",
         "c": 7,
-        "x": 306.3,
-        "y": 457.1,
+        "x": 508.0,
+        "y": 321.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of Part",
         "tFr": "Application",
@@ -28274,12 +28960,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 640,
         "s": "183.2",
         "c": 7,
-        "x": 219.7,
-        "y": 312.1,
+        "x": 359.3,
+        "y": 388.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration",
@@ -28293,12 +28980,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 641,
         "s": "183.3",
         "c": 7,
-        "x": 389.5,
-        "y": 366.3,
+        "x": 416.5,
+        "y": 243.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -28312,12 +29000,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 642,
         "s": "183.4",
         "c": 7,
-        "x": 216.3,
-        "y": 434.9,
+        "x": 485.3,
+        "y": 391.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration",
@@ -28331,12 +29020,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 643,
         "s": "185",
         "c": 7,
-        "x": 293.7,
-        "y": 271.0,
+        "x": 327.3,
+        "y": 325.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Assessment of tax",
         "tFr": "Cotisation",
@@ -28350,12 +29040,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 644,
         "s": "186.1",
         "c": 7,
-        "x": 357.4,
-        "y": 442.8,
+        "x": 493.1,
+        "y": 275.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exempt corporations",
         "tFr": "Sociétés exonérées",
@@ -28369,12 +29060,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 645,
         "s": "186.2",
         "c": 7,
-        "x": 183.5,
-        "y": 357.6,
+        "x": 402.9,
+        "y": 419.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exempt dividends",
         "tFr": "Dividendes exonérés",
@@ -28388,12 +29080,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 646,
         "s": "187.1",
         "c": 7,
-        "x": 372.8,
-        "y": 317.2,
+        "x": 367.3,
+        "y": 259.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définition de",
@@ -28407,12 +29100,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 647,
         "s": "187.4",
         "c": 7,
-        "x": 267.3,
-        "y": 465.5,
+        "x": 509.2,
+        "y": 348.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Partnerships",
         "tFr": "Sociétés de personnes",
@@ -28426,12 +29120,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 648,
         "s": "187.5",
         "c": 7,
-        "x": 235.9,
-        "y": 289.2,
+        "x": 341.8,
+        "y": 372.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information return",
         "tFr": "Déclaration de renseignements",
@@ -28445,12 +29140,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 649,
         "s": "187.6",
         "c": 7,
-        "x": 391.8,
-        "y": 400.2,
+        "x": 450.7,
+        "y": 244.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable to Part",
         "tFr": "Dispositions applicables",
@@ -28464,12 +29160,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 650,
         "s": "187.61",
         "c": 7,
-        "x": 188.2,
-        "y": 409.4,
+        "x": 462.4,
+        "y": 411.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable — Crown corporations",
         "tFr": "Disposition applicable aux sociétés d’État",
@@ -28483,12 +29180,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 651,
         "s": "187.7",
         "c": 7,
-        "x": 333.6,
-        "y": 279.0,
+        "x": 329.0,
+        "y": 292.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of s. 149.1(1)",
         "tFr": "Application du par. 149.1(1)",
@@ -28502,12 +29200,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 652,
         "s": "190.11",
         "c": 7,
-        "x": 322.2,
-        "y": 461.1,
+        "x": 506.4,
+        "y": 301.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable capital employed in Canada",
         "tFr": "Capital imposable utilisé au Canada",
@@ -28521,12 +29220,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 653,
         "s": "190.12",
         "c": 7,
-        "x": 203.2,
-        "y": 322.7,
+        "x": 378.6,
+        "y": 411.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Taxable capital",
         "tFr": "Capital imposable",
@@ -28540,12 +29240,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 654,
         "s": "190.13",
         "c": 7,
-        "x": 394.3,
-        "y": 348.1,
+        "x": 402.1,
+        "y": 251.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Capital",
         "tFr": "Capital",
@@ -28559,12 +29260,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 655,
         "s": "190.15",
         "c": 7,
-        "x": 230.4,
-        "y": 448.8,
+        "x": 501.9,
+        "y": 377.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Capital deduction",
         "tFr": "Abattement de capital",
@@ -28578,12 +29280,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 656,
         "s": "190.16",
         "c": 7,
-        "x": 274.5,
-        "y": 276.6,
+        "x": 325.4,
+        "y": 344.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 190.16",
         "tFr": "",
@@ -28597,12 +29300,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 657,
         "s": "190.17",
         "c": 7,
-        "x": 374.5,
-        "y": 433.4,
+        "x": 478.7,
+        "y": 259.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 190.17",
         "tFr": "",
@@ -28616,12 +29320,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 658,
         "s": "190.2",
         "c": 7,
-        "x": 189.9,
-        "y": 374.3,
+        "x": 426.5,
+        "y": 414.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration de capital",
@@ -28635,12 +29340,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 659,
         "s": "190.21",
         "c": 7,
-        "x": 361.4,
-        "y": 300.3,
+        "x": 352.2,
+        "y": 271.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable to Part",
         "tFr": "Dispositions applicables",
@@ -28654,12 +29360,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 660,
         "s": "190.211",
         "c": 7,
-        "x": 291.1,
-        "y": 468.2,
+        "x": 515.7,
+        "y": 329.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable -- Crown corporations",
         "tFr": "Disposition applicable aux sociétés d’État",
@@ -28673,12 +29380,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 661,
         "s": "190.22",
         "c": 7,
-        "x": 218.2,
-        "y": 299.3,
+        "x": 349.0,
+        "y": 394.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 190.22",
         "tFr": "",
@@ -28692,12 +29400,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 662,
         "s": "190.24",
         "c": 7,
-        "x": 398.0,
-        "y": 374.8,
+        "x": 429.6,
+        "y": 240.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 190.24",
         "tFr": "",
@@ -28711,12 +29420,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 663,
         "s": "191.4",
         "c": 7,
-        "x": 206.4,
-        "y": 432.7,
+        "x": 482.7,
+        "y": 400.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Information return",
         "tFr": "Déclaration",
@@ -28730,12 +29440,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 664,
         "s": "191.6",
         "c": 7,
-        "x": 302.6,
-        "y": 278.8,
+        "x": 324.7,
+        "y": 315.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Administrative provisions — Part VI.2",
         "tFr": "Dispositions d’ordre administratif — partie VI.2",
@@ -28749,12 +29460,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 665,
         "s": "195",
         "c": 7,
-        "x": 349.9,
-        "y": 445.8,
+        "x": 499.4,
+        "y": 283.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Corporation to file return",
         "tFr": "Production d’une déclaration",
@@ -28768,12 +29480,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 666,
         "s": "199",
         "c": 7,
-        "x": 182.4,
-        "y": 346.1,
+        "x": 389.9,
+        "y": 416.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax on initial non-qualified investments not disposed of",
         "tFr": "Impôt sur les placements initiaux non admissibles dont il n’a pas été disposé",
@@ -28787,12 +29500,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 667,
         "s": "200",
         "c": 7,
-        "x": 387.6,
-        "y": 321.1,
+        "x": 383.4,
+        "y": 246.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Distribution deemed disposition",
         "tFr": "Distribution assimilée à une disposition",
@@ -28806,12 +29520,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 668,
         "s": "204.1",
         "c": 6,
-        "x": 624.2,
-        "y": 142.8,
+        "x": 628.9,
+        "y": 28.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable by individuals",
         "tFr": "Impôt payable par les particuliers",
@@ -28825,12 +29540,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 669,
         "s": "204.3",
         "c": 6,
-        "x": 507.9,
-        "y": 176.7,
+        "x": 545.4,
+        "y": 83.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -28844,12 +29560,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 670,
         "s": "204.5",
         "c": 6,
-        "x": 572.1,
-        "y": 78.2,
+        "x": 558.4,
+        "y": -17.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Publication",
         "tFr": "Publication de la liste",
@@ -28863,12 +29580,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 671,
         "s": "204.84",
         "c": 6,
-        "x": 591.0,
-        "y": 177.4,
+        "x": 624.7,
+        "y": 70.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Penalty",
         "tFr": "Pénalité",
@@ -28882,12 +29600,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 672,
         "s": "204.86",
         "c": 6,
-        "x": 491.0,
-        "y": 126.6,
+        "x": 505.3,
+        "y": 49.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax for federally-registered LSVCCs",
         "tFr": "Déclaration et paiement de l’impôt — sociétés à capital de risque de travailleurs sous régime fédéral",
@@ -28901,12 +29620,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 673,
         "s": "204.87",
         "c": 6,
-        "x": 622.0,
-        "y": 108.5,
+        "x": 620.9,
+        "y": -3.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable to Part",
         "tFr": "Dispositions applicables",
@@ -28920,12 +29640,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 674,
         "s": "204.92",
         "c": 6,
-        "x": 531.1,
-        "y": 201.2,
+        "x": 567.1,
+        "y": 109.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -28939,12 +29660,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 675,
         "s": "204.93",
         "c": 6,
-        "x": 534.4,
-        "y": 80.6,
+        "x": 527.0,
+        "y": -10.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable to Part",
         "tFr": "Dispositions applicables",
@@ -28958,12 +29680,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 676,
         "s": "204.94",
         "c": 6,
-        "x": 625.4,
-        "y": 167.5,
+        "x": 646.7,
+        "y": 38.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -28977,12 +29700,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 677,
         "s": "206.1",
         "c": 6,
-        "x": 493.7,
-        "y": 162.5,
+        "x": 522.8,
+        "y": 80.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 206.1",
         "tFr": "",
@@ -28996,12 +29720,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 678,
         "s": "206.2",
         "c": 6,
-        "x": 593.9,
-        "y": 79.4,
+        "x": 587.3,
+        "y": -24.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 206.2",
         "tFr": "",
@@ -29015,12 +29740,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 679,
         "s": "206.3",
         "c": 6,
-        "x": 586.5,
-        "y": 202.3,
+        "x": 616.9,
+        "y": 89.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 206.3",
         "tFr": "",
@@ -29034,12 +29760,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 680,
         "s": "206.4",
         "c": 6,
-        "x": 495.4,
-        "y": 101.5,
+        "x": 503.2,
+        "y": 28.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 206.4",
         "tFr": "",
@@ -29053,12 +29780,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 681,
         "s": "207.022",
         "c": 6,
-        "x": 634.0,
-        "y": 133.7,
+        "x": 640.0,
+        "y": 13.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Survivor as successor holder",
         "tFr": "Titulaire remplaçant",
@@ -29072,12 +29800,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 682,
         "s": "207.03",
         "c": 6,
-        "x": 510.7,
-        "y": 192.7,
+        "x": 545.8,
+        "y": 97.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable on non-resident contributions",
         "tFr": "Impôt à payer sur les cotisations de non-résidents",
@@ -29091,12 +29820,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 683,
         "s": "207.062",
         "c": 6,
-        "x": 549.0,
-        "y": 67.5,
+        "x": 547.9,
+        "y": -20.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Special limit on tax payable",
         "tFr": "Restriction",
@@ -29110,12 +29840,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 684,
         "s": "207.07",
         "c": 6,
-        "x": 615.9,
-        "y": 189.8,
+        "x": 645.9,
+        "y": 64.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -29129,12 +29860,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 685,
         "s": "207.1",
         "c": 6,
-        "x": 486.5,
-        "y": 138.0,
+        "x": 507.9,
+        "y": 61.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 207.1",
         "tFr": "",
@@ -29148,12 +29880,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 686,
         "s": "207.2",
         "c": 6,
-        "x": 621.0,
-        "y": 96.2,
+        "x": 608.4,
+        "y": -22.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -29167,12 +29900,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 687,
         "s": "207.4",
         "c": 6,
-        "x": 552.0,
-        "y": 211.7,
+        "x": 596.5,
+        "y": 104.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return and payment of tax",
         "tFr": "Déclaration et paiement de l’impôt",
@@ -29186,12 +29920,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 688,
         "s": "207.62",
         "c": 6,
-        "x": 512.5,
-        "y": 85.3,
+        "x": 510.3,
+        "y": 13.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax payable in respect of advantage",
         "tFr": "Impôt payable relativement à un avantage",
@@ -29205,12 +29940,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 689,
         "s": "207.63",
         "c": 6,
-        "x": 636.5,
-        "y": 145.8,
+        "x": 640.9,
+        "y": 26.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Joint liability",
         "tFr": "Responsabilité solidaire",
@@ -29224,12 +29960,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 690,
         "s": "207.64",
         "c": 6,
-        "x": 495.8,
-        "y": 175.1,
+        "x": 534.4,
+        "y": 92.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Waiver of tax payable",
         "tFr": "Renonciation",
@@ -29243,12 +29980,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 691,
         "s": "207.65",
         "c": 6,
-        "x": 583.2,
-        "y": 73.3,
+        "x": 566.0,
+        "y": -24.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed distribution",
         "tFr": "Distribution réputée",
@@ -29262,12 +30000,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 692,
         "s": "207.9",
         "c": 6,
-        "x": 598.0,
-        "y": 197.9,
+        "x": 629.0,
+        "y": 81.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -29281,12 +30020,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 693,
         "s": "208",
         "c": 7,
-        "x": 255.6,
-        "y": 462.3,
+        "x": 509.3,
+        "y": 368.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 208",
         "tFr": "",
@@ -29300,12 +30040,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 694,
         "s": "210.1",
         "c": 7,
-        "x": 242.4,
-        "y": 281.1,
+        "x": 326.4,
+        "y": 355.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 210.1",
         "tFr": "",
@@ -29319,12 +30060,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 695,
         "s": "211.2",
         "c": 7,
-        "x": 389.9,
-        "y": 410.6,
+        "x": 467.4,
+        "y": 261.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration",
@@ -29338,12 +30080,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 696,
         "s": "211.3",
         "c": 7,
-        "x": 195.7,
-        "y": 399.8,
+        "x": 437.5,
+        "y": 415.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Instalments",
         "tFr": "Acomptes provisionnels",
@@ -29357,12 +30100,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 697,
         "s": "211.4",
         "c": 7,
-        "x": 344.7,
-        "y": 284.2,
+        "x": 338.4,
+        "y": 285.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Payment of remainder of tax",
         "tFr": "Paiement du solde",
@@ -29376,12 +30120,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 698,
         "s": "211.5",
         "c": 7,
-        "x": 313.1,
-        "y": 467.9,
+        "x": 519.4,
+        "y": 316.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Provisions applicable to Part",
         "tFr": "Dispositions applicables",
@@ -29395,12 +30140,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 699,
         "s": "211.7",
         "c": 7,
-        "x": 208.5,
-        "y": 314.3,
+        "x": 363.4,
+        "y": 399.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -29414,12 +30160,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 700,
         "s": "211.81",
         "c": 7,
-        "x": 398.9,
-        "y": 359.2,
+        "x": 405.0,
+        "y": 239.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax for failure to reacquire certain shares",
         "tFr": "Impôt pour défaut d’acquérir de nouveau certaines actions",
@@ -29433,12 +30180,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 701,
         "s": "211.82",
         "c": 7,
-        "x": 218.5,
-        "y": 445.6,
+        "x": 493.8,
+        "y": 385.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Return",
         "tFr": "Déclaration",
@@ -29452,12 +30200,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 702,
         "s": "211.93",
         "c": 7,
-        "x": 286.1,
-        "y": 272.8,
+        "x": 322.6,
+        "y": 333.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reporting requirements",
         "tFr": "Exigences en matière de déclaration",
@@ -29471,12 +30220,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 703,
         "s": "211.94",
         "c": 7,
-        "x": 365.0,
-        "y": 441.1,
+        "x": 487.4,
+        "y": 268.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Administration",
         "tFr": "Administration",
@@ -29490,12 +30240,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 704,
         "s": "211.95",
         "c": 7,
-        "x": 178.8,
-        "y": 368.5,
+        "x": 417.1,
+        "y": 420.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Records and books",
         "tFr": "Livres de comptes et registres",
@@ -29509,12 +30260,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 705,
         "s": "212.2",
         "c": 7,
-        "x": 370.4,
-        "y": 307.4,
+        "x": 355.1,
+        "y": 259.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application",
         "tFr": "Conditions d’application",
@@ -29528,12 +30280,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 706,
         "s": "213",
         "c": 7,
-        "x": 279.7,
-        "y": 469.9,
+        "x": 517.9,
+        "y": 341.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Tax non-payable by non-resident person",
         "tFr": "Impôt non exigible d’un non-résident",
@@ -29547,12 +30300,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 707,
         "s": "217",
         "c": 7,
-        "x": 223.9,
-        "y": 289.6,
+        "x": 342.9,
+        "y": 383.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Alternative re Canadian benefits",
         "tFr": "Prestations canadiennes",
@@ -29566,12 +30320,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 708,
         "s": "218",
         "c": 7,
-        "x": 397.1,
-        "y": 387.8,
+        "x": 440.6,
+        "y": 246.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Loan to wholly-owned subsidiary",
         "tFr": "Prêt à une filiale à cent pour cent",
@@ -29585,12 +30340,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 709,
         "s": "218.1",
         "c": 7,
-        "x": 197.0,
-        "y": 424.7,
+        "x": 471.3,
+        "y": 405.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of s. 138.1",
         "tFr": "Application de l’art. 138.1",
@@ -29604,12 +30360,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 710,
         "s": "218.2",
         "c": 7,
-        "x": 322.6,
-        "y": 274.6,
+        "x": 326.9,
+        "y": 303.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Branch interest tax",
         "tFr": "Impôt sur les intérêts de succursale",
@@ -29623,12 +30380,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 711,
         "s": "219.3",
         "c": 7,
-        "x": 342.4,
-        "y": 455.5,
+        "x": 509.6,
+        "y": 290.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Effect of tax treaty",
         "tFr": "Effet",
@@ -29641,13 +30399,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 712,
         "s": "221.01",
-        "c": 7,
-        "x": 185.2,
-        "y": 334.1,
+        "c": 8,
+        "x": 1.5,
+        "y": 373.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Providing information returns in electronic format",
         "tFr": "Déclaration de renseignements — version électronique",
@@ -29660,13 +30419,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 713,
         "s": "221.1",
-        "c": 7,
-        "x": 394.0,
-        "y": 336.5,
+        "c": 8,
+        "x": 155.3,
+        "y": 342.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of interest",
         "tFr": "Intérêt",
@@ -29679,13 +30439,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 714,
         "s": "221.2",
-        "c": 7,
-        "x": 237.1,
-        "y": 460.3,
+        "c": 8,
+        "x": 62.0,
+        "y": 449.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Re-appropriation of amounts",
         "tFr": "Réaffectation de montants",
@@ -29698,13 +30459,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 715,
         "s": "222.1",
-        "c": 7,
-        "x": 253.5,
-        "y": 275.8,
+        "c": 8,
+        "x": 42.0,
+        "y": 319.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Court costs",
         "tFr": "Frais de justice",
@@ -29717,13 +30479,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 716,
         "s": "223.1",
-        "c": 7,
-        "x": 383.6,
-        "y": 421.1,
+        "c": 8,
+        "x": 166.1,
+        "y": 406.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of ss. 223(1) to (8) and (12)",
         "tFr": "Application des par. 223(1) à (8) et (12)",
@@ -29736,13 +30499,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 717,
         "s": "224.1",
-        "c": 7,
-        "x": 180.1,
-        "y": 382.2,
+        "c": 8,
+        "x": 10.4,
+        "y": 419.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Recovery by deduction or set-off",
         "tFr": "Recouvrement par voie de déduction ou de compensation",
@@ -29755,13 +30519,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 718,
         "s": "224.2",
-        "c": 7,
-        "x": 361.5,
-        "y": 289.7,
+        "c": 8,
+        "x": 110.9,
+        "y": 311.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Acquisition of debtor’s property",
         "tFr": "Acquisition de biens du débiteur",
@@ -29774,13 +30539,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 719,
         "s": "228",
-        "c": 7,
-        "x": 300.8,
-        "y": 469.3,
+        "c": 8,
+        "x": 119.4,
+        "y": 457.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Applying payments under collection agreements",
         "tFr": "Imputation des paiements selon des accords de perception",
@@ -29793,13 +30559,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 720,
         "s": "229.1",
-        "c": 7,
-        "x": 207.3,
-        "y": 302.2,
+        "c": 8,
+        "x": 7.4,
+        "y": 356.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Repeal of s. 229",
         "tFr": "Abrogation de l’art. 229",
@@ -29813,12 +30580,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 721,
         "s": "230.1",
         "c": 8,
-        "x": 11.8,
-        "y": 340.2,
+        "x": 166.5,
+        "y": 365.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Records re monetary contributions -",
         "tFr": "Registres des contributions monétaires :",
@@ -29832,12 +30600,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 722,
         "s": "231.31",
         "c": 8,
-        "x": -13.9,
-        "y": 435.4,
+        "x": 39.1,
+        "y": 450.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Warrant under",
         "tFr": "Mandat en vertu du",
@@ -29851,12 +30620,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 723,
         "s": "231.4",
         "c": 8,
-        "x": -64.0,
-        "y": 346.9,
+        "x": 66.7,
+        "y": 306.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Inquiry",
         "tFr": "Enquête",
@@ -29870,12 +30640,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 724,
         "s": "231.5",
         "c": 8,
-        "x": 33.8,
-        "y": 380.7,
+        "x": 154.6,
+        "y": 429.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Copies",
         "tFr": "Copies",
@@ -29889,12 +30660,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 725,
         "s": "231.6",
         "c": 8,
-        "x": -52.3,
-        "y": 414.9,
+        "x": 3.3,
+        "y": 395.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Sens de",
@@ -29908,12 +30680,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 726,
         "s": "231.8",
         "c": 8,
-        "x": -20.2,
-        "y": 327.6,
+        "x": 137.8,
+        "y": 328.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Time period not to count",
         "tFr": "Suspension du délai",
@@ -29927,12 +30700,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 727,
         "s": "233.7",
         "c": 8,
-        "x": 18.6,
-        "y": 416.4,
+        "x": 73.0,
+        "y": 466.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Exception for first-year residents",
         "tFr": "Exception — Première année de résidence",
@@ -29946,12 +30720,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 728,
         "s": "236",
         "c": 8,
-        "x": -74.2,
-        "y": 381.0,
+        "x": 31.3,
+        "y": 321.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Execution of documents by corporations",
         "tFr": "Validation des documents par les sociétés",
@@ -29965,12 +30740,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 729,
         "s": "237",
         "c": 8,
-        "x": 23.7,
-        "y": 346.7,
+        "x": 169.6,
+        "y": 395.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Social Insurance Number",
         "tFr": "Numéro d’assurance sociale",
@@ -29984,12 +30760,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 730,
         "s": "237.2",
         "c": 8,
-        "x": -37.4,
-        "y": 431.3,
+        "x": 22.2,
+        "y": 423.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Application of s. 237.1",
         "tFr": "Application de l’art. 237.1",
@@ -30003,12 +30780,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 731,
         "s": "239.1",
         "c": 8,
-        "x": -48.9,
-        "y": 331.1,
+        "x": 98.7,
+        "y": 310.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definitions",
         "tFr": "Définitions",
@@ -30022,12 +30800,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 732,
         "s": "240",
         "c": 8,
-        "x": 36.6,
-        "y": 392.2,
+        "x": 130.8,
+        "y": 452.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Definition of",
         "tFr": "Définitions de",
@@ -30041,12 +30820,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 733,
         "s": "242",
         "c": 8,
-        "x": -71.9,
-        "y": 404.9,
+        "x": 12.2,
+        "y": 368.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Officers, etc., of corporations",
         "tFr": "Responsabilité pénale des dirigeants, etc. de sociétés",
@@ -30060,12 +30840,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 734,
         "s": "243",
         "c": 8,
-        "x": 1.9,
-        "y": 333.0,
+        "x": 164.5,
+        "y": 353.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Power to decrease punishment",
         "tFr": "Pouvoir de diminuer les peines",
@@ -30079,12 +30860,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 735,
         "s": "244.3",
         "c": 8,
-        "x": 6.9,
-        "y": 428.0,
+        "x": 52.7,
+        "y": 457.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Casino",
         "tFr": "Casino",
@@ -30098,12 +30880,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 736,
         "s": "244.4",
         "c": 8,
-        "x": -71.3,
-        "y": 356.9,
+        "x": 49.0,
+        "y": 311.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Single transaction",
         "tFr": "Opérations effectuées le même jour",
@@ -30117,12 +30900,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 737,
         "s": "244.5",
         "c": 8,
-        "x": 33.9,
-        "y": 368.9,
+        "x": 160.7,
+        "y": 418.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Foreign currency",
         "tFr": "Devises",
@@ -30136,12 +30920,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 738,
         "s": "244.6",
         "c": 8,
-        "x": -48.6,
-        "y": 426.1,
+        "x": -0.4,
+        "y": 407.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Filing of return",
         "tFr": "Déclaration",
@@ -30155,12 +30940,13 @@ window.CANTAX_ATLAS_DATA = {
         "id": 739,
         "s": "244.7",
         "c": 8,
-        "x": -32.5,
-        "y": 328.3,
+        "x": 129.2,
+        "y": 320.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Record keeping",
         "tFr": "Tenue de registres",
@@ -30173,13 +30959,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 740,
         "s": "250.1",
-        "c": 9,
-        "x": 105.0,
-        "y": 68.5,
+        "c": 10,
+        "x": 120.3,
+        "y": 41.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Non-resident person’s taxation year and income",
         "tFr": "Année d’imposition et revenu d’une personne non-résidente",
@@ -30192,13 +30979,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 741,
         "s": "252.1",
-        "c": 9,
-        "x": 209.2,
-        "y": 99.0,
+        "c": 10,
+        "x": 225.3,
+        "y": 72.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Union employer",
         "tFr": "Syndicats",
@@ -30211,13 +30999,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 742,
         "s": "253",
-        "c": 9,
-        "x": 112.0,
-        "y": 141.8,
+        "c": 10,
+        "x": 121.8,
+        "y": 114.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Extended meaning of",
         "tFr": "Extension du sens de",
@@ -30230,13 +31019,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 743,
         "s": "253.1",
-        "c": 9,
-        "x": 154.4,
-        "y": 45.1,
+        "c": 10,
+        "x": 169.6,
+        "y": 24.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Investments in limited partnerships",
         "tFr": "Placements dans des sociétés de personnes en commandite",
@@ -30249,13 +31039,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 744,
         "s": "255",
-        "c": 9,
-        "x": 185.6,
-        "y": 138.7,
+        "c": 10,
+        "x": 202.6,
+        "y": 116.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "ITA s. 255",
         "tFr": "",
@@ -30268,13 +31059,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 745,
         "s": "259",
-        "c": 9,
-        "x": 94.8,
-        "y": 98.0,
+        "c": 10,
+        "x": 110.0,
+        "y": 72.4,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Proportional holdings in trust property",
         "tFr": "Partie déterminée d’un bien de fiducie",
@@ -30287,14 +31079,15 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 746,
         "s": "265",
-        "c": 9,
-        "x": 198.0,
-        "y": 65.8,
+        "c": 10,
+        "x": 213.3,
+        "y": 40.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 1,
-        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "amended": 0,
+        "defectNote": "Official EN XML malformed_xml_label_tag (lims:id=320062): <Label>g)</Label>",
         "tEn": "Identification obligation — financial accounts",
         "tFr": "Obligation d’identification — comptes financiers",
         "part": "PART XVIII — Enhanced International Information Reporting",
@@ -30306,13 +31099,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 747,
         "s": "266",
-        "c": 9,
-        "x": 131.5,
-        "y": 152.3,
+        "c": 10,
+        "x": 149.6,
+        "y": 125.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reporting — U.S. reportable accounts",
         "tFr": "Déclaration — comptes déclarables américains",
@@ -30325,13 +31119,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 748,
         "s": "267",
-        "c": 9,
-        "x": 120.8,
-        "y": 48.7,
+        "c": 10,
+        "x": 133.8,
+        "y": 26.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Record keeping",
         "tFr": "Tenue de registres",
@@ -30344,13 +31139,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 749,
         "s": "268",
-        "c": 9,
-        "x": 208.5,
-        "y": 119.5,
+        "c": 10,
+        "x": 225.6,
+        "y": 92.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Anti-avoidance",
         "tFr": "Anti-évitement",
@@ -30363,13 +31159,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 750,
         "s": "269",
-        "c": 9,
-        "x": 97.6,
-        "y": 123.5,
+        "c": 10,
+        "x": 113.9,
+        "y": 100.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Deemed-compliant FFI",
         "tFr": "IFE réputée conforme",
@@ -30382,13 +31179,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 751,
         "s": "274",
-        "c": 9,
-        "x": 166.1,
-        "y": 49.1,
+        "c": 10,
+        "x": 182.9,
+        "y": 18.8,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence – new individual accounts",
         "tFr": "Diligence raisonnable — nouveaux comptes de particuliers",
@@ -30401,13 +31199,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 752,
         "s": "276",
-        "c": 9,
-        "x": 178.5,
-        "y": 148.1,
+        "c": 10,
+        "x": 190.1,
+        "y": 126.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence for new entity accounts",
         "tFr": "Diligence raisonnable — nouveaux comptes d’entités",
@@ -30420,13 +31219,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 753,
         "s": "278",
-        "c": 9,
-        "x": 95.5,
-        "y": 75.4,
+        "c": 10,
+        "x": 112.4,
+        "y": 50.2,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Reporting",
         "tFr": "Déclaration",
@@ -30439,13 +31239,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 754,
         "s": "279",
-        "c": 9,
-        "x": 206.4,
-        "y": 87.0,
+        "c": 10,
+        "x": 222.5,
+        "y": 60.5,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Record keeping",
         "tFr": "Tenue de registres",
@@ -30458,13 +31259,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 755,
         "s": "280",
-        "c": 9,
-        "x": 122.7,
-        "y": 143.8,
+        "c": 10,
+        "x": 137.7,
+        "y": 129.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Anti-avoidance",
         "tFr": "Anti-évitement",
@@ -30477,13 +31279,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 756,
         "s": "285",
-        "c": 9,
-        "x": 135.5,
-        "y": 43.7,
+        "c": 10,
+        "x": 143.4,
+        "y": 19.1,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Verification of seller information",
         "tFr": "Vérification des données sur les vendeurs",
@@ -30496,13 +31299,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 757,
         "s": "289",
-        "c": 9,
-        "x": 196.0,
-        "y": 134.4,
+        "c": 10,
+        "x": 213.0,
+        "y": 109.6,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Active sellers",
         "tFr": "Vendeurs actifs",
@@ -30515,13 +31319,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 758,
         "s": "290",
-        "c": 9,
-        "x": 86.3,
-        "y": 107.0,
+        "c": 10,
+        "x": 99.1,
+        "y": 78.0,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Due diligence by third parties",
         "tFr": "Diligence raisonnable par des tiers",
@@ -30534,13 +31339,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 759,
         "s": "293",
-        "c": 9,
-        "x": 191.0,
-        "y": 55.6,
+        "c": 10,
+        "x": 206.2,
+        "y": 30.7,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Production of TIN",
         "tFr": "Communication du NIF",
@@ -30553,13 +31359,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 760,
         "s": "294",
-        "c": 9,
-        "x": 156.8,
-        "y": 158.5,
+        "c": 10,
+        "x": 163.3,
+        "y": 136.9,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Record keeping",
         "tFr": "Tenue de registres",
@@ -30572,13 +31379,14 @@ window.CANTAX_ATLAS_DATA = {
       {
         "id": 761,
         "s": "295",
-        "c": 9,
-        "x": 103.5,
-        "y": 57.0,
+        "c": 10,
+        "x": 122.7,
+        "y": 31.3,
         "inDeg": 0,
         "tcc": 0,
         "lean": 0,
         "defect": 0,
+        "amended": 0,
         "defectNote": "",
         "tEn": "Anti-avoidance",
         "tFr": "Anti-évitement",
@@ -30591,7448 +31399,3653 @@ window.CANTAX_ATLAS_DATA = {
     ],
     "edges": [
       [
-        11,
-        1,
+        35,
+        12,
         3
       ],
       [
-        21,
-        1,
-        3
-      ],
-      [
-        21,
-        6,
-        3
-      ],
-      [
-        485,
-        11,
-        3
-      ],
-      [
-        370,
-        14,
-        3
-      ],
-      [
-        1,
-        21,
-        3
-      ],
-      [
-        6,
-        40,
-        3
-      ],
-      [
-        191,
-        78,
-        3
-      ],
-      [
-        131,
-        129,
-        3
-      ],
-      [
-        14,
-        137,
-        3
-      ],
-      [
-        5,
-        0,
-        3
-      ],
-      [
-        59,
-        0,
-        3
-      ],
-      [
-        14,
-        0,
-        3
-      ],
-      [
+        198,
         94,
-        0,
+        3
+      ],
+      [
+        4,
+        12,
+        3
+      ],
+      [
+        4,
+        16,
+        3
+      ],
+      [
+        486,
+        35,
+        3
+      ],
+      [
+        372,
+        38,
+        3
+      ],
+      [
+        12,
+        4,
+        3
+      ],
+      [
+        16,
+        58,
+        3
+      ],
+      [
+        143,
+        141,
+        3
+      ],
+      [
+        38,
+        149,
+        3
+      ],
+      [
+        38,
+        5,
+        3
+      ],
+      [
+        108,
+        5,
+        3
+      ],
+      [
+        76,
+        5,
+        3
+      ],
+      [
+        6,
+        5,
+        3
+      ],
+      [
+        55,
+        12,
         3
       ],
       [
         36,
-        1,
-        3
-      ],
-      [
         12,
-        1,
-        3
-      ],
-      [
-        13,
-        1,
-        3
-      ],
-      [
-        2,
-        4,
-        3
-      ],
-      [
-        166,
-        4,
         3
       ],
       [
         37,
-        4,
-        3
-      ],
-      [
         12,
-        4,
         3
       ],
       [
-        308,
-        4,
-        3
-      ],
-      [
-        179,
-        4,
-        3
-      ],
-      [
-        439,
-        4,
-        3
-      ],
-      [
-        12,
-        5,
-        3
-      ],
-      [
-        6,
-        7,
-        3
-      ],
-      [
-        7,
-        6,
-        3
-      ],
-      [
-        260,
-        6,
-        3
-      ],
-      [
-        114,
+        56,
         8,
         3
       ],
       [
-        4,
-        18,
-        3
-      ],
-      [
-        235,
-        20,
-        3
-      ],
-      [
-        211,
-        22,
-        3
-      ],
-      [
-        280,
-        21,
-        3
-      ],
-      [
-        90,
-        22,
-        3
-      ],
-      [
-        297,
-        22,
-        3
-      ],
-      [
-        136,
-        21,
-        3
-      ],
-      [
-        149,
-        27,
-        3
-      ],
-      [
-        49,
-        29,
-        3
-      ],
-      [
-        21,
-        37,
-        3
-      ],
-      [
-        97,
-        40,
-        3
-      ],
-      [
-        26,
-        57,
+        36,
+        8,
         3
       ],
       [
         30,
-        59,
+        8,
         3
       ],
       [
-        385,
-        59,
+        173,
+        8,
         3
       ],
       [
-        13,
-        59,
+        310,
+        8,
         3
       ],
       [
-        187,
-        57,
+        186,
+        8,
         3
       ],
       [
-        187,
+        440,
+        8,
+        3
+      ],
+      [
+        36,
+        6,
+        3
+      ],
+      [
+        16,
+        32,
+        3
+      ],
+      [
+        32,
+        16,
+        3
+      ],
+      [
+        263,
+        16,
+        3
+      ],
+      [
+        126,
+        33,
+        3
+      ],
+      [
+        8,
+        41,
+        3
+      ],
+      [
+        240,
+        43,
+        3
+      ],
+      [
+        104,
+        44,
+        3
+      ],
+      [
+        299,
+        44,
+        3
+      ],
+      [
+        282,
+        4,
+        3
+      ],
+      [
+        217,
+        44,
+        3
+      ],
+      [
+        148,
+        4,
+        3
+      ],
+      [
+        159,
+        48,
+        3
+      ],
+      [
+        7,
+        49,
+        3
+      ],
+      [
+        4,
+        56,
+        3
+      ],
+      [
+        110,
+        58,
+        3
+      ],
+      [
+        50,
+        76,
+        3
+      ],
+      [
+        387,
+        76,
+        3
+      ],
+      [
+        47,
         74,
         3
       ],
       [
-        439,
-        91,
+        194,
+        74,
         3
       ],
       [
-        221,
-        92,
+        37,
+        76,
         3
       ],
       [
-        116,
-        237,
+        194,
+        90,
         3
       ],
       [
-        4,
-        315,
+        227,
+        106,
         3
       ],
       [
-        4,
-        393,
+        440,
+        105,
         3
       ],
       [
-        133,
-        452,
+        128,
+        242,
         3
       ],
       [
-        318,
-        0,
+        8,
+        317,
         3
       ],
       [
-        524,
-        0,
+        8,
+        395,
         3
       ],
       [
-        350,
-        0,
+        145,
+        453,
         3
       ],
       [
-        115,
-        0,
+        101,
+        5,
+        3
+      ],
+      [
+        281,
+        5,
+        3
+      ],
+      [
+        222,
+        5,
+        3
+      ],
+      [
+        486,
+        5,
+        3
+      ],
+      [
+        330,
+        5,
+        3
+      ],
+      [
+        526,
+        5,
+        3
+      ],
+      [
+        353,
+        5,
+        3
+      ],
+      [
+        84,
+        5,
+        3
+      ],
+      [
+        490,
+        5,
+        3
+      ],
+      [
+        67,
+        5,
+        3
+      ],
+      [
+        42,
+        5,
+        3
+      ],
+      [
+        88,
+        5,
+        3
+      ],
+      [
+        471,
+        5,
+        3
+      ],
+      [
+        491,
+        5,
+        3
+      ],
+      [
+        119,
+        5,
+        3
+      ],
+      [
+        352,
+        5,
+        3
+      ],
+      [
+        127,
+        5,
         3
       ],
       [
         618,
-        0,
-        3
-      ],
-      [
-        317,
-        0,
+        5,
         3
       ],
       [
         319,
-        0,
+        5,
         3
       ],
       [
-        272,
-        0,
+        321,
+        5,
+        3
+      ],
+      [
+        275,
+        5,
+        3
+      ],
+      [
+        320,
+        5,
+        3
+      ],
+      [
+        525,
+        5,
+        3
+      ],
+      [
+        296,
+        5,
+        3
+      ],
+      [
+        346,
+        5,
+        3
+      ],
+      [
+        422,
+        5,
+        3
+      ],
+      [
+        17,
+        5,
+        3
+      ],
+      [
+        40,
+        5,
+        3
+      ],
+      [
+        21,
+        5,
+        3
+      ],
+      [
+        109,
+        30,
+        3
+      ],
+      [
+        41,
+        30,
+        3
+      ],
+      [
+        311,
+        30,
+        3
+      ],
+      [
+        310,
+        30,
+        3
+      ],
+      [
+        119,
+        31,
+        3
+      ],
+      [
+        299,
+        32,
+        3
+      ],
+      [
+        37,
+        36,
+        3
+      ],
+      [
+        335,
+        36,
+        3
+      ],
+      [
+        79,
+        37,
+        3
+      ],
+      [
+        275,
+        39,
+        3
+      ],
+      [
+        285,
+        39,
+        3
+      ],
+      [
+        263,
+        41,
+        3
+      ],
+      [
+        57,
+        48,
+        3
+      ],
+      [
+        430,
+        48,
+        3
+      ],
+      [
+        168,
+        47,
+        3
+      ],
+      [
+        86,
+        49,
+        3
+      ],
+      [
+        30,
+        56,
+        3
+      ],
+      [
+        93,
+        56,
+        3
+      ],
+      [
+        5,
+        11,
+        3
+      ],
+      [
+        236,
+        11,
+        3
+      ],
+      [
+        72,
+        66,
+        3
+      ],
+      [
+        263,
+        68,
+        3
+      ],
+      [
+        21,
+        67,
+        3
+      ],
+      [
+        107,
+        68,
+        3
+      ],
+      [
+        37,
+        71,
+        3
+      ],
+      [
+        491,
+        71,
+        3
+      ],
+      [
+        236,
+        81,
+        3
+      ],
+      [
+        395,
+        10,
+        3
+      ],
+      [
+        237,
+        81,
+        3
+      ],
+      [
+        119,
+        84,
+        3
+      ],
+      [
+        275,
+        84,
+        3
+      ],
+      [
+        231,
+        86,
+        3
+      ],
+      [
+        305,
+        94,
+        3
+      ],
+      [
+        407,
+        91,
+        3
+      ],
+      [
+        40,
+        93,
+        3
+      ],
+      [
+        56,
+        93,
+        3
+      ],
+      [
+        306,
+        94,
+        3
+      ],
+      [
+        454,
+        94,
         3
       ],
       [
         294,
-        0,
+        91,
         3
       ],
       [
-        351,
-        0,
+        258,
+        98,
         3
       ],
       [
-        216,
-        0,
+        28,
+        14,
         3
       ],
       [
-        68,
-        0,
+        553,
+        14,
         3
       ],
       [
-        485,
-        0,
+        245,
+        112,
         3
       ],
       [
-        489,
-        0,
+        294,
+        129,
         3
       ],
       [
-        328,
-        0,
-        3
-      ],
-      [
-        86,
-        0,
-        3
-      ],
-      [
-        279,
-        0,
-        3
-      ],
-      [
-        525,
-        0,
-        3
-      ],
-      [
-        344,
-        0,
-        3
-      ],
-      [
-        421,
-        0,
-        3
-      ],
-      [
-        50,
-        0,
-        3
-      ],
-      [
-        19,
-        0,
-        3
-      ],
-      [
-        147,
-        0,
+        517,
+        152,
         3
       ],
       [
         17,
-        0,
+        152,
         3
       ],
       [
-        106,
-        0,
-        3
-      ],
-      [
-        72,
-        0,
-        3
-      ],
-      [
-        470,
-        0,
-        3
-      ],
-      [
-        490,
-        0,
-        3
-      ],
-      [
-        107,
-        0,
-        3
-      ],
-      [
-        309,
-        2,
-        3
-      ],
-      [
-        18,
-        2,
-        3
-      ],
-      [
-        95,
-        2,
-        3
-      ],
-      [
-        308,
-        2,
-        3
-      ],
-      [
-        107,
-        3,
-        3
-      ],
-      [
-        297,
-        7,
-        3
-      ],
-      [
-        333,
-        12,
-        3
-      ],
-      [
-        13,
-        12,
-        3
-      ],
-      [
-        62,
-        13,
-        3
-      ],
-      [
-        283,
-        15,
-        3
-      ],
-      [
-        272,
-        15,
-        3
-      ],
-      [
-        260,
-        18,
-        3
-      ],
-      [
-        39,
-        27,
-        3
-      ],
-      [
-        429,
-        27,
-        3
-      ],
-      [
-        160,
-        26,
-        3
-      ],
-      [
-        70,
-        29,
-        3
-      ],
-      [
-        2,
-        37,
-        3
-      ],
-      [
-        77,
-        37,
-        3
-      ],
-      [
-        0,
-        38,
-        3
-      ],
-      [
-        231,
-        38,
-        3
-      ],
-      [
-        55,
-        48,
-        3
-      ],
-      [
-        260,
-        51,
-        3
-      ],
-      [
-        106,
-        50,
-        3
-      ],
-      [
-        93,
-        51,
-        3
-      ],
-      [
-        490,
-        54,
-        3
-      ],
-      [
-        13,
-        54,
-        3
-      ],
-      [
-        393,
-        64,
-        3
-      ],
-      [
-        231,
-        65,
-        3
-      ],
-      [
-        232,
-        65,
-        3
-      ],
-      [
-        272,
-        68,
-        3
-      ],
-      [
-        107,
-        68,
-        3
-      ],
-      [
-        225,
-        70,
-        3
-      ],
-      [
-        37,
-        77,
-        3
-      ],
-      [
-        304,
-        78,
-        3
-      ],
-      [
-        406,
-        75,
-        3
-      ],
-      [
-        17,
-        77,
-        3
-      ],
-      [
-        453,
-        78,
-        3
-      ],
-      [
-        292,
-        75,
-        3
-      ],
-      [
-        303,
-        78,
-        3
-      ],
-      [
-        255,
-        82,
-        3
-      ],
-      [
-        552,
-        85,
-        3
-      ],
-      [
-        87,
-        85,
-        3
-      ],
-      [
-        240,
-        99,
-        3
-      ],
-      [
-        292,
-        117,
-        3
-      ],
-      [
-        516,
-        140,
-        3
-      ],
-      [
-        147,
-        140,
-        3
-      ],
-      [
-        37,
-        143,
-        3
-      ],
-      [
-        2,
-        143,
-        3
-      ],
-      [
-        26,
+        30,
         154,
         3
       ],
       [
-        251,
-        175,
+        56,
+        154,
         3
       ],
       [
-        62,
-        157,
+        79,
+        165,
         3
       ],
       [
-        97,
-        160,
-        3
-      ],
-      [
-        50,
-        157,
-        3
-      ],
-      [
-        13,
-        179,
+        67,
+        165,
         3
       ],
       [
         609,
-        166,
+        173,
         3
       ],
       [
-        39,
-        180,
-        3
-      ],
-      [
-        606,
-        198,
-        3
-      ],
-      [
-        103,
+        254,
         182,
         3
       ],
       [
-        111,
-        180,
+        47,
+        162,
         3
       ],
       [
-        65,
-        204,
+        110,
+        168,
         3
       ],
       [
-        26,
-        242,
+        37,
+        186,
         3
       ],
       [
-        107,
-        241,
+        123,
+        187,
         3
       ],
       [
-        48,
-        239,
+        57,
+        187,
         3
       ],
       [
-        520,
-        271,
+        606,
+        205,
         3
       ],
       [
-        429,
-        251,
+        116,
+        189,
         3
       ],
       [
-        323,
-        270,
+        81,
+        211,
         3
       ],
       [
-        12,
-        277,
+        66,
+        244,
+        3
+      ],
+      [
+        47,
+        247,
+        3
+      ],
+      [
+        119,
+        246,
+        3
+      ],
+      [
+        430,
+        254,
+        3
+      ],
+      [
+        325,
+        273,
+        3
+      ],
+      [
+        521,
+        274,
+        3
+      ],
+      [
+        47,
+        299,
+        3
+      ],
+      [
+        55,
+        312,
         3
       ],
       [
         36,
-        310,
+        279,
         3
       ],
       [
-        26,
-        297,
+        294,
+        353,
         3
       ],
       [
-        123,
+        135,
+        387,
+        3
+      ],
+      [
+        181,
         385,
         3
       ],
       [
-        292,
-        351,
+        521,
+        394,
         3
       ],
       [
-        174,
-        383,
+        486,
+        447,
         3
       ],
       [
-        520,
-        392,
+        264,
+        528,
         3
       ],
       [
-        232,
-        484,
+        237,
+        485,
         3
       ],
       [
-        261,
-        527,
+        373,
+        498,
         3
       ],
       [
-        371,
-        497,
-        3
-      ],
-      [
-        328,
-        418,
+        330,
+        419,
         3
       ],
       [
         707,
-        445,
-        3
-      ],
-      [
-        756,
-        540,
-        3
-      ],
-      [
-        485,
         446,
         3
       ],
       [
-        11,
-        6,
-        2
+        756,
+        541,
+        3
       ],
       [
-        6,
-        1,
-        2
-      ],
-      [
-        1,
-        5,
-        2
-      ],
-      [
-        4,
-        6,
-        2
-      ],
-      [
-        9,
-        11,
-        2
-      ],
-      [
-        151,
+        35,
         16,
         2
       ],
       [
-        10,
-        33,
+        16,
+        12,
         2
       ],
       [
+        12,
         6,
-        49,
         2
       ],
       [
-        333,
-        1,
-        2
-      ],
-      [
-        123,
-        1,
-        2
-      ],
-      [
-        393,
-        5,
-        2
-      ],
-      [
-        2,
-        14,
-        2
-      ],
-      [
-        47,
+        8,
         16,
         2
       ],
       [
-        6,
-        19,
-        2
-      ],
-      [
-        430,
-        21,
-        2
-      ],
-      [
-        381,
-        28,
-        2
-      ],
-      [
-        323,
-        28,
-        2
-      ],
-      [
-        4,
-        32,
-        2
-      ],
-      [
-        3,
         34,
+        35,
         2
       ],
       [
-        38,
-        34,
+        13,
+        24,
         2
       ],
       [
-        2,
-        34,
+        20,
+        1,
         2
       ],
       [
+        16,
         7,
-        34,
         2
       ],
       [
-        34,
+        135,
+        12,
+        2
+      ],
+      [
+        335,
+        12,
+        2
+      ],
+      [
+        395,
+        6,
+        2
+      ],
+      [
+        30,
         38,
         2
       ],
       [
+        65,
+        24,
+        2
+      ],
+      [
+        16,
+        42,
+        2
+      ],
+      [
+        431,
         4,
-        44,
         2
       ],
       [
-        2,
-        46,
+        325,
+        3,
         2
       ],
       [
-        151,
-        55,
+        383,
+        3,
         2
       ],
       [
-        337,
-        59,
+        8,
+        52,
         2
       ],
       [
-        1,
-        66,
+        11,
+        53,
         2
       ],
       [
-        461,
-        100,
+        30,
+        53,
         2
       ],
       [
-        21,
-        115,
+        31,
+        53,
         2
       ],
       [
-        461,
-        112,
+        32,
+        53,
         2
       ],
       [
-        21,
-        121,
+        53,
+        11,
         2
       ],
       [
-        21,
-        136,
+        8,
+        62,
         2
       ],
       [
-        451,
+        30,
+        64,
+        2
+      ],
+      [
+        13,
+        72,
+        2
+      ],
+      [
+        339,
+        76,
+        2
+      ],
+      [
+        12,
+        82,
+        2
+      ],
+      [
+        462,
+        113,
+        2
+      ],
+      [
+        462,
+        124,
+        2
+      ],
+      [
+        4,
+        127,
+        2
+      ],
+      [
+        4,
         133,
         2
       ],
       [
         452,
-        133,
+        145,
         2
       ],
       [
-        22,
-        160,
+        453,
+        145,
         2
       ],
       [
-        21,
-        239,
+        4,
+        148,
         2
       ],
       [
-        22,
-        250,
+        44,
+        168,
         2
       ],
       [
-        207,
-        248,
+        4,
+        244,
         2
       ],
       [
-        1,
-        336,
-        2
-      ],
-      [
-        40,
-        410,
-        2
-      ],
-      [
-        461,
-        463,
-        2
-      ],
-      [
-        37,
-        2,
-        2
-      ],
-      [
-        323,
-        2,
-        2
-      ],
-      [
-        229,
-        3,
-        2
-      ],
-      [
-        208,
-        12,
-        2
-      ],
-      [
-        240,
-        12,
-        2
-      ],
-      [
-        208,
-        13,
-        2
-      ],
-      [
-        85,
-        13,
-        2
-      ],
-      [
-        328,
-        17,
-        2
-      ],
-      [
-        331,
-        17,
-        2
-      ],
-      [
-        56,
-        24,
+        44,
+        253,
         2
       ],
       [
         9,
-        30,
+        251,
         2
       ],
       [
         12,
-        30,
+        338,
         2
       ],
       [
-        573,
-        30,
+        58,
+        411,
         2
       ],
       [
-        65,
-        30,
+        462,
+        464,
         2
       ],
       [
-        2,
-        32,
-        2
-      ],
-      [
-        333,
+        15,
         31,
         2
       ],
       [
-        136,
+        56,
+        30,
+        2
+      ],
+      [
+        325,
+        30,
+        2
+      ],
+      [
+        245,
         36,
         2
       ],
       [
-        9,
-        39,
+        214,
+        36,
+        2
+      ],
+      [
+        14,
+        37,
+        2
+      ],
+      [
+        214,
+        37,
+        2
+      ],
+      [
+        333,
+        40,
+        2
+      ],
+      [
+        330,
+        40,
+        2
+      ],
+      [
+        73,
+        46,
+        2
+      ],
+      [
+        574,
+        50,
+        2
+      ],
+      [
+        34,
+        50,
+        2
+      ],
+      [
+        36,
+        50,
+        2
+      ],
+      [
+        81,
+        50,
         2
       ],
       [
         30,
-        45,
+        52,
+        2
+      ],
+      [
+        335,
+        51,
+        2
+      ],
+      [
+        148,
+        55,
+        2
+      ],
+      [
+        34,
+        57,
         2
       ],
       [
         732,
-        48,
+        66,
         2
       ],
       [
-        364,
-        51,
-        2
-      ],
-      [
-        113,
+        50,
         63,
         2
       ],
       [
-        324,
-        63,
-        2
-      ],
-      [
-        331,
-        78,
-        2
-      ],
-      [
-        393,
-        82,
-        2
-      ],
-      [
-        123,
-        83,
-        2
-      ],
-      [
-        573,
-        99,
-        2
-      ],
-      [
-        9,
-        97,
-        2
-      ],
-      [
+        366,
         68,
-        106,
         2
       ],
       [
-        2,
-        101,
+        326,
+        80,
         2
       ],
       [
-        205,
-        101,
+        125,
+        80,
         2
       ],
       [
-        0,
-        106,
-        2
-      ],
-      [
-        251,
-        97,
-        2
-      ],
-      [
-        63,
-        113,
-        2
-      ],
-      [
-        290,
-        115,
-        2
-      ],
-      [
-        331,
-        115,
-        2
-      ],
-      [
-        12,
-        115,
-        2
-      ],
-      [
-        113,
-        145,
-        2
-      ],
-      [
-        63,
-        145,
-        2
-      ],
-      [
-        120,
-        145,
-        2
-      ],
-      [
-        324,
-        145,
-        2
-      ],
-      [
-        196,
-        145,
-        2
-      ],
-      [
-        135,
-        145,
-        2
-      ],
-      [
-        134,
-        162,
-        2
-      ],
-      [
-        70,
-        165,
-        2
-      ],
-      [
-        123,
-        174,
-        2
-      ],
-      [
-        335,
-        181,
-        2
-      ],
-      [
-        473,
-        202,
-        2
-      ],
-      [
-        419,
-        184,
-        2
-      ],
-      [
-        47,
-        201,
-        2
-      ],
-      [
-        13,
-        182,
-        2
-      ],
-      [
-        41,
-        214,
-        2
-      ],
-      [
-        42,
-        214,
-        2
-      ],
-      [
-        15,
-        214,
-        2
-      ],
-      [
-        109,
-        214,
-        2
-      ],
-      [
-        53,
-        214,
-        2
-      ],
-      [
-        114,
-        259,
-        2
-      ],
-      [
-        275,
-        249,
-        2
-      ],
-      [
-        473,
-        262,
-        2
-      ],
-      [
-        205,
-        244,
-        2
-      ],
-      [
-        64,
-        246,
-        2
-      ],
-      [
-        26,
-        249,
-        2
-      ],
-      [
-        202,
-        262,
-        2
-      ],
-      [
-        173,
-        246,
-        2
-      ],
-      [
-        13,
-        253,
-        2
-      ],
-      [
-        2,
-        301,
-        2
-      ],
-      [
-        55,
-        281,
-        2
-      ],
-      [
-        3,
-        301,
-        2
-      ],
-      [
-        7,
-        301,
-        2
-      ],
-      [
-        134,
-        306,
-        2
-      ],
-      [
-        136,
-        359,
-        2
-      ],
-      [
-        65,
-        360,
+        333,
+        94,
         2
       ],
       [
         395,
-        398,
+        98,
         2
       ],
       [
-        323,
-        381,
+        135,
+        99,
+        2
+      ],
+      [
+        30,
+        114,
+        2
+      ],
+      [
+        212,
+        114,
+        2
+      ],
+      [
+        84,
+        21,
+        2
+      ],
+      [
+        574,
+        112,
+        2
+      ],
+      [
+        34,
+        110,
+        2
+      ],
+      [
+        5,
+        21,
+        2
+      ],
+      [
+        254,
+        110,
+        2
+      ],
+      [
+        333,
+        127,
+        2
+      ],
+      [
+        80,
+        125,
+        2
+      ],
+      [
+        292,
+        127,
+        2
+      ],
+      [
+        36,
+        127,
+        2
+      ],
+      [
+        203,
+        156,
+        2
+      ],
+      [
+        80,
+        156,
+        2
+      ],
+      [
+        132,
+        156,
+        2
+      ],
+      [
+        326,
+        156,
+        2
+      ],
+      [
+        147,
+        156,
+        2
+      ],
+      [
+        125,
+        156,
+        2
+      ],
+      [
+        86,
+        172,
+        2
+      ],
+      [
+        135,
+        181,
+        2
+      ],
+      [
+        146,
+        25,
+        2
+      ],
+      [
+        420,
+        191,
+        2
+      ],
+      [
+        65,
+        208,
+        2
+      ],
+      [
+        474,
+        209,
+        2
+      ],
+      [
+        37,
+        189,
+        2
+      ],
+      [
+        337,
+        188,
+        2
+      ],
+      [
+        39,
+        220,
+        2
+      ],
+      [
+        121,
+        220,
+        2
+      ],
+      [
+        70,
+        220,
+        2
+      ],
+      [
+        59,
+        220,
+        2
+      ],
+      [
+        60,
+        220,
+        2
+      ],
+      [
+        37,
+        256,
+        2
+      ],
+      [
+        47,
+        252,
+        2
+      ],
+      [
+        209,
+        265,
+        2
+      ],
+      [
+        180,
+        249,
+        2
+      ],
+      [
+        18,
+        252,
+        2
+      ],
+      [
+        126,
+        262,
+        2
+      ],
+      [
+        474,
+        265,
+        2
+      ],
+      [
+        212,
+        19,
+        2
+      ],
+      [
+        10,
+        249,
+        2
+      ],
+      [
+        32,
+        303,
+        2
+      ],
+      [
+        72,
+        283,
+        2
+      ],
+      [
+        31,
+        303,
+        2
+      ],
+      [
+        30,
+        303,
+        2
+      ],
+      [
+        146,
+        308,
+        2
+      ],
+      [
+        325,
+        383,
         2
       ],
       [
         751,
-        396,
+        398,
         2
       ],
       [
-        198,
-        464,
+        148,
+        361,
         2
       ],
       [
-        518,
-        519,
+        81,
+        362,
         2
       ],
       [
-        6,
-        11,
-        1
-      ],
-      [
-        129,
-        35,
-        1
-      ],
-      [
-        8,
-        1,
-        1
-      ],
-      [
-        21,
-        5,
-        1
-      ],
-      [
-        33,
-        6,
-        1
-      ],
-      [
-        1,
-        6,
-        1
-      ],
-      [
-        12,
-        11,
-        1
-      ],
-      [
-        97,
-        25,
-        1
-      ],
-      [
-        428,
-        25,
-        1
-      ],
-      [
-        22,
-        28,
-        1
-      ],
-      [
-        80,
-        35,
-        1
-      ],
-      [
-        22,
-        40,
-        1
-      ],
-      [
-        370,
-        46,
-        1
-      ],
-      [
-        4,
-        80,
-        1
-      ],
-      [
-        33,
-        96,
-        1
-      ],
-      [
-        92,
-        149,
-        1
-      ],
-      [
-        229,
-        191,
-        1
-      ],
-      [
-        2,
-        1,
-        1
-      ],
-      [
-        435,
-        1,
-        1
-      ],
-      [
-        7,
-        1,
-        1
-      ],
-      [
-        111,
-        1,
-        1
-      ],
-      [
-        77,
-        1,
-        1
-      ],
-      [
-        225,
-        1,
-        1
-      ],
-      [
-        64,
-        1,
-        1
-      ],
-      [
-        337,
-        1,
-        1
-      ],
-      [
-        39,
-        1,
-        1
-      ],
-      [
-        576,
-        1,
-        1
-      ],
-      [
-        209,
-        1,
-        1
-      ],
-      [
-        75,
-        1,
-        1
-      ],
-      [
-        90,
-        1,
-        1
-      ],
-      [
-        143,
-        1,
-        1
-      ],
-      [
-        325,
-        1,
-        1
-      ],
-      [
-        56,
-        1,
-        1
-      ],
-      [
-        22,
-        3,
-        1
-      ],
-      [
-        97,
-        4,
-        1
-      ],
-      [
-        62,
-        4,
-        1
-      ],
-      [
-        624,
-        4,
-        1
-      ],
-      [
-        50,
-        4,
-        1
-      ],
-      [
-        21,
-        2,
-        1
-      ],
-      [
-        4,
-        2,
-        1
-      ],
-      [
-        64,
-        5,
-        1
-      ],
-      [
-        229,
-        5,
-        1
-      ],
-      [
-        337,
-        5,
-        1
-      ],
-      [
-        569,
-        5,
-        1
-      ],
-      [
-        611,
-        5,
-        1
-      ],
-      [
-        239,
-        5,
-        1
-      ],
-      [
-        435,
-        6,
-        1
-      ],
-      [
-        143,
-        6,
-        1
-      ],
-      [
-        12,
-        6,
-        1
-      ],
-      [
-        2,
-        6,
-        1
-      ],
-      [
-        19,
-        6,
-        1
-      ],
-      [
-        36,
-        6,
-        1
-      ],
-      [
-        22,
-        7,
-        1
-      ],
-      [
-        211,
-        6,
-        1
-      ],
-      [
-        21,
-        7,
-        1
-      ],
-      [
-        77,
-        6,
-        1
-      ],
-      [
-        576,
-        6,
-        1
-      ],
-      [
-        113,
-        6,
-        1
-      ],
-      [
-        57,
-        7,
-        1
-      ],
-      [
-        74,
-        7,
-        1
-      ],
-      [
+        397,
         400,
-        8,
+        2
+      ],
+      [
+        519,
+        520,
+        2
+      ],
+      [
+        205,
+        465,
+        2
+      ],
+      [
+        16,
+        35,
         1
       ],
       [
-        242,
-        8,
-        1
-      ],
-      [
-        123,
-        8,
-        1
-      ],
-      [
-        212,
-        10,
-        1
-      ],
-      [
-        239,
-        10,
-        1
-      ],
-      [
-        12,
-        14,
-        1
-      ],
-      [
-        78,
-        14,
-        1
-      ],
-      [
-        105,
-        14,
-        1
-      ],
-      [
-        22,
-        13,
-        1
-      ],
-      [
-        668,
-        14,
-        1
-      ],
-      [
-        239,
-        14,
-        1
-      ],
-      [
-        40,
-        15,
-        1
-      ],
-      [
-        21,
-        17,
-        1
-      ],
-      [
+        429,
         2,
-        16,
         1
       ],
       [
-        558,
-        16,
-        1
-      ],
-      [
-        345,
-        16,
-        1
-      ],
-      [
-        73,
-        16,
-        1
-      ],
-      [
-        4,
-        19,
-        1
-      ],
-      [
-        22,
-        18,
-        1
-      ],
-      [
-        531,
-        20,
-        1
-      ],
-      [
-        41,
-        21,
-        1
-      ],
-      [
-        12,
-        22,
-        1
-      ],
-      [
-        166,
-        22,
-        1
-      ],
-      [
-        105,
-        21,
-        1
-      ],
-      [
-        181,
-        21,
-        1
-      ],
-      [
-        61,
-        28,
-        1
-      ],
-      [
-        26,
-        28,
-        1
-      ],
-      [
-        55,
-        28,
-        1
-      ],
-      [
-        22,
-        30,
-        1
-      ],
-      [
-        40,
-        29,
-        1
-      ],
-      [
-        22,
-        32,
-        1
-      ],
-      [
-        6,
-        32,
-        1
-      ],
-      [
-        74,
-        32,
-        1
-      ],
-      [
-        342,
-        34,
-        1
-      ],
-      [
-        166,
-        33,
-        1
-      ],
-      [
-        485,
-        34,
-        1
-      ],
-      [
-        64,
-        33,
-        1
-      ],
-      [
-        12,
-        34,
-        1
-      ],
-      [
-        12,
-        33,
-        1
-      ],
-      [
-        121,
-        33,
-        1
-      ],
-      [
-        105,
-        33,
-        1
-      ],
-      [
-        212,
-        35,
-        1
-      ],
-      [
-        345,
-        35,
-        1
-      ],
-      [
+        110,
         2,
-        35,
         1
       ],
       [
-        21,
-        36,
-        1
-      ],
-      [
-        122,
-        37,
-        1
-      ],
-      [
-        20,
-        37,
-        1
-      ],
-      [
-        49,
-        38,
-        1
-      ],
-      [
-        59,
-        38,
-        1
-      ],
-      [
-        410,
-        40,
-        1
-      ],
-      [
-        451,
-        43,
-        1
-      ],
-      [
-        57,
-        50,
-        1
-      ],
-      [
-        74,
-        50,
-        1
-      ],
-      [
-        22,
-        52,
-        1
-      ],
-      [
-        6,
+        141,
         54,
         1
       ],
       [
-        313,
-        59,
-        1
-      ],
-      [
-        4,
-        62,
-        1
-      ],
-      [
-        6,
-        66,
-        1
-      ],
-      [
-        74,
-        71,
-        1
-      ],
-      [
-        30,
-        74,
-        1
-      ],
-      [
-        160,
-        74,
-        1
-      ],
-      [
-        333,
-        74,
-        1
-      ],
-      [
-        89,
-        74,
-        1
-      ],
-      [
-        181,
-        94,
-        1
-      ],
-      [
-        328,
-        96,
-        1
-      ],
-      [
-        6,
-        97,
-        1
-      ],
-      [
-        12,
-        96,
-        1
-      ],
-      [
-        40,
-        97,
-        1
-      ],
-      [
-        22,
-        118,
-        1
-      ],
-      [
-        40,
-        128,
-        1
-      ],
-      [
-        229,
-        133,
+        15,
+        198,
         1
       ],
       [
         33,
-        127,
-        1
-      ],
-      [
-        221,
-        149,
-        1
-      ],
-      [
-        303,
-        149,
-        1
-      ],
-      [
-        161,
-        149,
-        1
-      ],
-      [
-        557,
-        151,
-        1
-      ],
-      [
-        14,
-        200,
-        1
-      ],
-      [
-        21,
-        180,
-        1
-      ],
-      [
-        21,
-        206,
-        1
-      ],
-      [
-        80,
-        206,
+        12,
         1
       ],
       [
         4,
-        206,
+        6,
+        1
+      ],
+      [
+        1,
+        16,
+        1
+      ],
+      [
+        12,
+        16,
+        1
+      ],
+      [
+        36,
+        35,
+        1
+      ],
+      [
+        44,
+        3,
+        1
+      ],
+      [
+        96,
+        54,
+        1
+      ],
+      [
+        44,
+        58,
+        1
+      ],
+      [
+        372,
+        64,
         1
       ],
       [
         8,
-        224,
+        96,
         1
       ],
       [
-        21,
-        225,
-        1
-      ],
-      [
-        59,
-        251,
-        1
-      ],
-      [
-        168,
-        370,
-        1
-      ],
-      [
-        22,
-        485,
-        1
-      ],
-      [
-        193,
+        1,
         0,
         1
       ],
       [
-        48,
-        2,
+        106,
+        159,
         1
       ],
       [
-        239,
-        2,
-        1
-      ],
-      [
-        326,
-        3,
-        1
-      ],
-      [
-        101,
-        2,
-        1
-      ],
-      [
-        61,
-        2,
-        1
-      ],
-      [
-        71,
-        2,
-        1
-      ],
-      [
-        166,
-        2,
-        1
-      ],
-      [
-        319,
-        3,
-        1
-      ],
-      [
-        26,
-        7,
-        1
-      ],
-      [
-        2,
-        7,
-        1
-      ],
-      [
-        362,
-        7,
-        1
-      ],
-      [
-        75,
-        7,
-        1
-      ],
-      [
-        166,
-        7,
-        1
-      ],
-      [
-        309,
-        7,
-        1
-      ],
-      [
-        211,
-        7,
-        1
-      ],
-      [
-        7,
-        9,
-        1
-      ],
-      [
-        75,
-        9,
-        1
-      ],
-      [
-        54,
+        10,
         12,
         1
       ],
       [
-        102,
+        339,
         12,
         1
       ],
       [
-        260,
+        57,
         12,
         1
       ],
       [
-        70,
+        576,
         12,
         1
       ],
       [
+        215,
         12,
-        13,
         1
       ],
       [
-        173,
-        13,
+        73,
+        12,
         1
       ],
       [
-        97,
-        13,
+        91,
+        12,
         1
       ],
       [
-        55,
-        15,
-        1
-      ],
-      [
-        19,
-        15,
-        1
-      ],
-      [
-        41,
-        15,
-        1
-      ],
-      [
-        42,
-        15,
+        104,
+        12,
         1
       ],
       [
         154,
-        15,
+        12,
         1
       ],
       [
-        38,
-        17,
+        32,
+        12,
         1
       ],
       [
-        109,
-        17,
+        123,
+        12,
         1
       ],
       [
-        211,
-        17,
+        93,
+        12,
+        1
+      ],
+      [
+        231,
+        12,
+        1
+      ],
+      [
+        30,
+        12,
+        1
+      ],
+      [
+        436,
+        12,
         1
       ],
       [
         327,
-        17,
+        12,
+        1
+      ],
+      [
+        4,
+        30,
+        1
+      ],
+      [
+        67,
+        8,
+        1
+      ],
+      [
+        8,
+        30,
+        1
+      ],
+      [
+        79,
+        8,
+        1
+      ],
+      [
+        624,
+        8,
+        1
+      ],
+      [
+        44,
+        31,
+        1
+      ],
+      [
+        110,
+        8,
+        1
+      ],
+      [
+        339,
+        6,
+        1
+      ],
+      [
+        570,
+        6,
+        1
+      ],
+      [
+        244,
+        6,
+        1
+      ],
+      [
+        10,
+        6,
+        1
+      ],
+      [
+        15,
+        6,
+        1
+      ],
+      [
+        611,
+        6,
+        1
+      ],
+      [
+        44,
+        32,
+        1
+      ],
+      [
+        217,
+        16,
+        1
+      ],
+      [
+        90,
+        32,
+        1
+      ],
+      [
+        93,
+        16,
+        1
+      ],
+      [
+        576,
+        16,
+        1
+      ],
+      [
+        125,
+        16,
+        1
+      ],
+      [
+        36,
+        16,
+        1
+      ],
+      [
+        30,
+        16,
+        1
+      ],
+      [
+        42,
+        16,
+        1
+      ],
+      [
+        55,
+        16,
+        1
+      ],
+      [
+        436,
+        16,
+        1
+      ],
+      [
+        154,
+        16,
+        1
+      ],
+      [
+        4,
+        32,
+        1
+      ],
+      [
+        74,
+        32,
+        1
+      ],
+      [
+        29,
+        33,
+        1
+      ],
+      [
+        135,
+        33,
+        1
+      ],
+      [
+        247,
+        33,
+        1
+      ],
+      [
+        218,
+        20,
+        1
+      ],
+      [
+        244,
+        20,
+        1
+      ],
+      [
+        44,
+        37,
+        1
+      ],
+      [
+        118,
+        38,
+        1
+      ],
+      [
+        668,
+        38,
+        1
+      ],
+      [
+        94,
+        38,
+        1
+      ],
+      [
+        36,
+        38,
+        1
+      ],
+      [
+        244,
+        38,
+        1
+      ],
+      [
+        58,
+        39,
+        1
+      ],
+      [
+        347,
+        24,
+        1
+      ],
+      [
+        89,
+        24,
+        1
+      ],
+      [
+        30,
+        24,
+        1
+      ],
+      [
+        4,
+        40,
+        1
+      ],
+      [
+        559,
+        24,
+        1
+      ],
+      [
+        44,
+        41,
+        1
+      ],
+      [
+        8,
+        42,
+        1
+      ],
+      [
+        532,
+        43,
+        1
+      ],
+      [
+        188,
+        4,
+        1
+      ],
+      [
+        118,
+        4,
+        1
+      ],
+      [
+        59,
+        4,
+        1
+      ],
+      [
+        36,
+        44,
+        1
+      ],
+      [
+        173,
+        44,
+        1
+      ],
+      [
+        47,
+        3,
+        1
+      ],
+      [
+        72,
+        3,
+        1
+      ],
+      [
+        58,
+        49,
+        1
+      ],
+      [
+        78,
+        3,
+        1
+      ],
+      [
+        44,
+        50,
+        1
+      ],
+      [
+        90,
+        52,
+        1
+      ],
+      [
+        44,
+        52,
+        1
+      ],
+      [
+        16,
+        52,
+        1
+      ],
+      [
+        10,
+        1,
+        1
+      ],
+      [
+        36,
+        53,
+        1
+      ],
+      [
+        36,
+        1,
+        1
+      ],
+      [
+        133,
+        1,
+        1
+      ],
+      [
+        173,
+        1,
+        1
+      ],
+      [
+        344,
+        53,
+        1
+      ],
+      [
+        486,
+        53,
+        1
+      ],
+      [
+        118,
+        1,
+        1
+      ],
+      [
+        347,
+        54,
+        1
+      ],
+      [
+        30,
+        54,
+        1
+      ],
+      [
+        4,
+        55,
+        1
+      ],
+      [
+        218,
+        54,
+        1
+      ],
+      [
+        43,
+        56,
+        1
+      ],
+      [
+        134,
+        56,
+        1
+      ],
+      [
+        7,
+        11,
+        1
+      ],
+      [
+        76,
+        11,
+        1
+      ],
+      [
+        411,
+        58,
+        1
+      ],
+      [
+        452,
+        61,
+        1
+      ],
+      [
+        74,
+        67,
+        1
+      ],
+      [
+        90,
+        67,
+        1
+      ],
+      [
+        16,
+        71,
+        1
+      ],
+      [
+        44,
+        69,
+        1
+      ],
+      [
+        8,
+        79,
+        1
+      ],
+      [
+        315,
+        76,
+        1
+      ],
+      [
+        16,
+        82,
+        1
+      ],
+      [
+        90,
+        87,
+        1
+      ],
+      [
+        103,
+        90,
+        1
+      ],
+      [
+        335,
+        90,
+        1
+      ],
+      [
+        50,
+        90,
+        1
+      ],
+      [
+        168,
+        90,
+        1
+      ],
+      [
+        188,
+        108,
+        1
+      ],
+      [
+        36,
+        0,
+        1
+      ],
+      [
+        330,
+        0,
+        1
+      ],
+      [
+        16,
+        110,
+        1
+      ],
+      [
+        58,
+        110,
+        1
+      ],
+      [
+        44,
+        130,
+        1
+      ],
+      [
+        1,
+        139,
+        1
+      ],
+      [
+        58,
+        140,
+        1
+      ],
+      [
+        15,
+        145,
+        1
+      ],
+      [
+        169,
+        159,
+        1
+      ],
+      [
+        227,
+        159,
+        1
+      ],
+      [
+        305,
+        159,
+        1
+      ],
+      [
+        558,
+        13,
+        1
+      ],
+      [
+        38,
+        207,
+        1
+      ],
+      [
+        4,
+        213,
+        1
+      ],
+      [
+        96,
+        213,
+        1
+      ],
+      [
+        8,
+        213,
+        1
+      ],
+      [
+        4,
+        187,
+        1
+      ],
+      [
+        33,
+        230,
+        1
+      ],
+      [
+        4,
+        231,
+        1
+      ],
+      [
+        76,
+        254,
+        1
+      ],
+      [
+        175,
+        372,
+        1
+      ],
+      [
+        44,
+        486,
+        1
+      ],
+      [
+        200,
+        5,
+        1
+      ],
+      [
+        114,
+        30,
+        1
+      ],
+      [
+        78,
+        30,
+        1
+      ],
+      [
+        87,
+        30,
+        1
+      ],
+      [
+        173,
+        30,
+        1
+      ],
+      [
+        328,
+        31,
+        1
+      ],
+      [
+        66,
+        30,
+        1
+      ],
+      [
+        244,
+        30,
+        1
+      ],
+      [
+        321,
+        31,
+        1
+      ],
+      [
+        91,
+        32,
+        1
+      ],
+      [
+        217,
+        32,
+        1
+      ],
+      [
+        173,
+        32,
+        1
+      ],
+      [
+        364,
+        32,
+        1
+      ],
+      [
+        47,
+        32,
+        1
+      ],
+      [
+        30,
+        32,
+        1
+      ],
+      [
+        311,
+        32,
+        1
+      ],
+      [
+        32,
+        34,
+        1
+      ],
+      [
+        91,
+        34,
+        1
+      ],
+      [
+        71,
+        36,
+        1
+      ],
+      [
+        115,
+        36,
+        1
+      ],
+      [
+        263,
+        36,
+        1
+      ],
+      [
+        86,
+        36,
+        1
+      ],
+      [
+        110,
+        37,
+        1
+      ],
+      [
+        36,
+        37,
+        1
+      ],
+      [
+        180,
+        37,
+        1
+      ],
+      [
+        59,
+        39,
+        1
+      ],
+      [
+        72,
+        39,
+        1
+      ],
+      [
+        42,
+        39,
+        1
+      ],
+      [
+        60,
+        39,
+        1
+      ],
+      [
+        162,
+        39,
         1
       ],
       [
         711,
-        17,
+        40,
         1
       ],
       [
-        13,
-        19,
+        217,
+        40,
         1
       ],
       [
-        164,
-        19,
+        329,
+        40,
         1
       ],
       [
-        68,
-        18,
+        11,
+        40,
         1
       ],
       [
-        12,
-        18,
-        1
-      ],
-      [
-        63,
-        19,
+        121,
+        40,
         1
       ],
       [
         611,
-        18,
+        41,
         1
       ],
       [
-        148,
-        19,
-        1
-      ],
-      [
-        328,
-        23,
-        1
-      ],
-      [
-        2,
-        27,
-        1
-      ],
-      [
-        308,
-        26,
-        1
-      ],
-      [
-        58,
-        26,
-        1
-      ],
-      [
-        61,
-        27,
-        1
-      ],
-      [
-        27,
-        26,
-        1
-      ],
-      [
-        54,
-        26,
+        158,
+        42,
         1
       ],
       [
         36,
-        30,
+        41,
         1
       ],
       [
-        166,
-        29,
+        80,
+        42,
         1
       ],
       [
-        64,
-        29,
-        1
-      ],
-      [
-        199,
-        29,
-        1
-      ],
-      [
-        608,
-        29,
-        1
-      ],
-      [
-        427,
-        29,
-        1
-      ],
-      [
-        9,
-        29,
-        1
-      ],
-      [
-        428,
-        32,
-        1
-      ],
-      [
-        351,
-        32,
-        1
-      ],
-      [
-        216,
-        31,
-        1
-      ],
-      [
-        27,
-        32,
-        1
-      ],
-      [
-        185,
-        31,
-        1
-      ],
-      [
-        103,
-        32,
-        1
-      ],
-      [
-        328,
-        31,
-        1
-      ],
-      [
-        179,
-        31,
-        1
-      ],
-      [
-        249,
-        32,
-        1
-      ],
-      [
-        427,
-        31,
-        1
-      ],
-      [
-        128,
-        32,
-        1
-      ],
-      [
-        77,
-        32,
-        1
-      ],
-      [
-        608,
-        36,
-        1
-      ],
-      [
-        12,
-        36,
-        1
-      ],
-      [
-        30,
-        36,
-        1
-      ],
-      [
-        435,
         37,
+        42,
         1
       ],
       [
-        168,
-        37,
+        171,
+        42,
         1
       ],
       [
-        36,
-        39,
+        84,
+        41,
         1
       ],
       [
-        17,
-        38,
+        330,
+        45,
         1
       ],
       [
-        32,
-        38,
+        75,
+        47,
         1
       ],
       [
-        83,
-        38,
-        1
-      ],
-      [
-        342,
-        38,
-        1
-      ],
-      [
-        103,
-        44,
-        1
-      ],
-      [
-        239,
-        44,
-        1
-      ],
-      [
-        383,
+        78,
         48,
         1
       ],
       [
-        101,
+        30,
         48,
         1
       ],
       [
-        13,
+        310,
+        47,
+        1
+      ],
+      [
+        48,
+        47,
+        1
+      ],
+      [
+        71,
+        47,
+        1
+      ],
+      [
+        608,
+        49,
+        1
+      ],
+      [
+        34,
+        49,
+        1
+      ],
+      [
+        10,
+        49,
+        1
+      ],
+      [
+        55,
         50,
         1
       ],
       [
-        69,
-        51,
-        1
-      ],
-      [
-        54,
-        51,
-        1
-      ],
-      [
-        340,
-        52,
-        1
-      ],
-      [
-        468,
-        54,
-        1
-      ],
-      [
-        160,
-        52,
-        1
-      ],
-      [
-        42,
-        55,
-        1
-      ],
-      [
-        214,
-        53,
-        1
-      ],
-      [
-        53,
-        55,
-        1
-      ],
-      [
-        573,
-        52,
-        1
-      ],
-      [
-        2,
-        53,
+        173,
+        49,
         1
       ],
       [
         206,
+        49,
+        1
+      ],
+      [
+        428,
+        49,
+        1
+      ],
+      [
+        192,
+        51,
+        1
+      ],
+      [
+        116,
         52,
         1
       ],
       [
+        330,
+        51,
+        1
+      ],
+      [
+        186,
+        51,
+        1
+      ],
+      [
+        252,
         52,
-        61,
         1
       ],
       [
-        12,
-        56,
+        428,
+        51,
         1
       ],
       [
-        13,
-        62,
+        353,
+        52,
         1
       ],
       [
-        229,
-        63,
+        222,
+        51,
         1
       ],
       [
-        12,
-        62,
+        48,
+        52,
         1
       ],
       [
-        13,
-        60,
+        429,
+        52,
         1
       ],
       [
-        2,
-        61,
+        140,
+        52,
         1
       ],
       [
-        19,
-        56,
+        93,
+        52,
         1
       ],
       [
-        12,
-        61,
-        1
-      ],
-      [
-        703,
-        63,
-        1
-      ],
-      [
-        325,
-        61,
-        1
-      ],
-      [
-        127,
-        64,
-        1
-      ],
-      [
-        81,
-        64,
-        1
-      ],
-      [
-        166,
-        64,
-        1
-      ],
-      [
-        13,
-        67,
+        608,
+        55,
         1
       ],
       [
         36,
-        67,
+        55,
         1
       ],
       [
-        611,
-        67,
+        50,
+        55,
         1
       ],
       [
-        267,
+        175,
+        56,
+        1
+      ],
+      [
+        436,
+        56,
+        1
+      ],
+      [
+        52,
+        11,
+        1
+      ],
+      [
+        99,
+        11,
+        1
+      ],
+      [
+        344,
+        11,
+        1
+      ],
+      [
+        55,
+        57,
+        1
+      ],
+      [
+        40,
+        11,
+        1
+      ],
+      [
+        116,
+        62,
+        1
+      ],
+      [
+        244,
+        62,
+        1
+      ],
+      [
+        114,
+        66,
+        1
+      ],
+      [
+        385,
+        66,
+        1
+      ],
+      [
+        85,
         68,
         1
       ],
       [
-        208,
+        71,
+        68,
+        1
+      ],
+      [
+        37,
+        67,
+        1
+      ],
+      [
+        220,
+        70,
+        1
+      ],
+      [
+        60,
         72,
         1
       ],
       [
-        132,
-        70,
-        1
-      ],
-      [
-        51,
+        574,
         69,
         1
       ],
       [
-        29,
-        70,
-        1
-      ],
-      [
-        508,
+        469,
         71,
-        1
-      ],
-      [
-        70,
-        69,
-        1
-      ],
-      [
-        143,
-        71,
-        1
-      ],
-      [
-        17,
-        71,
-        1
-      ],
-      [
-        143,
-        77,
-        1
-      ],
-      [
-        12,
-        76,
-        1
-      ],
-      [
-        309,
-        77,
-        1
-      ],
-      [
-        166,
-        78,
-        1
-      ],
-      [
-        325,
-        77,
-        1
-      ],
-      [
-        253,
-        83,
-        1
-      ],
-      [
-        69,
-        84,
-        1
-      ],
-      [
-        70,
-        84,
-        1
-      ],
-      [
-        110,
-        88,
-        1
-      ],
-      [
-        12,
-        87,
-        1
-      ],
-      [
-        13,
-        87,
-        1
-      ],
-      [
-        166,
-        85,
-        1
-      ],
-      [
-        39,
-        87,
-        1
-      ],
-      [
-        13,
-        103,
-        1
-      ],
-      [
-        468,
-        97,
-        1
-      ],
-      [
-        29,
-        99,
-        1
-      ],
-      [
-        50,
-        99,
-        1
-      ],
-      [
-        12,
-        103,
-        1
-      ],
-      [
-        51,
-        102,
         1
       ],
       [
         342,
-        112,
+        69,
         1
       ],
       [
-        15,
-        110,
+        168,
+        69,
         1
       ],
       [
-        12,
-        114,
-        1
-      ],
-      [
-        26,
-        111,
-        1
-      ],
-      [
-        17,
-        119,
-        1
-      ],
-      [
-        83,
-        123,
-        1
-      ],
-      [
-        64,
-        123,
-        1
-      ],
-      [
-        229,
-        124,
-        1
-      ],
-      [
-        23,
-        118,
-        1
-      ],
-      [
-        24,
-        124,
-        1
-      ],
-      [
-        239,
-        123,
-        1
-      ],
-      [
-        97,
-        118,
-        1
-      ],
-      [
-        12,
-        118,
-        1
-      ],
-      [
-        152,
-        123,
-        1
-      ],
-      [
-        571,
-        127,
-        1
-      ],
-      [
-        12,
-        136,
-        1
-      ],
-      [
-        166,
-        125,
-        1
-      ],
-      [
-        611,
-        136,
-        1
-      ],
-      [
-        64,
-        127,
-        1
-      ],
-      [
-        616,
-        138,
-        1
-      ],
-      [
-        29,
-        128,
-        1
-      ],
-      [
-        32,
-        141,
-        1
-      ],
-      [
-        112,
-        167,
-        1
-      ],
-      [
-        216,
-        158,
-        1
-      ],
-      [
-        229,
-        156,
-        1
-      ],
-      [
-        12,
-        154,
-        1
-      ],
-      [
-        12,
-        157,
+        70,
+        72,
         1
       ],
       [
         30,
-        152,
+        70,
         1
       ],
       [
-        24,
-        153,
+        213,
+        69,
         1
       ],
       [
-        229,
-        153,
-        1
-      ],
-      [
-        123,
-        173,
-        1
-      ],
-      [
-        12,
-        155,
-        1
-      ],
-      [
-        374,
-        172,
-        1
-      ],
-      [
-        32,
-        155,
-        1
-      ],
-      [
-        19,
-        167,
-        1
-      ],
-      [
-        261,
-        176,
-        1
-      ],
-      [
-        229,
-        178,
-        1
-      ],
-      [
-        12,
-        192,
-        1
-      ],
-      [
-        12,
-        183,
-        1
-      ],
-      [
-        13,
-        198,
-        1
-      ],
-      [
-        357,
-        192,
-        1
-      ],
-      [
-        471,
-        201,
-        1
-      ],
-      [
-        23,
-        202,
-        1
-      ],
-      [
-        229,
-        193,
-        1
-      ],
-      [
-        228,
-        192,
-        1
-      ],
-      [
-        68,
-        192,
-        1
-      ],
-      [
-        17,
-        202,
-        1
-      ],
-      [
-        12,
-        180,
-        1
-      ],
-      [
-        12,
-        193,
-        1
-      ],
-      [
-        13,
-        180,
+        36,
+        79,
         1
       ],
       [
         37,
-        188,
+        77,
         1
       ],
       [
-        71,
-        194,
+        30,
+        78,
         1
       ],
       [
-        611,
-        199,
+        42,
+        73,
         1
       ],
       [
-        369,
-        194,
+        36,
+        78,
         1
       ],
       [
-        68,
-        193,
+        703,
+        80,
         1
       ],
       [
-        31,
-        216,
+        327,
+        78,
         1
       ],
       [
-        12,
-        216,
-        1
-      ],
-      [
-        611,
-        239,
-        1
-      ],
-      [
-        229,
-        221,
-        1
-      ],
-      [
-        166,
-        208,
-        1
-      ],
-      [
-        319,
-        228,
-        1
-      ],
-      [
-        333,
-        228,
+        15,
+        80,
         1
       ],
       [
         69,
-        211,
+        78,
         1
       ],
       [
-        12,
-        223,
+        36,
+        73,
         1
       ],
       [
-        12,
-        235,
+        37,
+        79,
         1
       ],
       [
-        61,
-        215,
+        173,
+        10,
         1
       ],
       [
-        65,
-        231,
+        139,
+        10,
+        1
+      ],
+      [
+        97,
+        10,
+        1
+      ],
+      [
+        270,
+        84,
+        1
+      ],
+      [
+        611,
+        83,
+        1
+      ],
+      [
+        37,
+        83,
+        1
+      ],
+      [
+        55,
+        83,
+        1
+      ],
+      [
+        86,
+        85,
+        1
+      ],
+      [
+        49,
+        86,
+        1
+      ],
+      [
+        214,
+        88,
+        1
+      ],
+      [
+        144,
+        86,
+        1
+      ],
+      [
+        68,
+        85,
+        1
+      ],
+      [
+        509,
+        87,
+        1
+      ],
+      [
+        154,
+        87,
+        1
+      ],
+      [
+        40,
+        87,
+        1
+      ],
+      [
+        154,
+        93,
+        1
+      ],
+      [
+        36,
+        92,
+        1
+      ],
+      [
+        311,
+        93,
+        1
+      ],
+      [
+        173,
+        94,
+        1
+      ],
+      [
+        327,
+        93,
+        1
+      ],
+      [
+        85,
+        100,
+        1
+      ],
+      [
+        86,
+        100,
+        1
+      ],
+      [
+        256,
+        99,
+        1
+      ],
+      [
+        173,
+        14,
+        1
+      ],
+      [
+        57,
+        28,
+        1
+      ],
+      [
+        36,
+        28,
+        1
+      ],
+      [
+        37,
+        28,
+        1
+      ],
+      [
+        122,
+        102,
+        1
+      ],
+      [
+        36,
+        116,
+        1
+      ],
+      [
+        68,
+        115,
+        1
+      ],
+      [
+        37,
+        116,
+        1
+      ],
+      [
+        469,
+        110,
+        1
+      ],
+      [
+        49,
+        112,
+        1
+      ],
+      [
+        67,
+        112,
+        1
+      ],
+      [
+        36,
+        126,
+        1
+      ],
+      [
+        47,
+        123,
         1
       ],
       [
         344,
-        211,
+        124,
         1
       ],
       [
-        272,
+        39,
+        122,
+        1
+      ],
+      [
+        45,
+        130,
+        1
+      ],
+      [
+        46,
+        136,
+        1
+      ],
+      [
+        244,
+        135,
+        1
+      ],
+      [
+        26,
+        135,
+        1
+      ],
+      [
+        110,
+        130,
+        1
+      ],
+      [
+        36,
+        130,
+        1
+      ],
+      [
+        10,
+        135,
+        1
+      ],
+      [
+        15,
+        136,
+        1
+      ],
+      [
+        40,
+        131,
+        1
+      ],
+      [
+        99,
+        135,
+        1
+      ],
+      [
+        10,
+        139,
+        1
+      ],
+      [
+        616,
+        150,
+        1
+      ],
+      [
+        572,
+        139,
+        1
+      ],
+      [
+        36,
+        148,
+        1
+      ],
+      [
+        173,
+        137,
+        1
+      ],
+      [
+        611,
+        148,
+        1
+      ],
+      [
+        49,
+        140,
+        1
+      ],
+      [
+        52,
+        22,
+        1
+      ],
+      [
+        36,
+        162,
+        1
+      ],
+      [
+        36,
+        165,
+        1
+      ],
+      [
+        50,
+        26,
+        1
+      ],
+      [
+        46,
+        161,
+        1
+      ],
+      [
+        15,
+        161,
+        1
+      ],
+      [
+        135,
+        180,
+        1
+      ],
+      [
+        36,
+        163,
+        1
+      ],
+      [
+        222,
+        166,
+        1
+      ],
+      [
+        124,
+        174,
+        1
+      ],
+      [
+        15,
+        164,
+        1
+      ],
+      [
+        376,
+        179,
+        1
+      ],
+      [
+        52,
+        163,
+        1
+      ],
+      [
+        42,
+        174,
+        1
+      ],
+      [
+        264,
+        183,
+        1
+      ],
+      [
+        15,
+        185,
+        1
+      ],
+      [
+        40,
+        209,
+        1
+      ],
+      [
+        36,
+        200,
+        1
+      ],
+      [
+        36,
+        187,
+        1
+      ],
+      [
+        37,
+        187,
+        1
+      ],
+      [
+        611,
+        206,
+        1
+      ],
+      [
+        371,
+        201,
+        1
+      ],
+      [
+        359,
+        199,
+        1
+      ],
+      [
+        472,
+        208,
+        1
+      ],
+      [
+        45,
+        209,
+        1
+      ],
+      [
+        15,
+        200,
+        1
+      ],
+      [
+        36,
+        199,
+        1
+      ],
+      [
+        36,
+        190,
+        1
+      ],
+      [
+        37,
+        205,
+        1
+      ],
+      [
+        234,
+        199,
+        1
+      ],
+      [
+        84,
+        199,
+        1
+      ],
+      [
+        56,
+        195,
+        1
+      ],
+      [
+        87,
+        201,
+        1
+      ],
+      [
+        84,
+        200,
+        1
+      ],
+      [
+        346,
+        217,
+        1
+      ],
+      [
+        36,
+        229,
+        1
+      ],
+      [
+        36,
+        240,
+        1
+      ],
+      [
+        81,
+        236,
+        1
+      ],
+      [
+        275,
+        246,
+        1
+      ],
+      [
+        78,
+        221,
+        1
+      ],
+      [
+        235,
+        15,
+        1
+      ],
+      [
+        173,
+        214,
+        1
+      ],
+      [
+        321,
+        234,
+        1
+      ],
+      [
+        335,
+        234,
+        1
+      ],
+      [
+        51,
+        222,
+        1
+      ],
+      [
+        36,
+        222,
+        1
+      ],
+      [
+        611,
+        244,
+        1
+      ],
+      [
+        15,
+        227,
+        1
+      ],
+      [
+        85,
+        217,
+        1
+      ],
+      [
+        230,
         241,
         1
       ],
       [
-        224,
-        236,
+        244,
+        261,
         1
       ],
       [
-        230,
-        229,
+        528,
+        264,
         1
       ],
       [
-        86,
+        217,
+        19,
+        1
+      ],
+      [
+        36,
+        19,
+        1
+      ],
+      [
+        50,
+        254,
+        1
+      ],
+      [
+        231,
+        273,
+        1
+      ],
+      [
+        101,
+        263,
+        1
+      ],
+      [
+        36,
         260,
         1
       ],
       [
-        12,
-        257,
-        1
-      ],
-      [
-        12,
-        259,
-        1
-      ],
-      [
-        30,
-        251,
-        1
-      ],
-      [
-        225,
-        270,
-        1
-      ],
-      [
-        17,
+        36,
         262,
         1
       ],
       [
-        68,
-        257,
+        40,
+        265,
         1
       ],
       [
-        527,
-        261,
+        84,
+        260,
         1
       ],
       [
-        239,
+        192,
+        253,
+        1
+      ],
+      [
+        85,
         258,
         1
       ],
       [
-        185,
-        250,
+        376,
+        271,
+        1
+      ],
+      [
+        78,
+        298,
+        1
+      ],
+      [
+        36,
+        319,
+        1
+      ],
+      [
+        15,
+        305,
+        1
+      ],
+      [
+        15,
+        306,
+        1
+      ],
+      [
+        330,
+        310,
+        1
+      ],
+      [
+        30,
+        325,
+        1
+      ],
+      [
+        174,
+        282,
+        1
+      ],
+      [
+        66,
+        300,
         1
       ],
       [
         69,
-        255,
+        293,
         1
       ],
       [
-        374,
-        268,
-        1
-      ],
-      [
-        211,
-        244,
-        1
-      ],
-      [
-        12,
-        244,
-        1
-      ],
-      [
-        12,
-        291,
-        1
-      ],
-      [
-        12,
-        318,
-        1
-      ],
-      [
-        433,
-        297,
-        1
-      ],
-      [
-        69,
+        36,
         295,
         1
       ],
       [
-        225,
-        326,
+        154,
+        301,
         1
       ],
       [
-        229,
-        302,
-        1
-      ],
-      [
-        48,
-        325,
-        1
-      ],
-      [
-        52,
-        291,
-        1
-      ],
-      [
-        12,
+        36,
         293,
         1
       ],
       [
-        143,
+        36,
+        320,
+        1
+      ],
+      [
+        434,
         299,
         1
       ],
       [
-        12,
-        317,
+        85,
+        297,
         1
       ],
       [
-        229,
-        303,
+        231,
+        328,
         1
       ],
       [
-        229,
+        15,
         304,
         1
       ],
       [
-        328,
-        308,
+        66,
+        327,
         1
       ],
       [
-        61,
-        296,
+        188,
+        337,
         1
       ],
       [
-        167,
-        280,
+        272,
+        340,
         1
       ],
       [
-        2,
-        323,
+        50,
+        337,
         1
       ],
       [
-        48,
-        298,
+        201,
+        371,
         1
       ],
       [
-        234,
-        360,
+        239,
+        362,
         1
       ],
       [
-        181,
-        335,
+        321,
+        363,
         1
       ],
       [
-        269,
-        338,
-        1
-      ],
-      [
-        30,
-        335,
-        1
-      ],
-      [
-        194,
-        369,
-        1
-      ],
-      [
-        319,
-        361,
-        1
-      ],
-      [
-        51,
-        468,
-        1
-      ],
-      [
-        260,
-        455,
-        1
-      ],
-      [
-        23,
-        473,
-        1
-      ],
-      [
-        12,
-        459,
-        1
-      ],
-      [
-        73,
-        509,
-        1
-      ],
-      [
-        12,
-        470,
-        1
-      ],
-      [
-        12,
-        405,
-        1
-      ],
-      [
-        351,
-        423,
-        1
-      ],
-      [
-        615,
+        353,
         424,
         1
       ],
       [
-        12,
-        531,
+        36,
+        471,
         1
       ],
       [
-        190,
-        129,
-        0
+        36,
+        406,
+        1
       ],
       [
-        129,
-        191,
-        0
-      ],
-      [
-        356,
-        191,
-        0
-      ],
-      [
-        594,
-        191,
-        0
-      ],
-      [
-        129,
-        356,
-        0
-      ],
-      [
-        191,
-        1,
-        0
-      ],
-      [
-        191,
-        8,
-        0
-      ],
-      [
-        5,
-        11,
-        0
-      ],
-      [
-        22,
-        11,
-        0
-      ],
-      [
-        191,
-        28,
-        0
-      ],
-      [
-        11,
-        34,
-        0
-      ],
-      [
-        190,
-        35,
-        0
-      ],
-      [
-        190,
-        43,
-        0
-      ],
-      [
-        191,
-        43,
-        0
-      ],
-      [
-        190,
-        91,
-        0
-      ],
-      [
-        191,
-        92,
-        0
-      ],
-      [
-        35,
-        129,
-        0
-      ],
-      [
-        370,
-        150,
-        0
-      ],
-      [
-        133,
-        190,
-        0
-      ],
-      [
-        14,
-        190,
-        0
-      ],
-      [
-        116,
-        190,
-        0
-      ],
-      [
-        191,
-        219,
-        0
-      ],
-      [
-        35,
-        1,
-        0
-      ],
-      [
-        4,
-        1,
-        0
-      ],
-      [
-        276,
-        1,
-        0
-      ],
-      [
-        92,
-        1,
-        0
-      ],
-      [
-        632,
-        1,
-        0
-      ],
-      [
-        1,
-        4,
-        0
-      ],
-      [
-        49,
-        4,
-        0
-      ],
-      [
-        11,
-        2,
-        0
-      ],
-      [
-        191,
-        3,
-        0
-      ],
-      [
-        149,
-        4,
-        0
-      ],
-      [
-        20,
-        4,
-        0
-      ],
-      [
-        276,
-        5,
-        0
-      ],
-      [
-        6,
-        5,
-        0
-      ],
-      [
-        74,
-        5,
-        0
-      ],
-      [
-        10,
-        5,
-        0
-      ],
-      [
-        14,
-        5,
-        0
-      ],
-      [
-        59,
-        6,
-        0
-      ],
-      [
-        22,
-        6,
-        0
-      ],
-      [
-        5,
-        6,
-        0
-      ],
-      [
-        6,
-        8,
-        0
-      ],
-      [
-        122,
-        8,
-        0
-      ],
-      [
-        33,
-        8,
-        0
-      ],
-      [
-        92,
-        8,
-        0
-      ],
-      [
-        11,
-        9,
-        0
-      ],
-      [
-        80,
-        10,
-        0
-      ],
-      [
-        436,
-        10,
-        0
-      ],
-      [
-        219,
-        10,
-        0
-      ],
-      [
-        632,
-        10,
-        0
-      ],
-      [
-        13,
-        11,
-        0
-      ],
-      [
-        300,
-        11,
-        0
-      ],
-      [
-        165,
-        11,
-        0
-      ],
-      [
-        611,
-        11,
-        0
-      ],
-      [
-        26,
-        11,
-        0
-      ],
-      [
-        70,
-        11,
-        0
-      ],
-      [
-        214,
-        11,
-        0
-      ],
-      [
-        78,
-        11,
-        0
-      ],
-      [
-        229,
-        11,
-        0
-      ],
-      [
-        86,
-        11,
-        0
-      ],
-      [
-        31,
-        11,
-        0
-      ],
-      [
-        54,
-        11,
-        0
-      ],
-      [
-        61,
-        11,
-        0
-      ],
-      [
-        296,
-        11,
-        0
-      ],
-      [
-        2,
-        11,
-        0
-      ],
-      [
-        77,
-        11,
-        0
-      ],
-      [
-        32,
-        11,
-        0
-      ],
-      [
-        144,
-        11,
-        0
-      ],
-      [
-        218,
-        11,
-        0
-      ],
-      [
-        189,
-        11,
-        0
-      ],
-      [
-        55,
-        11,
-        0
-      ],
-      [
-        450,
-        11,
-        0
-      ],
-      [
-        223,
-        11,
-        0
-      ],
-      [
-        27,
-        11,
-        0
-      ],
-      [
-        19,
-        11,
-        0
-      ],
-      [
-        307,
-        11,
-        0
-      ],
-      [
-        69,
-        11,
-        0
-      ],
-      [
-        198,
-        11,
-        0
+        615,
+        425,
+        1
       ],
       [
         36,
-        11,
-        0
+        532,
+        1
       ],
       [
-        166,
-        11,
-        0
+        36,
+        460,
+        1
       ],
       [
-        121,
-        11,
-        0
-      ],
-      [
-        0,
-        11,
-        0
-      ],
-      [
-        23,
-        11,
-        0
+        89,
+        510,
+        1
       ],
       [
         68,
-        11,
-        0
-      ],
-      [
-        93,
-        11,
-        0
-      ],
-      [
-        84,
-        11,
-        0
-      ],
-      [
-        171,
-        11,
-        0
-      ],
-      [
-        368,
-        11,
-        0
-      ],
-      [
-        175,
-        11,
-        0
-      ],
-      [
-        179,
-        11,
-        0
-      ],
-      [
-        531,
-        11,
-        0
-      ],
-      [
-        333,
-        11,
-        0
-      ],
-      [
-        46,
-        14,
-        0
-      ],
-      [
-        139,
-        14,
-        0
-      ],
-      [
-        10,
-        14,
-        0
-      ],
-      [
-        16,
-        14,
-        0
-      ],
-      [
-        35,
-        14,
-        0
-      ],
-      [
-        137,
-        14,
-        0
-      ],
-      [
-        116,
-        14,
-        0
-      ],
-      [
-        14,
-        16,
-        0
-      ],
-      [
-        10,
-        16,
-        0
-      ],
-      [
-        137,
-        16,
-        0
-      ],
-      [
-        370,
-        16,
-        0
-      ],
-      [
-        59,
-        20,
-        0
-      ],
-      [
-        11,
-        18,
-        0
-      ],
-      [
-        5,
-        22,
-        0
-      ],
-      [
-        4,
-        22,
-        0
-      ],
-      [
-        6,
-        22,
-        0
-      ],
-      [
-        14,
-        21,
-        0
-      ],
-      [
-        4,
-        21,
-        0
-      ],
-      [
-        33,
-        21,
-        0
-      ],
-      [
-        49,
-        21,
-        0
-      ],
-      [
-        632,
-        22,
-        0
-      ],
-      [
-        350,
-        25,
-        0
-      ],
-      [
-        32,
-        25,
-        0
-      ],
-      [
-        351,
-        25,
-        0
-      ],
-      [
-        2,
-        25,
-        0
-      ],
-      [
-        319,
-        25,
-        0
-      ],
-      [
-        248,
-        25,
-        0
-      ],
-      [
-        15,
-        25,
-        0
-      ],
-      [
-        287,
-        25,
-        0
-      ],
-      [
-        417,
-        25,
-        0
-      ],
-      [
-        126,
-        25,
-        0
-      ],
-      [
-        117,
-        25,
-        0
-      ],
-      [
-        144,
-        25,
-        0
-      ],
-      [
-        218,
-        25,
-        0
-      ],
-      [
-        444,
-        25,
-        0
-      ],
-      [
-        165,
-        25,
-        0
+        469,
+        1
       ],
       [
         263,
-        25,
-        0
+        456,
+        1
       ],
       [
-        270,
-        25,
-        0
+        45,
+        474,
+        1
       ],
       [
-        4,
-        28,
-        0
-      ],
-      [
-        91,
-        28,
-        0
-      ],
-      [
-        92,
-        28,
-        0
-      ],
-      [
-        11,
-        32,
-        0
-      ],
-      [
-        190,
-        32,
-        0
-      ],
-      [
-        4,
-        33,
-        0
-      ],
-      [
-        49,
-        33,
-        0
-      ],
-      [
-        49,
-        34,
-        0
-      ],
-      [
-        21,
-        34,
-        0
-      ],
-      [
-        16,
-        34,
-        0
-      ],
-      [
-        436,
-        33,
-        0
-      ],
-      [
-        213,
-        35,
-        0
-      ],
-      [
-        49,
-        35,
-        0
-      ],
-      [
-        10,
-        35,
-        0
-      ],
-      [
-        91,
-        35,
-        0
-      ],
-      [
-        43,
-        35,
-        0
-      ],
-      [
-        92,
-        35,
-        0
-      ],
-      [
-        14,
-        35,
-        0
-      ],
-      [
-        149,
-        35,
-        0
-      ],
-      [
-        219,
-        43,
-        0
-      ],
-      [
-        4,
-        40,
-        0
-      ],
-      [
-        33,
-        43,
-        0
-      ],
-      [
-        40,
-        43,
-        0
-      ],
-      [
-        91,
-        43,
-        0
-      ],
-      [
-        133,
-        43,
-        0
-      ],
-      [
-        137,
-        43,
-        0
-      ],
-      [
-        16,
-        46,
-        0
-      ],
-      [
-        35,
-        46,
-        0
-      ],
-      [
-        116,
-        46,
-        0
-      ],
-      [
-        436,
-        49,
-        0
-      ],
-      [
-        11,
-        54,
-        0
-      ],
-      [
-        46,
-        57,
-        0
-      ],
-      [
-        14,
-        57,
-        0
-      ],
-      [
-        4,
-        59,
-        0
-      ],
-      [
-        34,
-        57,
-        0
-      ],
-      [
-        191,
-        76,
-        0
-      ],
-      [
-        4,
-        74,
-        0
-      ],
-      [
-        11,
-        82,
-        0
-      ],
-      [
-        256,
-        80,
-        0
-      ],
-      [
-        4,
-        94,
-        0
-      ],
-      [
-        10,
-        92,
-        0
-      ],
-      [
-        43,
-        91,
-        0
-      ],
-      [
-        133,
-        92,
-        0
-      ],
-      [
-        46,
-        96,
-        0
-      ],
-      [
-        129,
-        100,
-        0
-      ],
-      [
-        122,
-        116,
-        0
-      ],
-      [
-        139,
-        116,
-        0
-      ],
-      [
-        5,
-        122,
-        0
-      ],
-      [
-        116,
-        122,
-        0
-      ],
-      [
-        50,
-        129,
-        0
-      ],
-      [
-        190,
-        130,
-        0
-      ],
-      [
-        100,
-        129,
-        0
-      ],
-      [
-        112,
-        129,
-        0
-      ],
-      [
-        304,
-        129,
+        594,
+        198,
         0
       ],
       [
         197,
-        129,
+        141,
         0
       ],
       [
-        46,
-        139,
+        141,
+        198,
         0
       ],
       [
-        139,
-        137,
-        0
-      ],
-      [
-        370,
-        137,
-        0
-      ],
-      [
-        116,
-        137,
-        0
-      ],
-      [
-        64,
-        150,
-        0
-      ],
-      [
-        279,
-        150,
-        0
-      ],
-      [
-        159,
-        150,
-        0
-      ],
-      [
-        11,
-        189,
-        0
-      ],
-      [
-        304,
-        191,
-        0
-      ],
-      [
-        460,
-        190,
-        0
-      ],
-      [
-        501,
-        190,
-        0
-      ],
-      [
-        191,
-        243,
-        0
-      ],
-      [
-        5,
-        207,
-        0
-      ],
-      [
-        10,
-        219,
-        0
-      ],
-      [
-        11,
-        217,
-        0
-      ],
-      [
-        190,
-        221,
-        0
-      ],
-      [
-        190,
-        302,
-        0
-      ],
-      [
-        122,
-        320,
-        0
-      ],
-      [
-        11,
-        434,
-        0
-      ],
-      [
-        6,
-        0,
-        0
-      ],
-      [
-        352,
-        1,
-        0
-      ],
-      [
-        277,
-        1,
-        0
-      ],
-      [
-        336,
-        1,
-        0
-      ],
-      [
-        611,
-        1,
-        0
-      ],
-      [
-        52,
-        1,
-        0
-      ],
-      [
-        571,
-        1,
-        0
-      ],
-      [
-        27,
-        1,
-        0
-      ],
-      [
-        61,
-        1,
-        0
-      ],
-      [
-        182,
-        1,
-        0
-      ],
-      [
-        31,
-        1,
-        0
-      ],
-      [
-        85,
-        1,
-        0
-      ],
-      [
-        245,
-        1,
-        0
-      ],
-      [
-        208,
-        1,
-        0
-      ],
-      [
-        181,
-        1,
-        0
-      ],
-      [
-        66,
-        1,
-        0
-      ],
-      [
-        87,
-        1,
-        0
-      ],
-      [
-        142,
-        1,
-        0
-      ],
-      [
-        285,
-        1,
-        0
-      ],
-      [
-        97,
-        1,
-        0
-      ],
-      [
-        347,
-        1,
-        0
-      ],
-      [
-        42,
-        1,
-        0
-      ],
-      [
-        53,
-        1,
-        0
-      ],
-      [
-        568,
-        1,
-        0
-      ],
-      [
-        89,
-        1,
-        0
-      ],
-      [
-        293,
-        1,
-        0
-      ],
-      [
-        221,
-        1,
-        0
-      ],
-      [
-        307,
-        1,
-        0
-      ],
-      [
-        226,
-        1,
-        0
-      ],
-      [
-        310,
-        1,
-        0
-      ],
-      [
-        136,
-        1,
-        0
-      ],
-      [
-        199,
-        1,
-        0
-      ],
-      [
-        103,
-        1,
-        0
-      ],
-      [
-        73,
-        1,
-        0
-      ],
-      [
-        380,
-        1,
-        0
-      ],
-      [
-        102,
-        4,
-        0
-      ],
-      [
-        172,
-        4,
-        0
-      ],
-      [
-        151,
-        2,
-        0
-      ],
-      [
-        30,
-        4,
-        0
-      ],
-      [
-        175,
-        4,
-        0
-      ],
-      [
-        204,
-        4,
-        0
-      ],
-      [
-        157,
-        4,
-        0
-      ],
-      [
-        86,
-        4,
-        0
-      ],
-      [
-        19,
-        4,
-        0
-      ],
-      [
-        260,
-        4,
-        0
-      ],
-      [
-        13,
-        4,
-        0
-      ],
-      [
-        609,
-        4,
-        0
-      ],
-      [
-        549,
-        4,
-        0
-      ],
-      [
-        74,
-        2,
-        0
-      ],
-      [
-        284,
-        4,
-        0
-      ],
-      [
-        40,
-        2,
-        0
-      ],
-      [
-        16,
-        2,
-        0
-      ],
-      [
-        184,
-        4,
-        0
-      ],
-      [
-        126,
-        4,
-        0
-      ],
-      [
-        291,
-        4,
-        0
-      ],
-      [
-        292,
-        4,
-        0
-      ],
-      [
-        185,
-        4,
-        0
-      ],
-      [
-        34,
-        2,
-        0
-      ],
-      [
-        144,
-        4,
-        0
-      ],
-      [
-        218,
-        4,
-        0
-      ],
-      [
-        92,
-        3,
-        0
-      ],
-      [
-        165,
-        4,
-        0
-      ],
-      [
-        146,
-        4,
-        0
-      ],
-      [
-        101,
-        4,
-        0
-      ],
-      [
-        67,
-        4,
-        0
-      ],
-      [
-        121,
-        4,
-        0
-      ],
-      [
-        14,
-        2,
-        0
-      ],
-      [
-        122,
-        2,
-        0
-      ],
-      [
-        139,
-        2,
-        0
-      ],
-      [
-        8,
-        2,
-        0
-      ],
-      [
-        632,
-        3,
-        0
-      ],
-      [
-        641,
-        4,
-        0
-      ],
-      [
-        646,
-        4,
-        0
-      ],
-      [
-        492,
-        4,
-        0
-      ],
-      [
-        235,
-        4,
-        0
-      ],
-      [
-        269,
-        4,
-        0
-      ],
-      [
-        205,
-        4,
-        0
-      ],
-      [
-        206,
-        4,
-        0
-      ],
-      [
-        120,
-        5,
-        0
-      ],
-      [
-        36,
-        5,
-        0
-      ],
-      [
-        135,
-        5,
-        0
-      ],
-      [
-        30,
-        5,
-        0
-      ],
-      [
-        182,
-        5,
-        0
-      ],
-      [
-        245,
-        5,
-        0
-      ],
-      [
-        13,
-        5,
-        0
-      ],
-      [
-        204,
-        5,
-        0
-      ],
-      [
-        63,
-        5,
-        0
-      ],
-      [
-        196,
-        5,
-        0
-      ],
-      [
-        208,
-        5,
-        0
-      ],
-      [
-        113,
-        5,
-        0
-      ],
-      [
-        125,
-        5,
-        0
-      ],
-      [
-        86,
-        5,
-        0
-      ],
-      [
-        56,
-        5,
-        0
-      ],
-      [
-        15,
-        5,
-        0
-      ],
-      [
-        42,
-        5,
-        0
-      ],
-      [
-        53,
-        5,
-        0
-      ],
-      [
-        7,
-        5,
-        0
-      ],
-      [
-        31,
-        5,
-        0
-      ],
-      [
-        430,
-        5,
-        0
-      ],
-      [
-        300,
-        5,
-        0
-      ],
-      [
-        51,
-        5,
-        0
-      ],
-      [
-        192,
-        5,
-        0
-      ],
-      [
-        357,
-        5,
-        0
-      ],
-      [
-        257,
-        5,
-        0
-      ],
-      [
-        193,
-        5,
-        0
-      ],
-      [
-        19,
-        5,
-        0
-      ],
-      [
-        459,
-        5,
-        0
-      ],
-      [
-        69,
-        5,
-        0
-      ],
-      [
-        310,
-        5,
-        0
-      ],
-      [
-        136,
-        5,
-        0
-      ],
-      [
-        199,
-        5,
-        0
-      ],
-      [
-        470,
-        5,
-        0
-      ],
-      [
-        104,
-        5,
-        0
-      ],
-      [
-        73,
-        5,
-        0
-      ],
-      [
-        0,
-        5,
-        0
-      ],
-      [
-        23,
-        5,
-        0
-      ],
-      [
-        68,
-        5,
-        0
-      ],
-      [
-        203,
-        5,
-        0
-      ],
-      [
-        506,
-        5,
-        0
-      ],
-      [
-        48,
-        5,
-        0
-      ],
-      [
-        111,
-        6,
-        0
-      ],
-      [
-        4,
-        7,
-        0
-      ],
-      [
-        278,
-        6,
-        0
-      ],
-      [
-        287,
-        6,
-        0
-      ],
-      [
-        75,
-        6,
-        0
-      ],
-      [
-        196,
-        6,
-        0
-      ],
-      [
-        225,
-        6,
-        0
-      ],
-      [
-        204,
-        6,
-        0
-      ],
-      [
-        551,
-        6,
-        0
-      ],
-      [
-        255,
-        6,
-        0
-      ],
-      [
-        39,
-        6,
-        0
-      ],
-      [
-        63,
-        6,
-        0
-      ],
-      [
-        13,
-        6,
-        0
-      ],
-      [
-        90,
-        6,
-        0
-      ],
-      [
-        611,
-        6,
-        0
-      ],
-      [
-        209,
-        6,
-        0
-      ],
-      [
-        31,
-        6,
-        0
-      ],
-      [
-        30,
-        6,
-        0
-      ],
-      [
-        120,
-        6,
-        0
-      ],
-      [
-        135,
-        6,
-        0
-      ],
-      [
-        56,
-        6,
-        0
-      ],
-      [
-        285,
-        6,
-        0
-      ],
-      [
-        145,
-        6,
-        0
-      ],
-      [
-        87,
-        6,
-        0
-      ],
-      [
-        417,
-        6,
-        0
-      ],
-      [
-        565,
-        6,
-        0
-      ],
-      [
-        566,
-        6,
-        0
-      ],
-      [
-        59,
-        7,
-        0
-      ],
-      [
-        76,
-        6,
-        0
-      ],
-      [
-        62,
-        6,
-        0
-      ],
-      [
-        32,
-        6,
-        0
-      ],
-      [
-        55,
-        6,
-        0
-      ],
-      [
-        50,
-        6,
-        0
-      ],
-      [
-        641,
-        6,
-        0
-      ],
-      [
-        325,
-        6,
-        0
-      ],
-      [
-        86,
-        8,
-        0
-      ],
-      [
-        743,
-        8,
-        0
-      ],
-      [
-        224,
-        8,
-        0
-      ],
-      [
-        245,
-        8,
-        0
-      ],
-      [
-        19,
-        8,
-        0
-      ],
-      [
-        65,
-        8,
-        0
-      ],
-      [
-        208,
-        8,
-        0
-      ],
-      [
-        279,
-        8,
-        0
-      ],
-      [
-        280,
-        8,
-        0
-      ],
-      [
-        402,
-        8,
-        0
-      ],
-      [
-        56,
-        8,
-        0
-      ],
-      [
-        215,
-        8,
-        0
-      ],
-      [
-        31,
-        8,
-        0
-      ],
-      [
-        187,
-        8,
-        0
-      ],
-      [
-        221,
-        8,
-        0
-      ],
-      [
-        303,
-        8,
-        0
-      ],
-      [
-        193,
-        8,
-        0
-      ],
-      [
-        164,
-        8,
-        0
-      ],
-      [
-        194,
-        8,
-        0
-      ],
-      [
-        463,
-        8,
-        0
-      ],
-      [
-        258,
-        8,
-        0
-      ],
-      [
-        259,
-        8,
-        0
-      ],
-      [
-        309,
-        8,
-        0
-      ],
-      [
-        169,
-        8,
-        0
-      ],
-      [
-        93,
-        8,
-        0
-      ],
-      [
-        371,
-        8,
-        0
-      ],
-      [
-        203,
-        8,
-        0
-      ],
-      [
-        270,
-        8,
-        0
-      ],
-      [
-        510,
-        8,
-        0
-      ],
-      [
-        325,
-        8,
-        0
-      ],
-      [
-        175,
-        8,
-        0
-      ],
-      [
-        745,
-        8,
-        0
-      ],
-      [
-        22,
-        9,
-        0
-      ],
-      [
-        57,
-        9,
-        0
-      ],
-      [
-        243,
-        10,
-        0
-      ],
-      [
-        26,
-        10,
-        0
-      ],
-      [
-        707,
-        10,
-        0
-      ],
-      [
-        125,
-        10,
-        0
-      ],
-      [
-        413,
-        10,
-        0
-      ],
-      [
-        416,
-        10,
-        0
-      ],
-      [
-        560,
-        10,
-        0
-      ],
-      [
-        415,
-        10,
-        0
-      ],
-      [
-        184,
-        10,
-        0
-      ],
-      [
-        126,
-        10,
-        0
-      ],
-      [
-        98,
-        10,
-        0
-      ],
-      [
-        562,
-        10,
-        0
-      ],
-      [
-        254,
-        10,
-        0
-      ],
-      [
-        161,
-        10,
-        0
-      ],
-      [
-        447,
-        10,
-        0
-      ],
-      [
-        304,
-        10,
-        0
-      ],
-      [
-        114,
-        10,
-        0
-      ],
-      [
-        168,
-        10,
-        0
-      ],
-      [
-        201,
-        10,
-        0
-      ],
-      [
-        313,
-        10,
-        0
-      ],
-      [
-        617,
-        10,
-        0
-      ],
-      [
-        509,
-        10,
-        0
-      ],
-      [
-        273,
-        10,
-        0
-      ],
-      [
-        149,
+        198,
         12,
         0
       ],
       [
-        166,
-        14,
+        198,
+        33,
         0
       ],
       [
-        201,
-        14,
+        198,
+        3,
         0
       ],
       [
-        377,
-        14,
+        197,
+        54,
         0
       ],
       [
-        0,
-        14,
+        197,
+        61,
         0
       ],
       [
-        288,
-        14,
+        198,
+        61,
         0
       ],
       [
-        417,
-        14,
+        197,
+        105,
         0
       ],
       [
-        292,
-        14,
-        0
-      ],
-      [
-        195,
-        14,
-        0
-      ],
-      [
-        17,
-        14,
-        0
-      ],
-      [
-        225,
-        14,
-        0
-      ],
-      [
-        311,
-        14,
-        0
-      ],
-      [
-        138,
-        14,
-        0
-      ],
-      [
-        44,
-        14,
-        0
-      ],
-      [
-        73,
-        14,
-        0
-      ],
-      [
-        83,
-        14,
-        0
-      ],
-      [
-        615,
-        14,
-        0
-      ],
-      [
-        235,
-        14,
-        0
-      ],
-      [
-        79,
-        14,
+        198,
+        106,
         0
       ],
       [
         372,
-        14,
+        160,
         0
       ],
       [
-        676,
-        14,
+        145,
+        197,
         0
       ],
       [
-        501,
-        14,
-        0
-      ],
-      [
-        243,
-        14,
-        0
-      ],
-      [
-        745,
-        14,
-        0
-      ],
-      [
-        4,
-        15,
-        0
-      ],
-      [
-        6,
-        17,
-        0
-      ],
-      [
-        252,
-        16,
-        0
-      ],
-      [
-        44,
-        16,
-        0
-      ],
-      [
-        4,
-        17,
-        0
-      ],
-      [
-        243,
-        16,
-        0
-      ],
-      [
-        105,
-        16,
-        0
-      ],
-      [
-        311,
-        16,
-        0
-      ],
-      [
-        40,
-        17,
-        0
-      ],
-      [
-        414,
-        16,
-        0
-      ],
-      [
-        288,
-        16,
-        0
-      ],
-      [
-        560,
-        16,
-        0
-      ],
-      [
-        415,
-        16,
-        0
-      ],
-      [
-        347,
-        16,
-        0
-      ],
-      [
-        424,
-        16,
-        0
-      ],
-      [
-        444,
-        16,
-        0
-      ],
-      [
-        14,
-        17,
-        0
-      ],
-      [
-        201,
-        16,
-        0
-      ],
-      [
-        364,
-        20,
-        0
-      ],
-      [
-        173,
-        20,
-        0
-      ],
-      [
-        655,
-        20,
-        0
-      ],
-      [
-        21,
-        19,
-        0
-      ],
-      [
-        9,
-        20,
-        0
-      ],
-      [
-        67,
-        20,
-        0
-      ],
-      [
-        8,
-        19,
-        0
-      ],
-      [
-        360,
-        20,
-        0
-      ],
-      [
-        152,
-        20,
-        0
-      ],
-      [
-        5,
-        19,
-        0
-      ],
-      [
-        97,
-        20,
-        0
-      ],
-      [
-        287,
-        20,
-        0
-      ],
-      [
-        185,
-        20,
-        0
-      ],
-      [
-        216,
-        20,
-        0
-      ],
-      [
-        60,
-        20,
-        0
-      ],
-      [
-        39,
-        20,
-        0
-      ],
-      [
-        81,
-        20,
-        0
-      ],
-      [
-        165,
-        20,
-        0
-      ],
-      [
-        146,
-        20,
-        0
-      ],
-      [
-        8,
-        18,
-        0
-      ],
-      [
-        84,
-        20,
-        0
-      ],
-      [
-        234,
-        20,
-        0
-      ],
-      [
-        318,
-        20,
-        0
-      ],
-      [
-        148,
-        20,
-        0
-      ],
-      [
-        238,
-        20,
-        0
-      ],
-      [
-        180,
-        21,
-        0
-      ],
-      [
-        404,
-        22,
-        0
-      ],
-      [
-        12,
-        21,
-        0
-      ],
-      [
-        9,
-        22,
-        0
-      ],
-      [
-        47,
-        21,
-        0
-      ],
-      [
-        26,
-        22,
-        0
-      ],
-      [
-        85,
-        21,
-        0
-      ],
-      [
-        64,
-        21,
-        0
-      ],
-      [
-        281,
-        21,
-        0
-      ],
-      [
-        66,
-        21,
-        0
-      ],
-      [
-        282,
-        21,
-        0
-      ],
-      [
-        56,
-        21,
-        0
-      ],
-      [
-        568,
-        22,
-        0
-      ],
-      [
-        352,
-        22,
-        0
-      ],
-      [
-        31,
-        21,
-        0
-      ],
-      [
-        76,
-        21,
+        38,
+        197,
         0
       ],
       [
         128,
-        22,
+        197,
         0
       ],
       [
-        99,
-        22,
+        198,
+        225,
         0
       ],
       [
-        160,
-        22,
-        0
-      ],
-      [
-        187,
-        22,
-        0
-      ],
-      [
-        119,
-        22,
-        0
-      ],
-      [
-        221,
-        22,
-        0
-      ],
-      [
-        121,
-        21,
-        0
-      ],
-      [
-        625,
-        21,
-        0
-      ],
-      [
-        627,
-        21,
-        0
-      ],
-      [
-        173,
-        21,
-        0
-      ],
-      [
-        326,
-        22,
-        0
-      ],
-      [
-        4,
-        27,
-        0
-      ],
-      [
-        5,
-        27,
-        0
-      ],
-      [
-        1,
-        27,
-        0
-      ],
-      [
-        16,
-        27,
-        0
-      ],
-      [
-        204,
-        28,
-        0
-      ],
-      [
-        4,
-        30,
-        0
-      ],
-      [
-        27,
-        28,
-        0
-      ],
-      [
-        548,
-        28,
-        0
-      ],
-      [
-        419,
-        28,
-        0
-      ],
-      [
-        76,
-        28,
-        0
-      ],
-      [
-        189,
-        28,
-        0
-      ],
-      [
-        118,
-        28,
-        0
-      ],
-      [
-        438,
-        28,
-        0
-      ],
-      [
-        257,
-        28,
-        0
-      ],
-      [
-        146,
-        28,
-        0
-      ],
-      [
-        233,
-        28,
-        0
-      ],
-      [
-        264,
-        28,
-        0
-      ],
-      [
-        528,
-        28,
-        0
-      ],
-      [
-        533,
-        28,
-        0
-      ],
-      [
-        33,
-        31,
-        0
-      ],
-      [
-        74,
-        31,
-        0
-      ],
-      [
-        22,
+        198,
         31,
         0
       ],
       [
         6,
-        31,
+        35,
         0
       ],
       [
-        40,
-        32,
+        44,
+        35,
         0
       ],
       [
-        59,
-        32,
+        353,
+        2,
+        0
+      ],
+      [
+        251,
+        2,
         0
       ],
       [
         39,
-        33,
+        2,
         0
       ],
       [
-        301,
-        34,
+        352,
+        2,
         0
       ],
       [
-        83,
-        34,
+        52,
+        2,
         0
       ],
       [
-        41,
-        33,
+        30,
+        2,
         0
       ],
       [
-        441,
-        33,
+        321,
+        2,
         0
       ],
       [
-        61,
-        34,
+        289,
+        2,
         0
       ],
       [
-        86,
-        34,
-        0
-      ],
-      [
-        338,
-        33,
-        0
-      ],
-      [
-        250,
-        33,
-        0
-      ],
-      [
-        419,
-        33,
-        0
-      ],
-      [
-        89,
-        33,
-        0
-      ],
-      [
-        185,
-        33,
-        0
-      ],
-      [
-        13,
-        34,
-        0
-      ],
-      [
-        32,
-        34,
-        0
-      ],
-      [
-        437,
-        33,
-        0
-      ],
-      [
-        578,
-        34,
-        0
-      ],
-      [
-        189,
-        34,
-        0
-      ],
-      [
-        55,
-        34,
-        0
-      ],
-      [
-        118,
-        33,
-        0
-      ],
-      [
-        50,
-        34,
-        0
-      ],
-      [
-        161,
-        33,
-        0
-      ],
-      [
-        450,
-        34,
-        0
-      ],
-      [
-        302,
-        33,
-        0
-      ],
-      [
-        27,
-        34,
-        0
-      ],
-      [
-        307,
-        34,
-        0
-      ],
-      [
-        78,
-        34,
-        0
-      ],
-      [
-        611,
-        34,
-        0
-      ],
-      [
-        167,
-        34,
-        0
-      ],
-      [
-        612,
-        34,
-        0
-      ],
-      [
-        68,
-        34,
-        0
-      ],
-      [
-        318,
-        34,
-        0
-      ],
-      [
-        371,
-        33,
-        0
-      ],
-      [
-        507,
-        33,
-        0
-      ],
-      [
-        48,
-        34,
-        0
-      ],
-      [
-        590,
-        35,
-        0
-      ],
-      [
-        707,
-        35,
-        0
-      ],
-      [
-        591,
-        35,
-        0
-      ],
-      [
-        325,
-        35,
-        0
-      ],
-      [
-        40,
-        36,
-        0
-      ],
-      [
-        126,
-        35,
-        0
-      ],
-      [
-        37,
-        35,
-        0
-      ],
-      [
-        220,
-        35,
-        0
-      ],
-      [
-        587,
-        35,
-        0
-      ],
-      [
-        584,
-        35,
-        0
-      ],
-      [
-        442,
-        35,
-        0
-      ],
-      [
-        586,
-        35,
-        0
-      ],
-      [
-        588,
-        35,
-        0
-      ],
-      [
-        589,
-        35,
-        0
-      ],
-      [
-        221,
-        35,
-        0
-      ],
-      [
-        462,
-        35,
-        0
-      ],
-      [
-        78,
-        35,
-        0
-      ],
-      [
-        40,
-        37,
-        0
-      ],
-      [
-        34,
-        37,
-        0
-      ],
-      [
-        14,
-        37,
-        0
-      ],
-      [
-        116,
-        37,
-        0
-      ],
-      [
-        4,
-        37,
-        0
-      ],
-      [
-        149,
-        37,
-        0
-      ],
-      [
-        4,
-        39,
-        0
-      ],
-      [
-        59,
-        39,
-        0
-      ],
-      [
-        37,
-        40,
-        0
-      ],
-      [
-        166,
-        40,
-        0
-      ],
-      [
-        238,
-        40,
-        0
-      ],
-      [
-        287,
-        40,
-        0
-      ],
-      [
-        211,
-        40,
-        0
-      ],
-      [
-        58,
-        40,
-        0
-      ],
-      [
-        344,
-        40,
-        0
-      ],
-      [
-        126,
-        43,
-        0
-      ],
-      [
-        98,
-        43,
-        0
-      ],
-      [
-        53,
-        40,
-        0
-      ],
-      [
-        427,
-        40,
-        0
-      ],
-      [
-        37,
-        43,
-        0
-      ],
-      [
-        34,
-        44,
-        0
-      ],
-      [
-        35,
-        44,
-        0
-      ],
-      [
-        585,
-        43,
-        0
-      ],
-      [
-        584,
-        43,
-        0
-      ],
-      [
-        445,
-        43,
-        0
-      ],
-      [
-        112,
-        43,
-        0
-      ],
-      [
-        131,
-        43,
-        0
-      ],
-      [
-        595,
-        43,
-        0
-      ],
-      [
-        462,
-        43,
-        0
-      ],
-      [
-        104,
-        43,
-        0
-      ],
-      [
-        46,
-        44,
+        418,
+        2,
         0
       ],
       [
         138,
-        43,
+        2,
         0
       ],
       [
-        0,
-        43,
-        0
-      ],
-      [
-        485,
-        40,
-        0
-      ],
-      [
-        370,
-        44,
-        0
-      ],
-      [
-        707,
-        43,
-        0
-      ],
-      [
-        14,
-        47,
-        0
-      ],
-      [
-        288,
-        46,
-        0
-      ],
-      [
-        416,
-        46,
-        0
-      ],
-      [
-        560,
-        46,
-        0
-      ],
-      [
-        415,
-        46,
-        0
-      ],
-      [
-        46,
-        47,
-        0
-      ],
-      [
-        44,
-        46,
-        0
-      ],
-      [
-        201,
-        46,
-        0
-      ],
-      [
-        105,
-        46,
-        0
-      ],
-      [
-        83,
-        46,
-        0
-      ],
-      [
-        615,
-        46,
-        0
-      ],
-      [
-        501,
-        46,
-        0
-      ],
-      [
-        239,
-        46,
-        0
-      ],
-      [
-        243,
-        46,
-        0
-      ],
-      [
-        31,
-        49,
-        0
-      ],
-      [
-        489,
-        49,
-        0
-      ],
-      [
-        12,
-        49,
-        0
-      ],
-      [
-        20,
-        51,
-        0
-      ],
-      [
-        22,
-        50,
-        0
-      ],
-      [
-        571,
-        49,
-        0
-      ],
-      [
-        111,
-        49,
-        0
-      ],
-      [
-        35,
-        50,
-        0
-      ],
-      [
-        444,
-        49,
-        0
-      ],
-      [
-        454,
-        49,
-        0
-      ],
-      [
-        169,
-        49,
-        0
-      ],
-      [
-        22,
-        55,
-        0
-      ],
-      [
-        14,
-        55,
-        0
-      ],
-      [
-        5,
-        56,
-        0
-      ],
-      [
-        46,
-        60,
-        0
-      ],
-      [
-        14,
-        60,
-        0
-      ],
-      [
-        65,
-        57,
-        0
-      ],
-      [
-        21,
-        56,
-        0
-      ],
-      [
-        287,
-        59,
-        0
-      ],
-      [
-        8,
-        56,
-        0
-      ],
-      [
-        116,
-        60,
-        0
-      ],
-      [
-        87,
-        59,
-        0
-      ],
-      [
-        57,
-        62,
-        0
-      ],
-      [
-        556,
-        57,
+        129,
+        2,
         0
       ],
       [
         155,
-        57,
-        0
-      ],
-      [
-        75,
-        59,
-        0
-      ],
-      [
-        144,
-        57,
-        0
-      ],
-      [
-        218,
-        57,
-        0
-      ],
-      [
-        612,
-        59,
-        0
-      ],
-      [
-        122,
-        60,
-        0
-      ],
-      [
-        139,
-        60,
-        0
-      ],
-      [
-        273,
-        59,
-        0
-      ],
-      [
-        4,
-        65,
-        0
-      ],
-      [
-        4,
-        67,
-        0
-      ],
-      [
-        1,
-        67,
-        0
-      ],
-      [
-        74,
-        67,
-        0
-      ],
-      [
-        57,
-        71,
-        0
-      ],
-      [
-        8,
-        71,
-        0
-      ],
-      [
-        22,
-        77,
-        0
-      ],
-      [
-        4,
-        77,
-        0
-      ],
-      [
-        102,
-        74,
-        0
-      ],
-      [
-        260,
-        74,
-        0
-      ],
-      [
-        149,
-        76,
-        0
-      ],
-      [
-        156,
-        74,
-        0
-      ],
-      [
-        255,
-        74,
-        0
-      ],
-      [
-        92,
-        78,
-        0
-      ],
-      [
-        46,
-        79,
-        0
-      ],
-      [
-        632,
-        78,
-        0
-      ],
-      [
-        505,
-        74,
-        0
-      ],
-      [
-        206,
-        80,
-        0
-      ],
-      [
-        27,
-        80,
-        0
-      ],
-      [
         2,
-        80,
         0
       ],
       [
-        291,
-        80,
+        224,
+        2,
         0
       ],
       [
-        103,
-        80,
+        445,
+        2,
         0
       ],
       [
-        632,
-        83,
+        172,
+        2,
         0
       ],
       [
-        203,
-        80,
+        266,
+        2,
         0
       ],
       [
         273,
-        94,
+        2,
         0
       ],
       [
-        451,
-        92,
-        0
-      ],
-      [
-        303,
-        92,
-        0
-      ],
-      [
-        6,
-        89,
-        0
-      ],
-      [
-        524,
-        94,
-        0
-      ],
-      [
-        4,
-        90,
-        0
-      ],
-      [
-        441,
-        91,
-        0
-      ],
-      [
-        68,
-        92,
-        0
-      ],
-      [
-        21,
-        89,
-        0
-      ],
-      [
-        121,
-        91,
-        0
-      ],
-      [
-        302,
-        91,
-        0
-      ],
-      [
-        272,
-        94,
-        0
-      ],
-      [
-        4,
-        86,
-        0
-      ],
-      [
-        21,
-        85,
-        0
-      ],
-      [
-        280,
-        91,
-        0
-      ],
-      [
-        16,
-        85,
-        0
-      ],
-      [
-        126,
-        91,
-        0
-      ],
-      [
-        98,
-        91,
-        0
-      ],
-      [
-        59,
-        95,
-        0
-      ],
-      [
-        437,
-        91,
-        0
-      ],
-      [
-        144,
-        94,
-        0
-      ],
-      [
-        218,
-        94,
-        0
-      ],
-      [
-        584,
-        91,
-        0
-      ],
-      [
-        302,
-        92,
-        0
-      ],
-      [
-        595,
-        92,
-        0
-      ],
-      [
-        462,
-        91,
-        0
-      ],
-      [
-        14,
-        85,
-        0
-      ],
-      [
-        8,
-        85,
-        0
-      ],
-      [
-        3,
-        92,
-        0
-      ],
-      [
-        314,
-        92,
-        0
-      ],
-      [
-        229,
-        92,
-        0
-      ],
-      [
-        481,
-        94,
-        0
-      ],
-      [
-        641,
-        94,
-        0
-      ],
-      [
-        707,
-        91,
-        0
-      ],
-      [
-        525,
-        94,
-        0
-      ],
-      [
-        204,
-        92,
-        0
-      ],
-      [
-        527,
-        94,
-        0
-      ],
-      [
-        14,
-        105,
-        0
-      ],
-      [
-        33,
-        103,
-        0
-      ],
-      [
-        49,
-        103,
-        0
-      ],
-      [
-        1,
-        103,
-        0
-      ],
-      [
-        287,
-        96,
-        0
-      ],
-      [
-        16,
-        104,
-        0
-      ],
-      [
-        98,
-        96,
-        0
-      ],
-      [
-        562,
-        96,
-        0
-      ],
-      [
-        46,
-        105,
-        0
-      ],
-      [
-        47,
-        96,
-        0
-      ],
-      [
-        8,
-        103,
-        0
-      ],
-      [
-        232,
-        96,
-        0
-      ],
-      [
-        263,
-        96,
-        0
-      ],
-      [
-        116,
-        104,
-        0
-      ],
-      [
-        78,
-        116,
-        0
-      ],
-      [
-        12,
-        116,
-        0
-      ],
-      [
-        1,
-        114,
-        0
-      ],
-      [
-        292,
-        116,
-        0
-      ],
-      [
-        203,
-        116,
-        0
-      ],
-      [
-        504,
-        116,
-        0
-      ],
-      [
-        743,
-        122,
-        0
-      ],
-      [
-        33,
-        121,
-        0
-      ],
-      [
-        250,
-        122,
-        0
-      ],
-      [
-        10,
-        121,
-        0
-      ],
-      [
-        417,
-        122,
-        0
-      ],
-      [
-        76,
-        122,
-        0
-      ],
-      [
-        80,
-        117,
-        0
-      ],
-      [
-        436,
-        119,
-        0
-      ],
-      [
-        200,
-        122,
-        0
-      ],
-      [
-        243,
-        122,
-        0
-      ],
-      [
-        743,
-        139,
-        0
-      ],
-      [
-        219,
-        126,
-        0
-      ],
-      [
-        311,
-        137,
-        0
-      ],
-      [
-        105,
-        137,
-        0
-      ],
-      [
-        78,
-        139,
-        0
-      ],
-      [
-        10,
-        126,
-        0
-      ],
-      [
-        1,
-        125,
-        0
-      ],
-      [
-        74,
-        136,
-        0
-      ],
-      [
-        40,
-        131,
-        0
-      ],
-      [
-        10,
-        125,
-        0
-      ],
-      [
-        16,
-        138,
-        0
-      ],
-      [
-        117,
-        133,
-        0
-      ],
-      [
-        215,
-        133,
+        197,
+        52,
         0
       ],
       [
         35,
-        130,
+        53,
         0
       ],
       [
-        35,
-        125,
+        198,
+        92,
         0
       ],
       [
-        91,
-        126,
+        197,
+        142,
         0
       ],
       [
-        43,
-        126,
-        0
-      ],
-      [
-        585,
-        137,
-        0
-      ],
-      [
-        133,
-        126,
-        0
-      ],
-      [
-        83,
-        139,
-        0
-      ],
-      [
-        314,
-        133,
-        0
-      ],
-      [
-        116,
-        138,
-        0
-      ],
-      [
-        204,
-        133,
-        0
-      ],
-      [
-        6,
+        54,
         141,
         0
       ],
       [
-        22,
-        141,
+        10,
+        160,
         0
       ],
       [
-        1,
-        141,
+        281,
+        160,
         0
       ],
       [
-        74,
-        141,
+        167,
+        160,
         0
       ],
       [
-        4,
-        143,
+        358,
+        198,
         0
       ],
       [
-        4,
-        144,
-        0
-      ],
-      [
-        33,
-        163,
-        0
-      ],
-      [
-        49,
-        169,
-        0
-      ],
-      [
-        213,
-        153,
-        0
-      ],
-      [
-        117,
-        151,
-        0
-      ],
-      [
-        215,
-        151,
-        0
-      ],
-      [
-        34,
-        161,
-        0
-      ],
-      [
-        35,
-        168,
-        0
-      ],
-      [
-        46,
-        168,
-        0
-      ],
-      [
-        138,
-        151,
-        0
-      ],
-      [
-        723,
-        151,
-        0
-      ],
-      [
-        177,
-        151,
-        0
-      ],
-      [
-        14,
-        201,
-        0
-      ],
-      [
-        21,
-        183,
-        0
-      ],
-      [
-        74,
-        185,
-        0
-      ],
-      [
-        22,
-        187,
-        0
-      ],
-      [
-        5,
-        200,
-        0
-      ],
-      [
-        91,
-        184,
+        306,
+        198,
         0
       ],
       [
@@ -38041,1222 +35054,827 @@ window.CANTAX_ATLAS_DATA = {
         0
       ],
       [
-        46,
-        201,
+        502,
+        197,
         0
       ],
       [
-        632,
-        202,
+        198,
+        248,
         0
       ],
       [
-        311,
-        219,
-        0
-      ],
-      [
-        40,
-        225,
-        0
-      ],
-      [
-        10,
+        197,
         227,
         0
       ],
       [
-        76,
-        219,
+        197,
+        304,
         0
       ],
       [
-        437,
-        207,
-        0
-      ],
-      [
-        43,
-        220,
-        0
-      ],
-      [
-        92,
-        243,
-        0
-      ],
-      [
-        104,
-        219,
-        0
-      ],
-      [
-        94,
-        229,
-        0
-      ],
-      [
-        4,
-        260,
-        0
-      ],
-      [
-        14,
-        252,
-        0
-      ],
-      [
-        6,
-        244,
-        0
-      ],
-      [
-        33,
-        247,
-        0
-      ],
-      [
-        5,
-        258,
-        0
-      ],
-      [
-        213,
-        247,
-        0
-      ],
-      [
-        34,
-        265,
-        0
-      ],
-      [
-        100,
-        256,
-        0
-      ],
-      [
-        112,
-        256,
-        0
-      ],
-      [
-        450,
-        256,
+        54,
+        12,
         0
       ],
       [
         8,
-        244,
+        12,
+        0
+      ],
+      [
+        278,
+        12,
+        0
+      ],
+      [
+        106,
+        12,
         0
       ],
       [
         632,
-        261,
-        0
-      ],
-      [
-        94,
-        272,
-        0
-      ],
-      [
-        22,
-        275,
+        12,
         0
       ],
       [
         12,
-        276,
+        8,
         0
       ],
       [
-        14,
-        311,
+        7,
+        8,
         0
       ],
       [
-        182,
-        276,
+        35,
+        30,
         0
       ],
       [
-        14,
-        288,
+        159,
+        8,
         0
       ],
       [
-        5,
-        300,
+        43,
+        8,
         0
       ],
       [
+        278,
         6,
-        275,
         0
       ],
       [
-        34,
-        330,
-        0
-      ],
-      [
-        34,
-        283,
-        0
-      ],
-      [
-        91,
-        302,
-        0
-      ],
-      [
-        91,
-        280,
-        0
-      ],
-      [
-        199,
-        276,
-        0
-      ],
-      [
-        378,
-        320,
-        0
-      ],
-      [
-        683,
-        320,
-        0
-      ],
-      [
-        4,
-        298,
-        0
-      ],
-      [
-        3,
-        370,
-        0
-      ],
-      [
-        49,
-        392,
-        0
-      ],
-      [
-        91,
-        394,
-        0
-      ],
-      [
-        461,
-        358,
-        0
-      ],
-      [
-        139,
-        376,
-        0
-      ],
-      [
-        358,
-        461,
-        0
-      ],
-      [
-        4,
-        417,
-        0
-      ],
-      [
-        4,
-        411,
-        0
-      ],
-      [
-        49,
-        507,
-        0
-      ],
-      [
-        436,
-        448,
-        0
-      ],
-      [
-        219,
-        441,
-        0
-      ],
-      [
-        448,
-        436,
-        0
-      ],
-      [
-        333,
-        0,
-        0
-      ],
-      [
-        634,
-        0,
-        0
-      ],
-      [
-        659,
-        0,
-        0
-      ],
-      [
-        69,
-        0,
-        0
-      ],
-      [
-        70,
-        0,
-        0
-      ],
-      [
-        101,
-        0,
-        0
-      ],
-      [
-        198,
-        0,
-        0
-      ],
-      [
-        102,
-        0,
-        0
-      ],
-      [
-        362,
-        0,
-        0
-      ],
-      [
-        313,
-        0,
-        0
-      ],
-      [
-        314,
-        0,
-        0
-      ],
-      [
-        615,
-        0,
-        0
-      ],
-      [
-        617,
-        0,
-        0
-      ],
-      [
-        476,
-        0,
-        0
-      ],
-      [
-        616,
-        0,
-        0
-      ],
-      [
-        24,
-        0,
-        0
-      ],
-      [
-        478,
-        0,
-        0
-      ],
-      [
-        231,
-        0,
-        0
-      ],
-      [
-        482,
-        0,
-        0
-      ],
-      [
-        483,
-        0,
-        0
-      ],
-      [
-        640,
-        0,
-        0
-      ],
-      [
-        642,
-        0,
-        0
-      ],
-      [
-        643,
-        0,
-        0
-      ],
-      [
-        491,
-        0,
-        0
-      ],
-      [
-        366,
-        0,
-        0
-      ],
-      [
-        267,
-        0,
-        0
-      ],
-      [
-        669,
-        0,
-        0
-      ],
-      [
-        498,
-        0,
-        0
-      ],
-      [
-        673,
-        0,
-        0
-      ],
-      [
-        675,
-        0,
-        0
-      ],
-      [
-        676,
-        0,
-        0
-      ],
-      [
-        502,
-        0,
-        0
-      ],
-      [
-        686,
-        0,
-        0
-      ],
-      [
-        687,
-        0,
-        0
-      ],
-      [
-        684,
-        0,
-        0
-      ],
-      [
-        322,
-        0,
-        0
-      ],
-      [
-        507,
-        0,
-        0
-      ],
-      [
-        380,
-        0,
-        0
-      ],
-      [
-        323,
-        0,
-        0
-      ],
-      [
-        510,
-        0,
-        0
-      ],
-      [
-        701,
-        0,
-        0
-      ],
-      [
-        512,
-        0,
-        0
-      ],
-      [
-        703,
-        0,
-        0
-      ],
-      [
-        140,
-        0,
-        0
-      ],
-      [
-        725,
-        0,
-        0
-      ],
-      [
-        726,
-        0,
-        0
-      ],
-      [
-        12,
-        2,
-        0
-      ],
-      [
-        167,
-        2,
-        0
-      ],
-      [
-        569,
-        2,
-        0
-      ],
-      [
-        464,
-        2,
-        0
-      ],
-      [
-        143,
-        2,
-        0
-      ],
-      [
-        126,
-        3,
-        0
-      ],
-      [
-        261,
-        3,
-        0
-      ],
-      [
-        86,
-        2,
-        0
-      ],
-      [
-        77,
-        2,
-        0
-      ],
-      [
-        336,
-        2,
-        0
-      ],
-      [
-        338,
-        2,
-        0
-      ],
-      [
-        249,
-        3,
-        0
-      ],
-      [
-        155,
-        2,
-        0
-      ],
-      [
-        157,
-        3,
-        0
-      ],
-      [
-        9,
-        2,
-        0
-      ],
-      [
-        98,
-        2,
-        0
-      ],
-      [
-        98,
-        3,
-        0
-      ],
-      [
-        15,
-        3,
-        0
-      ],
-      [
-        110,
-        3,
-        0
-      ],
-      [
-        7,
-        2,
-        0
-      ],
-      [
-        75,
-        2,
-        0
-      ],
-      [
-        291,
-        2,
-        0
-      ],
-      [
-        253,
-        3,
-        0
-      ],
-      [
-        185,
-        3,
-        0
-      ],
-      [
-        39,
-        3,
-        0
-      ],
-      [
-        81,
-        2,
-        0
-      ],
-      [
-        54,
-        2,
-        0
-      ],
-      [
-        296,
-        2,
-        0
-      ],
-      [
-        299,
-        2,
-        0
-      ],
-      [
-        62,
-        3,
-        0
-      ],
-      [
-        32,
-        2,
-        0
-      ],
-      [
-        50,
-        2,
-        0
-      ],
-      [
-        50,
-        3,
-        0
-      ],
-      [
-        446,
-        2,
-        0
-      ],
-      [
-        446,
-        3,
-        0
-      ],
-      [
-        112,
-        2,
-        0
-      ],
-      [
-        131,
-        2,
-        0
-      ],
-      [
-        132,
-        2,
-        0
-      ],
-      [
-        221,
-        3,
-        0
-      ],
-      [
-        303,
-        3,
-        0
-      ],
-      [
-        453,
-        3,
-        0
-      ],
-      [
-        302,
-        2,
-        0
-      ],
-      [
-        302,
-        3,
-        0
-      ],
-      [
-        595,
-        3,
-        0
-      ],
-      [
-        454,
-        3,
-        0
-      ],
-      [
-        27,
-        2,
-        0
-      ],
-      [
-        164,
-        3,
-        0
-      ],
-      [
-        195,
-        2,
-        0
-      ],
-      [
-        195,
-        3,
-        0
-      ],
-      [
-        458,
-        2,
-        0
-      ],
-      [
-        113,
-        3,
-        0
-      ],
-      [
-        307,
-        2,
-        0
-      ],
-      [
-        463,
-        2,
-        0
-      ],
-      [
-        463,
-        3,
-        0
-      ],
-      [
-        69,
-        3,
-        0
-      ],
-      [
-        70,
-        2,
-        0
-      ],
-      [
-        70,
-        3,
-        0
-      ],
-      [
-        101,
-        3,
-        0
-      ],
-      [
-        258,
-        2,
-        0
-      ],
-      [
-        198,
-        3,
-        0
-      ],
-      [
-        226,
-        3,
-        0
-      ],
-      [
-        121,
-        2,
-        0
-      ],
-      [
-        104,
-        2,
-        0
-      ],
-      [
-        138,
-        2,
-        0
-      ],
-      [
-        105,
-        2,
-        0
-      ],
-      [
-        65,
-        2,
-        0
-      ],
-      [
-        472,
-        3,
-        0
-      ],
-      [
-        362,
-        2,
-        0
-      ],
-      [
-        313,
-        2,
-        0
-      ],
-      [
-        24,
-        3,
-        0
-      ],
-      [
-        633,
-        3,
-        0
-      ],
-      [
-        648,
-        3,
-        0
-      ],
-      [
-        658,
-        3,
-        0
-      ],
-      [
-        317,
-        3,
-        0
-      ],
-      [
-        663,
-        3,
-        0
-      ],
-      [
-        368,
-        3,
-        0
-      ],
-      [
-        494,
-        3,
-        0
-      ],
-      [
-        380,
-        2,
-        0
-      ],
-      [
-        380,
-        3,
-        0
-      ],
-      [
-        270,
-        2,
-        0
-      ],
-      [
-        695,
-        3,
-        0
-      ],
-      [
-        510,
-        2,
-        0
-      ],
-      [
-        701,
-        3,
-        0
-      ],
-      [
-        325,
-        3,
-        0
-      ],
-      [
-        123,
-        3,
-        0
-      ],
-      [
-        176,
-        3,
-        0
-      ],
-      [
-        391,
-        3,
-        0
-      ],
-      [
-        272,
-        3,
-        0
-      ],
-      [
-        524,
-        3,
-        0
-      ],
-      [
-        525,
-        3,
-        0
-      ],
-      [
-        205,
-        3,
-        0
-      ],
-      [
-        206,
-        2,
-        0
-      ],
-      [
-        536,
-        3,
-        0
-      ],
-      [
-        759,
-        3,
-        0
-      ],
-      [
-        37,
-        7,
-        0
-      ],
-      [
-        243,
-        7,
-        0
-      ],
-      [
-        424,
-        7,
-        0
-      ],
-      [
-        128,
-        7,
-        0
-      ],
-      [
-        50,
-        7,
-        0
-      ],
-      [
-        209,
-        7,
-        0
-      ],
-      [
-        340,
-        7,
-        0
-      ],
-      [
-        98,
-        7,
-        0
-      ],
-      [
-        568,
-        7,
-        0
-      ],
-      [
-        433,
-        7,
-        0
-      ],
-      [
-        301,
-        7,
-        0
-      ],
-      [
-        590,
-        7,
-        0
-      ],
-      [
-        446,
-        7,
-        0
-      ],
-      [
-        303,
-        7,
-        0
-      ],
-      [
-        453,
-        7,
-        0
-      ],
-      [
-        302,
-        7,
-        0
-      ],
-      [
-        595,
-        7,
-        0
-      ],
-      [
-        454,
-        7,
-        0
-      ],
-      [
-        164,
-        7,
-        0
-      ],
-      [
-        195,
-        7,
-        0
-      ],
-      [
-        463,
-        7,
-        0
-      ],
-      [
-        165,
-        7,
-        0
-      ],
-      [
-        146,
-        7,
-        0
-      ],
-      [
-        612,
-        7,
-        0
-      ],
-      [
-        238,
-        7,
+        16,
+        6,
         0
       ],
       [
         90,
-        9,
+        6,
         0
       ],
       [
-        284,
-        9,
-        0
-      ],
-      [
-        224,
-        9,
-        0
-      ],
-      [
-        73,
-        9,
-        0
-      ],
-      [
-        187,
-        9,
-        0
-      ],
-      [
-        19,
-        9,
-        0
-      ],
-      [
-        160,
-        9,
-        0
-      ],
-      [
-        37,
-        9,
-        0
-      ],
-      [
-        297,
-        9,
+        20,
+        6,
         0
       ],
       [
         38,
-        9,
+        6,
         0
       ],
       [
-        85,
-        9,
+        44,
+        16,
         0
       ],
       [
-        64,
-        9,
+        76,
+        16,
         0
       ],
       [
-        154,
-        9,
+        6,
+        16,
         0
       ],
       [
-        341,
-        9,
+        134,
+        33,
         0
       ],
       [
-        157,
-        9,
+        16,
+        33,
+        0
+      ],
+      [
+        1,
+        33,
+        0
+      ],
+      [
+        106,
+        33,
+        0
+      ],
+      [
+        35,
+        34,
+        0
+      ],
+      [
+        96,
+        20,
+        0
+      ],
+      [
+        437,
+        20,
+        0
+      ],
+      [
+        225,
+        20,
+        0
+      ],
+      [
+        632,
+        20,
+        0
+      ],
+      [
+        302,
+        35,
+        0
+      ],
+      [
+        172,
+        35,
+        0
+      ],
+      [
+        611,
+        35,
+        0
+      ],
+      [
+        37,
+        35,
+        0
+      ],
+      [
+        47,
+        35,
+        0
+      ],
+      [
+        86,
+        35,
+        0
+      ],
+      [
+        220,
+        35,
+        0
+      ],
+      [
+        94,
+        35,
+        0
+      ],
+      [
+        15,
+        35,
+        0
+      ],
+      [
+        101,
+        35,
+        0
+      ],
+      [
+        51,
+        35,
+        0
+      ],
+      [
+        71,
+        35,
+        0
+      ],
+      [
+        78,
+        35,
+        0
+      ],
+      [
+        298,
+        35,
+        0
+      ],
+      [
+        30,
+        35,
+        0
+      ],
+      [
+        93,
+        35,
         0
       ],
       [
         52,
-        9,
+        35,
         0
       ],
       [
-        430,
-        9,
+        155,
+        35,
         0
       ],
       [
-        428,
-        9,
+        224,
+        35,
         0
       ],
       [
-        60,
-        9,
+        196,
+        35,
         0
       ],
       [
-        81,
-        9,
+        72,
+        35,
         0
       ],
       [
-        99,
-        9,
+        451,
+        35,
+        0
+      ],
+      [
+        229,
+        35,
+        0
+      ],
+      [
+        48,
+        35,
+        0
+      ],
+      [
+        42,
+        35,
+        0
+      ],
+      [
+        309,
+        35,
+        0
+      ],
+      [
+        85,
+        35,
+        0
+      ],
+      [
+        205,
+        35,
+        0
+      ],
+      [
+        55,
+        35,
+        0
+      ],
+      [
+        173,
+        35,
+        0
+      ],
+      [
+        133,
+        35,
+        0
+      ],
+      [
+        5,
+        35,
+        0
+      ],
+      [
+        45,
+        35,
+        0
+      ],
+      [
+        84,
+        35,
+        0
+      ],
+      [
+        107,
+        35,
+        0
+      ],
+      [
+        100,
+        35,
+        0
+      ],
+      [
+        178,
+        35,
+        0
+      ],
+      [
+        370,
+        35,
+        0
+      ],
+      [
+        182,
+        35,
         0
       ],
       [
         186,
+        35,
+        0
+      ],
+      [
+        532,
+        35,
+        0
+      ],
+      [
+        335,
+        35,
+        0
+      ],
+      [
+        151,
+        38,
+        0
+      ],
+      [
+        64,
+        38,
+        0
+      ],
+      [
+        20,
+        38,
+        0
+      ],
+      [
+        24,
+        38,
+        0
+      ],
+      [
+        54,
+        38,
+        0
+      ],
+      [
+        149,
+        38,
+        0
+      ],
+      [
+        128,
+        38,
+        0
+      ],
+      [
+        38,
+        24,
+        0
+      ],
+      [
+        20,
+        24,
+        0
+      ],
+      [
+        149,
+        24,
+        0
+      ],
+      [
+        372,
+        24,
+        0
+      ],
+      [
+        76,
+        43,
+        0
+      ],
+      [
+        35,
+        41,
+        0
+      ],
+      [
+        8,
+        4,
+        0
+      ],
+      [
+        16,
+        44,
+        0
+      ],
+      [
+        38,
+        4,
+        0
+      ],
+      [
+        6,
+        44,
+        0
+      ],
+      [
+        8,
+        44,
+        0
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        7,
+        4,
+        0
+      ],
+      [
+        632,
+        44,
+        0
+      ],
+      [
+        105,
+        3,
+        0
+      ],
+      [
+        8,
+        3,
+        0
+      ],
+      [
+        106,
+        3,
+        0
+      ],
+      [
+        35,
+        52,
+        0
+      ],
+      [
+        7,
+        1,
+        0
+      ],
+      [
+        8,
+        1,
+        0
+      ],
+      [
+        7,
+        53,
+        0
+      ],
+      [
+        4,
+        53,
+        0
+      ],
+      [
+        24,
+        53,
+        0
+      ],
+      [
+        437,
+        1,
+        0
+      ],
+      [
+        219,
+        54,
+        0
+      ],
+      [
+        7,
+        54,
+        0
+      ],
+      [
+        20,
+        54,
+        0
+      ],
+      [
+        105,
+        54,
+        0
+      ],
+      [
+        61,
+        54,
+        0
+      ],
+      [
+        106,
+        54,
+        0
+      ],
+      [
+        38,
+        54,
+        0
+      ],
+      [
+        159,
+        54,
+        0
+      ],
+      [
+        8,
+        58,
+        0
+      ],
+      [
+        225,
+        61,
+        0
+      ],
+      [
+        1,
+        61,
+        0
+      ],
+      [
+        58,
+        61,
+        0
+      ],
+      [
+        105,
+        61,
+        0
+      ],
+      [
+        145,
+        61,
+        0
+      ],
+      [
+        149,
+        61,
+        0
+      ],
+      [
+        24,
+        64,
+        0
+      ],
+      [
+        54,
+        64,
+        0
+      ],
+      [
+        128,
+        64,
+        0
+      ],
+      [
+        437,
+        7,
+        0
+      ],
+      [
+        35,
+        71,
+        0
+      ],
+      [
+        64,
+        74,
+        0
+      ],
+      [
+        8,
+        76,
+        0
+      ],
+      [
+        38,
+        74,
+        0
+      ],
+      [
+        53,
+        74,
+        0
+      ],
+      [
+        8,
+        90,
+        0
+      ],
+      [
+        35,
+        98,
+        0
+      ],
+      [
+        259,
+        96,
+        0
+      ],
+      [
+        8,
+        108,
+        0
+      ],
+      [
+        20,
+        106,
+        0
+      ],
+      [
+        61,
+        105,
+        0
+      ],
+      [
+        145,
+        106,
+        0
+      ],
+      [
+        64,
+        0,
+        0
+      ],
+      [
+        141,
+        113,
+        0
+      ],
+      [
+        134,
+        128,
+        0
+      ],
+      [
+        151,
+        128,
+        0
+      ],
+      [
+        6,
+        134,
+        0
+      ],
+      [
+        128,
+        134,
+        0
+      ],
+      [
+        67,
+        141,
+        0
+      ],
+      [
+        113,
+        141,
+        0
+      ],
+      [
+        124,
+        141,
+        0
+      ],
+      [
+        306,
+        141,
+        0
+      ],
+      [
+        204,
+        141,
+        0
+      ],
+      [
+        64,
+        151,
+        0
+      ],
+      [
+        151,
+        149,
+        0
+      ],
+      [
+        372,
+        149,
+        0
+      ],
+      [
+        128,
+        149,
+        0
+      ],
+      [
+        35,
+        196,
+        0
+      ],
+      [
+        6,
         9,
         0
       ],
       [
-        188,
-        9,
+        20,
+        225,
         0
       ],
       [
-        258,
-        9,
+        35,
+        223,
         0
       ],
       [
-        103,
-        9,
+        134,
+        322,
         0
       ],
       [
-        393,
-        9,
+        141,
+        358,
         0
       ],
       [
-        605,
+        35,
+        435,
+        0
+      ],
+      [
+        16,
+        5,
+        0
+      ],
+      [
+        78,
         12,
         0
       ],
       [
-        574,
+        48,
+        12,
+        0
+      ],
+      [
+        51,
+        12,
+        0
+      ],
+      [
+        279,
+        12,
+        0
+      ],
+      [
+        338,
+        12,
+        0
+      ],
+      [
+        611,
+        12,
+        0
+      ],
+      [
+        354,
         12,
         0
       ],
@@ -39266,7 +35884,62 @@ window.CANTAX_ATLAS_DATA = {
         0
       ],
       [
-        64,
+        572,
+        12,
+        0
+      ],
+      [
+        189,
+        12,
+        0
+      ],
+      [
+        14,
+        12,
+        0
+      ],
+      [
+        23,
+        12,
+        0
+      ],
+      [
+        214,
+        12,
+        0
+      ],
+      [
+        188,
+        12,
+        0
+      ],
+      [
+        82,
+        12,
+        0
+      ],
+      [
+        28,
+        12,
+        0
+      ],
+      [
+        153,
+        12,
+        0
+      ],
+      [
+        287,
+        12,
+        0
+      ],
+      [
+        110,
+        12,
+        0
+      ],
+      [
+        349,
         12,
         0
       ],
@@ -39276,818 +35949,4953 @@ window.CANTAX_ATLAS_DATA = {
         0
       ],
       [
-        30,
+        70,
         12,
         0
       ],
       [
-        115,
+        569,
         12,
         0
       ],
       [
-        173,
+        103,
         12,
         0
       ],
       [
-        110,
+        295,
         12,
         0
       ],
       [
-        84,
+        227,
         12,
-        0
-      ],
-      [
-        277,
-        12,
-        0
-      ],
-      [
-        278,
-        12,
-        0
-      ],
-      [
-        340,
-        12,
-        0
-      ],
-      [
-        81,
-        12,
-        0
-      ],
-      [
-        432,
-        12,
-        0
-      ],
-      [
-        45,
-        12,
-        0
-      ],
-      [
-        111,
-        12,
-        0
-      ],
-      [
-        469,
-        12,
-        0
-      ],
-      [
-        475,
-        12,
-        0
-      ],
-      [
-        492,
-        12,
-        0
-      ],
-      [
-        102,
-        13,
-        0
-      ],
-      [
-        185,
-        13,
-        0
-      ],
-      [
-        605,
-        13,
-        0
-      ],
-      [
-        611,
-        13,
-        0
-      ],
-      [
-        432,
-        13,
-        0
-      ],
-      [
-        54,
-        13,
-        0
-      ],
-      [
-        469,
-        13,
-        0
-      ],
-      [
-        277,
-        13,
-        0
-      ],
-      [
-        278,
-        13,
-        0
-      ],
-      [
-        404,
-        13,
-        0
-      ],
-      [
-        211,
-        13,
-        0
-      ],
-      [
-        289,
-        13,
-        0
-      ],
-      [
-        428,
-        13,
-        0
-      ],
-      [
-        45,
-        13,
-        0
-      ],
-      [
-        574,
-        13,
-        0
-      ],
-      [
-        111,
-        13,
-        0
-      ],
-      [
-        260,
-        13,
-        0
-      ],
-      [
-        199,
-        13,
-        0
-      ],
-      [
-        12,
-        15,
-        0
-      ],
-      [
-        229,
-        15,
-        0
-      ],
-      [
-        344,
-        15,
-        0
-      ],
-      [
-        13,
-        15,
-        0
-      ],
-      [
-        179,
-        15,
-        0
-      ],
-      [
-        214,
-        15,
-        0
-      ],
-      [
-        2,
-        15,
-        0
-      ],
-      [
-        109,
-        15,
-        0
-      ],
-      [
-        110,
-        15,
-        0
-      ],
-      [
-        512,
-        15,
-        0
-      ],
-      [
-        157,
-        15,
-        0
-      ],
-      [
-        58,
-        15,
-        0
-      ],
-      [
-        290,
-        15,
-        0
-      ],
-      [
-        53,
-        15,
-        0
-      ],
-      [
-        348,
-        15,
-        0
-      ],
-      [
-        89,
-        15,
-        0
-      ],
-      [
-        132,
-        15,
-        0
-      ],
-      [
-        230,
-        15,
-        0
-      ],
-      [
-        7,
-        17,
-        0
-      ],
-      [
-        143,
-        17,
-        0
-      ],
-      [
-        105,
-        17,
-        0
-      ],
-      [
-        173,
-        17,
-        0
-      ],
-      [
-        604,
-        17,
-        0
-      ],
-      [
-        37,
-        17,
         0
       ],
       [
         309,
-        17,
+        12,
         0
       ],
       [
-        166,
-        17,
+        232,
+        12,
         0
       ],
       [
-        208,
-        17,
+        312,
+        12,
         0
       ],
       [
-        351,
-        17,
-        0
-      ],
-      [
-        255,
-        17,
-        0
-      ],
-      [
-        299,
-        17,
-        0
-      ],
-      [
-        119,
-        17,
-        0
-      ],
-      [
-        308,
-        17,
-        0
-      ],
-      [
-        270,
-        17,
-        0
-      ],
-      [
-        239,
-        17,
-        0
-      ],
-      [
-        174,
-        17,
-        0
-      ],
-      [
-        36,
-        18,
-        0
-      ],
-      [
-        56,
-        19,
-        0
-      ],
-      [
-        204,
-        19,
-        0
-      ],
-      [
-        455,
-        19,
-        0
-      ],
-      [
-        97,
-        18,
-        0
-      ],
-      [
-        2,
-        18,
-        0
-      ],
-      [
-        236,
-        19,
-        0
-      ],
-      [
-        393,
-        18,
-        0
-      ],
-      [
-        13,
-        18,
+        148,
+        12,
         0
       ],
       [
         206,
-        18,
-        0
-      ],
-      [
         12,
-        19,
         0
       ],
       [
-        181,
-        18,
+        116,
+        12,
         0
       ],
       [
-        154,
-        18,
+        89,
+        12,
         0
       ],
       [
-        553,
-        18,
+        382,
+        12,
         0
       ],
       [
-        251,
-        18,
+        101,
+        8,
         0
       ],
       [
-        9,
-        18,
+        42,
+        8,
         0
       ],
       [
-        15,
-        18,
+        263,
+        8,
         0
       ],
       [
-        15,
-        19,
-        0
-      ],
-      [
-        41,
-        18,
-        0
-      ],
-      [
-        41,
-        19,
-        0
-      ],
-      [
-        214,
-        19,
-        0
-      ],
-      [
-        7,
-        19,
-        0
-      ],
-      [
-        29,
-        18,
-        0
-      ],
-      [
-        54,
-        18,
-        0
-      ],
-      [
+        13,
         30,
-        18,
         0
       ],
       [
-        26,
-        19,
+        50,
+        8,
         0
       ],
       [
-        187,
-        18,
+        182,
+        8,
         0
       ],
       [
-        299,
-        18,
+        211,
+        8,
         0
       ],
       [
-        77,
-        18,
+        115,
+        8,
         0
       ],
       [
-        143,
-        18,
-        0
-      ],
-      [
-        18,
-        19,
-        0
-      ],
-      [
-        55,
-        18,
-        0
-      ],
-      [
-        55,
-        19,
-        0
-      ],
-      [
-        27,
-        18,
-        0
-      ],
-      [
-        120,
-        19,
-        0
-      ],
-      [
-        145,
-        19,
-        0
-      ],
-      [
-        113,
-        19,
-        0
-      ],
-      [
-        196,
-        19,
-        0
-      ],
-      [
-        135,
-        19,
-        0
-      ],
-      [
-        462,
-        19,
-        0
-      ],
-      [
-        78,
-        19,
-        0
-      ],
-      [
-        17,
-        18,
+        179,
+        8,
         0
       ],
       [
         165,
-        18,
+        8,
         0
       ],
       [
-        146,
-        18,
+        37,
+        8,
+        0
+      ],
+      [
+        609,
+        8,
+        0
+      ],
+      [
+        550,
+        8,
+        0
+      ],
+      [
+        90,
+        30,
+        0
+      ],
+      [
+        286,
+        8,
+        0
+      ],
+      [
+        58,
+        30,
+        0
+      ],
+      [
+        24,
+        30,
+        0
+      ],
+      [
+        191,
+        8,
+        0
+      ],
+      [
+        138,
+        8,
+        0
+      ],
+      [
+        293,
+        8,
+        0
+      ],
+      [
+        294,
+        8,
+        0
+      ],
+      [
+        192,
+        8,
+        0
+      ],
+      [
+        53,
+        30,
+        0
+      ],
+      [
+        155,
+        8,
+        0
+      ],
+      [
+        224,
+        8,
+        0
+      ],
+      [
+        106,
+        31,
+        0
+      ],
+      [
+        172,
+        8,
+        0
+      ],
+      [
+        157,
+        8,
+        0
+      ],
+      [
+        114,
+        8,
+        0
+      ],
+      [
+        83,
+        8,
+        0
+      ],
+      [
+        133,
+        8,
+        0
+      ],
+      [
+        38,
+        30,
+        0
+      ],
+      [
+        134,
+        30,
+        0
+      ],
+      [
+        151,
+        30,
+        0
+      ],
+      [
+        33,
+        30,
+        0
+      ],
+      [
+        632,
+        31,
+        0
+      ],
+      [
+        641,
+        8,
+        0
+      ],
+      [
+        646,
+        8,
+        0
+      ],
+      [
+        493,
+        8,
+        0
+      ],
+      [
+        240,
+        8,
+        0
+      ],
+      [
+        272,
+        8,
+        0
+      ],
+      [
+        212,
+        8,
+        0
+      ],
+      [
+        213,
+        8,
+        0
+      ],
+      [
+        189,
+        6,
+        0
+      ],
+      [
+        50,
+        6,
+        0
+      ],
+      [
+        214,
+        6,
+        0
+      ],
+      [
+        125,
+        6,
+        0
+      ],
+      [
+        147,
+        6,
+        0
+      ],
+      [
+        132,
+        6,
+        0
+      ],
+      [
+        55,
+        6,
+        0
+      ],
+      [
+        23,
+        6,
+        0
+      ],
+      [
+        37,
+        6,
+        0
+      ],
+      [
+        211,
+        6,
+        0
+      ],
+      [
+        80,
+        6,
+        0
+      ],
+      [
+        203,
+        6,
+        0
+      ],
+      [
+        137,
+        6,
+        0
+      ],
+      [
+        101,
+        6,
+        0
+      ],
+      [
+        73,
+        6,
+        0
+      ],
+      [
+        39,
+        6,
+        0
+      ],
+      [
+        60,
+        6,
+        0
+      ],
+      [
+        70,
+        6,
+        0
+      ],
+      [
+        32,
+        6,
+        0
+      ],
+      [
+        51,
+        6,
+        0
+      ],
+      [
+        431,
+        6,
+        0
+      ],
+      [
+        302,
+        6,
+        0
+      ],
+      [
+        68,
+        6,
+        0
+      ],
+      [
+        199,
+        6,
+        0
+      ],
+      [
+        359,
+        6,
+        0
+      ],
+      [
+        260,
+        6,
+        0
+      ],
+      [
+        200,
+        6,
+        0
+      ],
+      [
+        42,
+        6,
+        0
+      ],
+      [
+        460,
+        6,
+        0
+      ],
+      [
+        85,
+        6,
+        0
+      ],
+      [
+        312,
+        6,
+        0
+      ],
+      [
+        148,
+        6,
+        0
+      ],
+      [
+        206,
+        6,
+        0
+      ],
+      [
+        471,
+        6,
+        0
+      ],
+      [
+        117,
+        6,
+        0
+      ],
+      [
+        89,
+        6,
+        0
+      ],
+      [
+        5,
+        6,
+        0
+      ],
+      [
+        45,
+        6,
         0
       ],
       [
         84,
-        18,
+        6,
         0
       ],
       [
-        315,
-        18,
+        210,
+        6,
         0
       ],
       [
-        492,
-        18,
+        507,
+        6,
         0
       ],
       [
-        235,
-        18,
+        66,
+        6,
         0
       ],
       [
-        175,
-        18,
+        57,
+        16,
         0
       ],
       [
-        328,
-        19,
+        80,
+        16,
         0
       ],
       [
-        721,
-        19,
+        552,
+        16,
         0
       ],
       [
-        107,
-        19,
+        258,
+        16,
         0
       ],
       [
-        179,
-        19,
+        73,
+        16,
         0
       ],
       [
-        531,
-        19,
+        287,
+        16,
         0
       ],
       [
-        698,
+        156,
+        16,
+        0
+      ],
+      [
+        8,
+        32,
+        0
+      ],
+      [
+        123,
+        16,
+        0
+      ],
+      [
+        280,
+        16,
+        0
+      ],
+      [
+        289,
+        16,
+        0
+      ],
+      [
+        91,
+        16,
+        0
+      ],
+      [
+        203,
+        16,
+        0
+      ],
+      [
+        231,
+        16,
+        0
+      ],
+      [
+        211,
+        16,
+        0
+      ],
+      [
+        37,
+        16,
+        0
+      ],
+      [
+        104,
+        16,
+        0
+      ],
+      [
+        611,
+        16,
+        0
+      ],
+      [
+        215,
+        16,
+        0
+      ],
+      [
+        51,
+        16,
+        0
+      ],
+      [
+        50,
+        16,
+        0
+      ],
+      [
+        132,
+        16,
+        0
+      ],
+      [
+        147,
+        16,
+        0
+      ],
+      [
+        28,
+        16,
+        0
+      ],
+      [
+        418,
+        16,
+        0
+      ],
+      [
+        566,
+        16,
+        0
+      ],
+      [
+        567,
+        16,
+        0
+      ],
+      [
+        76,
+        32,
+        0
+      ],
+      [
+        92,
+        16,
+        0
+      ],
+      [
+        79,
+        16,
+        0
+      ],
+      [
+        52,
+        16,
+        0
+      ],
+      [
+        72,
+        16,
+        0
+      ],
+      [
+        67,
+        16,
+        0
+      ],
+      [
+        641,
+        16,
+        0
+      ],
+      [
+        327,
+        16,
+        0
+      ],
+      [
+        230,
+        33,
+        0
+      ],
+      [
+        81,
+        33,
+        0
+      ],
+      [
+        101,
+        33,
+        0
+      ],
+      [
+        743,
+        33,
+        0
+      ],
+      [
         23,
+        33,
         0
       ],
       [
-        61,
-        23,
+        42,
+        33,
         0
       ],
       [
-        113,
-        23,
+        214,
+        33,
         0
       ],
       [
-        135,
-        23,
+        281,
+        33,
         0
       ],
       [
-        545,
-        23,
+        282,
+        33,
         0
       ],
       [
-        267,
-        23,
+        403,
+        33,
         0
       ],
       [
-        179,
-        23,
+        73,
+        33,
+        0
+      ],
+      [
+        221,
+        33,
+        0
+      ],
+      [
+        51,
+        33,
+        0
+      ],
+      [
+        194,
+        33,
+        0
+      ],
+      [
+        227,
+        33,
+        0
+      ],
+      [
+        305,
+        33,
+        0
+      ],
+      [
+        200,
+        33,
+        0
+      ],
+      [
+        171,
+        33,
+        0
+      ],
+      [
+        201,
+        33,
+        0
+      ],
+      [
+        464,
+        33,
         0
       ],
       [
         261,
+        33,
+        0
+      ],
+      [
+        262,
+        33,
+        0
+      ],
+      [
+        311,
+        33,
+        0
+      ],
+      [
+        176,
+        33,
+        0
+      ],
+      [
+        107,
+        33,
+        0
+      ],
+      [
+        373,
+        33,
+        0
+      ],
+      [
+        210,
+        33,
+        0
+      ],
+      [
+        273,
+        33,
+        0
+      ],
+      [
+        511,
+        33,
+        0
+      ],
+      [
+        327,
+        33,
+        0
+      ],
+      [
+        182,
+        33,
+        0
+      ],
+      [
+        745,
+        33,
+        0
+      ],
+      [
+        44,
+        34,
+        0
+      ],
+      [
+        74,
+        34,
+        0
+      ],
+      [
+        248,
+        20,
+        0
+      ],
+      [
+        47,
+        20,
+        0
+      ],
+      [
+        707,
+        20,
+        0
+      ],
+      [
+        137,
+        20,
+        0
+      ],
+      [
+        414,
+        20,
+        0
+      ],
+      [
+        417,
+        20,
+        0
+      ],
+      [
+        561,
+        20,
+        0
+      ],
+      [
+        416,
+        20,
+        0
+      ],
+      [
+        191,
+        20,
+        0
+      ],
+      [
+        138,
+        20,
+        0
+      ],
+      [
+        111,
+        20,
+        0
+      ],
+      [
+        563,
+        20,
+        0
+      ],
+      [
+        257,
+        20,
+        0
+      ],
+      [
+        169,
+        20,
+        0
+      ],
+      [
+        448,
+        20,
+        0
+      ],
+      [
+        306,
+        20,
+        0
+      ],
+      [
+        126,
+        20,
+        0
+      ],
+      [
+        175,
+        20,
+        0
+      ],
+      [
+        208,
+        20,
+        0
+      ],
+      [
+        315,
+        20,
+        0
+      ],
+      [
+        617,
+        20,
+        0
+      ],
+      [
+        510,
+        20,
+        0
+      ],
+      [
+        276,
+        20,
+        0
+      ],
+      [
+        159,
+        36,
+        0
+      ],
+      [
+        208,
+        38,
+        0
+      ],
+      [
+        173,
+        38,
+        0
+      ],
+      [
+        379,
+        38,
+        0
+      ],
+      [
+        5,
+        38,
+        0
+      ],
+      [
+        290,
+        38,
+        0
+      ],
+      [
+        418,
+        38,
+        0
+      ],
+      [
+        294,
+        38,
+        0
+      ],
+      [
+        202,
+        38,
+        0
+      ],
+      [
+        40,
+        38,
+        0
+      ],
+      [
+        231,
+        38,
+        0
+      ],
+      [
+        313,
+        38,
+        0
+      ],
+      [
+        150,
+        38,
+        0
+      ],
+      [
+        62,
+        38,
+        0
+      ],
+      [
+        89,
+        38,
+        0
+      ],
+      [
+        99,
+        38,
+        0
+      ],
+      [
+        615,
+        38,
+        0
+      ],
+      [
+        240,
+        38,
+        0
+      ],
+      [
+        95,
+        38,
+        0
+      ],
+      [
+        374,
+        38,
+        0
+      ],
+      [
+        676,
+        38,
+        0
+      ],
+      [
+        502,
+        38,
+        0
+      ],
+      [
+        248,
+        38,
+        0
+      ],
+      [
+        745,
+        38,
+        0
+      ],
+      [
+        8,
+        39,
+        0
+      ],
+      [
+        62,
         24,
         0
       ],
       [
-        618,
-        23,
-        0
-      ],
-      [
-        363,
-        23,
-        0
-      ],
-      [
-        634,
-        23,
-        0
-      ],
-      [
-        634,
+        313,
         24,
         0
       ],
       [
-        640,
+        16,
+        40,
+        0
+      ],
+      [
+        255,
         24,
         0
       ],
       [
-        642,
+        8,
+        40,
+        0
+      ],
+      [
+        248,
         24,
         0
       ],
       [
-        491,
-        23,
-        0
-      ],
-      [
-        491,
+        118,
         24,
         0
       ],
       [
-        365,
-        23,
+        58,
+        40,
         0
       ],
       [
-        365,
+        415,
         24,
         0
       ],
       [
-        649,
-        23,
+        290,
+        24,
         0
       ],
       [
-        649,
+        561,
         24,
+        0
+      ],
+      [
+        416,
+        24,
+        0
+      ],
+      [
+        349,
+        24,
+        0
+      ],
+      [
+        425,
+        24,
+        0
+      ],
+      [
+        445,
+        24,
+        0
+      ],
+      [
+        38,
+        40,
+        0
+      ],
+      [
+        208,
+        24,
+        0
+      ],
+      [
+        34,
+        43,
+        0
+      ],
+      [
+        83,
+        43,
+        0
+      ],
+      [
+        33,
+        42,
+        0
+      ],
+      [
+        362,
+        43,
+        0
+      ],
+      [
+        4,
+        42,
         0
       ],
       [
         366,
-        23,
+        43,
         0
       ],
       [
-        366,
+        180,
+        43,
+        0
+      ],
+      [
+        655,
+        43,
+        0
+      ],
+      [
+        26,
+        43,
+        0
+      ],
+      [
+        6,
+        42,
+        0
+      ],
+      [
+        110,
+        43,
+        0
+      ],
+      [
+        289,
+        43,
+        0
+      ],
+      [
+        192,
+        43,
+        0
+      ],
+      [
+        222,
+        43,
+        0
+      ],
+      [
+        77,
+        43,
+        0
+      ],
+      [
+        57,
+        43,
+        0
+      ],
+      [
+        97,
+        43,
+        0
+      ],
+      [
+        172,
+        43,
+        0
+      ],
+      [
+        157,
+        43,
+        0
+      ],
+      [
+        33,
+        41,
+        0
+      ],
+      [
+        100,
+        43,
+        0
+      ],
+      [
+        239,
+        43,
+        0
+      ],
+      [
+        320,
+        43,
+        0
+      ],
+      [
+        158,
+        43,
+        0
+      ],
+      [
+        243,
+        43,
+        0
+      ],
+      [
+        36,
+        4,
+        0
+      ],
+      [
+        47,
+        44,
+        0
+      ],
+      [
+        405,
+        44,
+        0
+      ],
+      [
+        187,
+        4,
+        0
+      ],
+      [
+        34,
+        44,
+        0
+      ],
+      [
+        65,
+        4,
+        0
+      ],
+      [
+        14,
+        4,
+        0
+      ],
+      [
+        10,
+        4,
+        0
+      ],
+      [
+        283,
+        4,
+        0
+      ],
+      [
+        82,
+        4,
+        0
+      ],
+      [
+        284,
+        4,
+        0
+      ],
+      [
+        73,
+        4,
+        0
+      ],
+      [
+        569,
+        44,
+        0
+      ],
+      [
+        354,
+        44,
+        0
+      ],
+      [
+        51,
+        4,
+        0
+      ],
+      [
+        92,
+        4,
+        0
+      ],
+      [
+        140,
+        44,
+        0
+      ],
+      [
+        112,
+        44,
+        0
+      ],
+      [
+        168,
+        44,
+        0
+      ],
+      [
+        194,
+        44,
+        0
+      ],
+      [
+        131,
+        44,
+        0
+      ],
+      [
+        227,
+        44,
+        0
+      ],
+      [
+        133,
+        4,
+        0
+      ],
+      [
+        625,
+        4,
+        0
+      ],
+      [
+        627,
+        4,
+        0
+      ],
+      [
+        180,
+        4,
+        0
+      ],
+      [
+        328,
+        44,
+        0
+      ],
+      [
+        8,
+        48,
+        0
+      ],
+      [
+        6,
+        48,
+        0
+      ],
+      [
+        12,
+        48,
+        0
+      ],
+      [
         24,
+        48,
         0
       ],
       [
-        659,
-        23,
+        8,
+        50,
         0
       ],
       [
-        659,
-        24,
+        211,
+        3,
         0
       ],
       [
-        663,
-        23,
+        48,
+        3,
         0
       ],
       [
-        663,
-        24,
+        549,
+        3,
         0
       ],
       [
-        664,
-        23,
+        420,
+        3,
         0
       ],
       [
-        664,
-        24,
+        92,
+        3,
         0
       ],
       [
-        369,
-        23,
+        196,
+        3,
         0
       ],
       [
-        369,
-        24,
+        130,
+        3,
         0
       ],
       [
-        665,
-        23,
+        439,
+        3,
         0
       ],
       [
-        665,
-        24,
+        260,
+        3,
         0
       ],
       [
-        494,
-        23,
+        157,
+        3,
         0
       ],
       [
-        494,
-        24,
+        238,
+        3,
         0
       ],
       [
         267,
+        3,
+        0
+      ],
+      [
+        529,
+        3,
+        0
+      ],
+      [
+        534,
+        3,
+        0
+      ],
+      [
+        90,
+        51,
+        0
+      ],
+      [
+        16,
+        51,
+        0
+      ],
+      [
+        1,
+        51,
+        0
+      ],
+      [
+        44,
+        51,
+        0
+      ],
+      [
+        58,
+        52,
+        0
+      ],
+      [
+        76,
+        52,
+        0
+      ],
+      [
+        59,
+        1,
+        0
+      ],
+      [
+        99,
+        53,
+        0
+      ],
+      [
+        57,
+        1,
+        0
+      ],
+      [
+        303,
+        53,
+        0
+      ],
+      [
+        442,
+        1,
+        0
+      ],
+      [
+        78,
+        53,
+        0
+      ],
+      [
+        101,
+        53,
+        0
+      ],
+      [
+        340,
+        1,
+        0
+      ],
+      [
+        253,
+        1,
+        0
+      ],
+      [
+        420,
+        1,
+        0
+      ],
+      [
+        103,
+        1,
+        0
+      ],
+      [
+        192,
+        1,
+        0
+      ],
+      [
+        37,
+        53,
+        0
+      ],
+      [
+        52,
+        53,
+        0
+      ],
+      [
+        438,
+        1,
+        0
+      ],
+      [
+        578,
+        53,
+        0
+      ],
+      [
+        196,
+        53,
+        0
+      ],
+      [
+        72,
+        53,
+        0
+      ],
+      [
+        130,
+        1,
+        0
+      ],
+      [
+        67,
+        53,
+        0
+      ],
+      [
+        169,
+        1,
+        0
+      ],
+      [
+        451,
+        53,
+        0
+      ],
+      [
+        304,
+        1,
+        0
+      ],
+      [
+        48,
+        53,
+        0
+      ],
+      [
+        309,
+        53,
+        0
+      ],
+      [
+        94,
+        53,
+        0
+      ],
+      [
+        611,
+        53,
+        0
+      ],
+      [
+        174,
+        53,
+        0
+      ],
+      [
+        612,
+        53,
+        0
+      ],
+      [
+        84,
+        53,
+        0
+      ],
+      [
+        320,
+        53,
+        0
+      ],
+      [
+        373,
+        1,
+        0
+      ],
+      [
+        508,
+        1,
+        0
+      ],
+      [
+        66,
+        53,
+        0
+      ],
+      [
+        591,
+        54,
+        0
+      ],
+      [
+        590,
+        54,
+        0
+      ],
+      [
+        707,
+        54,
+        0
+      ],
+      [
+        327,
+        54,
+        0
+      ],
+      [
+        58,
+        55,
+        0
+      ],
+      [
+        138,
+        54,
+        0
+      ],
+      [
+        56,
+        54,
+        0
+      ],
+      [
+        226,
+        54,
+        0
+      ],
+      [
+        587,
+        54,
+        0
+      ],
+      [
+        584,
+        54,
+        0
+      ],
+      [
+        443,
+        54,
+        0
+      ],
+      [
+        586,
+        54,
+        0
+      ],
+      [
+        588,
+        54,
+        0
+      ],
+      [
+        589,
+        54,
+        0
+      ],
+      [
+        227,
+        54,
+        0
+      ],
+      [
+        463,
+        54,
+        0
+      ],
+      [
+        94,
+        54,
+        0
+      ],
+      [
+        58,
+        56,
+        0
+      ],
+      [
+        53,
+        56,
+        0
+      ],
+      [
+        38,
+        56,
+        0
+      ],
+      [
+        128,
+        56,
+        0
+      ],
+      [
+        8,
+        56,
+        0
+      ],
+      [
+        159,
+        56,
+        0
+      ],
+      [
+        8,
+        57,
+        0
+      ],
+      [
+        76,
+        57,
+        0
+      ],
+      [
+        289,
+        58,
+        0
+      ],
+      [
+        56,
+        58,
+        0
+      ],
+      [
+        173,
+        58,
+        0
+      ],
+      [
+        243,
+        58,
+        0
+      ],
+      [
+        217,
+        58,
+        0
+      ],
+      [
+        75,
+        58,
+        0
+      ],
+      [
+        346,
+        58,
+        0
+      ],
+      [
+        138,
+        61,
+        0
+      ],
+      [
+        111,
+        61,
+        0
+      ],
+      [
+        70,
+        58,
+        0
+      ],
+      [
+        428,
+        58,
+        0
+      ],
+      [
+        56,
+        61,
+        0
+      ],
+      [
+        53,
+        62,
+        0
+      ],
+      [
+        54,
+        62,
+        0
+      ],
+      [
+        585,
+        61,
+        0
+      ],
+      [
+        584,
+        61,
+        0
+      ],
+      [
+        446,
+        61,
+        0
+      ],
+      [
+        124,
+        61,
+        0
+      ],
+      [
+        143,
+        61,
+        0
+      ],
+      [
+        595,
+        61,
+        0
+      ],
+      [
+        463,
+        61,
+        0
+      ],
+      [
+        117,
+        61,
+        0
+      ],
+      [
+        64,
+        62,
+        0
+      ],
+      [
+        150,
+        61,
+        0
+      ],
+      [
+        5,
+        61,
+        0
+      ],
+      [
+        486,
+        58,
+        0
+      ],
+      [
+        372,
+        62,
+        0
+      ],
+      [
+        707,
+        61,
+        0
+      ],
+      [
+        38,
+        65,
+        0
+      ],
+      [
+        290,
+        64,
+        0
+      ],
+      [
+        417,
+        64,
+        0
+      ],
+      [
+        561,
+        64,
+        0
+      ],
+      [
+        416,
+        64,
+        0
+      ],
+      [
+        64,
+        65,
+        0
+      ],
+      [
+        62,
+        64,
+        0
+      ],
+      [
+        208,
+        64,
+        0
+      ],
+      [
+        118,
+        64,
+        0
+      ],
+      [
+        99,
+        64,
+        0
+      ],
+      [
+        615,
+        64,
+        0
+      ],
+      [
+        502,
+        64,
+        0
+      ],
+      [
+        244,
+        64,
+        0
+      ],
+      [
+        248,
+        64,
+        0
+      ],
+      [
+        51,
+        7,
+        0
+      ],
+      [
+        490,
+        7,
+        0
+      ],
+      [
+        36,
+        7,
+        0
+      ],
+      [
+        43,
+        68,
+        0
+      ],
+      [
+        44,
+        67,
+        0
+      ],
+      [
+        572,
+        7,
+        0
+      ],
+      [
+        123,
+        7,
+        0
+      ],
+      [
+        54,
+        67,
+        0
+      ],
+      [
+        445,
+        7,
+        0
+      ],
+      [
+        455,
+        7,
+        0
+      ],
+      [
+        176,
+        7,
+        0
+      ],
+      [
+        44,
+        72,
+        0
+      ],
+      [
+        38,
+        72,
+        0
+      ],
+      [
+        4,
+        73,
+        0
+      ],
+      [
+        81,
+        74,
+        0
+      ],
+      [
+        289,
+        76,
+        0
+      ],
+      [
+        33,
+        73,
+        0
+      ],
+      [
+        128,
+        77,
+        0
+      ],
+      [
+        6,
+        73,
+        0
+      ],
+      [
+        64,
+        77,
+        0
+      ],
+      [
+        38,
+        77,
+        0
+      ],
+      [
+        28,
+        76,
+        0
+      ],
+      [
+        74,
+        79,
+        0
+      ],
+      [
+        557,
+        74,
+        0
+      ],
+      [
+        163,
+        74,
+        0
+      ],
+      [
+        91,
+        76,
+        0
+      ],
+      [
+        155,
+        74,
+        0
+      ],
+      [
+        224,
+        74,
+        0
+      ],
+      [
+        612,
+        76,
+        0
+      ],
+      [
+        134,
+        77,
+        0
+      ],
+      [
+        151,
+        77,
+        0
+      ],
+      [
+        276,
+        76,
+        0
+      ],
+      [
+        8,
+        81,
+        0
+      ],
+      [
+        8,
+        83,
+        0
+      ],
+      [
+        12,
+        83,
+        0
+      ],
+      [
+        90,
+        83,
+        0
+      ],
+      [
+        74,
+        87,
+        0
+      ],
+      [
+        33,
+        87,
+        0
+      ],
+      [
+        8,
+        93,
+        0
+      ],
+      [
+        159,
+        92,
+        0
+      ],
+      [
+        44,
+        93,
+        0
+      ],
+      [
+        115,
+        90,
+        0
+      ],
+      [
+        263,
+        90,
+        0
+      ],
+      [
+        164,
+        90,
+        0
+      ],
+      [
+        258,
+        90,
+        0
+      ],
+      [
+        106,
+        94,
+        0
+      ],
+      [
+        64,
+        95,
+        0
+      ],
+      [
+        632,
+        94,
+        0
+      ],
+      [
+        506,
+        90,
+        0
+      ],
+      [
+        213,
+        96,
+        0
+      ],
+      [
+        48,
+        96,
+        0
+      ],
+      [
+        30,
+        96,
+        0
+      ],
+      [
+        293,
+        96,
+        0
+      ],
+      [
+        116,
+        96,
+        0
+      ],
+      [
+        632,
+        99,
+        0
+      ],
+      [
+        210,
+        96,
+        0
+      ],
+      [
+        442,
+        105,
+        0
+      ],
+      [
+        16,
+        103,
+        0
+      ],
+      [
+        525,
+        108,
+        0
+      ],
+      [
+        8,
+        104,
+        0
+      ],
+      [
+        304,
+        105,
+        0
+      ],
+      [
+        275,
+        108,
+        0
+      ],
+      [
+        8,
+        101,
+        0
+      ],
+      [
+        452,
+        106,
+        0
+      ],
+      [
+        276,
+        108,
+        0
+      ],
+      [
+        305,
+        106,
+        0
+      ],
+      [
+        84,
+        106,
+        0
+      ],
+      [
+        4,
+        103,
+        0
+      ],
+      [
+        133,
+        105,
+        0
+      ],
+      [
+        4,
+        14,
+        0
+      ],
+      [
+        282,
+        105,
+        0
+      ],
+      [
         24,
+        14,
+        0
+      ],
+      [
+        138,
+        105,
+        0
+      ],
+      [
+        111,
+        105,
+        0
+      ],
+      [
+        76,
+        109,
+        0
+      ],
+      [
+        438,
+        105,
+        0
+      ],
+      [
+        155,
+        108,
+        0
+      ],
+      [
+        224,
+        108,
+        0
+      ],
+      [
+        584,
+        105,
+        0
+      ],
+      [
+        304,
+        106,
+        0
+      ],
+      [
+        595,
+        106,
+        0
+      ],
+      [
+        463,
+        105,
+        0
+      ],
+      [
+        38,
+        14,
+        0
+      ],
+      [
+        33,
+        14,
+        0
+      ],
+      [
+        31,
+        106,
+        0
+      ],
+      [
+        316,
+        106,
+        0
+      ],
+      [
+        15,
+        106,
+        0
+      ],
+      [
+        482,
+        108,
+        0
+      ],
+      [
+        641,
+        108,
+        0
+      ],
+      [
+        707,
+        105,
+        0
+      ],
+      [
+        526,
+        108,
+        0
+      ],
+      [
+        211,
+        106,
+        0
+      ],
+      [
+        528,
+        108,
+        0
+      ],
+      [
+        38,
+        118,
+        0
+      ],
+      [
+        1,
+        116,
+        0
+      ],
+      [
+        7,
+        116,
+        0
+      ],
+      [
+        12,
+        116,
+        0
+      ],
+      [
+        289,
+        0,
+        0
+      ],
+      [
+        24,
+        117,
+        0
+      ],
+      [
+        111,
+        0,
+        0
+      ],
+      [
+        563,
+        0,
+        0
+      ],
+      [
+        64,
+        118,
+        0
+      ],
+      [
+        65,
+        0,
+        0
+      ],
+      [
+        33,
+        116,
+        0
+      ],
+      [
+        237,
+        0,
+        0
+      ],
+      [
+        266,
+        0,
+        0
+      ],
+      [
+        128,
+        117,
+        0
+      ],
+      [
+        94,
+        128,
+        0
+      ],
+      [
+        36,
+        128,
+        0
+      ],
+      [
+        12,
+        126,
+        0
+      ],
+      [
+        294,
+        128,
+        0
+      ],
+      [
+        210,
+        128,
+        0
+      ],
+      [
+        505,
+        128,
+        0
+      ],
+      [
+        743,
+        134,
+        0
+      ],
+      [
+        1,
+        133,
+        0
+      ],
+      [
+        253,
+        134,
+        0
+      ],
+      [
+        20,
+        133,
+        0
+      ],
+      [
+        418,
+        134,
+        0
+      ],
+      [
+        92,
+        134,
+        0
+      ],
+      [
+        96,
+        129,
+        0
+      ],
+      [
+        437,
+        131,
+        0
+      ],
+      [
+        207,
+        134,
+        0
+      ],
+      [
+        248,
+        134,
+        0
+      ],
+      [
+        313,
+        149,
+        0
+      ],
+      [
+        118,
+        149,
+        0
+      ],
+      [
+        20,
+        138,
+        0
+      ],
+      [
+        225,
+        138,
+        0
+      ],
+      [
+        743,
+        151,
+        0
+      ],
+      [
+        94,
+        151,
+        0
+      ],
+      [
+        12,
+        137,
+        0
+      ],
+      [
+        90,
+        148,
+        0
+      ],
+      [
+        58,
+        143,
+        0
+      ],
+      [
+        20,
+        137,
+        0
+      ],
+      [
+        24,
+        150,
+        0
+      ],
+      [
+        129,
+        145,
+        0
+      ],
+      [
+        221,
+        145,
+        0
+      ],
+      [
+        54,
+        142,
+        0
+      ],
+      [
+        54,
+        137,
+        0
+      ],
+      [
+        105,
+        138,
+        0
+      ],
+      [
+        61,
+        138,
+        0
+      ],
+      [
+        585,
+        149,
+        0
+      ],
+      [
+        145,
+        138,
+        0
+      ],
+      [
+        99,
+        151,
+        0
+      ],
+      [
+        316,
+        145,
+        0
+      ],
+      [
+        128,
+        150,
+        0
+      ],
+      [
+        211,
+        145,
+        0
+      ],
+      [
+        16,
+        22,
+        0
+      ],
+      [
+        44,
+        22,
+        0
+      ],
+      [
+        12,
+        22,
+        0
+      ],
+      [
+        90,
+        22,
+        0
+      ],
+      [
+        8,
+        154,
+        0
+      ],
+      [
+        8,
+        155,
+        0
+      ],
+      [
+        1,
+        170,
+        0
+      ],
+      [
+        7,
+        176,
+        0
+      ],
+      [
+        219,
+        161,
+        0
+      ],
+      [
+        129,
+        13,
+        0
+      ],
+      [
+        221,
+        13,
+        0
+      ],
+      [
+        53,
+        169,
+        0
+      ],
+      [
+        54,
+        175,
+        0
+      ],
+      [
+        64,
+        175,
+        0
+      ],
+      [
+        150,
+        13,
+        0
+      ],
+      [
+        723,
+        13,
+        0
+      ],
+      [
+        184,
+        13,
+        0
+      ],
+      [
+        4,
+        190,
+        0
+      ],
+      [
+        90,
+        192,
+        0
+      ],
+      [
+        44,
+        194,
+        0
+      ],
+      [
+        38,
+        208,
+        0
+      ],
+      [
+        6,
+        207,
+        0
+      ],
+      [
+        105,
+        191,
+        0
+      ],
+      [
+        462,
+        204,
+        0
+      ],
+      [
+        64,
+        208,
+        0
+      ],
+      [
+        632,
+        209,
+        0
+      ],
+      [
+        313,
+        225,
+        0
+      ],
+      [
+        58,
+        231,
+        0
+      ],
+      [
+        20,
+        233,
+        0
+      ],
+      [
+        92,
+        225,
+        0
+      ],
+      [
+        438,
+        9,
+        0
+      ],
+      [
+        61,
+        226,
+        0
+      ],
+      [
+        106,
+        248,
+        0
+      ],
+      [
+        117,
+        225,
+        0
+      ],
+      [
+        108,
+        15,
+        0
+      ],
+      [
+        8,
+        263,
+        0
+      ],
+      [
+        38,
+        255,
+        0
+      ],
+      [
+        16,
+        19,
+        0
+      ],
+      [
+        1,
+        250,
+        0
+      ],
+      [
+        6,
+        261,
+        0
+      ],
+      [
+        219,
+        250,
+        0
+      ],
+      [
+        53,
+        268,
+        0
+      ],
+      [
+        113,
+        259,
+        0
+      ],
+      [
+        124,
+        259,
+        0
+      ],
+      [
+        451,
+        259,
+        0
+      ],
+      [
+        33,
+        19,
+        0
+      ],
+      [
+        632,
+        264,
+        0
+      ],
+      [
+        108,
+        275,
+        0
+      ],
+      [
+        36,
+        278,
+        0
+      ],
+      [
+        44,
+        18,
+        0
+      ],
+      [
+        38,
+        313,
+        0
+      ],
+      [
+        189,
+        278,
+        0
+      ],
+      [
+        38,
+        290,
+        0
+      ],
+      [
+        6,
+        302,
+        0
+      ],
+      [
+        16,
+        18,
+        0
+      ],
+      [
+        53,
+        332,
+        0
+      ],
+      [
+        53,
+        285,
+        0
+      ],
+      [
+        105,
+        304,
+        0
+      ],
+      [
+        105,
+        282,
+        0
+      ],
+      [
+        206,
+        278,
+        0
+      ],
+      [
+        380,
+        322,
+        0
+      ],
+      [
+        683,
+        322,
+        0
+      ],
+      [
+        8,
+        300,
+        0
+      ],
+      [
+        31,
+        372,
+        0
+      ],
+      [
+        7,
+        394,
+        0
+      ],
+      [
+        105,
+        396,
+        0
+      ],
+      [
+        462,
+        360,
+        0
+      ],
+      [
+        151,
+        378,
+        0
+      ],
+      [
+        8,
+        418,
+        0
+      ],
+      [
+        360,
+        462,
+        0
+      ],
+      [
+        8,
+        412,
+        0
+      ],
+      [
+        7,
+        508,
+        0
+      ],
+      [
+        437,
+        449,
+        0
+      ],
+      [
+        225,
+        442,
+        0
+      ],
+      [
+        449,
+        437,
+        0
+      ],
+      [
+        335,
+        5,
+        0
+      ],
+      [
+        634,
+        5,
+        0
+      ],
+      [
+        659,
+        5,
+        0
+      ],
+      [
+        85,
+        5,
+        0
+      ],
+      [
+        86,
+        5,
+        0
+      ],
+      [
+        114,
+        5,
+        0
+      ],
+      [
+        205,
+        5,
+        0
+      ],
+      [
+        115,
+        5,
+        0
+      ],
+      [
+        364,
+        5,
+        0
+      ],
+      [
+        315,
+        5,
+        0
+      ],
+      [
+        316,
+        5,
+        0
+      ],
+      [
+        615,
+        5,
+        0
+      ],
+      [
+        617,
+        5,
+        0
+      ],
+      [
+        477,
+        5,
+        0
+      ],
+      [
+        616,
+        5,
+        0
+      ],
+      [
+        46,
+        5,
+        0
+      ],
+      [
+        479,
+        5,
+        0
+      ],
+      [
+        236,
+        5,
+        0
+      ],
+      [
+        483,
+        5,
+        0
+      ],
+      [
+        484,
+        5,
+        0
+      ],
+      [
+        640,
+        5,
+        0
+      ],
+      [
+        642,
+        5,
+        0
+      ],
+      [
+        643,
+        5,
+        0
+      ],
+      [
+        492,
+        5,
+        0
+      ],
+      [
+        368,
+        5,
+        0
+      ],
+      [
+        270,
+        5,
         0
       ],
       [
         669,
-        23,
+        5,
+        0
+      ],
+      [
+        499,
+        5,
+        0
+      ],
+      [
+        673,
+        5,
+        0
+      ],
+      [
+        675,
+        5,
+        0
+      ],
+      [
+        676,
+        5,
+        0
+      ],
+      [
+        503,
+        5,
+        0
+      ],
+      [
+        686,
+        5,
+        0
+      ],
+      [
+        687,
+        5,
+        0
+      ],
+      [
+        684,
+        5,
+        0
+      ],
+      [
+        324,
+        5,
+        0
+      ],
+      [
+        508,
+        5,
+        0
+      ],
+      [
+        382,
+        5,
+        0
+      ],
+      [
+        325,
+        5,
+        0
+      ],
+      [
+        511,
+        5,
+        0
+      ],
+      [
+        701,
+        5,
+        0
+      ],
+      [
+        513,
+        5,
+        0
+      ],
+      [
+        703,
+        5,
+        0
+      ],
+      [
+        152,
+        5,
+        0
+      ],
+      [
+        725,
+        5,
+        0
+      ],
+      [
+        726,
+        5,
+        0
+      ],
+      [
+        154,
+        30,
+        0
+      ],
+      [
+        101,
+        30,
+        0
+      ],
+      [
+        93,
+        30,
+        0
+      ],
+      [
+        36,
+        30,
+        0
+      ],
+      [
+        174,
+        30,
+        0
+      ],
+      [
+        570,
+        30,
+        0
+      ],
+      [
+        465,
+        30,
+        0
+      ],
+      [
+        138,
+        31,
+        0
+      ],
+      [
+        264,
+        31,
+        0
+      ],
+      [
+        338,
+        30,
+        0
+      ],
+      [
+        340,
+        30,
+        0
+      ],
+      [
+        252,
+        31,
+        0
+      ],
+      [
+        163,
+        30,
+        0
+      ],
+      [
+        165,
+        31,
+        0
+      ],
+      [
+        34,
+        30,
+        0
+      ],
+      [
+        111,
+        30,
+        0
+      ],
+      [
+        111,
+        31,
+        0
+      ],
+      [
+        39,
+        31,
+        0
+      ],
+      [
+        122,
+        31,
+        0
+      ],
+      [
+        32,
+        30,
+        0
+      ],
+      [
+        91,
+        30,
+        0
+      ],
+      [
+        293,
+        30,
+        0
+      ],
+      [
+        256,
+        31,
+        0
+      ],
+      [
+        192,
+        31,
+        0
+      ],
+      [
+        57,
+        31,
+        0
+      ],
+      [
+        97,
+        30,
+        0
+      ],
+      [
+        71,
+        30,
+        0
+      ],
+      [
+        298,
+        30,
+        0
+      ],
+      [
+        301,
+        30,
+        0
+      ],
+      [
+        79,
+        31,
+        0
+      ],
+      [
+        52,
+        30,
+        0
+      ],
+      [
+        67,
+        30,
+        0
+      ],
+      [
+        67,
+        31,
+        0
+      ],
+      [
+        447,
+        30,
+        0
+      ],
+      [
+        447,
+        31,
+        0
+      ],
+      [
+        124,
+        30,
+        0
+      ],
+      [
+        143,
+        30,
+        0
+      ],
+      [
+        144,
+        30,
+        0
+      ],
+      [
+        227,
+        31,
+        0
+      ],
+      [
+        305,
+        31,
+        0
+      ],
+      [
+        454,
+        31,
+        0
+      ],
+      [
+        304,
+        30,
+        0
+      ],
+      [
+        304,
+        31,
+        0
+      ],
+      [
+        595,
+        31,
+        0
+      ],
+      [
+        455,
+        31,
+        0
+      ],
+      [
+        48,
+        30,
+        0
+      ],
+      [
+        171,
+        31,
+        0
+      ],
+      [
+        202,
+        30,
+        0
+      ],
+      [
+        202,
+        31,
+        0
+      ],
+      [
+        459,
+        30,
+        0
+      ],
+      [
+        125,
+        31,
+        0
+      ],
+      [
+        309,
+        30,
+        0
+      ],
+      [
+        464,
+        30,
+        0
+      ],
+      [
+        464,
+        31,
+        0
+      ],
+      [
+        85,
+        31,
+        0
+      ],
+      [
+        86,
+        30,
+        0
+      ],
+      [
+        86,
+        31,
+        0
+      ],
+      [
+        114,
+        31,
+        0
+      ],
+      [
+        261,
+        30,
+        0
+      ],
+      [
+        205,
+        31,
+        0
+      ],
+      [
+        232,
+        31,
+        0
+      ],
+      [
+        133,
+        30,
+        0
+      ],
+      [
+        117,
+        30,
+        0
+      ],
+      [
+        150,
+        30,
+        0
+      ],
+      [
+        118,
+        30,
+        0
+      ],
+      [
+        81,
+        30,
+        0
+      ],
+      [
+        473,
+        31,
+        0
+      ],
+      [
+        364,
+        30,
+        0
+      ],
+      [
+        315,
+        30,
+        0
+      ],
+      [
+        46,
+        31,
+        0
+      ],
+      [
+        633,
+        31,
+        0
+      ],
+      [
+        648,
+        31,
+        0
+      ],
+      [
+        658,
+        31,
+        0
+      ],
+      [
+        319,
+        31,
+        0
+      ],
+      [
+        663,
+        31,
+        0
+      ],
+      [
+        370,
+        31,
+        0
+      ],
+      [
+        495,
+        31,
+        0
+      ],
+      [
+        382,
+        30,
+        0
+      ],
+      [
+        382,
+        31,
+        0
+      ],
+      [
+        273,
+        30,
+        0
+      ],
+      [
+        695,
+        31,
+        0
+      ],
+      [
+        511,
+        30,
+        0
+      ],
+      [
+        701,
+        31,
+        0
+      ],
+      [
+        327,
+        31,
+        0
+      ],
+      [
+        135,
+        31,
+        0
+      ],
+      [
+        183,
+        31,
+        0
+      ],
+      [
+        393,
+        31,
+        0
+      ],
+      [
+        275,
+        31,
+        0
+      ],
+      [
+        525,
+        31,
+        0
+      ],
+      [
+        526,
+        31,
+        0
+      ],
+      [
+        212,
+        31,
+        0
+      ],
+      [
+        213,
+        30,
+        0
+      ],
+      [
+        537,
+        31,
+        0
+      ],
+      [
+        759,
+        31,
+        0
+      ],
+      [
+        56,
+        32,
+        0
+      ],
+      [
+        248,
+        32,
+        0
+      ],
+      [
+        425,
+        32,
+        0
+      ],
+      [
+        140,
+        32,
+        0
+      ],
+      [
+        67,
+        32,
+        0
+      ],
+      [
+        215,
+        32,
+        0
+      ],
+      [
+        342,
+        32,
+        0
+      ],
+      [
+        111,
+        32,
+        0
+      ],
+      [
+        569,
+        32,
+        0
+      ],
+      [
+        434,
+        32,
+        0
+      ],
+      [
+        303,
+        32,
+        0
+      ],
+      [
+        590,
+        32,
+        0
+      ],
+      [
+        447,
+        32,
+        0
+      ],
+      [
+        305,
+        32,
+        0
+      ],
+      [
+        454,
+        32,
+        0
+      ],
+      [
+        304,
+        32,
+        0
+      ],
+      [
+        595,
+        32,
+        0
+      ],
+      [
+        455,
+        32,
+        0
+      ],
+      [
+        171,
+        32,
+        0
+      ],
+      [
+        202,
+        32,
+        0
+      ],
+      [
+        464,
+        32,
+        0
+      ],
+      [
+        172,
+        32,
+        0
+      ],
+      [
+        157,
+        32,
+        0
+      ],
+      [
+        612,
+        32,
+        0
+      ],
+      [
+        243,
+        32,
+        0
+      ],
+      [
+        194,
+        34,
+        0
+      ],
+      [
+        42,
+        34,
+        0
+      ],
+      [
+        89,
+        34,
+        0
+      ],
+      [
+        286,
+        34,
+        0
+      ],
+      [
+        104,
+        34,
+        0
+      ],
+      [
+        230,
+        34,
+        0
+      ],
+      [
+        168,
+        34,
+        0
+      ],
+      [
+        56,
+        34,
+        0
+      ],
+      [
+        299,
+        34,
+        0
+      ],
+      [
+        11,
+        34,
+        0
+      ],
+      [
+        14,
+        34,
+        0
+      ],
+      [
+        10,
+        34,
+        0
+      ],
+      [
+        162,
+        34,
+        0
+      ],
+      [
+        343,
+        34,
+        0
+      ],
+      [
+        165,
+        34,
+        0
+      ],
+      [
+        69,
+        34,
+        0
+      ],
+      [
+        431,
+        34,
+        0
+      ],
+      [
+        429,
+        34,
+        0
+      ],
+      [
+        77,
+        34,
+        0
+      ],
+      [
+        97,
+        34,
+        0
+      ],
+      [
+        112,
+        34,
+        0
+      ],
+      [
+        193,
+        34,
+        0
+      ],
+      [
+        195,
+        34,
+        0
+      ],
+      [
+        261,
+        34,
+        0
+      ],
+      [
+        116,
+        34,
+        0
+      ],
+      [
+        395,
+        34,
+        0
+      ],
+      [
+        50,
+        36,
+        0
+      ],
+      [
+        127,
+        36,
+        0
+      ],
+      [
+        180,
+        36,
+        0
+      ],
+      [
+        77,
+        36,
+        0
+      ],
+      [
+        122,
+        36,
+        0
+      ],
+      [
+        100,
+        36,
+        0
+      ],
+      [
+        575,
+        36,
+        0
+      ],
+      [
+        85,
+        36,
+        0
+      ],
+      [
+        605,
+        36,
+        0
+      ],
+      [
+        10,
+        36,
+        0
+      ],
+      [
+        279,
+        36,
+        0
+      ],
+      [
+        280,
+        36,
+        0
+      ],
+      [
+        342,
+        36,
+        0
+      ],
+      [
+        97,
+        36,
+        0
+      ],
+      [
+        433,
+        36,
+        0
+      ],
+      [
+        63,
+        36,
+        0
+      ],
+      [
+        123,
+        36,
+        0
+      ],
+      [
+        470,
+        36,
+        0
+      ],
+      [
+        476,
+        36,
+        0
+      ],
+      [
+        493,
+        36,
+        0
+      ],
+      [
+        605,
+        37,
+        0
+      ],
+      [
+        71,
+        37,
+        0
+      ],
+      [
+        470,
+        37,
+        0
+      ],
+      [
+        115,
+        37,
+        0
+      ],
+      [
+        192,
+        37,
+        0
+      ],
+      [
+        611,
+        37,
+        0
+      ],
+      [
+        433,
+        37,
+        0
+      ],
+      [
+        279,
+        37,
+        0
+      ],
+      [
+        280,
+        37,
+        0
+      ],
+      [
+        405,
+        37,
+        0
+      ],
+      [
+        217,
+        37,
+        0
+      ],
+      [
+        291,
+        37,
+        0
+      ],
+      [
+        429,
+        37,
+        0
+      ],
+      [
+        63,
+        37,
+        0
+      ],
+      [
+        575,
+        37,
+        0
+      ],
+      [
+        123,
+        37,
+        0
+      ],
+      [
+        263,
+        37,
+        0
+      ],
+      [
+        206,
+        37,
+        0
+      ],
+      [
+        346,
+        39,
+        0
+      ],
+      [
+        37,
+        39,
+        0
+      ],
+      [
+        15,
+        39,
+        0
+      ],
+      [
+        121,
+        39,
+        0
+      ],
+      [
+        122,
+        39,
+        0
+      ],
+      [
+        513,
+        39,
+        0
+      ],
+      [
+        36,
+        39,
+        0
+      ],
+      [
+        186,
+        39,
+        0
+      ],
+      [
+        220,
+        39,
+        0
+      ],
+      [
+        30,
+        39,
+        0
+      ],
+      [
+        165,
+        39,
+        0
+      ],
+      [
+        75,
+        39,
+        0
+      ],
+      [
+        292,
+        39,
+        0
+      ],
+      [
+        70,
+        39,
+        0
+      ],
+      [
+        350,
+        39,
+        0
+      ],
+      [
+        103,
+        39,
+        0
+      ],
+      [
+        144,
+        39,
+        0
+      ],
+      [
+        235,
+        39,
+        0
+      ],
+      [
+        604,
+        40,
+        0
+      ],
+      [
+        154,
+        40,
+        0
+      ],
+      [
+        118,
+        40,
+        0
+      ],
+      [
+        180,
+        40,
+        0
+      ],
+      [
+        32,
+        40,
+        0
+      ],
+      [
+        56,
+        40,
+        0
+      ],
+      [
+        311,
+        40,
+        0
+      ],
+      [
+        173,
+        40,
+        0
+      ],
+      [
+        214,
+        40,
+        0
+      ],
+      [
+        353,
+        40,
+        0
+      ],
+      [
+        258,
+        40,
+        0
+      ],
+      [
+        301,
+        40,
+        0
+      ],
+      [
+        131,
+        40,
+        0
+      ],
+      [
+        310,
+        40,
+        0
+      ],
+      [
+        273,
+        40,
+        0
+      ],
+      [
+        244,
+        40,
+        0
+      ],
+      [
+        181,
+        40,
+        0
+      ],
+      [
+        241,
+        42,
+        0
+      ],
+      [
+        395,
+        41,
+        0
+      ],
+      [
+        110,
+        41,
+        0
+      ],
+      [
+        30,
+        41,
+        0
+      ],
+      [
+        73,
+        42,
+        0
+      ],
+      [
+        211,
+        42,
+        0
+      ],
+      [
+        55,
+        41,
+        0
+      ],
+      [
+        456,
+        42,
+        0
+      ],
+      [
+        37,
+        41,
+        0
+      ],
+      [
+        213,
+        41,
+        0
+      ],
+      [
+        36,
+        42,
+        0
+      ],
+      [
+        188,
+        41,
+        0
+      ],
+      [
+        162,
+        41,
+        0
+      ],
+      [
+        554,
+        41,
+        0
+      ],
+      [
+        254,
+        41,
+        0
+      ],
+      [
+        34,
+        41,
+        0
+      ],
+      [
+        39,
+        41,
+        0
+      ],
+      [
+        39,
+        42,
+        0
+      ],
+      [
+        59,
+        41,
+        0
+      ],
+      [
+        59,
+        42,
+        0
+      ],
+      [
+        220,
+        42,
+        0
+      ],
+      [
+        32,
+        42,
+        0
+      ],
+      [
+        49,
+        41,
+        0
+      ],
+      [
+        71,
+        41,
+        0
+      ],
+      [
+        50,
+        41,
+        0
+      ],
+      [
+        47,
+        42,
+        0
+      ],
+      [
+        194,
+        41,
+        0
+      ],
+      [
+        301,
+        41,
+        0
+      ],
+      [
+        93,
+        41,
+        0
+      ],
+      [
+        154,
+        41,
+        0
+      ],
+      [
+        41,
+        42,
+        0
+      ],
+      [
+        72,
+        41,
+        0
+      ],
+      [
+        72,
+        42,
+        0
+      ],
+      [
+        48,
+        41,
+        0
+      ],
+      [
+        132,
+        42,
+        0
+      ],
+      [
+        156,
+        42,
+        0
+      ],
+      [
+        125,
+        42,
+        0
+      ],
+      [
+        203,
+        42,
+        0
+      ],
+      [
+        147,
+        42,
+        0
+      ],
+      [
+        463,
+        42,
+        0
+      ],
+      [
+        94,
+        42,
+        0
+      ],
+      [
+        40,
+        41,
+        0
+      ],
+      [
+        172,
+        41,
+        0
+      ],
+      [
+        157,
+        41,
+        0
+      ],
+      [
+        100,
+        41,
+        0
+      ],
+      [
+        317,
+        41,
+        0
+      ],
+      [
+        493,
+        41,
+        0
+      ],
+      [
+        240,
+        41,
+        0
+      ],
+      [
+        182,
+        41,
+        0
+      ],
+      [
+        330,
+        42,
+        0
+      ],
+      [
+        721,
+        42,
+        0
+      ],
+      [
+        119,
+        42,
+        0
+      ],
+      [
+        186,
+        42,
+        0
+      ],
+      [
+        532,
+        42,
+        0
+      ],
+      [
+        78,
+        45,
+        0
+      ],
+      [
+        125,
+        45,
+        0
+      ],
+      [
+        147,
+        45,
+        0
+      ],
+      [
+        186,
+        45,
+        0
+      ],
+      [
+        698,
+        45,
+        0
+      ],
+      [
+        546,
+        45,
+        0
+      ],
+      [
+        270,
+        45,
+        0
+      ],
+      [
+        264,
+        46,
+        0
+      ],
+      [
+        618,
+        45,
+        0
+      ],
+      [
+        365,
+        45,
+        0
+      ],
+      [
+        634,
+        45,
+        0
+      ],
+      [
+        634,
+        46,
+        0
+      ],
+      [
+        640,
+        46,
+        0
+      ],
+      [
+        642,
+        46,
+        0
+      ],
+      [
+        492,
+        45,
+        0
+      ],
+      [
+        492,
+        46,
+        0
+      ],
+      [
+        367,
+        45,
+        0
+      ],
+      [
+        367,
+        46,
+        0
+      ],
+      [
+        649,
+        45,
+        0
+      ],
+      [
+        649,
+        46,
+        0
+      ],
+      [
+        368,
+        45,
+        0
+      ],
+      [
+        368,
+        46,
+        0
+      ],
+      [
+        659,
+        45,
+        0
+      ],
+      [
+        659,
+        46,
+        0
+      ],
+      [
+        663,
+        45,
+        0
+      ],
+      [
+        663,
+        46,
+        0
+      ],
+      [
+        664,
+        45,
+        0
+      ],
+      [
+        664,
+        46,
+        0
+      ],
+      [
+        371,
+        45,
+        0
+      ],
+      [
+        371,
+        46,
+        0
+      ],
+      [
+        665,
+        45,
+        0
+      ],
+      [
+        665,
+        46,
+        0
+      ],
+      [
+        495,
+        45,
+        0
+      ],
+      [
+        495,
+        46,
+        0
+      ],
+      [
+        270,
+        46,
         0
       ],
       [
         669,
-        24,
+        45,
         0
       ],
       [
-        498,
-        23,
+        669,
+        46,
         0
       ],
       [
-        498,
-        24,
+        499,
+        45,
+        0
+      ],
+      [
+        499,
+        46,
         0
       ],
       [
         673,
-        23,
+        45,
         0
       ],
       [
         673,
-        24,
+        46,
         0
       ]
     ]

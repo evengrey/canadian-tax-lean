@@ -467,19 +467,50 @@ def reaudit_v1_faults(en_xml_path: Path, fr_xml_path: Path) -> dict[str, Any]:
         if s.attrib.get(f"{LIMS_NS}id")
     }
 
+    def fr_prose_parens_ok(el_fr: ET.Element | None) -> bool | None:
+        if el_fr is None:
+            return None
+        parts: list[str] = []
+        def walk_no_lbl(n: ET.Element) -> None:
+            if n.tag in ("HistoricalNote", "MarginalNote", "Label"):
+                return
+            if n.text:
+                parts.append(n.text)
+            for ch in n:
+                walk_no_lbl(ch)
+                if ch.tail:
+                    parts.append(ch.tail)
+        walk_no_lbl(el_fr)
+        txt = clean_ws("".join(parts))
+        # Strip French single-paren paragraph citations like `alinéa a)` or `alinéas a) ou b)`
+        txt = re.sub(r"\b[a-z0-9.]+\)", "", txt)
+        return txt.count("(") == txt.count(")")
+
     official_xml_defects: list[dict[str, Any]] = []
     for sec_lbl, s_en in en_secs.items():
         s_fr = fr_secs.get(sec_lbl)
+        parent_id_map: dict[int, str] = {}
+        cur_id = s_en.attrib.get(f"{LIMS_NS}id", "")
+        def map_ids(node: ET.Element, inherited: str) -> None:
+            own = node.attrib.get(f"{LIMS_NS}id", "") or inherited
+            parent_id_map[id(node)] = own
+            for ch in node:
+                map_ids(ch, own)
+        map_ids(s_en, cur_id)
+
         for sub_el in s_en.iter():
+            el_lid = parent_id_map.get(id(sub_el), cur_id)
             if sub_el.tag == "Label" and sub_el.text:
                 lt = sub_el.text.strip()
                 if lt.count("(") != lt.count(")"):
                     official_xml_defects.append(
                         {
                             "section": sec_lbl,
-                            "lims_id_en": s_en.attrib.get(f"{LIMS_NS}id", ""),
+                            "section_lims_id_en": cur_id,
+                            "element_lims_id_en": el_lid,
                             "defect_kind": "malformed_xml_label_tag",
                             "raw_xml_value_en": lt,
+                            "excerpt_en": f"<Label>{lt}</Label>",
                             "fr_balanced": True if s_fr is not None else None,
                             "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT",
                         }
@@ -487,16 +518,16 @@ def reaudit_v1_faults(en_xml_path: Path, fr_xml_path: Path) -> dict[str, Any]:
             elif sub_el.tag == "Text" and sub_el.text:
                 full_t = elem_text_without_history(sub_el)
                 if full_t.count("(") != full_t.count(")"):
-                    fr_sec_txt = elem_text_without_history(s_fr) if s_fr is not None else ""
                     official_xml_defects.append(
                         {
                             "section": sec_lbl,
-                            "element_lims_id_en": sub_el.attrib.get(f"{LIMS_NS}id", s_en.attrib.get(f"{LIMS_NS}id", "")),
+                            "section_lims_id_en": cur_id,
+                            "element_lims_id_en": el_lid,
                             "defect_kind": "unbalanced_parentheses_in_xml_text_node",
                             "open_parens_en": full_t.count("("),
                             "close_parens_en": full_t.count(")"),
                             "excerpt_en": full_t[:280],
-                            "fr_section_parens_balanced": (fr_sec_txt.count("(") == fr_sec_txt.count(")")) if fr_sec_txt else None,
+                            "fr_prose_parens_balanced": fr_prose_parens_ok(s_fr),
                             "classification": "CONFIRMED_OFFICIAL_LIMS_XML_DEFECT",
                         }
                     )
@@ -627,7 +658,7 @@ PILOT_ANCHOR_PATHS = [
     ("ita_s122_7_3_C", "122.7(3)[C]"),
     ("ita_s122_7_3_D", "122.7(3)[D]"),
     ("ita_s122_7_5", "122.7(5)"),
-    ("ita_s122_72_1", "122.72(1)"),
+    ("ita_s122_71", "122.71"),
     ("ita_s257", "257"),
 ]
 

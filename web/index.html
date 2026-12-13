@@ -314,8 +314,8 @@
   #bp-svg { width: 100%; height: 100%; min-height: 455px; display: block; }
   .bp-sliders {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 9px;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
     background: var(--glass);
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -373,7 +373,7 @@
     <button data-mode="audit">3. Oracle Curves &amp; Proof Matrix</button>
   </div>
 
-  <button class="btn-c4" id="btn-c4" title="Simulate pre-Bill C-4 XML amendment shockwave across Gate G1">Replay Bill C-4 Shockwave (G1)</button>
+  <button class="btn-c4" id="btn-c4" title="Replay 2025-02-18 LIMS XML snapshot to test Gate G1 staleness detection">Replay 2025-02-18 XML Snapshot (G1)</button>
 </header>
 
 <div class="stage">
@@ -404,14 +404,14 @@
         <div class="lens-list" id="color-lenses">
           <button class="lens-btn active" data-clens="cluster">
             <span>Statutory Domain Clusters (LegiScout)</span>
-            <span class="pill pill-info">10 Clusters</span>
+            <span class="pill pill-info">11 Clusters</span>
           </button>
           <button class="lens-btn" data-clens="lean">
             <span>Lean 4 Formal Proof Coverage</span>
             <span class="pill pill-ok">G1–G6</span>
           </button>
           <button class="lens-btn" data-clens="defects">
-            <span>63 Official XML Defects &amp; Amendments</span>
+            <span>ITA Official XML Defects &amp; Amendments</span>
             <span class="pill pill-warn">X-Ray</span>
           </button>
           <button class="lens-btn" data-clens="tcc">
@@ -448,10 +448,10 @@
       <div class="bp-presets" id="bp-presets">
         <button data-bp="loss" class="active">Loss Duality ($20k Wage − $5k Subdiv.E − $25k Loss → $10k Form T1A)</button>
         <button data-bp="swap1">1A: Equal $15k Wages (Spouse 1 Claims → $658.85)</button>
-        <button data-bp="swap2">1B: Equal $15k Wages (Spouse 2 Claims → $2,813!)</button>
+        <button data-bp="swap2">1B: Equal $15k Wages (Spouse 2 Claims → $2,813.00!)</button>
         <button data-bp="dtc0">$0 Wage Disabled Spouse (PE $843 Bug)</button>
-        <button data-bp="student">FT Student Spouse ($60k Blocked by r2 Gate)</button>
-        <button data-bp="nunavut">Nunavut s.122.72 ($2,913.05)</button>
+        <button data-bp="student">FT Student Spouse ($60k Excluded by Spouse r2)</button>
+        <button data-bp="nunavut">Nunavut s.122.71 ($1,294.28 Form 5014-S6)</button>
       </div>
     </div>
 
@@ -469,17 +469,24 @@
         <input type="range" id="b-bus" min="-40000" max="40000" step="500" value="-25000" />
       </div>
       <div class="sl-box">
+        <label><span>Property Inc s.12 (Non-WI)</span><span id="v-prop" style="color:#93c5fd;font-family:var(--mono)">$0</span></label>
+        <input type="range" id="b-prop" min="0" max="50000" step="500" value="0" />
+      </div>
+      <div class="sl-box">
         <label><span>Subdiv. E Deduct s.60</span><span id="v-sube" style="color:var(--purple);font-family:var(--mono)">$5,000</span></label>
         <input type="range" id="b-sube" min="0" max="25000" step="500" value="5000" />
       </div>
       <div class="sl-box">
         <label><span>Spouse WI / ANI</span><span id="v-sp" style="color:var(--green);font-family:var(--mono)">Single</span></label>
-        <input type="range" id="b-spani" min="0" max="65000" step="500" value="0" />
+        <div style="display:flex;gap:4px">
+          <input type="range" id="b-spwi" min="0" max="65000" step="500" value="0" title="Spouse Working Income" />
+          <input type="range" id="b-spani" min="0" max="65000" step="500" value="0" title="Spouse Adjusted Net Income" />
+        </div>
       </div>
       <div class="sl-box">
-        <label><span>Jurisdiction s.122.72</span><span id="v-prov" style="font-family:var(--mono)">2025 ON</span></label>
+        <label><span>Jurisdiction (s.122.71)</span><span id="v-prov" style="font-family:var(--mono)">2025 ON</span></label>
         <select id="b-prov">
-          <option value="ON">2025 Ontario / Fed</option>
+          <option value="ON">2025 Ontario / Fed (5000-S6)</option>
           <option value="AB">2025 Alberta (5009-S6)</option>
           <option value="QC">2025 Quebec (5005-S6)</option>
           <option value="NU">2025 Nunavut (5014-S6)</option>
@@ -503,7 +510,7 @@
   </div>
 </div>
 
-<script src="data/cantax_atlas_bundle.js?v=0.2.1"></script>
+<script src="data/cantax_atlas_bundle.js?v=0.2.2"></script>
 <script>
 (function() {
   const DATA = window.CANTAX_ATLAS_DATA;
@@ -532,7 +539,7 @@
     hoveredId: -1,
     searchQuery: "",
     cam: { x: 15, y: 10, z: 0.56, targetX: 15, targetY: 10, targetZ: 0.56, animating: false },
-    bp: { emp: 20000, bus: -25000, sube: 5000, spWi: 15000, spAni: 0, prov: "ON", hasSp: false, spStu: false, dtc: false, pris: false }
+    bp: { emp: 20000, bus: -25000, prop: 0, sube: 5000, spWi: 0, spAni: 0, prov: "ON", hasSp: false, spStu: false, dtc: false, pris: false }
   };
 
   document.getElementById("cluster-legend").innerHTML = clusters.map(c =>
@@ -669,21 +676,22 @@
       if (inFromC4) return "#fb923c";
     }
     if (state.colorLens === "lean") {
-      if (n.lean === 2) return "#22c55e";
+      if (n.lean === 3) return "#22c55e";
+      if (n.lean === 2) return "#14b8a6";
       if (n.lean === 1) return "#38bdf8";
       return "#334155";
     }
     if (state.colorLens === "defects") {
-      if (n.defect === 3) return "#f43f5e";
+      if (n.amended) return "#f43f5e";
       if (n.defect === 1) return "#f59e0b";
       if (n.defect === 2) return "#e879f9";
       return "#283554";
     }
     if (state.colorLens === "tcc") {
-      if (n.tcc > 200) return "#f43f5e";
-      if (n.tcc > 50) return "#fb923c";
-      if (n.inDeg > 25) return "#facc15";
-      if (n.inDeg > 8) return "#38bdf8";
+      if (n.tcc > 500) return "#f43f5e";
+      if (n.tcc > 150) return "#fb923c";
+      if (n.tcc > 30) return "#facc15";
+      if (n.tcc > 0) return "#38bdf8";
       return "#1e293b";
     }
     return clusters[n.c].color;
@@ -818,11 +826,17 @@
         ctx.stroke();
       }
 
-      if (n.lean === 2) {
+      if (n.lean === 3) {
         ctx.strokeStyle = "#22c55e";
         ctx.lineWidth = 2.0;
         ctx.beginPath();
         ctx.arc(sx, sy, sr + 4.5, 0, Math.PI * 2);
+        ctx.stroke();
+      } else if (n.lean === 2) {
+        ctx.strokeStyle = "#f59e0b";
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.arc(sx, sy, sr + 3.8, 0, Math.PI * 2);
         ctx.stroke();
       } else if (n.lean === 1 && state.colorLens === "lean") {
         ctx.strokeStyle = "#38bdf8";
@@ -843,12 +857,12 @@
         ctx.stroke();
       }
 
-      const showLbl = isSel || matchesQ || n.lean === 2 ||
+      const showLbl = isSel || matchesQ || n.lean >= 2 ||
                       (isNbr && focusId >= 0 && state.cam.z > 0.85) ||
                       (n.r >= 12.5 && state.cam.z >= 0.62) ||
                       (state.cam.z >= 1.75);
       if (showLbl) {
-        ctx.font = `${isSel || n.lean === 2 ? "700" : "600"} ${isSel ? 12 : 10.5}px "JetBrains Mono", monospace`;
+        ctx.font = `${isSel || n.lean >= 2 ? "700" : "600"} ${isSel ? 12 : 10.5}px "JetBrains Mono", monospace`;
         ctx.fillStyle = isSel ? "#ffffff" : "#e2e8f0";
         ctx.textAlign = "center";
         const tag = (state.cam.z > 1.4 || isSel) ? `s.${n.s} ${n.tEn.slice(0, 18)}` : `s.${n.s}`;
@@ -864,10 +878,14 @@
     const cl = clusters[n.c];
     const fullClause = DATA.clauses[n.s] || DATA.clauses[`${n.s}(1)`] || DATA.clauses[`${n.s}(2)`];
     const bDisc = DATA.manifest.bilingualDiscrepancies.find(d => d.clause.startsWith(n.s + "("));
-    const leanBadge = n.lean === 2
+    const leanBadge = n.lean === 3
       ? '<span class="pill pill-ok">CanTax v2 Proved (G1–G6✓)</span>'
+      : n.lean === 2
+      ? (n.s === "111"
+          ? '<span class="pill pill-warn">CanTax v2 Mechanized (L1 Held by G6)</span>'
+          : '<span class="pill pill-info">CanTax v2 Dated Param &amp; G1 Anchor</span>')
       : n.lean === 1
-      ? '<span class="pill pill-info">Lean 4 Mathlib Proved</span>'
+      ? '<span class="pill pill-info">v1 Legacy Model Slice (Ungated)</span>'
       : '<span class="pill" style="background:rgba(148,163,184,0.15);color:#cbd5e1">L0 Bilingual XML</span>';
 
     const outNeighbors = adjOut.get(n.id).slice(0, 10).map(e =>
@@ -878,13 +896,17 @@
     ).join("");
 
     let alertBox = "";
-    if (state.billC4Shockwave && (n.s === "117" || n.s === "111")) {
+    if (state.billC4Shockwave && n.s === "117") {
       alertBox = `<div style="background:rgba(244,63,94,0.18);border:1px solid #f43f5e;border-radius:8px;padding:9px;font-size:11.5px;margin-bottom:10px">
-        <b>Gate G1 Amendment Staleness Alert (Bill C-4, S.C. 2026, c. 2):</b><br/>Official LIMS XML digest changed (15% → 14.5% / 14%); Gate G1 flags this anchor stale and blocks downstream theorem release!
+        <b>Gate G1 Staleness Alert — Bill C-4 (S.C. 2026, c. 2, amended 2026-03-12):</b><br/>Official LIMS XML digest for <code>s. 117(2)</code> changed (15% → 14.5% / 14%); Gate G1 flags this anchor stale!
+      </div>`;
+    } else if (state.billC4Shockwave && n.s === "111") {
+      alertBox = `<div style="background:rgba(244,63,94,0.18);border:1px solid #f43f5e;border-radius:8px;padding:9px;font-size:11.5px;margin-bottom:10px">
+        <b>Gate G1 Staleness Alert — Snapshot Digest Change:</b><br/>Official LIMS XML digest for <code>s. 111(8)</code> changed between the <code>2025-02-18</code> and <code>2026-11-12</code> consolidations (separate from Bill C-4); Gate G1 blocks downstream findings until re-pinned!
       </div>`;
     } else if (bDisc || n.defectNote) {
       alertBox = `<div style="background:rgba(245,158,11,0.15);border:1px solid #f59e0b;border-radius:8px;padding:9px;font-size:11.5px;margin-bottom:10px">
-        <b>Official LIMS XML Audit Finding:</b><br/>${bDisc ? `${bDisc.en} vs. properly closed French XML (${bDisc.fr})` : n.defectNote}
+        <b>Official LIMS XML Audit Finding:</b><br/>${bDisc ? `${bDisc.en} vs. properly closed French prose parenthetical (${bDisc.fr})` : n.defectNote}
       </div>`;
     }
 
@@ -903,7 +925,7 @@
         <div style="background:#080e20;padding:7px;border-radius:7px;border:1px solid var(--border)">LIMS ID<br/><b style="font-size:12px;color:var(--green)">${n.lidEn || "XML"}</b></div>
       </div>
 
-      ${n.lean === 2 ? `<button id="jump-bp-btn" style="width:100%;margin-bottom:11px;padding:8px;border-radius:8px;border:1px solid #22c55e;background:rgba(34,197,94,0.18);color:#86efac;font-weight:700;font-size:12px;cursor:pointer">Open Animated Tax-Flow &amp; Logic Circuit →</button>` : ""}
+      ${n.lean >= 2 ? `<button id="jump-bp-btn" style="width:100%;margin-bottom:11px;padding:8px;border-radius:8px;border:1px solid #22c55e;background:rgba(34,197,94,0.18);color:#86efac;font-weight:700;font-size:12px;cursor:pointer">Open Animated Tax-Flow &amp; Logic Circuit →</button>` : ""}
 
       <div style="font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px">OFFICIAL ENGLISH LIMS XML</div>
       <div class="xml-mini">${(fullClause && fullClause.text_en) || n.snipEn || "Official Justice Canada LIMS XML anchored section."}</div>
@@ -948,7 +970,8 @@
 
     const busPos = Math.max(0, b.bus);
     const ordLoss = Math.max(0, -b.bus);
-    const s3a = b.emp + busPos;
+    const propPos = Math.max(0, b.prop || 0);
+    const s3a = b.emp + busPos + propPos;
     const s3c = Math.max(0, s3a - b.sube);
     const netInc = Math.max(0, s3c - ordLoss);
     const nonCapLoss = Math.max(0, ordLoss - s3c);
@@ -974,23 +997,31 @@
       }
     }
 
-    const rIn = p.phase_in_rate_bps / 10000, rOut = p.phase_out_rate_bps / 10000;
+    const rIn = p.phase_in_rate_bps / 10000;
+    const rDisIn = (p.disability_phase_in_rate_bps || p.phase_in_rate_bps) / 10000;
+    const outBpsBasic = eligSpouse ? (p.phase_out_family_rate_bps || p.phase_out_rate_bps) : p.phase_out_rate_bps;
+    const rOutBasic = outBpsBasic / 10000;
+    const outBpsDis = p.disability_phase_out_rate_bps || p.phase_out_rate_bps;
+    const rOutDis = outBpsDis / 10000;
+
     const wiTot = eligSpouse ? (wi1 + wi2) : wi1;
     const maxA = eligSpouse ? p.max_family_dollars : p.max_single_dollars;
     const thrB = eligSpouse ? p.phase_out_family_dollars : p.phase_out_single_dollars;
+    const floorB = p.work_floor_basic_dollars;
+    const floorD = p.work_floor_disability_dollars;
 
     let basicQ = 0, disQ = 0, basicZ = 0, disZ = 0;
     if (claimantElig) {
-      basicQ = Math.max(0, Math.min(maxA, rIn * Math.max(0, wiTot - p.work_floor_basic_dollars)) - rOut * Math.max(0, effAni - thrB));
-      const aC = Math.min(100 * maxA, Math.floor((p.phase_in_rate_bps * Math.max(0, 100 * (wiTot - p.work_floor_basic_dollars)) + 5000) / 10000));
-      const bC = Math.floor((p.phase_out_rate_bps * Math.max(0, 100 * (effAni - thrB)) + 5000) / 10000);
+      basicQ = Math.max(0, Math.min(maxA, rIn * Math.max(0, wiTot - floorB)) - rOutBasic * Math.max(0, effAni - thrB));
+      const aC = Math.min(100 * maxA, Math.floor((p.phase_in_rate_bps * Math.max(0, 100 * (wiTot - floorB)) + 5000) / 10000));
+      const bC = Math.floor((outBpsBasic * Math.max(0, 100 * (effAni - thrB)) + 5000) / 10000);
       basicZ = Math.max(0, aC - bC) / 100;
 
       if (b.dtc) {
         const thrD = eligSpouse ? p.sched6_disability_threshold_family_dollars : p.sched6_disability_threshold_single_dollars;
-        disQ = Math.max(0, Math.min(p.max_disability_dollars, rIn * Math.max(0, wi1 - p.work_floor_disability_dollars)) - rOut * Math.max(0, effAni - thrD));
-        const cC = Math.min(100 * p.max_disability_dollars, Math.floor((p.phase_in_rate_bps * Math.max(0, 100 * (wi1 - p.work_floor_disability_dollars)) + 5000) / 10000));
-        const dC = Math.floor((p.phase_out_rate_bps * Math.max(0, 100 * (effAni - thrD)) + 5000) / 10000);
+        disQ = Math.max(0, Math.min(p.max_disability_dollars, rDisIn * Math.max(0, wi1 - floorD)) - rOutDis * Math.max(0, effAni - thrD));
+        const cC = Math.min(100 * p.max_disability_dollars, Math.floor(((p.disability_phase_in_rate_bps || p.phase_in_rate_bps) * Math.max(0, 100 * (wi1 - floorD)) + 5000) / 10000));
+        const dC = Math.floor((outBpsDis * Math.max(0, 100 * (effAni - thrD)) + 5000) / 10000);
         disZ = Math.max(0, cC - dC) / 100;
       }
     }
@@ -999,10 +1030,11 @@
     const peAni = ani1 + (b.hasSp ? ani2 : 0);
     const peMax = b.hasSp ? p.max_family_dollars : p.max_single_dollars;
     const peThr = b.hasSp ? p.phase_out_family_dollars : p.phase_out_single_dollars;
-    let peTot = Math.max(0, Math.min(peMax, rIn * Math.max(0, peWi - p.work_floor_basic_dollars)) - rOut * Math.max(0, peAni - peThr));
+    const peOutBasic = (b.hasSp ? (p.phase_out_family_rate_bps || p.phase_out_rate_bps) : p.phase_out_rate_bps) / 10000;
+    let peTot = Math.max(0, Math.min(peMax, rIn * Math.max(0, peWi - floorB)) - peOutBasic * Math.max(0, peAni - peThr));
     if (b.dtc) {
       const peThrD = b.hasSp ? p.sched6_disability_threshold_family_dollars : p.sched6_disability_threshold_single_dollars;
-      peTot += Math.max(0, Math.min(p.max_disability_dollars, rIn * Math.max(0, peWi - p.work_floor_disability_dollars)) - rOut * Math.max(0, peAni - peThrD));
+      peTot += Math.max(0, Math.min(p.max_disability_dollars, rDisIn * Math.max(0, peWi - floorD)) - rOutDis * Math.max(0, peAni - peThrD));
     }
 
     const totQ = basicQ + disQ;
@@ -1029,8 +1061,20 @@
         <text x="${x + 10}" y="${y + 59}" fill="#94a3b8" font-size="10">${subStr}</text>
       </g>`;
 
-    const barH = (val, maxV = 3500) => Math.max(4, Math.min(118, (val / maxV) * 118));
+    const gaugeScale = Math.max(3500, p.max_family_dollars + p.max_disability_dollars);
+    const barH = (val) => Math.max(4, Math.min(118, (val / gaugeScale) * 118));
     const qH = barH(totQ), zH = barH(totZ), peH = barH(peTot);
+
+    const cwbBoxTitle = b.prov === "ON" ? "s.122.7(2)–(3) CWB Engine" : `s.122.7(2)–(3) via s.122.71 (${b.prov})`;
+    let peReason = "Gate G4 proves cent drift ≤ $0.01";
+    if (Math.abs(peDiff) > 0.05) {
+      if (b.pris) peReason = "Out of PE input scope (s.122.7(1) prison≥90d)";
+      else if (b.spStu) peReason = "Out of PE input scope (student spouse r2)";
+      else if (b.dtc && b.hasSp && wi2 > 0 && wi1 <= floorD) peReason = "PE uses family WI in s.122.7(3)[C]";
+      else if (eligSpouse && shaved > 0) peReason = "PE omits s.122.7(1.3) earner valve";
+      else if (b.dtc && b.hasSp && wi2 > 0) peReason = "PE uses family WI in s.122.7(3)[C]";
+      else peReason = "Formula/scope divergence vs statutory model";
+    }
 
     document.getElementById("bp-svg").innerHTML = `
       <text x="24" y="24" fill="#64748b" font-size="11" font-weight="700">STAGE 1: INCOME SOURCES &amp; DEDUCTIONS</text>
@@ -1056,10 +1100,10 @@
       ${pipe("M 920 220 C 950 220, 945 195, 975 195", "#38bdf8", totQ * 12, totQ > 0)}
 
       <!-- STAGE 1 SOURCE NODES -->
-      ${nodeBox(22, 48, 183, 68, "ITA s.5 / s.9 Positive Inc", "$" + s3a.toLocaleString(), `Wages $${b.emp.toLocaleString()} + Bus $${busPos.toLocaleString()}`, "#38bdf8")}
+      ${nodeBox(22, 48, 183, 68, "ITA s.5/9/12 Positive Inc", "$" + s3a.toLocaleString(), `WI $${wi1.toLocaleString()} + Prop $${propPos.toLocaleString()}`, "#38bdf8")}
       ${nodeBox(22, 144, 183, 68, "ITA s.60 Subdiv. E Deduct", "-$" + b.sube.toLocaleString(), "Offsets s.3(a) before s.3(d) losses", "#a78bfa", b.sube > 0)}
       ${nodeBox(22, 244, 183, 68, "ITA s.3(d) Business Loss", "-$" + ordLoss.toLocaleString(), ordLoss > 0 ? "Activates Form T1A loss pipe" : "No current-year business loss", "#f59e0b", ordLoss > 0)}
-      ${nodeBox(22, 350, 183, 76, "Spouse Stream (s.122.7)", b.hasSp ? `$${ani2.toLocaleString()}` : "No Spouse (Single)", b.hasSp ? (b.spStu ? "FT Student >13w → Blocked by r2!" : `Spouse WI $${wi2.toLocaleString()}`) : "Single baseline thresholds", "#2dd4bf", b.hasSp)}
+      ${nodeBox(22, 350, 183, 76, "Spouse Stream (s.122.7)", b.hasSp ? `ANI $${ani2.toLocaleString()}` : "No Spouse (Single)", b.hasSp ? (b.spStu ? "FT Student >13w → Spouse r2 Wins!" : `Spouse WI $${wi2.toLocaleString()}`) : "Single baseline thresholds", "#2dd4bf", b.hasSp)}
 
       <!-- STAGE 2 S.3 GATE & BIFURCATION -->
       ${nodeBox(280, 108, 155, 72, "s.3(c) Subtotal Gate", "$" + s3c.toLocaleString(), "max(0, 3(a)+3(b) − Subdiv.E)", "#38bdf8")}
@@ -1079,19 +1123,19 @@
       <text x="735" y="67" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="monospace">Defeasible Gates (1,024 st G3✓)</text>
 
       <rect x="735" y="76" width="175" height="22" rx="5" fill="${r5 ? 'rgba(244,63,94,0.28)' : '#070c1a'}" stroke="${r5 ? '#f43f5e' : '#334155'}"/>
-      <text x="742" y="91" fill="${r5 ? '#fda4af' : '#64748b'}" font-size="10" font-family="monospace">r5 Prison≥90d [${r5 ? 'WINNER:BLOCK' : 'inactive'}]</text>
+      <text x="742" y="91" fill="${r5 ? '#fda4af' : '#64748b'}" font-size="10" font-family="monospace">Claimant r5 Prison [${r5 ? 'WIN:BLOCK' : 'inactive'}]</text>
 
-      <rect x="735" y="103" width="175" height="22" rx="5" fill="${b.hasSp && b.spStu ? 'rgba(245,158,11,0.25)' : '#070c1a'}" stroke="${b.hasSp && b.spStu ? '#f59e0b' : '#334155'}"/>
-      <text x="742" y="118" fill="${b.hasSp && b.spStu ? '#fcd34d' : '#64748b'}" font-size="10" font-family="monospace">r2 Student>13w [${b.hasSp && b.spStu ? 'SHIELDS $60k' : 'inactive'}]</text>
+      <rect x="735" y="103" width="175" height="22" rx="5" fill="${!r5 ? 'rgba(34,197,94,0.25)' : 'rgba(245,158,11,0.16)'}" stroke="${!r5 ? '#22c55e' : '#f59e0b'}"/>
+      <text x="742" y="118" fill="${!r5 ? '#86efac' : '#fbbf24'}" font-size="10" font-family="monospace">Claimant r1 Adult [${!r5 ? 'WIN:OPEN' : 'DEFEATED'}]</text>
 
-      <rect x="735" y="130" width="175" height="22" rx="5" fill="${!r5 ? 'rgba(34,197,94,0.25)' : 'rgba(245,158,11,0.16)'}" stroke="${!r5 ? '#22c55e' : '#f59e0b'}"/>
-      <text x="742" y="145" fill="${!r5 ? '#86efac' : '#fbbf24'}" font-size="10" font-family="monospace">r1 ResidentAdult [${!r5 ? 'WINNER:OPEN' : 'DEFEATED'}]</text>
+      <rect x="735" y="130" width="175" height="22" rx="5" fill="${b.hasSp && b.spStu ? 'rgba(245,158,11,0.25)' : '#070c1a'}" stroke="${b.hasSp && b.spStu ? '#f59e0b' : '#334155'}"/>
+      <text x="742" y="145" fill="${b.hasSp && b.spStu ? '#fcd34d' : '#64748b'}" font-size="10" font-family="monospace">Spouse Elig: ${b.hasSp ? (b.spStu ? 'r2 Student WINS' : 'r1 Eligible') : 'no spouse'}</text>
 
       <text x="738" y="170" fill="#94a3b8" font-size="9.5" font-family="monospace">r5 ≻ r4 ≻ r3 ≻ r2 ≻ r1 ≻ r0</text>
 
       ${nodeBox(725, 196, 195, 86, "s.122.7(1.3) Earner Valve", "Eff. ANI $" + effAni.toLocaleString(), eligSpouse ? `Shaves -$${shaved.toLocaleString()} off secondary spouse` : "Single or ineligible student spouse", "#38bdf8")}
 
-      ${nodeBox(725, 298, 195, 126, `s.122.72 (${b.prov}) CWB Engine`, `Max $${maxA.toLocaleString()}`, `Thr $${thrB.toLocaleString()} • Taper ${(rOut*100).toFixed(1)}% | ${b.dtc ? (wi1 <= 1150 ? 'Indiv WI≤$1,150 → C=0!' : 'DTC Supp C−D Active') : 'Basic CWB (A − B)'}`, "#2dd4bf")}
+      ${nodeBox(725, 298, 195, 126, cwbBoxTitle, `Max $${maxA.toLocaleString()}`, `Thr $${thrB.toLocaleString()} • Taper ${(rOutBasic*100).toFixed(1)}% | ${b.dtc ? (wi1 <= floorD ? `Indiv WI≤$${floorD} → C=0!` : 'DTC Supp C−D Active') : 'Basic CWB (A − B)'}`, "#2dd4bf")}
 
       <!-- STAGE 4: THREE VISUAL LIQUID GAUGE TANKS -->
       <rect x="975" y="48" width="225" height="376" rx="12" fill="#091024" stroke="#283663" stroke-width="1.5"/>
@@ -1102,7 +1146,7 @@
       <rect x="997" y="${110 + 120 - qH}" width="46" height="${qH}" rx="5" fill="#22c55e" fill-opacity="0.72"/>
       <text x="1020" y="102" fill="#4ade80" font-size="11" font-weight="700" font-family="monospace" text-anchor="middle">$${totQ.toFixed(2)}</text>
       <text x="1020" y="248" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="middle">CanTax ℚ</text>
-      <text x="1020" y="261" fill="#64748b" font-size="9.5" text-anchor="middle">Lean Exact Rat</text>
+      <text x="1020" y="261" fill="#64748b" font-size="9.5" text-anchor="middle">JS Mirror of Lean</text>
 
       <!-- Tank 2: CRA Schedule 6 Cents -->
       <rect x="1063" y="110" width="50" height="122" rx="7" fill="#050814" stroke="#38bdf8" stroke-width="1.6"/>
@@ -1127,17 +1171,16 @@
         ℚ vs Sched 6 Drift: $${Math.abs(totQ - totZ).toFixed(4)}
       </text>
       <text x="1087" y="348" fill="#94a3b8" font-size="9.5" text-anchor="middle">
-        ${Math.abs(peDiff) > 0.05
-          ? (b.spStu ? 'PE omits s.122.7(1) student gate' : (b.dtc && wi1 <= 1150 ? 'PE uses family WI in s.122.7(3)[C]' : 'PE omits s.122.7(1.3) earner valve'))
-          : 'Gate G4 proves cent drift ≤ $0.01'}
+        ${peReason}
       </text>
-      <text x="1087" y="392" fill="#38bdf8" font-size="10.5" font-family="monospace" text-anchor="middle">Lean 4 Kernel: 0 sorry ✓</text>
+      <text x="1087" y="392" fill="#38bdf8" font-size="10" font-family="monospace" text-anchor="middle">Scale max: $${gaugeScale.toLocaleString()} • 0 sorry</text>
     `;
 
     document.getElementById("v-emp").textContent = "$" + b.emp.toLocaleString();
     document.getElementById("v-bus").textContent = (b.bus < 0 ? "-$" : "$") + Math.abs(b.bus).toLocaleString();
+    document.getElementById("v-prop").textContent = "$" + (b.prop || 0).toLocaleString();
     document.getElementById("v-sube").textContent = "$" + b.sube.toLocaleString();
-    document.getElementById("v-sp").textContent = b.hasSp ? `$${b.spWi/1000}k / $${(b.spAni/1000).toFixed(1)}k` : "Single";
+    document.getElementById("v-sp").textContent = b.hasSp ? `$${(b.spWi/1000).toFixed(1)}k / $${(b.spAni/1000).toFixed(1)}k` : "Single";
     document.getElementById("v-prov").textContent = "2025 " + b.prov;
   }
 
@@ -1179,17 +1222,17 @@
         { key: "policyengine_basic", label: "PolicyEngine (No s.122.7(1.3))", color: "#f43f5e" }
       ],
       3100, "2025 Dual-Earner Couple (Spouse = $15,000): Multi-Oracle Disagreement Curve",
-      { x1: 15639, x2: 49392, label: "PolicyEngine Divergence Band (Omits $16,386 Secondary Earner Exemption)" }
+      { x1: 15639, x2: 49392, label: "PolicyEngine Divergence Band (Omits $15,000 Effective s.122.7(1.3) Exemption)" }
     );
     const c2 = buildChartSvg(
       DATA.sweeps.provincial_single_2025_comparison, "income",
       [
-        { key: "ON_Fed", label: "Ontario / Fed", color: "#38bdf8" },
-        { key: "AB", label: "Alberta", color: "#f59e0b" },
-        { key: "QC", label: "Quebec", color: "#a78bfa" },
-        { key: "NU", label: "Nunavut", color: "#22c55e" }
+        { key: "ON_Fed", label: "Ontario / Fed (5000-S6)", color: "#38bdf8" },
+        { key: "AB", label: "Alberta (5009-S6)", color: "#f59e0b" },
+        { key: "QC", label: "Quebec (5005-S6)", color: "#a78bfa" },
+        { key: "NU", label: "Nunavut (5014-S6)", color: "#22c55e" }
       ],
-      4000, "ITA s. 122.72(1) Provincial & Territorial CWB Reconfiguration Curves (2025)", null
+      4000, "ITA s. 122.71 Provincial & Territorial CWB Reconfiguration Curves (2025)", null
     );
 
     const thmRows = DATA.manifest.registeredFindings.map(t => {
@@ -1283,19 +1326,21 @@
   });
 
   const BP_PRESETS = {
-    loss:    { emp: 20000, bus: -25000, sube: 5000, spWi: 0,     spAni: 0,     prov: "ON", hasSp: false, spStu: false, dtc: false, pris: false },
-    swap1:   { emp: 15000, bus: 30000,  sube: 0,    spWi: 15000, spAni: 0,     prov: "ON", hasSp: true,  spStu: false, dtc: false, pris: false },
-    swap2:   { emp: 15000, bus: 0,      sube: 15000,spWi: 15000, spAni: 45000, prov: "ON", hasSp: true,  spStu: false, dtc: false, pris: false },
-    dtc0:    { emp: 0,     bus: 0,      sube: 0,    spWi: 22000, spAni: 22000, prov: "ON", hasSp: true,  spStu: false, dtc: true,  pris: false },
-    student: { emp: 18000, bus: 0,      sube: 0,    spWi: 60000, spAni: 60000, prov: "ON", hasSp: true,  spStu: true,  dtc: false, pris: false },
-    nunavut: { emp: 35000, bus: 0,      sube: 0,    spWi: 0,     spAni: 0,     prov: "NU", hasSp: false, spStu: false, dtc: false, pris: false }
+    loss:    { emp: 20000, bus: -25000, prop: 0,     sube: 5000,  spWi: 0,     spAni: 0,     prov: "ON", hasSp: false, spStu: false, dtc: false, pris: false },
+    swap1:   { emp: 15000, bus: 0,      prop: 30000, sube: 0,     spWi: 15000, spAni: 0,     prov: "ON", hasSp: true,  spStu: false, dtc: false, pris: false },
+    swap2:   { emp: 15000, bus: 0,      prop: 0,     sube: 15000, spWi: 15000, spAni: 45000, prov: "ON", hasSp: true,  spStu: false, dtc: false, pris: false },
+    dtc0:    { emp: 0,     bus: 0,      prop: 0,     sube: 0,     spWi: 22000, spAni: 22000, prov: "ON", hasSp: true,  spStu: false, dtc: true,  pris: false },
+    student: { emp: 18000, bus: 0,      prop: 0,     sube: 0,     spWi: 60000, spAni: 60000, prov: "ON", hasSp: true,  spStu: true,  dtc: false, pris: false },
+    nunavut: { emp: 35000, bus: 0,      prop: 0,     sube: 0,     spWi: 0,     spAni: 0,     prov: "NU", hasSp: false, spStu: false, dtc: false, pris: false }
   };
 
   function syncBpInputs() {
     const b = state.bp;
     document.getElementById("b-emp").value = b.emp;
     document.getElementById("b-bus").value = b.bus;
+    document.getElementById("b-prop").value = b.prop || 0;
     document.getElementById("b-sube").value = b.sube;
+    document.getElementById("b-spwi").value = b.spWi;
     document.getElementById("b-spani").value = b.spAni;
     document.getElementById("b-prov").value = b.prov;
     document.getElementById("b-has-sp").checked = b.hasSp;
@@ -1316,8 +1361,10 @@
 
   document.getElementById("b-emp").addEventListener("input", e => { state.bp.emp = +e.target.value; renderBlueprint(); });
   document.getElementById("b-bus").addEventListener("input", e => { state.bp.bus = +e.target.value; renderBlueprint(); });
+  document.getElementById("b-prop").addEventListener("input", e => { state.bp.prop = +e.target.value; renderBlueprint(); });
   document.getElementById("b-sube").addEventListener("input", e => { state.bp.sube = +e.target.value; renderBlueprint(); });
-  document.getElementById("b-spani").addEventListener("input", e => { state.bp.spAni = +e.target.value; state.bp.spWi = Math.min(25000, state.bp.spAni); state.bp.hasSp = true; syncBpInputs(); renderBlueprint(); });
+  document.getElementById("b-spwi").addEventListener("input", e => { state.bp.spWi = +e.target.value; state.bp.hasSp = true; syncBpInputs(); renderBlueprint(); });
+  document.getElementById("b-spani").addEventListener("input", e => { state.bp.spAni = +e.target.value; state.bp.hasSp = true; syncBpInputs(); renderBlueprint(); });
   document.getElementById("b-prov").addEventListener("change", e => { state.bp.prov = e.target.value; renderBlueprint(); });
   document.getElementById("b-has-sp").addEventListener("change", e => { state.bp.hasSp = e.target.checked; renderBlueprint(); });
   document.getElementById("b-sp-stu").addEventListener("change", e => { state.bp.spStu = e.target.checked; if (state.bp.spStu) state.bp.hasSp = true; syncBpInputs(); renderBlueprint(); });

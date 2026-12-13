@@ -134,7 +134,7 @@ def main : IO Unit := do
       "Worker ($18k) with full-time student spouse ($60k income, >13w, no child): spouse excluded as ineligible individual"
       params_2025_ON workerWithFtStudentSpouse2025,
     traceCaseJson "nunavut_35k_reconfiguration"
-      "Single worker at $35,000 in Nunavut under s. 122.72(1) reconfiguration ($2,913.05 vs $411.25 ON / $0 QC)"
+      "Single worker at $35,000 in Nunavut under s. 122.71 reconfiguration ($1,294.28 on Form 5014-S6 vs $411.25 ON / $0 QC)"
       params_2025_NU singleWorker35k
   ]
   let tracesJson := String.intercalate ",\n    " traces

@@ -22,8 +22,8 @@ then **formally proved to refine the statutory `ITA` `ℚ` semantics**:
    secondary earner worksheet (`Line 21 := min(Line 16_sec, min(Line 10_sec, $16,386))` subtracted
    from `Line 16_sec`), proves equivalence to `cwbBasicIR.evalCents` & `cwbDisabilityIR.evalCents`
    via `sub_min_self_eq_max_zero`, and composes with `FormulaIR.evalCents_close` to prove
-   **`≤ $0.01` (`1`-cent) worst-case drift against `ITA s. 122.7(2)–(3)` across all 18
-   `(TaxYear, Province)` snapshots**!
+   **`≤ $0.01` (`1`-cent) worst-case drift against `ITA s. 122.7(2)–(3)` for every `DatedParams`
+   schedule**!
 -/
 
 set_option linter.style.longLine false
@@ -116,16 +116,18 @@ def evalCraSchedule6StandaloneLinesCents (p : DatedParams)
   let line27_termA := min maxBasicCents line26_phaseIn
   let thrBasicCents := 100 * (if isFam then p.cwbPhaseOutFamilyDollars else p.cwbPhaseOutSingleDollars)
   let line28_excessAni := max 0 (line23_afni - thrBasicCents)
-  let line29_termB := roundHalfUpBps p.cwbPhaseOutRateBps line28_excessAni
+  let rateBasicOut := if isFam then p.cwbPhaseOutFamilyRateBps else p.cwbPhaseOutRateBps
+  let line29_termB := roundHalfUpBps rateBasicOut line28_excessAni
   let line30_basicCwb := max 0 (line27_termA - line29_termB)
   -- Part 3: Disability Supplement (Lines 31–42; uses Line 10 Col 1 individual working income!)
   let line33_excessIndivWi := max 0 (line10_col1 - 100 * p.cwbWorkFloorDisabilityDollars)
-  let line34_disPhaseIn := roundHalfUpBps p.cwbPhaseInRateBps line33_excessIndivWi
+  let line34_disPhaseIn := roundHalfUpBps p.cwbDisabilityPhaseInRateBps line33_excessIndivWi
   let line35_termC := min (100 * p.cwbMaxDisabilityDollars) line34_disPhaseIn
   let thrDisCents := 100 * (if isFam then p.cwbDisabilityPhaseOutFamilyDollars
                             else p.cwbDisabilityPhaseOutSingleDollars)
   let line38_disExcessAni := max 0 (line23_afni - thrDisCents)
-  let bpsDis := if hasEligSpouse && spDtc then p.cwbPhaseOutDualDisBps else p.cwbPhaseOutRateBps
+  let bpsDis :=
+    if hasEligSpouse && spDtc then p.cwbPhaseOutDualDisBps else p.cwbDisabilityPhaseOutRateBps
   let line40_termD := roundHalfUpBps bpsDis line38_disExcessAni
   let line42_disabilityCwb := max 0 (line35_termC - line40_termD)
   (line30_basicCwb, line42_disabilityCwb)

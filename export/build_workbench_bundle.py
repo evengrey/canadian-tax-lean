@@ -279,41 +279,48 @@ def build_typed_graph(
 
 
 GALAXY_CLUSTERS = [
-    {"id": 0, "name": "Core Charging & Net Income (s.1–4)", "color": "#38bdf8", "cx": 0, "cy": -40},
-    {"id": 1, "name": "Employment & Business (s.5–37)", "color": "#4ade80", "cx": -470, "cy": -250},
-    {"id": 2, "name": "Capital Gains & Dispositions (s.38–55)", "color": "#fbbf24", "cx": -560, "cy": 80},
-    {"id": 3, "name": "Subdiv. E Deductions & Attribution (s.56–79)", "color": "#a78bfa", "cx": -340, "cy": 330},
-    {"id": 4, "name": "Corporations, Partnerships & Trusts (s.80–109)", "color": "#60a5fa", "cx": 40, "cy": -370},
-    {"id": 5, "name": "Losses, Tax & CWB/CCB Credits (s.110–127.5)", "color": "#2dd4bf", "cx": 420, "cy": -190},
-    {"id": 6, "name": "Registered Plans & OAS (s.146/180/207)", "color": "#f472b6", "cx": 560, "cy": 140},
-    {"id": 7, "name": "Special Entities & Non-Residents (s.128–229)", "color": "#fb923c", "cx": 290, "cy": 370},
-    {"id": 8, "name": "GAAR & Enforcement (s.230–247)", "color": "#f43f5e", "cx": -20, "cy": 380},
-    {"id": 9, "name": "Global Definitions & s.257 Rules (s.248–262)", "color": "#eab308", "cx": 150, "cy": 100},
+    {"id": 0,  "name": "Core Charging & Net Income (Div. A & s.1–4)", "color": "#38bdf8", "cx": 0, "cy": -35},
+    {"id": 1,  "name": "Employment, Business & Property (s.5–37.3)", "color": "#4ade80", "cx": -475, "cy": -250},
+    {"id": 2,  "name": "Capital Gains & Dispositions (s.38–55)", "color": "#fbbf24", "cx": -575, "cy": 55},
+    {"id": 3,  "name": "Other Income, Subdiv. E & Rules (s.56–80.6)", "color": "#a78bfa", "cx": -380, "cy": 330},
+    {"id": 4,  "name": "Corporations, Partnerships & Trusts (s.81–109)", "color": "#60a5fa", "cx": -60, "cy": -375},
+    {"id": 5,  "name": "Losses, Tax & CWB/CCB (Div. C/E/E.1: s.110–127.55)", "color": "#2dd4bf", "cx": 380, "cy": -240},
+    {"id": 6,  "name": "Registered Plans & OAS (s.146–147.5, 180.2, 204–207.7)", "color": "#f472b6", "cx": 575, "cy": 40},
+    {"id": 7,  "name": "Non-Residents & Special Entities (s.115–116, 128–219)", "color": "#fb923c", "cx": 420, "cy": 330},
+    {"id": 8,  "name": "Returns, Assessments, Appeals & Admin (s.150–180, 220–244)", "color": "#818cf8", "cx": 85, "cy": 385},
+    {"id": 9,  "name": "GAAR & Transfer Pricing (Part XVI, s.245–247)", "color": "#f43f5e", "cx": -145, "cy": 215},
+    {"id": 10, "name": "Interpretation, FATCA/CRS & Schedules (s.248–295)", "color": "#eab308", "cx": 165, "cy": 75},
 ]
 
 
 def classify_ita_cluster(sec_str: str) -> int:
     m = re.match(r"^(\d+(?:\.\d+)?)", sec_str)
-    v = float(m.group(1)) if m else 260.0
+    if not m:
+        return 10  # Non-numeric Schedules
+    v = float(m.group(1))
     if v <= 4.9:
         return 0
     if v < 38:
         return 1
     if v < 56:
         return 2
-    if v < 80:
+    if v < 81:
         return 3
     if v < 110:
         return 4
+    if 115 <= v < 117:
+        return 7  # Division D: Non-resident taxable income in Canada
     if v < 128:
-        return 5
-    if (144 <= v < 149) or (180 <= v < 181) or (204 <= v < 208):
-        return 6
-    if v < 230:
-        return 7
+        return 5  # Divisions C, E, E.1 (s. 110–114.2, s. 117–127.55)
+    if (146 <= v < 148) or (180.15 <= v < 180.3) or (204 <= v < 208):
+        return 6  # Registered plans (RRSP/RESP/TFSA/RRIF/FHSA/RPP), Part I.2 OAS s. 180.2, Part XI.01
+    if (150 <= v < 181) or (220 <= v < 245):
+        return 8  # Divisions I–J (Returns, Assessments, Payment, Appeals) & Part XV Administration
+    if v < 220:
+        return 7  # Divisions F–H (Bankruptcy, Special Corps, s. 148 Insurance, s. 149 Exempts) & Parts II–XIV (s. 212+ Non-Resident Tax)
     if v < 248:
-        return 8
-    return 9
+        return 9  # Part XVI: GAAR (s. 245), Benefit Conferral (s. 246), Transfer Pricing (s. 247)
+    return 10     # Part XVII Interpretation (s. 248–262) & Parts XVIII–XX International Reporting (s. 263–295)
 
 
 def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
@@ -328,20 +335,25 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
     out_ref_map = {s["section"]: s.get("out_references", []) for s in ita_graph_json.get("sections", [])}
     tcc_map: dict[str, int] = {}
     for row in tcc_json.get("top_litigated_ita_sections_in_tcc", []):
-        sec_k = str(row.get("section", "")).replace("ITA s. ", "").strip()
-        tcc_map[sec_k] = int(row.get("decisions", row.get("count", 0)))
+        sec_k = str(row.get("ita_section", row.get("section", ""))).replace("ITA s. ", "").strip()
+        if sec_k:
+            tcc_map[sec_k] = int(row.get("tcc_cases_mentioning", row.get("decisions", row.get("count", 0))))
 
-    defect_map: dict[str, str] = {}
+    defect_map: dict[str, tuple[int, str]] = {}
     for d in reaudit.get("official_ita_lims_xml_defects", []):
-        dk = d.get("defect_type", d.get("kind", "paren_or_label"))
-        defect_map[str(d["section"])] = f"Official EN XML typo ({dk}): {d.get('excerpt', d.get('en_text', ''))[:90]}"
+        dk = d.get("defect_kind", d.get("defect_type", "xml_defect"))
+        exc = d.get("excerpt_en", d.get("raw_xml_value_en", ""))[:105]
+        lid = d.get("element_lims_id_en", d.get("section_lims_id_en", ""))
+        defect_map[str(d["section"])] = (1, f"Official EN XML {dk} (lims:id={lid}): {exc}")
     for r in reaudit.get("reaudited_items", []):
         if r.get("statute") == "ITA" and "CONFIRMED" in r.get("verdict", ""):
             sec_s = str(r.get("section", ""))
             if sec_s not in defect_map:
-                defect_map[sec_s] = f"{r['verdict']}: {r.get('target', '')}"
+                code = 2 if "REPEALED" in r["verdict"] else 1
+                defect_map[sec_s] = (code, f"{r['verdict']}: {r.get('target', '')}")
 
-    lean_v2 = {"3", "111", "117", "117.1", "122.7", "122.71", "122.72", "257"}
+    lean_v2_proved = {"3", "117.1", "122.7", "122.71", "257"}
+    lean_v2_l1_or_param = {"111", "117"}
     lean_v1 = {
         "2", "4", "5", "6", "8", "9", "12", "12.4", "13", "18", "20", "38", "39", "40",
         "54", "56", "60", "60.03", "69", "82", "110", "110.2", "118", "118.2", "118.3",
@@ -375,12 +387,11 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
                 "snipEn": "", "snipFr": "",
             })
 
-    # Place nodes deterministically on golden-angle spirals inside their cluster center, then relax repulsion!
-    by_cluster: dict[int, list[dict[str, Any]]] = {i: [] for i in range(10)}
+    num_clusters = len(GALAXY_CLUSTERS)
+    by_cluster: dict[int, list[dict[str, Any]]] = {i: [] for i in range(num_clusters)}
     g_nodes: list[dict[str, Any]] = []
     sec_to_idx: dict[str, int] = {}
 
-    # Sort sections so biggest hubs sit near the heart of each cluster
     sec_rows.sort(key=lambda r: -(in_deg_map.get(r["s"], 0) * 2 + tcc_map.get(r["s"], 0)))
 
     for r in sec_rows:
@@ -389,17 +400,15 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
         k = len(by_cluster[cid])
         by_cluster[cid].append(r)
         cl = GALAXY_CLUSTERS[cid]
-        angle = k * 2.39996323  # golden angle
-        rad = 18.0 * math.sqrt(k + 0.6)
+        angle = k * 2.39996323
+        rad = 17.5 * math.sqrt(k + 0.6)
         x = cl["cx"] + rad * math.cos(angle)
         y = cl["cy"] + rad * 0.82 * math.sin(angle)
         indeg = in_deg_map.get(sec, 0)
         tcc_cnt = tcc_map.get(sec, 0)
-        lean_lvl = 2 if sec in lean_v2 else (1 if sec in lean_v1 else 0)
-        def_note = defect_map.get(sec, "")
-        def_code = 3 if sec in ("117", "111") and def_note == "" else (1 if "typo" in def_note else (2 if def_note else 0))
-        if sec in ("117", "111"):
-            def_code = 3
+        lean_lvl = 3 if sec in lean_v2_proved else (2 if sec in lean_v2_l1_or_param else (1 if sec in lean_v1 else 0))
+        def_code, def_note = defect_map.get(sec, (0, ""))
+        amended_code = 1 if sec == "117" else (2 if sec == "111" else 0)
         node = {
             "id": len(g_nodes),
             "s": sec,
@@ -410,6 +419,7 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
             "tcc": tcc_cnt,
             "lean": lean_lvl,
             "defect": def_code,
+            "amended": amended_code,
             "defectNote": def_note,
             "tEn": r["tEn"],
             "tFr": r["tFr"],
@@ -455,7 +465,7 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
     # Fast 25-iteration collision & spring relaxation so zero circles overlap!
     n_cnt = len(g_nodes)
     radii = [
-        4.2 + min(15.0, math.log2(1 + nd["inDeg"] + nd["tcc"] * 0.4) * 2.1) + (2.2 if nd["lean"] == 2 else 0)
+        4.2 + min(15.0, math.log2(1 + nd["inDeg"] + nd["tcc"] * 0.4) * 2.1) + (2.2 if nd["lean"] >= 2 else 0)
         for nd in g_nodes
     ]
     for nd, rad_i in zip(g_nodes, radii):
