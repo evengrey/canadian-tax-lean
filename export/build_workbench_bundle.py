@@ -22,6 +22,7 @@ import re
 from typing import Any
 
 import duckdb
+import math
 
 REPO = Path(__file__).resolve().parents[1]
 ROOT = REPO.parent
@@ -277,6 +278,219 @@ def build_typed_graph(
     return nodes, edges
 
 
+GALAXY_CLUSTERS = [
+    {"id": 0, "name": "核心计税主干 (s.1–4 Core Charging & Net Income)", "color": "#38bdf8", "cx": 0, "cy": -40},
+    {"id": 1, "name": "雇佣与经营财产所得 (s.5–37 Employment & Business)", "color": "#4ade80", "cx": -470, "cy": -250},
+    {"id": 2, "name": "资本利得与处置 (s.38–55 Capital Gains)", "color": "#fbbf24", "cx": -560, "cy": 80},
+    {"id": 3, "name": "其他收入与Subdiv.E扣除 (s.56–79 Deductions & Attribution)", "color": "#a78bfa", "cx": -340, "cy": 330},
+    {"id": 4, "name": "公司重组、合伙与信托 (s.80–109 Corporate & Trusts)", "color": "#60a5fa", "cx": 40, "cy": -370},
+    {"id": 5, "name": "亏损结转、税率与CWB/CCB抵免 (s.110–127.5 Tax, Losses & CWB)", "color": "#2dd4bf", "cx": 420, "cy": -190},
+    {"id": 6, "name": "注册养老与免税账户 (s.146/207 RRSP·TFSA·FHSA·OAS)", "color": "#f472b6", "cx": 560, "cy": 140},
+    {"id": 7, "name": "特殊实体与跨境预提税 (s.128–145, 212–229 International)", "color": "#fb923c", "cx": 290, "cy": 370},
+    {"id": 8, "name": "征管执法与GAAR反避税 (s.230–247 GAAR & Enforcement)", "color": "#f43f5e", "cx": -20, "cy": 380},
+    {"id": 9, "name": "全局定义与公式法则 (s.248–262 Definitions & s.257)", "color": "#eab308", "cx": 150, "cy": 100},
+]
+
+
+def classify_ita_cluster(sec_str: str) -> int:
+    m = re.match(r"^(\d+(?:\.\d+)?)", sec_str)
+    v = float(m.group(1)) if m else 260.0
+    if v <= 4.9:
+        return 0
+    if v < 38:
+        return 1
+    if v < 56:
+        return 2
+    if v < 80:
+        return 3
+    if v < 110:
+        return 4
+    if v < 128:
+        return 5
+    if (144 <= v < 149) or (180 <= v < 181) or (204 <= v < 208):
+        return 6
+    if v < 230:
+        return 7
+    if v < 248:
+        return 8
+    return 9
+
+
+def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
+    """Builds a 762-section 2D force-clustered galaxy graph of the entire Canadian Income Tax Act."""
+    con = duckdb.connect()
+    clauses_pq = REPO / "ingest" / "out" / "clauses.parquet"
+    inbound_pq = REPO / "ingest" / "out" / "inbound_modifiers.parquet"
+    ita_graph_json = json.loads((REPO / "corpus" / "ita_sections_graph.json").read_text())
+    tcc_json = json.loads((REPO / "corpus" / "tcc_judicial_stats.json").read_text())
+
+    in_deg_map = {s["section"]: int(s.get("in_degree", 0)) for s in ita_graph_json.get("sections", [])}
+    out_ref_map = {s["section"]: s.get("out_references", []) for s in ita_graph_json.get("sections", [])}
+    tcc_map: dict[str, int] = {}
+    for row in tcc_json.get("top_litigated_ita_sections_in_tcc", []):
+        sec_k = str(row.get("section", "")).replace("ITA s. ", "").strip()
+        tcc_map[sec_k] = int(row.get("decisions", row.get("count", 0)))
+
+    defect_map: dict[str, str] = {}
+    for d in reaudit.get("official_ita_lims_xml_defects", []):
+        dk = d.get("defect_type", d.get("kind", "paren_or_label"))
+        defect_map[str(d["section"])] = f"Official EN XML typo ({dk}): {d.get('excerpt', d.get('en_text', ''))[:90]}"
+    for r in reaudit.get("reaudited_items", []):
+        if r.get("statute") == "ITA" and "CONFIRMED" in r.get("verdict", ""):
+            sec_s = str(r.get("section", ""))
+            if sec_s not in defect_map:
+                defect_map[sec_s] = f"{r['verdict']}: {r.get('target', '')}"
+
+    lean_v2 = {"3", "111", "117", "117.1", "122.7", "122.71", "122.72", "257"}
+    lean_v1 = {
+        "2", "4", "5", "6", "8", "9", "12", "12.4", "13", "18", "20", "38", "39", "40",
+        "54", "56", "60", "60.03", "69", "82", "110", "110.2", "118", "118.2", "118.3",
+        "118.6", "121", "122.6", "122.61", "127.5", "146", "146.01", "146.2", "146.3",
+        "146.6", "149", "180.2", "204.2", "207.01", "207.02", "245", "248", "250", "251",
+    }
+
+    sec_rows: list[dict[str, Any]] = []
+    if clauses_pq.exists():
+        q = con.execute(
+            f"""
+            SELECT section, part, division, marginal_en, marginal_fr, lims_id_en, lims_id_fr,
+                   substr(text_en, 1, 210) AS snip_en, substr(text_fr, 1, 210) AS snip_fr
+            FROM '{clauses_pq}'
+            WHERE kind = 'Section'
+            """
+        ).fetchall()
+        for sec, part, div, m_en, m_fr, lid_en, lid_fr, s_en, s_fr in q:
+            sec_rows.append({
+                "s": sec, "part": part or "", "div": div or "",
+                "tEn": m_en or f"ITA s. {sec}", "tFr": m_fr or "",
+                "lidEn": lid_en or "", "lidFr": lid_fr or "",
+                "snipEn": s_en or "", "snipFr": s_fr or "",
+            })
+    else:
+        for s in ita_graph_json.get("sections", []):
+            sec = s["section"]
+            sec_rows.append({
+                "s": sec, "part": "PART I", "div": "",
+                "tEn": f"ITA s. {sec}", "tFr": "", "lidEn": "", "lidFr": "",
+                "snipEn": "", "snipFr": "",
+            })
+
+    # Place nodes deterministically on golden-angle spirals inside their cluster center, then relax repulsion!
+    by_cluster: dict[int, list[dict[str, Any]]] = {i: [] for i in range(10)}
+    g_nodes: list[dict[str, Any]] = []
+    sec_to_idx: dict[str, int] = {}
+
+    # Sort sections so biggest hubs sit near the heart of each cluster
+    sec_rows.sort(key=lambda r: -(in_deg_map.get(r["s"], 0) * 2 + tcc_map.get(r["s"], 0)))
+
+    for r in sec_rows:
+        sec = r["s"]
+        cid = classify_ita_cluster(sec)
+        k = len(by_cluster[cid])
+        by_cluster[cid].append(r)
+        cl = GALAXY_CLUSTERS[cid]
+        angle = k * 2.39996323  # golden angle
+        rad = 18.0 * math.sqrt(k + 0.6)
+        x = cl["cx"] + rad * math.cos(angle)
+        y = cl["cy"] + rad * 0.82 * math.sin(angle)
+        indeg = in_deg_map.get(sec, 0)
+        tcc_cnt = tcc_map.get(sec, 0)
+        lean_lvl = 2 if sec in lean_v2 else (1 if sec in lean_v1 else 0)
+        def_note = defect_map.get(sec, "")
+        def_code = 3 if sec in ("117", "111") and def_note == "" else (1 if "typo" in def_note else (2 if def_note else 0))
+        if sec in ("117", "111"):
+            def_code = 3
+        node = {
+            "id": len(g_nodes),
+            "s": sec,
+            "c": cid,
+            "x": round(x, 1),
+            "y": round(y, 1),
+            "inDeg": indeg,
+            "tcc": tcc_cnt,
+            "lean": lean_lvl,
+            "defect": def_code,
+            "defectNote": def_note,
+            "tEn": r["tEn"],
+            "tFr": r["tFr"],
+            "part": r["part"],
+            "lidEn": r["lidEn"],
+            "snipEn": r["snipEn"],
+            "snipFr": r["snipFr"],
+        }
+        sec_to_idx[sec] = node["id"]
+        g_nodes.append(node)
+
+    # Collect typed cross-section edges: 3=notwithstanding, 2=subjectTo, 1=deeming, 0=forPurposesOf/ref
+    edge_best: dict[tuple[int, int], int] = {}
+    kind_rank = {"notwithstanding": 3, "subjectTo": 2, "deeming": 1, "forPurposesOf": 0}
+    if inbound_pq.exists():
+        rows_e = con.execute(
+            f"SELECT DISTINCT source_section, target_section, modifier_kind FROM '{inbound_pq}'"
+        ).fetchall()
+        for src_s, dst_s, mkind in rows_e:
+            u = sec_to_idx.get(str(src_s))
+            v = sec_to_idx.get(str(dst_s))
+            if u is not None and v is not None and u != v:
+                rk = kind_rank.get(mkind, 0)
+                if rk > edge_best.get((u, v), -1):
+                    edge_best[(u, v)] = rk
+
+    for src_s, targets in out_ref_map.items():
+        u = sec_to_idx.get(str(src_s))
+        if u is None:
+            continue
+        for dst_s in targets[:8]:
+            v = sec_to_idx.get(str(dst_s))
+            if v is not None and u != v and (u, v) not in edge_best:
+                edge_best[(u, v)] = 0
+
+    # Keep all override/deeming edges (types 3, 2, 1) + top hub citation edges up to 1,900 edges for crisp 60fps rendering
+    scored_edges = sorted(
+        edge_best.items(),
+        key=lambda kv: (kv[1], g_nodes[kv[0][0]]["lean"] + g_nodes[kv[0][1]]["lean"], g_nodes[kv[0][1]]["inDeg"]),
+        reverse=True,
+    )[:1900]
+
+    # Fast 25-iteration collision & spring relaxation so zero circles overlap!
+    n_cnt = len(g_nodes)
+    radii = [
+        4.2 + min(15.0, math.log2(1 + nd["inDeg"] + nd["tcc"] * 0.4) * 2.1) + (2.2 if nd["lean"] == 2 else 0)
+        for nd in g_nodes
+    ]
+    for nd, rad_i in zip(g_nodes, radii):
+        nd["r"] = round(rad_i, 1)
+
+    for _ in range(28):
+        for i in range(n_cnt):
+            xi, yi, ri = g_nodes[i]["x"], g_nodes[i]["y"], radii[i]
+            for j in range(i + 1, n_cnt):
+                dx = g_nodes[j]["x"] - xi
+                dy = g_nodes[j]["y"] - yi
+                min_d = ri + radii[j] + 4.5
+                if abs(dx) < min_d and abs(dy) < min_d:
+                    d2 = dx * dx + dy * dy
+                    if d2 < min_d * min_d:
+                        d = math.sqrt(d2) or 0.1
+                        push = (min_d - d) * 0.48 / d
+                        g_nodes[i]["x"] -= dx * push
+                        g_nodes[i]["y"] -= dy * push
+                        g_nodes[j]["x"] += dx * push
+                        g_nodes[j]["y"] += dy * push
+        # Gentle pull back toward cluster center
+        for i, nd in enumerate(g_nodes):
+            cl = GALAXY_CLUSTERS[nd["c"]]
+            nd["x"] = round(nd["x"] + (cl["cx"] - nd["x"]) * 0.04, 1)
+            nd["y"] = round(nd["y"] + (cl["cy"] - nd["y"]) * 0.04, 1)
+
+    g_edges = [[u, v, t] for (u, v), t in scored_edges]
+    return {
+        "clusters": GALAXY_CLUSTERS,
+        "nodes": g_nodes,
+        "edges": g_edges,
+    }
+
+
 def main() -> None:
     EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -303,6 +517,7 @@ def main() -> None:
     tcc_cases = query_tcc_cases_for_pilot()
 
     nodes, edges = build_typed_graph(manifest, pilot_clauses, context_packets)
+    galaxy = build_full_ita_galaxy(reaudit)
 
     # Export typed Parquet tables for DuckDB / DuckDB-WASM / programmatic SQL audits
     con = duckdb.connect()
@@ -356,6 +571,7 @@ def main() -> None:
         "paramsCwb": params_cwb,
         "params117": params_117,
         "graph": {"nodes": nodes, "edges": edges},
+        "galaxy": galaxy,
     }
 
     bundle_js = "window.CANTAX_ATLAS_DATA = " + json.dumps(bundle, ensure_ascii=False, indent=2) + ";\n"

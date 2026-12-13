@@ -16035,5 +16035,24061 @@ window.CANTAX_ATLAS_DATA = {
         "edgeType": "modifies_forPurposesOf"
       }
     ]
+  },
+  "galaxy": {
+    "clusters": [
+      {
+        "id": 0,
+        "name": "核心计税主干 (s.1–4 Core Charging & Net Income)",
+        "color": "#38bdf8",
+        "cx": 0,
+        "cy": -40
+      },
+      {
+        "id": 1,
+        "name": "雇佣与经营财产所得 (s.5–37 Employment & Business)",
+        "color": "#4ade80",
+        "cx": -470,
+        "cy": -250
+      },
+      {
+        "id": 2,
+        "name": "资本利得与处置 (s.38–55 Capital Gains)",
+        "color": "#fbbf24",
+        "cx": -560,
+        "cy": 80
+      },
+      {
+        "id": 3,
+        "name": "其他收入与Subdiv.E扣除 (s.56–79 Deductions & Attribution)",
+        "color": "#a78bfa",
+        "cx": -340,
+        "cy": 330
+      },
+      {
+        "id": 4,
+        "name": "公司重组、合伙与信托 (s.80–109 Corporate & Trusts)",
+        "color": "#60a5fa",
+        "cx": 40,
+        "cy": -370
+      },
+      {
+        "id": 5,
+        "name": "亏损结转、税率与CWB/CCB抵免 (s.110–127.5 Tax, Losses & CWB)",
+        "color": "#2dd4bf",
+        "cx": 420,
+        "cy": -190
+      },
+      {
+        "id": 6,
+        "name": "注册养老与免税账户 (s.146/207 RRSP·TFSA·FHSA·OAS)",
+        "color": "#f472b6",
+        "cx": 560,
+        "cy": 140
+      },
+      {
+        "id": 7,
+        "name": "特殊实体与跨境预提税 (s.128–145, 212–229 International)",
+        "color": "#fb923c",
+        "cx": 290,
+        "cy": 370
+      },
+      {
+        "id": 8,
+        "name": "征管执法与GAAR反避税 (s.230–247 GAAR & Enforcement)",
+        "color": "#f43f5e",
+        "cx": -20,
+        "cy": 380
+      },
+      {
+        "id": 9,
+        "name": "全局定义与公式法则 (s.248–262 Definitions & s.257)",
+        "color": "#eab308",
+        "cx": 150,
+        "cy": 100
+      }
+    ],
+    "nodes": [
+      {
+        "id": 0,
+        "s": "152",
+        "c": 7,
+        "x": 303.9,
+        "y": 300.0,
+        "inDeg": 85,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Assessment",
+        "tFr": "Cotisation",
+        "part": "PART I — Income Tax",
+        "lidEn": "308993",
+        "snipEn": "152(1)The Minister shall, with all due dispatch, examine a taxpayer’s return of income for a taxation year, assess the tax for the year, the interest and penalties, if any, payable and determine(a)the amount of",
+        "snipFr": "152(1)Le ministre, avec diligence, examine la déclaration de revenu d’un contribuable pour une année d’imposition, fixe l’impôt pour l’année, ainsi que les intérêts et les pénalités éventuels payables et déterm",
+        "r": 17.7
+      },
+      {
+        "id": 1,
+        "s": "20",
+        "c": 1,
+        "x": -456.6,
+        "y": -256.2,
+        "inDeg": 78,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deductions permitted in computing income from business or property",
+        "tFr": "Déductions admises dans le calcul du revenu tiré d’une entreprise ou d’un bien",
+        "part": "PART I — Income Tax",
+        "lidEn": "282777",
+        "snipEn": "20(1)Notwithstanding paragraphs 18(1)(a), 18(1)(b) and 18(1)(h), in computing a taxpayer’s income for a taxation year from a business or property, there may be deducted such of the following amounts as are whol",
+        "snipFr": "20(1)Malgré les alinéas 18(1)a), b) et h), sont déductibles dans le calcul du revenu tiré par un contribuable d’une entreprise ou d’un bien pour une année d’imposition celles des sommes suivantes qui se rapport",
+        "r": 17.4
+      },
+      {
+        "id": 2,
+        "s": "104",
+        "c": 4,
+        "x": 47.5,
+        "y": -368.3,
+        "inDeg": 68,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reference to trust or estate",
+        "tFr": "Fiducie ou succession",
+        "part": "PART I — Income Tax",
+        "lidEn": "295289",
+        "snipEn": "104(1)In this Act, a reference to a trust or estate (in this Subdivision referred to as a “trust”) shall, unless the context otherwise requires, be read to include a reference to the trustee, executor, administ",
+        "snipFr": "104(1)Dans la présente loi, la mention d’une fiducie ou d’une succession (appelées « fiducie » à la présente sous-section) vaut également mention, sauf indication contraire du contexte, du fiduciaire, de l’exéc",
+        "r": 17.0
+      },
+      {
+        "id": 3,
+        "s": "150",
+        "c": 7,
+        "x": 236.1,
+        "y": 406.1,
+        "inDeg": 68,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Filing returns of income — general rule",
+        "tFr": "Déclarations — règle générale",
+        "part": "PART I — Income Tax",
+        "lidEn": "308903",
+        "snipEn": "150(1)Subject to subsection (1.1), a return of income that is in prescribed form and that contains prescribed information shall be filed with the Minister, without notice or demand for the return, for each taxa",
+        "snipFr": "150(1)Sous réserve du paragraphe (1.1), une déclaration de revenu sur le formulaire prescrit et contenant les renseignements prescrits doit être présentée au ministre, sans avis ni mise en demeure, pour chaque ",
+        "r": 17.0
+      },
+      {
+        "id": 4,
+        "s": "248",
+        "c": 9,
+        "x": 160.4,
+        "y": 92.9,
+        "inDeg": 68,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "317485",
+        "snipEn": "248(1)In this Act,absorbed capacity has the same meaning as in subsection 18.2(1); (capacité absorbée)active business, in relation to any business carried on by a taxpayer resident in Canada, means any business",
+        "snipFr": "248(1)Les définitions qui suivent s’appliquent à la présente loi.abri fiscal S’entend au sens du paragraphe 237.1(1). (tax shelter)accord de séparation Est comprise parmi les accords de séparation la convention",
+        "r": 17.0
+      },
+      {
+        "id": 5,
+        "s": "12",
+        "c": 1,
+        "x": -486.0,
+        "y": -230.8,
+        "inDeg": 60,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income inclusions",
+        "tFr": "Sommes à inclure dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "280536",
+        "snipEn": "12(1)There shall be included in computing the income of a taxpayer for a taxation year as income from a business or property such of the following amounts as are applicable(a)any amount received by the taxpayer",
+        "snipFr": "12(1)Sont à inclure dans le calcul du revenu tiré par un contribuable d’une entreprise ou d’un bien, au cours d’une année d’imposition, celles des sommes suivantes qui sont applicables :a)les sommes reçues au c",
+        "r": 16.7
+      },
+      {
+        "id": 6,
+        "s": "13",
+        "c": 1,
+        "x": -474.8,
+        "y": -280.4,
+        "inDeg": 56,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Recaptured depreciation",
+        "tFr": "Récupération de l’amortissement",
+        "part": "PART I — Income Tax",
+        "lidEn": "280876",
+        "snipEn": "13(1)If, at the end of a taxation year, the total of the amounts determined for E to K in the definition undepreciated capital cost in subsection (21) in respect of a taxpayer’s depreciable property of a partic",
+        "snipFr": "13(1)Tout contribuable doit inclure, dans le calcul de son revenu pour une année d’imposition, l’excédent à la fin de l’année du total des valeurs des éléments E à K de la formule figurant à la définition de fr",
+        "r": 16.4
+      },
+      {
+        "id": 7,
+        "s": "70",
+        "c": 3,
+        "x": -332.5,
+        "y": 324.4,
+        "inDeg": 56,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Death of a taxpayer",
+        "tFr": "Décès du contribuable",
+        "part": "PART I — Income Tax",
+        "lidEn": "289002",
+        "snipEn": "70(1)In computing the income of a taxpayer for the taxation year in which the taxpayer died,(a)an amount of interest, rent, royalty, annuity (other than an amount with respect to an interest in an annuity contr",
+        "snipFr": "70(1)Dans le calcul du revenu d’un contribuable pour l’année d’imposition au cours de laquelle il est décédé, les règles suivantes s’appliquent :a)une somme représentant des intérêts, loyers, redevances, rentes",
+        "r": 16.4
+      },
+      {
+        "id": 8,
+        "s": "149",
+        "c": 7,
+        "x": 281.0,
+        "y": 314.3,
+        "inDeg": 53,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Miscellaneous exemptions",
+        "tFr": "Exemptions diverses",
+        "part": "PART I — Income Tax",
+        "lidEn": "308267",
+        "snipEn": "149(1)No tax is payable under this Part on the taxable income of a person for a period when that person was(a)an officer or servant of the government of a country other than Canada whose duties require that per",
+        "snipFr": "149(1)Aucun impôt n’est payable en vertu de la présente partie, sur le revenu imposable d’une personne, pour la période où cette personne était :a)un agent ou fonctionnaire du gouvernement d’un pays étranger ob",
+        "r": 16.3
+      },
+      {
+        "id": 9,
+        "s": "53",
+        "c": 2,
+        "x": -556.3,
+        "y": 78.8,
+        "inDeg": 52,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Adjustments to cost base",
+        "tFr": "Rajustements du prix de base",
+        "part": "PART I — Income Tax",
+        "lidEn": "285367",
+        "snipEn": "53(1)In computing the adjusted cost base to a taxpayer of property at any time, there shall be added to the cost to the taxpayer of the property such of the following amounts in respect of the property as are a",
+        "snipFr": "53(1)Un contribuable doit, dans le calcul du prix de base rajusté, pour lui, d’un bien à un moment donné, ajouter au coût, pour lui, de ce bien les montants suivants qui s’y rapportent :a)toute somme réputée, e",
+        "r": 16.2
+      },
+      {
+        "id": 10,
+        "s": "56",
+        "c": 3,
+        "x": -351.2,
+        "y": 346.3,
+        "inDeg": 51,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Amounts to be included in income for year",
+        "tFr": "Sommes à inclure dans le revenu de l’année",
+        "part": "PART I — Income Tax",
+        "lidEn": "286073",
+        "snipEn": "56(1)Without restricting the generality of section 3, there shall be included in computing the income of a taxpayer for a taxation year,(a)any amount received by the taxpayer in the year as, on account or in li",
+        "snipFr": "56(1)Sans préjudice de la portée générale de l’article 3, sont à inclure dans le calcul du revenu d’un contribuable pour une année d’imposition :a)toute somme reçue par le contribuable au cours de l’année au ti",
+        "r": 16.2
+      },
+      {
+        "id": 11,
+        "s": "111",
+        "c": 5,
+        "x": 376.7,
+        "y": -202.8,
+        "inDeg": 49,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 3,
+        "defectNote": "",
+        "tEn": "Losses deductible",
+        "tFr": "Pertes déductibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "296874",
+        "snipEn": "111(1)For the purpose of computing the taxable income of a taxpayer for a taxation year, there may be deducted such portion as the taxpayer may claim of the taxpayer’s(a)non-capital losses for the 20 taxation y",
+        "snipFr": "111(1)Pour le calcul du revenu imposable d’un contribuable pour une année d’imposition, peuvent être déduites les sommes appropriées suivantes :a)ses pertes autres que des pertes en capital subies au cours des ",
+        "r": 18.3
+      },
+      {
+        "id": 12,
+        "s": "87",
+        "c": 4,
+        "x": 33.4,
+        "y": -355.7,
+        "inDeg": 45,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amalgamations",
+        "tFr": "Fusions",
+        "part": "PART I — Income Tax",
+        "lidEn": "291333",
+        "snipEn": "87(1)In this section, an amalgamation means a merger of two or more corporations each of which was, immediately before the merger, a taxable Canadian corporation (each of which corporations is referred to in th",
+        "snipFr": "87(1)Au présent article, fusion s’entend de l’unification de plusieurs sociétés dont chacune était, immédiatement avant l’unification, une société canadienne imposable (chacune de ces sociétés étant appelée une",
+        "r": 15.8
+      },
+      {
+        "id": 13,
+        "s": "88",
+        "c": 4,
+        "x": 39.1,
+        "y": -392.3,
+        "inDeg": 42,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Winding-up",
+        "tFr": "Liquidation",
+        "part": "PART I — Income Tax",
+        "lidEn": "291818",
+        "snipEn": "88(1)Where a taxable Canadian corporation (in this subsection referred to as the “subsidiary”) has been wound up after May 6, 1974 and not less than 90% of the issued shares of each class of the capital stock o",
+        "snipFr": "88(1)Lorsqu’une société canadienne imposable (appelée « filiale » au présent paragraphe) a été liquidée après le 6 mai 1974, qu’au moins 90 % des actions émises de chaque catégorie de son capital-actions appart",
+        "r": 15.6
+      },
+      {
+        "id": 14,
+        "s": "146",
+        "c": 6,
+        "x": 562.6,
+        "y": 133.5,
+        "inDeg": 42,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305633",
+        "snipEn": "146(1)In this section,annuitant means(a)until such time after maturity of the plan as an individual’s spouse or common-law partner becomes entitled, as a consequence of the individual’s death, to receive benefi",
+        "snipFr": "146(1)Les définitions qui suivent s’appliquent au présent article.déductions inutilisées au titre des REER Les déductions inutilisées au titre des régimes enregistrés d’épargne-retraite d’un contribuable à la f",
+        "r": 15.6
+      },
+      {
+        "id": 15,
+        "s": "66",
+        "c": 3,
+        "x": -341.7,
+        "y": 305.7,
+        "inDeg": 40,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Exploration and development expenses of principal-business corporations",
+        "tFr": "Frais d’exploration et d’aménagement d’une société exploitant une entreprise principale",
+        "part": "PART I — Income Tax",
+        "lidEn": "287443",
+        "snipEn": "66(1)A principal-business corporation may deduct, in computing its income for a taxation year, the lesser of(a)the total of such of its Canadian exploration and development expenses as were incurred by it befor",
+        "snipFr": "66(1)Une société exploitant une entreprise principale peut déduire, dans le calcul de son revenu pour une année d’imposition, le moins élevé des montants suivants :a)le total des frais d’exploration et d’aménag",
+        "r": 15.5
+      },
+      {
+        "id": 16,
+        "s": "60",
+        "c": 3,
+        "x": -328.8,
+        "y": 345.0,
+        "inDeg": 39,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Other deductions",
+        "tFr": "Autres déductions",
+        "part": "PART I — Income Tax",
+        "lidEn": "286572",
+        "snipEn": "60There may be deducted in computing a taxpayer’s income for a taxation year such of the following amounts as are applicable(a)the capital element of each annuity payment included by virtue of paragraph 56(1)(d",
+        "snipFr": "60Peuvent être déduites dans le calcul du revenu d’un contribuable pour une année d’imposition les sommes suivantes qui sont appropriées :a)la partie représentant le capital de chaque versement de rente inclus,",
+        "r": 15.4
+      },
+      {
+        "id": 17,
+        "s": "128.1",
+        "c": 7,
+        "x": 330.7,
+        "y": 384.4,
+        "inDeg": 39,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Immigration",
+        "tFr": "Immigration",
+        "part": "PART I — Income Tax",
+        "lidEn": "302100",
+        "snipEn": "128.1(1)For the purposes of this Act, where at a particular time a taxpayer becomes resident in Canada,(a)where the taxpayer is a corporation or a trust,(i)the taxpayer’s taxation year that would otherwise incl",
+        "snipFr": "128.1(1)Pour l’application de la présente loi, les règles suivantes s’appliquent au contribuable qui commence à résider au Canada à un moment donné :a)lorsque le contribuable est une société ou une fiducie, les",
+        "r": 15.4
+      },
+      {
+        "id": 18,
+        "s": "112",
+        "c": 5,
+        "x": 399.8,
+        "y": -181.2,
+        "inDeg": 38,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction of taxable dividends received by corporation resident in Canada",
+        "tFr": "Déduction des dividendes imposables reçus par une société résidant au Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "297106",
+        "snipEn": "112(1)Where a corporation in a taxation year has received a taxable dividend from(a)a taxable Canadian corporation, or(b)a corporation resident in Canada (other than a non-resident-owned investment corporation ",
+        "snipFr": "112(1)Lorsqu’une société a reçu, au cours d’une année d’imposition, un dividende imposable :a)soit d’une société canadienne imposable;b)soit d’une société résidant au Canada (autre qu’une société de placement a",
+        "r": 15.3
+      },
+      {
+        "id": 19,
+        "s": "127",
+        "c": 5,
+        "x": 418.2,
+        "y": -243.7,
+        "inDeg": 38,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Logging tax deduction",
+        "tFr": "Déduction relative à l’impôt sur les opérations forestières",
+        "part": "PART I — Income Tax",
+        "lidEn": "300780",
+        "snipEn": "127(1)There may be deducted from the tax otherwise payable by a taxpayer under this Part for a taxation year an amount equal to the lesser of(a)2/3 of any logging tax paid by the taxpayer to the government of a",
+        "snipFr": "127(1)Il peut être déduit de l’impôt payable par ailleurs par un contribuable en vertu de la présente partie pour une année d’imposition une somme égale au moins élevé des montants suivants :a)les 2/3 de tout i",
+        "r": 15.3
+      },
+      {
+        "id": 20,
+        "s": "251",
+        "c": 9,
+        "x": 143.3,
+        "y": 112.9,
+        "inDeg": 38,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Arm’s length",
+        "tFr": "Lien de dépendance",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319022",
+        "snipEn": "251(1)For the purposes of this Act,(a)related persons shall be deemed not to deal with each other at arm’s length;(b)a taxpayer and a personal trust (other than a trust described in any of paragraphs (a) to (e.",
+        "snipFr": "251(1)Pour l’application de la présente loi :a)des personnes liées sont réputées avoir entre elles un lien de dépendance;b)un contribuable et une fiducie personnelle (sauf une fiducie visée à l’un des alinéas a",
+        "r": 15.3
+      },
+      {
+        "id": 21,
+        "s": "18",
+        "c": 1,
+        "x": -465.0,
+        "y": -230.5,
+        "inDeg": 36,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "General limitations",
+        "tFr": "Exceptions d’ordre général",
+        "part": "PART I — Income Tax",
+        "lidEn": "281929",
+        "snipEn": "18(1)In computing the income of a taxpayer from a business or property no deduction shall be made in respect of(a)an outlay or expense except to the extent that it was made or incurred by the taxpayer for the p",
+        "snipFr": "18(1)Dans le calcul du revenu du contribuable tiré d’une entreprise ou d’un bien, les éléments suivants ne sont pas déductibles :a)les dépenses, sauf dans la mesure où elles ont été engagées ou effectuées par l",
+        "r": 15.1
+      },
+      {
+        "id": 22,
+        "s": "40",
+        "c": 2,
+        "x": -576.7,
+        "y": 93.6,
+        "inDeg": 36,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General rules",
+        "tFr": "Règles générales",
+        "part": "PART I — Income Tax",
+        "lidEn": "284497",
+        "snipEn": "40(1)Except as otherwise expressly provided in this Part(a)a taxpayer’s gain for a taxation year from the disposition of any property is the amount, if any, by which(i)if the property was disposed of in the yea",
+        "snipFr": "40(1)Sauf indication contraire expresse de la présente partie :a)le gain d’un contribuable tiré, pour une année d’imposition, de la disposition d’un bien est l’excédent éventuel :(i)en cas de disposition du bie",
+        "r": 15.1
+      },
+      {
+        "id": 23,
+        "s": "161",
+        "c": 7,
+        "x": 321.0,
+        "y": 440.8,
+        "inDeg": 36,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General",
+        "tFr": "Disposition générale",
+        "part": "PART I — Income Tax",
+        "lidEn": "309637",
+        "snipEn": "161(1)Where at any time after a taxpayer’s balance-due day for a taxation year(a)the total of the taxpayer’s taxes payable under this Part and Parts I.3, VI, VI.1 and VI.2 (determined in accordance with subsect",
+        "snipFr": "161(1)Dans le cas où le total visé à l’alinéa a) excède le total visé à l’alinéa b) à un moment postérieur à la date d’exigibilité du solde qui est applicable à un contribuable pour une année d’imposition, le c",
+        "r": 15.1
+      },
+      {
+        "id": 24,
+        "s": "162",
+        "c": 7,
+        "x": 238.3,
+        "y": 327.0,
+        "inDeg": 36,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Failure to file return of income",
+        "tFr": "Défaut de déclaration de revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "309808",
+        "snipEn": "162(1)Every person who fails to file a return of income for a taxation year as and when required by subsection 150(1) is liable to a penalty equal to the total of(a)an amount equal to 5% of the person’s tax pay",
+        "snipFr": "162(1)Toute personne qui ne produit pas de déclaration de revenu pour une année d’imposition selon les modalités et dans le délai prévus au paragraphe 150(1) est passible d’une pénalité égale au total des monta",
+        "r": 15.1
+      },
+      {
+        "id": 25,
+        "s": "3",
+        "c": 0,
+        "x": 19.7,
+        "y": -45.7,
+        "inDeg": 34,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Income for taxation year",
+        "tFr": "Revenu pour l’année d’imposition",
+        "part": "PART I — Income Tax",
+        "lidEn": "279749",
+        "snipEn": "3The income of a taxpayer for a taxation year for the purposes of this Part is the taxpayer’s income for the year determined by the following rules:(a)determine the total of all amounts each of which is the tax",
+        "snipFr": "3Pour déterminer le revenu d’un contribuable pour une année d’imposition, pour l’application de la présente partie, les calculs suivants sont à effectuer :a)le calcul du total des sommes qui constituent chacune",
+        "r": 17.2
+      },
+      {
+        "id": 26,
+        "s": "96",
+        "c": 4,
+        "x": 52.9,
+        "y": -348.7,
+        "inDeg": 34,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General Rules",
+        "tFr": "Règles générales",
+        "part": "PART I — Income Tax",
+        "lidEn": "294866",
+        "snipEn": "96(1)Where a taxpayer is a member of a partnership, the taxpayer’s income, non-capital loss, net capital loss, restricted farm loss and farm loss, if any, for a taxation year, or the taxpayer’s taxable income e",
+        "snipFr": "96(1)Lorsqu’un contribuable est un associé d’une société de personnes, son revenu, le montant de sa perte autre qu’une perte en capital, de sa perte en capital nette, de sa perte agricole restreinte et de sa pe",
+        "r": 15.0
+      },
+      {
+        "id": 27,
+        "s": "126",
+        "c": 5,
+        "x": 412.4,
+        "y": -129.0,
+        "inDeg": 34,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Foreign tax deduction",
+        "tFr": "Déduction pour impôt étranger",
+        "part": "PART I — Income Tax",
+        "lidEn": "300490",
+        "snipEn": "126(1)A taxpayer who was resident in Canada at any time in a taxation year may deduct from the tax for the year otherwise payable under this Part by the taxpayer an amount equal to(a)such part of any non-busine",
+        "snipFr": "126(1)Le contribuable qui résidait au Canada à un moment donné d’une année d’imposition peut déduire de l’impôt payable par ailleurs par lui pour l’année en vertu de la présente partie une somme égale à :a)la p",
+        "r": 15.0
+      },
+      {
+        "id": 28,
+        "s": "2",
+        "c": 0,
+        "x": -14.3,
+        "y": -32.4,
+        "inDeg": 33,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable by persons resident in Canada",
+        "tFr": "Impôt payable par les personnes résidant au Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "279734",
+        "snipEn": "2(1)An income tax shall be paid, as required by this Act, on the taxable income for each taxation year of every person resident in Canada at any time in the year.(2)The taxable income of a taxpayer for a taxati",
+        "snipFr": "2(1)Un impôt sur le revenu doit être payé, ainsi qu’il est prévu par la présente loi, pour chaque année d’imposition, sur le revenu imposable de toute personne résidant au Canada à un moment donné au cours de l",
+        "r": 14.9
+      },
+      {
+        "id": 29,
+        "s": "84",
+        "c": 4,
+        "x": 23.8,
+        "y": -373.2,
+        "inDeg": 33,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed dividend",
+        "tFr": "Dividende réputé versé et reçu",
+        "part": "PART I — Income Tax",
+        "lidEn": "290772",
+        "snipEn": "84(1)Where a corporation resident in Canada has at any time after 1971 increased the paid-up capital in respect of the shares of any particular class of its capital stock, otherwise than by(a)payment of a stock",
+        "snipFr": "84(1)Lorsqu’une société résidant au Canada a, à un moment donné après 1971, augmenté le capital versé relatif aux actions de toute catégorie particulière d’actions de son capital-actions, autrement que :a)par l",
+        "r": 14.9
+      },
+      {
+        "id": 30,
+        "s": "95",
+        "c": 4,
+        "x": 55.0,
+        "y": -388.9,
+        "inDeg": 33,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions for this Subdivision",
+        "tFr": "Définitions applicables à la présente sous-section",
+        "part": "PART I — Income Tax",
+        "lidEn": "293894",
+        "snipEn": "95(1)In this Subdivision,active business of a foreign affiliate of a taxpayer means any business carried on by the foreign affiliate other than(a)an investment business carried on by the foreign affiliate,(b)a ",
+        "snipFr": "95(1)Les définitions qui suivent s’appliquent à la présente sous-section.acheteur déterminé Est un acheteur déterminé à un moment donné relativement à un contribuable résidant au Canada l’entité qui est, à ce m",
+        "r": 14.9
+      },
+      {
+        "id": 31,
+        "s": "80",
+        "c": 4,
+        "x": 33.9,
+        "y": -331.0,
+        "inDeg": 32,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "289828",
+        "snipEn": "80(1)In this section,commercial debt obligation issued by a debtor means a debt obligation issued by the debtor(a)where interest was paid or payable by the debtor in respect of it pursuant to a legal obligation",
+        "snipFr": "80(1)Les définitions qui suivent s’appliquent au présent article.action privilégiée de renflouement À un moment donné, action émise par une société après le 21 février 1994 (sauf une action émise en conformité ",
+        "r": 14.8
+      },
+      {
+        "id": 32,
+        "s": "110.6",
+        "c": 5,
+        "x": 432.9,
+        "y": -179.6,
+        "inDeg": 32,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "296460",
+        "snipEn": "110.6(1)For the purposes of this section,annual gains limit of an individual for a taxation year means the amount determined by the formulaA - BwhereAis the lesser of(a)the amount determined in respect of the i",
+        "snipFr": "110.6(1)Les définitions qui suivent s’appliquent au présent article.action admissible de petite entreprise S’agissant d’une action admissible de petite entreprise d’un particulier (à l’exception d’une fiducie q",
+        "r": 14.8
+      },
+      {
+        "id": 33,
+        "s": "6",
+        "c": 1,
+        "x": -478.2,
+        "y": -246.3,
+        "inDeg": 31,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amounts to be included as income from office or employment",
+        "tFr": "Éléments à inclure à titre de revenu tiré d’une charge ou d’un emploi",
+        "part": "PART I — Income Tax",
+        "lidEn": "279789",
+        "snipEn": "6(1)There shall be included in computing the income of a taxpayer for a taxation year as income from an office or employment such of the following amounts as are applicable(a)the value of board, lodging and oth",
+        "snipFr": "6(1)Sont à inclure dans le calcul du revenu d’un contribuable tiré, pour une année d’imposition, d’une charge ou d’un emploi, ceux des éléments suivants qui sont applicables :a)la valeur de la pension, du logem",
+        "r": 14.7
+      },
+      {
+        "id": 34,
+        "s": "110",
+        "c": 5,
+        "x": 435.8,
+        "y": -220.9,
+        "inDeg": 31,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "296175",
+        "snipEn": "110(0.1)The following definitions apply in this section.consolidated financial statements has the same meaning as in subsection 233.8(1). (états financiers consolidés)specified person, at any time, means a qual",
+        "snipFr": "110(0.1)Les définitions qui suivent s’appliquent au présent article.année de dévolution Relativement à un titre à acquérir en vertu d’une convention, correspond à :a)si la convention prévoit l’année civile dura",
+        "r": 14.7
+      },
+      {
+        "id": 35,
+        "s": "118",
+        "c": 5,
+        "x": 420.0,
+        "y": -147.8,
+        "inDeg": 30,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Personal credits",
+        "tFr": "Crédits d’impôt personnels",
+        "part": "PART I — Income Tax",
+        "lidEn": "297783",
+        "snipEn": "118(1)For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted an amount determined by the formulaA × BwhereAis the appropriate percentage for the",
+        "snipFr": "118(1)Le produit de la multiplication du total des montants visés aux alinéas a) à e) par le taux de base pour l’année est déductible dans le calcul de l’impôt payable par un particulier en vertu de la présente",
+        "r": 14.6
+      },
+      {
+        "id": 36,
+        "s": "138",
+        "c": 7,
+        "x": 278.1,
+        "y": 431.0,
+        "inDeg": 30,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Insurance corporations",
+        "tFr": "Compagnies d’assurance",
+        "part": "PART I — Income Tax",
+        "lidEn": "303769",
+        "snipEn": "138(1)It is hereby declared that a corporation, whether or not it is a mutual corporation, that has, in a taxation year, been a party to insurance contracts or other arrangements or relationships of a particula",
+        "snipFr": "138(1)Toute société, qu’il s’agisse ou non d’une mutuelle, qui, au cours d’une année d’imposition, a été partie à des contrats d’assurance ou à d’autres ententes ou rapports d’une catégorie particulière d’après",
+        "r": 14.6
+      },
+      {
+        "id": 37,
+        "s": "108",
+        "c": 4,
+        "x": 19.9,
+        "y": -396.4,
+        "inDeg": 29,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "296002",
+        "snipEn": "108(1)In this Subdivision,accumulating income of a trust for a taxation year means the amount that would be the income of the trust for the year if that amount were computed(a)without reference to paragraphs 10",
+        "snipFr": "108(1)Les définitions qui suivent s’appliquent à la présente sous-section.action admissible de petite entreprise[Abrogée, 2014, ch. 39, art. 28]auteur ou disposanta)Relativement à une fiducie testamentaire, le ",
+        "r": 14.5
+      },
+      {
+        "id": 38,
+        "s": "7",
+        "c": 1,
+        "x": -456.6,
+        "y": -269.3,
+        "inDeg": 27,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Agreement to issue securities to employees",
+        "tFr": "Émission de titres en faveur d’employés",
+        "part": "PART I — Income Tax",
+        "lidEn": "280051",
+        "snipEn": "7(1)Subject to subsection (1.1), where a particular qualifying person has agreed to sell or issue securities of the particular qualifying person (or of a qualifying person with which the particular qualifying p",
+        "snipFr": "7(1)Sous réserve du paragraphe (1.1), lorsqu’une personne admissible donnée est convenue d’émettre ou de vendre de ses titres, ou des titres d’une personne admissible avec laquelle elle a un lien de dépendance,",
+        "r": 14.3
+      },
+      {
+        "id": 39,
+        "s": "85",
+        "c": 4,
+        "x": 63.2,
+        "y": -368.0,
+        "inDeg": 27,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfer of property to corporation by shareholders",
+        "tFr": "Transfert d’un bien par un actionnaire à une société",
+        "part": "PART I — Income Tax",
+        "lidEn": "290950",
+        "snipEn": "85(1)Where a taxpayer has, in a taxation year, disposed of any of the taxpayer’s property that was eligible property to a taxable Canadian corporation for consideration that includes shares of the capital stock",
+        "snipFr": "85(1)Lorsqu’un contribuable a disposé, au cours d’une année d’imposition, d’un bien admissible en faveur d’une société canadienne imposable et pour une contrepartie comprenant des actions du capital-actions de ",
+        "r": 14.3
+      },
+      {
+        "id": 40,
+        "s": "54",
+        "c": 2,
+        "x": -556.4,
+        "y": 52.6,
+        "inDeg": 23,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "285661",
+        "snipEn": "54In this Subdivision,adjusted cost base to a taxpayer of any property at any time means, except as otherwise provided,(a)where the property is depreciable property of the taxpayer, the capital cost to the taxp",
+        "snipFr": "54Les définitions qui suivent s’appliquent à la présente sous-section.bien déterminé Immobilisation d’un contribuable qui constitue, selon le cas :a)une action;b)une participation au capital d’une fiducie;c)une",
+        "r": 13.8
+      },
+      {
+        "id": 41,
+        "s": "66.1",
+        "c": 3,
+        "x": -350.0,
+        "y": 330.3,
+        "inDeg": 23,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amount to be included in income",
+        "tFr": "Sommes à inclure dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "287910",
+        "snipEn": "66.1(1)There shall be included in computing the amount referred to in paragraph 59(3.2)(b) in respect of a taxpayer for a taxation year the amount, if any, by which(a)the total of all amounts referred to in the",
+        "snipFr": "66.1(1)Est inclus dans le calcul du montant visé à l’alinéa 59(3.2)b) relativement à un contribuable pour une année d’imposition l’excédent éventuel :a)du total des montants visés aux éléments F à M de la formu",
+        "r": 13.8
+      },
+      {
+        "id": 42,
+        "s": "66.2",
+        "c": 3,
+        "x": -323.1,
+        "y": 317.2,
+        "inDeg": 23,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amount to be included in income",
+        "tFr": "Sommes à inclure dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "288109",
+        "snipEn": "66.2(1)There shall be included in computing the amount referred to in paragraph 59(3.2)(c) in respect of a taxpayer for a taxation year the amount, if any, by which the total of(a)all amounts referred to in the",
+        "snipFr": "66.2(1)Est inclus dans le calcul du montant visé à l’alinéa 59(3.2)c) relativement à un contribuable pour une année d’imposition l’excédent éventuel du total des montants suivants :a)les montants visés aux élém",
+        "r": 13.8
+      },
+      {
+        "id": 43,
+        "s": "118.3",
+        "c": 5,
+        "x": 391.1,
+        "y": -221.8,
+        "inDeg": 23,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Credit for mental or physical impairment",
+        "tFr": "Crédit d’impôt pour déficience mentale ou physique",
+        "part": "PART I — Income Tax",
+        "lidEn": "298602",
+        "snipEn": "118.3(1)Where(a)an individual has one or more severe and prolonged impairments in physical or mental functions,(a.1)the effects of the impairment or impairments are such that the individual’s ability to perform",
+        "snipFr": "118.3(1)Un montant est déductible dans le calcul de l’impôt payable par un particulier en vertu de la présente partie pour une année d’imposition, si les conditions suivantes sont réunies :a)le particulier a un",
+        "r": 13.8
+      },
+      {
+        "id": 44,
+        "s": "147",
+        "c": 6,
+        "x": 543.5,
+        "y": 162.1,
+        "inDeg": 23,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "307106",
+        "snipEn": "147(1)In this section,deferred profit sharing plan means a profit sharing plan accepted by the Minister for registration for the purposes of this Act, on application therefor in prescribed manner by a trustee u",
+        "snipFr": "147(1)Les définitions qui suivent s’appliquent au présent article.fournisseur de rentes autorisé Personne autorisée par licence ou autrement, en vertu de la législation fédérale ou provinciale, à exploiter un c",
+        "r": 13.8
+      },
+      {
+        "id": 45,
+        "s": "91",
+        "c": 4,
+        "x": 5.3,
+        "y": -359.0,
+        "inDeg": 22,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amounts to be included in respect of share of foreign affiliate",
+        "tFr": "Sommes à inclure au titre d’une action dans une société étrangère affiliée",
+        "part": "PART I — Income Tax",
+        "lidEn": "292746",
+        "snipEn": "91(1)In computing the income for a taxation year of a taxpayer resident in Canada, there shall be included, in respect of each share owned by the taxpayer of the capital stock of a controlled foreign affiliate ",
+        "snipFr": "91(1)Dans le calcul du revenu pour une année d’imposition d’un contribuable résidant au Canada, il doit être inclus, relativement à chaque action qui lui appartient dans le capital-actions d’une société étrangè",
+        "r": 13.7
+      },
+      {
+        "id": 46,
+        "s": "146.3",
+        "c": 6,
+        "x": 560.8,
+        "y": 122.2,
+        "inDeg": 22,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "306610",
+        "snipEn": "146.3(1)In this section,annuitant under a retirement income fund at any time means(a)the first individual to whom the carrier has undertaken to make payments described in the definition retirement income fund o",
+        "snipFr": "146.3(1)Les définitions qui suivent s’appliquent au présent article.biens détenus Dans le cadre d’un fonds de revenu de retraite, biens que détient, à titre de fiduciaire ou de personne ayant la propriété effec",
+        "r": 13.7
+      },
+      {
+        "id": 47,
+        "s": "147.1",
+        "c": 6,
+        "x": 562.7,
+        "y": 145.1,
+        "inDeg": 22,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "307332",
+        "snipEn": "147.1(1)In this section and sections 147.2 and 147.3,actuary means a Fellow of the Canadian Institute of Actuaries; (actuaire)administrator of a pension plan means the person or body of persons that has ultimat",
+        "snipFr": "147.1(1)Les définitions qui suivent s’appliquent au présent article et aux articles 147.2 et 147.3.actuaire Fellow de l’Institut canadien des actuaires. (actuary)administrateur Personne ou organisme qui, en déf",
+        "r": 13.7
+      },
+      {
+        "id": 48,
+        "s": "212",
+        "c": 7,
+        "x": 260.9,
+        "y": 377.3,
+        "inDeg": 22,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax",
+        "tFr": "Impôt",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "314144",
+        "snipEn": "212(1)Every non-resident person shall pay an income tax of 25% on every amount that a person resident in Canada pays or credits, or is deemed by Part I to pay or credit, to the non-resident person as, on accoun",
+        "snipFr": "212(1)Toute personne non-résidente doit payer un impôt sur le revenu de 25 % sur toute somme qu’une personne résidant au Canada lui paie ou porte à son crédit, ou est réputée en vertu de la partie I lui payer o",
+        "r": 13.7
+      },
+      {
+        "id": 49,
+        "s": "8",
+        "c": 1,
+        "x": -471.5,
+        "y": -217.2,
+        "inDeg": 21,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deductions allowed",
+        "tFr": "Éléments déductibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "280186",
+        "snipEn": "8(1)In computing a taxpayer’s income for a taxation year from an office or employment, there may be deducted such of the following amounts as are wholly applicable to that source or such part of the following a",
+        "snipFr": "8(1)Sont déductibles dans le calcul du revenu d’un contribuable tiré, pour une année d’imposition, d’une charge ou d’un emploi ceux des éléments suivants qui se rapportent entièrement à cette source de revenus,",
+        "r": 13.6
+      },
+      {
+        "id": 50,
+        "s": "118.1",
+        "c": 5,
+        "x": 430.6,
+        "y": -182.0,
+        "inDeg": 21,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "298146",
+        "snipEn": "118.1(1)In this section,first-time donor[Repealed, 2013, c. 33, s. 10]total charitable gifts, of an individual for a particular taxation year, means the total of all amounts each of which is the eligible amount",
+        "snipFr": "118.1(1)Les définitions qui suivent s’appliquent au présent article.premier donateur[Abrogée, 2013, ch. 33, art. 10] total des dons S’agissant du total des dons d’un particulier pour une année d’imposition, le ",
+        "r": 13.6
+      },
+      {
+        "id": 51,
+        "s": "125",
+        "c": 5,
+        "x": 418.4,
+        "y": -188.9,
+        "inDeg": 21,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Small business deduction",
+        "tFr": "Déduction accordée aux petites entreprises",
+        "part": "PART I — Income Tax",
+        "lidEn": "299991",
+        "snipEn": "125(1)There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal",
+        "snipFr": "125(1)La société qui est tout au long d’une année d’imposition une société privée sous contrôle canadien peut déduire de son impôt payable par ailleurs pour l’année en vertu de la présente partie une somme égal",
+        "r": 13.6
+      },
+      {
+        "id": 52,
+        "s": "51",
+        "c": 2,
+        "x": -541.3,
+        "y": 102.8,
+        "inDeg": 20,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Convertible property",
+        "tFr": "Bien convertible",
+        "part": "PART I — Income Tax",
+        "lidEn": "285263",
+        "snipEn": "51(1)Where a share of the capital stock of a corporation is acquired by a taxpayer from the corporation in exchange for(a)a capital property of the taxpayer that is another share of the corporation (in this sec",
+        "snipFr": "51(1)Lorsqu’un contribuable acquiert d’une société une action du capital-actions de la société en échange d’une immobilisation du contribuable qui est soit une obligation ou un billet de la société dont les con",
+        "r": 13.4
+      },
+      {
+        "id": 53,
+        "s": "66.4",
+        "c": 3,
+        "x": -341.6,
+        "y": 358.5,
+        "inDeg": 20,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Recovery of costs",
+        "tFr": "Recouvrement des frais",
+        "part": "PART I — Income Tax",
+        "lidEn": "288376",
+        "snipEn": "66.4(1)For the purposes of the description of B in the definition cumulative Canadian oil and gas property expense in subsection 66.4(5) and the description of L in the definition cumulative Canadian developmen",
+        "snipFr": "66.4(1)Pour l’application de l’élément B de la formule figurant à la définition de frais cumulatifs à l’égard de biens canadiens relatifs au pétrole et au gaz au paragraphe (5) et l’élément L de la formule figu",
+        "r": 13.4
+      },
+      {
+        "id": 54,
+        "s": "89",
+        "c": 4,
+        "x": 67.2,
+        "y": -413.2,
+        "inDeg": 20,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "292212",
+        "snipEn": "89(1)In this Subdivision,adjusted taxable income of a corporation for a taxation year is the amount determined by the formulaA – B – CwhereAis(a)unless paragraph (b) applies, the corporation’s taxable income fo",
+        "snipFr": "89(1)Les définitions qui suivent s’appliquent à la présente sous-section.bien désignéa)Bien d’une société privée, devenue société privée pour la dernière fois avant le 13 novembre 1981, que celle-ci a acquis :(",
+        "r": 13.4
+      },
+      {
+        "id": 55,
+        "s": "115",
+        "c": 5,
+        "x": 442.5,
+        "y": -222.4,
+        "inDeg": 20,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Non-resident’s taxable income in Canada",
+        "tFr": "Revenu imposable au Canada des non-résidents",
+        "part": "PART I — Income Tax",
+        "lidEn": "297489",
+        "snipEn": "115(1)For the purposes of this Act, the taxable income earned in Canada for a taxation year of a person who at no time in the year is resident in Canada is the amount, if any, by which the amount that would be ",
+        "snipFr": "115(1)Pour l’application de la présente loi, le revenu imposable gagné au Canada pour une année d’imposition d’une personne qui ne réside au Canada à aucun moment de l’année correspond à l’excédent éventuel du ",
+        "r": 13.4
+      },
+      {
+        "id": 56,
+        "s": "37",
+        "c": 1,
+        "x": -487.2,
+        "y": -269.2,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Scientific research and experimental development",
+        "tFr": "Activités de recherche scientifique et de développement expérimental",
+        "part": "PART I — Income Tax",
+        "lidEn": "284009",
+        "snipEn": "37(1)Where a taxpayer carried on a business in Canada in a taxation year, there may be deducted in computing the taxpayer’s income from the business for the year such amount as the taxpayer claims not exceeding",
+        "snipFr": "37(1)Le contribuable qui exploite une entreprise au Canada au cours d’une année d’imposition peut déduire dans le calcul du revenu qu’il tire de cette entreprise pour l’année un montant qui ne dépasse pas l’exc",
+        "r": 13.3
+      },
+      {
+        "id": 57,
+        "s": "38",
+        "c": 2,
+        "x": -592.9,
+        "y": 77.7,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable capital gain and allowable capital loss",
+        "tFr": "Sens de gain en capital imposable et de perte en capital déductible",
+        "part": "PART I — Income Tax",
+        "lidEn": "284189",
+        "snipEn": "38For the purposes of this Act,(a)subject to paragraphs (a.1) to (a.3), a taxpayer’s taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer’s capital gain for the yea",
+        "snipFr": "38Pour l’application de la présente loi :a)sous réserve des alinéas a.1) à a.3), le gain en capital imposable d’un contribuable pour une année d’imposition, tiré de la disposition d’un bien, est égal à la moiti",
+        "r": 13.3
+      },
+      {
+        "id": 58,
+        "s": "59",
+        "c": 3,
+        "x": -359.3,
+        "y": 311.1,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Consideration for foreign resource property",
+        "tFr": "Contrepartie pour un avoir minier étranger",
+        "part": "PART I — Income Tax",
+        "lidEn": "286493",
+        "snipEn": "59(1)Where a taxpayer has disposed of a foreign resource property, there shall be included in computing the taxpayer’s income for a taxation year the amount, if any, by which(a)the portion of the taxpayer’s pro",
+        "snipFr": "59(1)Le contribuable qui dispose d’un avoir minier étranger doit inclure dans le calcul de son revenu pour une année d’imposition l’excédent éventuel du montant visé à l’alinéa a) sur la somme visée à l’alinéa ",
+        "r": 13.3
+      },
+      {
+        "id": 59,
+        "s": "69",
+        "c": 3,
+        "x": -317.2,
+        "y": 341.0,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Inadequate considerations",
+        "tFr": "Contreparties insuffisantes",
+        "part": "PART I — Income Tax",
+        "lidEn": "288947",
+        "snipEn": "69(1)Except as expressly otherwise provided in this Act,(a)where a taxpayer has acquired anything from a person with whom the taxpayer was not dealing at arm’s length at an amount in excess of the fair market v",
+        "snipFr": "69(1)Sauf disposition contraire expresse de la présente loi :a)le contribuable qui a acquis un bien auprès d’une personne avec laquelle il avait un lien de dépendance pour une somme supérieure à la juste valeur",
+        "r": 13.3
+      },
+      {
+        "id": 60,
+        "s": "83",
+        "c": 4,
+        "x": 53.3,
+        "y": -317.0,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Qualifying dividends",
+        "tFr": "Dividendes admissibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "290717",
+        "snipEn": "83(1)Where a qualifying dividend has been paid by a public corporation to shareholders of a series of tax-deferred preferred shares of a class of the capital stock of the corporation that were outstanding on Ma",
+        "snipFr": "83(1)Lorsqu’un dividende admissible a été versé par une société publique aux actionnaires d’une série d’actions privilégiées à impôt différé d’une catégorie du capital-actions de la société qui étaient en circu",
+        "r": 13.3
+      },
+      {
+        "id": 61,
+        "s": "94",
+        "c": 4,
+        "x": -5.2,
+        "y": -397.9,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "293263",
+        "snipEn": "94(1)The following definitions apply in this section and section 94.2.arm’s length transfer, at any time by a person or partnership (referred to in this definition as the “transferor”) means a transfer or loan ",
+        "snipFr": "94(1)Les définitions qui suivent s’appliquent au présent article et à l’article 94.2.action déterminée Action du capital-actions d’une société, à l’exception d’une action visée par règlement pour l’application ",
+        "r": 13.3
+      },
+      {
+        "id": 62,
+        "s": "110.1",
+        "c": 5,
+        "x": 452.2,
+        "y": -153.3,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction for gifts",
+        "tFr": "Déductions pour dons applicables aux sociétés",
+        "part": "PART I — Income Tax",
+        "lidEn": "296323",
+        "snipEn": "110.1(1)For the purpose of computing the taxable income of a corporation for a taxation year, there may be deducted such of the following amounts as the corporation claims(a)the total of all amounts each of whi",
+        "snipFr": "110.1(1)Les montants suivants peuvent être déduits par une société dans le calcul de son revenu imposable pour une année d’imposition :a)le total des sommes représentant chacune le montant admissible d’un don (",
+        "r": 13.3
+      },
+      {
+        "id": 63,
+        "s": "127.44",
+        "c": 5,
+        "x": 395.1,
+        "y": -198.5,
+        "inDeg": 19,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1480314",
+        "snipEn": "127.44(1)The following definitions apply in this section, Part XII.7 and in Schedule II to the Income Tax Regulations.captured carbon means captured carbon dioxide that(a)would otherwise be released into the at",
+        "snipFr": "127.44(1)Les définitions qui suivent s’appliquent au présent article, à la partie XII.7 et à l’annexe II du Règlement de l’impôt sur le revenu.aide non gouvernementale S’entend au sens du paragraphe 127(9). (no",
+        "r": 13.3
+      },
+      {
+        "id": 64,
+        "s": "15",
+        "c": 1,
+        "x": -451.8,
+        "y": -239.1,
+        "inDeg": 18,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Benefit conferred on shareholder",
+        "tFr": "Avantages aux actionnaires",
+        "part": "PART I — Income Tax",
+        "lidEn": "281365",
+        "snipEn": "15(1)If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation, on a member of a partnership that is a shareholder of the corporation or on a contemplated shareholder of the c",
+        "snipFr": "15(1)La valeur de l’avantage qu’une société confère, à un moment donné, à son actionnaire, à un associé d’une société de personnes qui compte parmi ses actionnaires ou à son actionnaire pressenti est incluse da",
+        "r": 13.1
+      },
+      {
+        "id": 65,
+        "s": "149.1",
+        "c": 7,
+        "x": 259.9,
+        "y": 366.5,
+        "inDeg": 18,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "308535",
+        "snipEn": "149.1(1)In this section and section 149.2,Canadian amateur athletic association means an association that(a)was created under any law in force in Canada,(b)is resident in Canada,(c)has no part of its income pay",
+        "snipFr": "149.1(1)Les définitions qui suivent s’appliquent au présent article et à l’article 149.2.actions de remplacement Actions acquises par une fondation privée en échange d’actions exonérées détenues par elle, dans ",
+        "r": 13.1
+      },
+      {
+        "id": 66,
+        "s": "21",
+        "c": 1,
+        "x": -505.1,
+        "y": -240.4,
+        "inDeg": 17,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Cost of borrowed money",
+        "tFr": "Coût des emprunts",
+        "part": "PART I — Income Tax",
+        "lidEn": "283365",
+        "snipEn": "21(1)Where in a taxation year a taxpayer has acquired depreciable property, if the taxpayer elects under this subsection in the taxpayer’s return of income under this Part for the year,(a)in computing the taxpa",
+        "snipFr": "21(1)Lorsque, au cours d’une année d’imposition, un contribuable a acquis des biens amortissables et fait un choix en vertu du présent paragraphe dans sa déclaration de revenu produite pour l’année en vertu de ",
+        "r": 13.0
+      },
+      {
+        "id": 67,
+        "s": "142.2",
+        "c": 7,
+        "x": 318.6,
+        "y": 361.7,
+        "inDeg": 17,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "304590",
+        "snipEn": "142.2(1)In this section and sections 142.3 to 142.7,excluded property of a taxpayer for a taxation year means property, held at any time in the taxation year by the taxpayer, that is (a)a share of the capital s",
+        "snipFr": "142.2(1)Les définitions qui suivent s’appliquent au présent article et aux articles 142.3 à 142.7.bien à évaluer Bien d’un contribuable dont la juste valeur marchande est déterminée principalement par rapport à",
+        "r": 13.0
+      },
+      {
+        "id": 68,
+        "s": "164",
+        "c": 7,
+        "x": 317.0,
+        "y": 327.4,
+        "inDeg": 17,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Refunds",
+        "tFr": "Remboursement",
+        "part": "PART I — Income Tax",
+        "lidEn": "310229",
+        "snipEn": "164(1)If the return of a taxpayer’s income for a taxation year has been made within 3 years from the end of the year, the Minister(a)may,(i)before sending the notice of assessment for the year, where the taxpay",
+        "snipFr": "164(1)Si la déclaration de revenu d’un contribuable pour une année d’imposition est produite dans les trois ans suivant la fin de l’année, le ministre :a)peut faire ce qui suit :(i)avant d’envoyer l’avis de cot",
+        "r": 13.0
+      },
+      {
+        "id": 69,
+        "s": "129",
+        "c": 7,
+        "x": 327.8,
+        "y": 407.2,
+        "inDeg": 16,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Dividend refund to private corporation",
+        "tFr": "Remboursement au titre de dividendes à une société privée",
+        "part": "PART I — Income Tax",
+        "lidEn": "302355",
+        "snipEn": "129(1)Where a return of a corporation’s income under this Part for a taxation year is made within 3 years after the end of the year, the Minister(a)may, on sending the notice of assessment for the year, refund ",
+        "snipFr": "129(1)Lorsque la déclaration de revenu d’une société en vertu de la présente partie pour une année d’imposition est faite dans les trois ans suivant la fin de l’année, le ministre :a)peut, lors de l’envoi de l’",
+        "r": 12.8
+      },
+      {
+        "id": 70,
+        "s": "131",
+        "c": 7,
+        "x": 260.1,
+        "y": 409.1,
+        "inDeg": 16,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Election re capital gains dividend",
+        "tFr": "Choix concernant les dividendes sur les gains en capital",
+        "part": "PART I — Income Tax",
+        "lidEn": "302636",
+        "snipEn": "131(1)Where at any particular time a dividend became payable by a corporation, that was throughout the taxation year in which the dividend became payable a mutual fund corporation, to shareholders of any class ",
+        "snipFr": "131(1)Dans le cas où, à un moment donné, un dividende devient payable par une société — société de placement à capital variable tout au long de l’année d’imposition au cours de laquelle le dividende est devenu ",
+        "r": 12.8
+      },
+      {
+        "id": 71,
+        "s": "138.1",
+        "c": 7,
+        "x": 277.3,
+        "y": 360.8,
+        "inDeg": 16,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Rules relating to segregated funds",
+        "tFr": "Règles concernant les fonds réservés",
+        "part": "PART I — Income Tax",
+        "lidEn": "304211",
+        "snipEn": "138.1(1)In respect of life insurance policies for which all or any part of an insurer’s reserves vary in amount depending on the fair market value of a specified group of properties that is reported to a releva",
+        "snipFr": "138.1(1)Lorsque la totalité ou une partie des provisions d’un assureur afférentes à des polices d’assurance-vie varie en fonction de la juste valeur marchande d’un groupe déterminé de biens qui est déclarée à l",
+        "r": 12.8
+      },
+      {
+        "id": 72,
+        "s": "143.2",
+        "c": 7,
+        "x": 277.3,
+        "y": 374.4,
+        "inDeg": 16,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305264",
+        "snipEn": "143.2(1)The definitions in this subsection apply in this section.expenditure means an outlay or expense or the cost or capital cost of a property. (dépense)limited partner has the meaning that would be assigned",
+        "snipFr": "143.2(1)Les définitions qui suivent s’appliquent au présent article.abri fiscal déterminéa)Bien qui est un abri fiscal pour l’application du paragraphe 237.1(1);b)participation d’un contribuable dans une sociét",
+        "r": 12.8
+      },
+      {
+        "id": 73,
+        "s": "148",
+        "c": 6,
+        "x": 553.3,
+        "y": 140.8,
+        "inDeg": 16,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amounts included in computing policyholder’s income",
+        "tFr": "Calcul du revenu du titulaire d’une police",
+        "part": "PART I — Income Tax",
+        "lidEn": "307971",
+        "snipEn": "148(1)There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy, other than a policy that is or is issued purs",
+        "snipFr": "148(1)Dans le calcul du revenu du titulaire d’une police d’assurance pour une année d’imposition, il faut inclure, à l’égard de la disposition d’un intérêt dans une police d’assurance-vie autre qu’une police qu",
+        "r": 12.8
+      },
+      {
+        "id": 74,
+        "s": "39",
+        "c": 2,
+        "x": -534.2,
+        "y": 62.2,
+        "inDeg": 15,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Meaning of capital gain and capital loss",
+        "tFr": "Sens de gain en capital et de perte en capital",
+        "part": "PART I — Income Tax",
+        "lidEn": "284235",
+        "snipEn": "39(1)For the purposes of this Act,(a)a taxpayer’s capital gain for a taxation year from the disposition of any property is the taxpayer’s gain for the year determined under this Subdivision (to the extent of th",
+        "snipFr": "39(1)Pour l’application de la présente loi :a)un gain en capital d’un contribuable, tiré, pour une année d’imposition, de la disposition d’un bien quelconque, est le gain, déterminé conformément à la présente s",
+        "r": 12.6
+      },
+      {
+        "id": 75,
+        "s": "73",
+        "c": 3,
+        "x": -374.8,
+        "y": 342.8,
+        "inDeg": 15,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Inter vivos transfers by individuals",
+        "tFr": "Transfert de biens entre vifs par un particulier",
+        "part": "PART I — Income Tax",
+        "lidEn": "289359",
+        "snipEn": "73(1)For the purposes of this Part, where at any time any particular capital property of an individual (other than a trust) has been transferred in circumstances to which subsection (1.01) applies and both the ",
+        "snipFr": "73(1)Pour l’application de la présente partie, lorsque l’immobilisation d’un particulier (sauf une fiducie) a été transférée dans les circonstances visées au paragraphe (1.01) et que le particulier et le cessio",
+        "r": 12.6
+      },
+      {
+        "id": 76,
+        "s": "81",
+        "c": 4,
+        "x": 89.9,
+        "y": -377.5,
+        "inDeg": 15,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Amounts not included in income",
+        "tFr": "Sommes à exclure du revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "290593",
+        "snipEn": "81(1)There shall not be included in computing the income of a taxpayer for a taxation year,(a)an amount that is declared to be exempt from income tax by any other enactment of Parliament, other than an amount r",
+        "snipFr": "81(1)Ne sont pas inclus dans le calcul du revenu d’un contribuable pour une année d’imposition :a)une somme exonérée de l’impôt sur le revenu par toute autre loi fédérale, autre qu’un montant reçu ou à recevoir",
+        "r": 12.6
+      },
+      {
+        "id": 77,
+        "s": "107",
+        "c": 4,
+        "x": 10.6,
+        "y": -339.3,
+        "inDeg": 15,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition by taxpayer of capital interest",
+        "tFr": "Disposition par un contribuable d’une participation au capital",
+        "part": "PART I — Income Tax",
+        "lidEn": "295699",
+        "snipEn": "107(1)Where a taxpayer has disposed of all or any part of the taxpayer’s capital interest in a trust,(a)where the trust is a personal trust or a prescribed trust, for the purpose of computing the taxpayer’s cap",
+        "snipFr": "107(1)Lorsqu’un contribuable a disposé de la totalité ou d’une partie de sa participation au capital d’une fiducie :a)pour le calcul de son gain en capital provenant de la disposition, s’il s’agit d’une partici",
+        "r": 12.6
+      },
+      {
+        "id": 78,
+        "s": "128",
+        "c": 7,
+        "x": 259.5,
+        "y": 385.6,
+        "inDeg": 15,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Where corporation bankrupt",
+        "tFr": "Faillite d’une société",
+        "part": "PART I — Income Tax",
+        "lidEn": "302022",
+        "snipEn": "128(1)Where a corporation has become a bankrupt, the following rules are applicable:(a)the trustee in bankruptcy shall be deemed to be the agent of the bankrupt for all purposes of this Act;(b)the estate of the",
+        "snipFr": "128(1)Lorsqu’une société est en faillite, les règles suivantes s’appliquent :a)pour l’application générale de la présente loi, le syndic de faillite est réputé être le mandataire du failli;b)l’actif du failli e",
+        "r": 12.6
+      },
+      {
+        "id": 79,
+        "s": "204",
+        "c": 6,
+        "x": 577.0,
+        "y": 130.6,
+        "inDeg": 15,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312333",
+        "snipEn": "204In this Part,debt obligation means a bond, debenture, note or similar obligation; (titre de créance)equity share means(a)a share, other than an excluded share or a non-participating share, the owner of which",
+        "snipFr": "204Les définitions qui suivent s’appliquent à la présente partie.action à revenu variablea)Action (autre qu’une action exclue et une action non participante) dont le propriétaire a, à titre de propriétaire, dro",
+        "r": 12.6
+      },
+      {
+        "id": 80,
+        "s": "82",
+        "c": 4,
+        "x": 45.4,
+        "y": -414.3,
+        "inDeg": 14,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable dividends received",
+        "tFr": "Dividendes imposables reçus",
+        "part": "PART I — Income Tax",
+        "lidEn": "290686",
+        "snipEn": "82(1)In computing the income of a taxpayer for a taxation year, there shall be included the total of the following amounts:(a)the amount, if any, by which(i)the total of all amounts, other than eligible dividen",
+        "snipFr": "82(1)Le total des sommes ci-après est à inclure dans le calcul du revenu d’un contribuable pour une année d’imposition :a)l’excédent de la somme visée au sous-alinéa (i) sur celle visée au sous-alinéa (ii) :(i)",
+        "r": 12.4
+      },
+      {
+        "id": 81,
+        "s": "85.1",
+        "c": 4,
+        "x": 78.7,
+        "y": -345.7,
+        "inDeg": 14,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Share for share exchange",
+        "tFr": "Échange d’actions",
+        "part": "PART I — Income Tax",
+        "lidEn": "291117",
+        "snipEn": "85.1(1)Where shares of any particular class of the capital stock of a Canadian corporation (in this section referred to as the “purchaser”) are issued to a taxpayer (in this section referred to as the “vendor”)",
+        "snipFr": "85.1(1)Les règles suivantes s’appliquent, sous réserve du paragraphe (2), dans le cas où une société canadienne (appelée « acheteur » au présent article) émet des actions d’une catégorie de son capital-actions ",
+        "r": 12.4
+      },
+      {
+        "id": 82,
+        "s": "113",
+        "c": 5,
+        "x": 458.6,
+        "y": -202.0,
+        "inDeg": 14,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction in respect of dividend received from foreign affiliate",
+        "tFr": "Déduction au titre d’un dividende reçu d’une société étrangère affiliée",
+        "part": "PART I — Income Tax",
+        "lidEn": "297417",
+        "snipEn": "113(1)Where in a taxation year a corporation resident in Canada has received a dividend on a share owned by it of the capital stock of a foreign affiliate of the corporation, there may be deducted from the inco",
+        "snipFr": "113(1)Une société résidant au Canada qui, au cours d’une année d’imposition, a reçu un dividende sur une action lui appartenant du capital-actions d’une société étrangère affiliée de cette société peut déduire ",
+        "r": 12.4
+      },
+      {
+        "id": 83,
+        "s": "153",
+        "c": 7,
+        "x": 305.4,
+        "y": 404.1,
+        "inDeg": 14,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Withholding",
+        "tFr": "Retenue",
+        "part": "PART I — Income Tax",
+        "lidEn": "309171",
+        "snipEn": "153(1)Every person paying at any time in a taxation year(a)salary, wages or other remuneration, other than(i)amounts described in subsection 212(5.1), and(ii)amounts paid at any time by an employer to an employ",
+        "snipFr": "153(1)Toute personne qui verse au cours d’une année d’imposition l’un des montants suivants :a)un traitement, un salaire ou autre rémunération, à l’exception des sommes suivantes :(i)une somme visée au paragrap",
+        "r": 12.4
+      },
+      {
+        "id": 84,
+        "s": "186",
+        "c": 7,
+        "x": 279.7,
+        "y": 363.8,
+        "inDeg": 14,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on assessable dividends",
+        "tFr": "Impôt sur les dividendes imposables déterminés",
+        "part": "PART IV — Tax on Taxable Dividends Received by Private Corporations",
+        "lidEn": "311264",
+        "snipEn": "186(1)Every corporation (in this section referred to as the “particular corporation”) that is at any time in a taxation year a private corporation or a subject corporation shall, on or before its balance-due da",
+        "snipFr": "186(1)Toute société qui est une société privée ou une société assujettie au cours d’une année d’imposition est tenue de payer, au plus tard à la date d’exigibilité du solde qui lui est applicable pour l’année, ",
+        "r": 12.4
+      },
+      {
+        "id": 85,
+        "s": "10",
+        "c": 1,
+        "x": -444.7,
+        "y": -294.5,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Valuation of inventory",
+        "tFr": "Évaluation des biens figurant à l’inventaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "280424",
+        "snipEn": "10(1)For the purpose of computing a taxpayer’s income for a taxation year from a business that is not an adventure or concern in the nature of trade, property described in an inventory shall be valued at the en",
+        "snipFr": "10(1)Pour le calcul du revenu d’un contribuable pour une année d’imposition tiré d’une entreprise qui n’est pas un projet comportant un risque ou une affaire de caractère commercial, les biens figurant à l’inve",
+        "r": 12.2
+      },
+      {
+        "id": 86,
+        "s": "18.2",
+        "c": 1,
+        "x": -451.2,
+        "y": -197.0,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1478058",
+        "snipEn": "18.2(1)The following definitions apply in this section and section 18.21.absorbed capacity of a taxpayer for a taxation year means the lesser of(a)the taxpayer’s cumulative unused excess capacity for the year, ",
+        "snipFr": "18.2(1)Les définitions qui suivent s’appliquent au présent article et à l’article 18.21.administration du secteur public Sa Majesté du chef du Canada, d’une province, une entité visée à l’un des alinéas 149(1)c",
+        "r": 12.2
+      },
+      {
+        "id": 87,
+        "s": "28",
+        "c": 1,
+        "x": -510.3,
+        "y": -277.3,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Farming or fishing business",
+        "tFr": "Entreprise agricole ou de pêche",
+        "part": "PART I — Income Tax",
+        "lidEn": "283511",
+        "snipEn": "28(1)For the purpose of computing the income of a taxpayer for a taxation year from a farming or fishing business, the income from the business for that year may, if the taxpayer so elects, be computed in accor",
+        "snipFr": "28(1)Dans le calcul du revenu d’un contribuable, pour une année d’imposition, tiré d’une entreprise agricole ou d’une entreprise de pêche, le revenu de cette entreprise pour cette année peut être déterminé, au ",
+        "r": 12.2
+      },
+      {
+        "id": 88,
+        "s": "29",
+        "c": 1,
+        "x": -434.2,
+        "y": -254.1,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition of animal of basic herd class",
+        "tFr": "Disposition d’un animal appartenant à une catégorie de troupeau de base",
+        "part": "PART I — Income Tax",
+        "lidEn": "283566",
+        "snipEn": "29(1)Where a taxpayer has a basic herd of a class of animals and disposes of an animal of that class in the course of carrying on a farming business in a taxation year, if the taxpayer so elects in the taxpayer",
+        "snipFr": "29(1)Un contribuable qui possède un troupeau de base d’une catégorie donnée d’animaux, qui dispos d’un animal de cette catégorie dans le cadre de l’exploitation d’une entreprise agricole pendant une année d’imp",
+        "r": 12.2
+      },
+      {
+        "id": 89,
+        "s": "79",
+        "c": 3,
+        "x": -324.9,
+        "y": 295.2,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "289704",
+        "snipEn": "79(1)In this section,creditor of a particular person includes a person to whom the particular person is obligated to pay an amount under a mortgage, hypothecary claim or similar obligation and, where property w",
+        "snipFr": "79(1)Les définitions qui suivent s’appliquent au présent article.bien Ne sont pas des biens l’argent ou les dettes garanties par le gouvernement d’un pays, ou d’une province, d’un État ou d’une autre subdivisio",
+        "r": 12.2
+      },
+      {
+        "id": 90,
+        "s": "98",
+        "c": 4,
+        "x": -10.7,
+        "y": -375.0,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition of partnership property",
+        "tFr": "Disposition de biens d’une société de personnes",
+        "part": "PART I — Income Tax",
+        "lidEn": "295099",
+        "snipEn": "98(1)For the purposes of this Act, where, but for this subsection, at any time after 1971 a partnership would be regarded as having ceased to exist, the following rules apply:(a)until such time as all the partn",
+        "snipFr": "98(1)Pour l’application de la présente loi, dans le cas où une société de personnes, à un moment donné après 1971, serait, sans le présent paragraphe, considérée comme ayant cessé d’exister, les règles suivante",
+        "r": 12.2
+      },
+      {
+        "id": 91,
+        "s": "118.2",
+        "c": 5,
+        "x": 415.8,
+        "y": -169.2,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Medical expense credit",
+        "tFr": "Crédit d’impôt pour frais médicaux",
+        "part": "PART I — Income Tax",
+        "lidEn": "298452",
+        "snipEn": "118.2(1)For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formulaA x [(B - C) + D]whereAis the appropriate per",
+        "snipFr": "118.2(1)La somme obtenue par la formule ci-après est déductible dans le calcul de l’impôt payable par un particulier en vertu de la présente partie pour une année d’imposition :A x [(B - C) + D]où :Areprésente ",
+        "r": 12.2
+      },
+      {
+        "id": 92,
+        "s": "122.6",
+        "c": 5,
+        "x": 419.7,
+        "y": -209.2,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299564",
+        "snipEn": "122.6In this Subdivision,adjusted earned income[Repealed, 1998, c. 21, s. 92]adjusted income, of an individual for a taxation year, means the total of all amounts each of which would be the income for the year ",
+        "snipFr": "122.6Les définitions qui suivent s’appliquent à la présente sous-section.année de base S’entend, par rapport à un mois, de l’année d’imposition suivante :a)si le mois compte parmi les six premiers mois d’une an",
+        "r": 12.2
+      },
+      {
+        "id": 93,
+        "s": "181.1",
+        "c": 7,
+        "x": 306.3,
+        "y": 342.8,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable",
+        "tFr": "Impôt payable",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "310827",
+        "snipEn": "181.1(1)Every corporation shall pay a tax under this Part for each taxation year equal to the amount obtained by multiplying the corporation’s specified percentage for the taxation year by the amount, if any, b",
+        "snipFr": "181.1(1)Toute société est tenue de payer, en vertu de la présente partie pour chaque année d’imposition, un impôt égal au produit du pourcentage déterminé qui lui est applicable pour l’année par l’excédent éven",
+        "r": 12.2
+      },
+      {
+        "id": 94,
+        "s": "245",
+        "c": 8,
+        "x": -13.5,
+        "y": 378.8,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Preamble",
+        "tFr": "Préambule",
+        "part": "PART XVI — Tax Avoidance",
+        "lidEn": "317322",
+        "snipEn": "245(0.1)This section of the Act contains the general anti-avoidance rule, which(a)applies to deny the tax benefit of avoidance transactions that result directly or indirectly either in a misuse of provisions of",
+        "snipFr": "245(0.1)Le présent article de la présente loi contient la règle générale anti-évitement, laquelle :a)s’applique pour refuser les avantages fiscaux des opérations d’évitement qui entraînent directement ou indire",
+        "r": 12.2
+      },
+      {
+        "id": 95,
+        "s": "251.1",
+        "c": 9,
+        "x": 148.9,
+        "y": 77.2,
+        "inDeg": 13,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319069",
+        "snipEn": "251.1(1)For the purposes of this Act, affiliated persons, or persons affiliated with each other, are(a)an individual and a spouse or common-law partner of the individual;(b)a corporation and(i)a person by whom ",
+        "snipFr": "251.1(1)Pour l’application de la présente loi, sont des personnes affiliées ou des personnes affiliées les unes aux autres :a)un particulier et son époux ou conjoint de fait;b)une société et les personnes suiva",
+        "r": 12.2
+      },
+      {
+        "id": 96,
+        "s": "5",
+        "c": 1,
+        "x": -496.3,
+        "y": -216.4,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income from office or employment",
+        "tFr": "Revenu tiré d’une charge ou d’un emploi",
+        "part": "PART I — Income Tax",
+        "lidEn": "279781",
+        "snipEn": "5(1)Subject to this Part, a taxpayer’s income for a taxation year from an office or employment is the salary, wages and other remuneration, including gratuities, received by the taxpayer in the year.(2)A taxpay",
+        "snipFr": "5(1)Sous réserve des autres dispositions de la présente partie, le revenu d’un contribuable, pour une année d’imposition, tiré d’une charge ou d’un emploi est le traitement, le salaire et toute autre rémunérati",
+        "r": 12.0
+      },
+      {
+        "id": 97,
+        "s": "55",
+        "c": 2,
+        "x": -562.6,
+        "y": 109.3,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "285816",
+        "snipEn": "55(1)In this section,distribution means a direct or indirect transfer of property of a corporation (referred to in this section as the “distributing corporation”) to one or more corporations (each of which is r",
+        "snipFr": "55(1)Les définitions qui suivent s’appliquent au présent article.acquisition autorisée Quant à une attribution effectuée par une société cédante, acquisition d’un bien par une personne ou une société de personn",
+        "r": 12.0
+      },
+      {
+        "id": 98,
+        "s": "64",
+        "c": 3,
+        "x": -325.2,
+        "y": 382.4,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disability supports deduction",
+        "tFr": "Déduction pour produits et services de soutien aux personnes handicapées",
+        "part": "PART I — Income Tax",
+        "lidEn": "287376",
+        "snipEn": "64If a taxpayer files with the taxpayer’s return of income (other than a return of income filed under subsection 70(2), paragraph 104(23)(d) or 128(2)(e) or subsection 150(4)) for the taxation year a prescribed",
+        "snipFr": "64Le contribuable qui présente un formulaire prescrit contenant les renseignements prescrits avec sa déclaration de revenu pour l’année — à l’exclusion de celle produite en application du paragraphe 70(2), des ",
+        "r": 12.0
+      },
+      {
+        "id": 99,
+        "s": "86",
+        "c": 4,
+        "x": 81.3,
+        "y": -396.6,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exchange of shares by a shareholder in course of reorganization of capital",
+        "tFr": "Échange d’actions par un actionnaire dans le cadre d’un remaniement du capital",
+        "part": "PART I — Income Tax",
+        "lidEn": "291227",
+        "snipEn": "86(1)Where, at a particular time after May 6, 1974, in the course of a reorganization of the capital of a corporation, a taxpayer has disposed of capital property that was all the shares of any particular class",
+        "snipFr": "86(1)Lorsque, à un moment donné après le 6 mai 1974, au cours d’un remaniement du capital d’une société, un contribuable a disposé d’immobilisations qui consistaient dans la totalité des actions d’une catégorie",
+        "r": 12.0
+      },
+      {
+        "id": 100,
+        "s": "120",
+        "c": 5,
+        "x": 443.8,
+        "y": -194.6,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income not earned in a province",
+        "tFr": "Revenu non gagné dans une province",
+        "part": "PART I — Income Tax",
+        "lidEn": "298909",
+        "snipEn": "120(1)There shall be added to the tax otherwise payable under this Part by an individual for a taxation year the amount that bears the same relation to 48% of the tax otherwise payable under this Part by the in",
+        "snipFr": "120(1)Est ajoutée à l’impôt qu’un particulier est par ailleurs tenu de payer en vertu de la présente partie pour une année d’imposition la somme qui est, par rapport à 48 % de cet impôt, ce que :a)son revenu po",
+        "r": 12.0
+      },
+      {
+        "id": 101,
+        "s": "132",
+        "c": 7,
+        "x": 299.7,
+        "y": 403.2,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Capital gains refund to mutual fund trust",
+        "tFr": "Remboursement au titre des gains en capital à une fiducie de fonds commun de placement",
+        "part": "PART I — Income Tax",
+        "lidEn": "302800",
+        "snipEn": "132(1)Where a trust was, throughout a taxation year, a mutual fund trust and a return of its income for the year has been made within 3 years from the end of the year, the Minister(a)may, on sending the notice ",
+        "snipFr": "132(1)Lorsqu’une fiducie a été, tout au long d’une année d’imposition, une fiducie de fonds commun de placement et que la déclaration de son revenu pour l’année a été faite dans les 3 ans suivant la fin de l’an",
+        "r": 12.0
+      },
+      {
+        "id": 102,
+        "s": "136",
+        "c": 7,
+        "x": 252.0,
+        "y": 339.6,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Cooperative not private corporation",
+        "tFr": "Société coopérative – règle spéciale",
+        "part": "PART I — Income Tax",
+        "lidEn": "303546",
+        "snipEn": "136(1)Notwithstanding any other provision of this Act, a cooperative corporation that would, but for this section, be a private corporation is deemed not to be a private corporation except for the purposes of p",
+        "snipFr": "136(1)Malgré les autres dispositions de la présente loi, la société coopérative qui serait une société privée en l’absence du présent article est réputée ne pas en être une, sauf pour l’application des alinéas ",
+        "r": 12.0
+      },
+      {
+        "id": 103,
+        "s": "144",
+        "c": 6,
+        "x": 557.6,
+        "y": 165.1,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305419",
+        "snipEn": "144(1)The definitions in this subsection apply in this section.employees profit sharing plan at a particular time means an arrangement(a)under which payments computed by reference to(i)an employer’s profits fro",
+        "snipFr": "144(1)Les définitions qui suivent s’appliquent au présent article.fraction inutilisée du solde des gains en capital exonérés Quant à une fiducie régie par un régime de participation des employés aux bénéfices e",
+        "r": 12.0
+      },
+      {
+        "id": 104,
+        "s": "146.1",
+        "c": 6,
+        "x": 547.5,
+        "y": 118.7,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "306305",
+        "snipEn": "146.1(1)In this section,accumulated income payment under an education savings plan means any amount paid out of the plan, other than a payment described in any of paragraphs (a) and (c) to (e) of the definition",
+        "snipFr": "146.1(1)Les définitions qui suivent s’appliquent au présent article.bénéficiaire À l’égard d’un régime d’épargne-études, personne désignée par un souscripteur à laquelle ou au nom de laquelle il est convenu qu’",
+        "r": 12.0
+      },
+      {
+        "id": 105,
+        "s": "147.5",
+        "c": 6,
+        "x": 580.4,
+        "y": 153.3,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "307746",
+        "snipEn": "147.5(1)The following definitions apply in this section.administrator, of a pooled pension plan, means (a)a corporation resident in Canada that is responsible for the administration of the plan and that is auth",
+        "snipFr": "147.5(1)Les définitions qui suivent s’appliquent au présent article.administrateur Est administrateur d’un régime de pension collectif :a)la société résidant au Canada qui est responsable de la gestion du régim",
+        "r": 12.0
+      },
+      {
+        "id": 106,
+        "s": "165",
+        "c": 7,
+        "x": 309.9,
+        "y": 359.1,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Objections to assessment",
+        "tFr": "Opposition à la cotisation",
+        "part": "PART I — Income Tax",
+        "lidEn": "310377",
+        "snipEn": "165(1)A taxpayer who objects to an assessment under this Part may serve on the Minister a notice of objection, in writing, setting out the reasons for the objection and all relevant facts,(a)if the assessment i",
+        "snipFr": "165(1)Le contribuable qui s’oppose à une cotisation prévue par la présente partie peut signifier au ministre, par écrit, un avis d’opposition exposant les motifs de son opposition et tous les faits pertinents, ",
+        "r": 12.0
+      },
+      {
+        "id": 107,
+        "s": "237.1",
+        "c": 8,
+        "x": -25.4,
+        "y": 390.2,
+        "inDeg": 12,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316662",
+        "snipEn": "237.1(1)In this section,gifting arrangement means any arrangement under which it may reasonably be considered, having regard to statements or representations made or proposed to be made in connection with the a",
+        "snipFr": "237.1(1)Les définitions qui suivent s’appliquent au présent article.abri fiscala)Arrangement de don visé à l’alinéa b) de la définition de arrangement de don;b)arrangement de don visé à l’alinéa a) de la défini",
+        "r": 12.0
+      },
+      {
+        "id": 108,
+        "s": "65",
+        "c": 3,
+        "x": -386.1,
+        "y": 304.2,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Allowance for oil or gas well, mine or timber limit",
+        "tFr": "Déduction pour puits de pétrole ou de gaz, mine ou concession forestière",
+        "part": "PART I — Income Tax",
+        "lidEn": "287425",
+        "snipEn": "65(1)There may be deducted in computing a taxpayer’s income for a taxation year such amount as an allowance, if any, in respect of(a)a natural accumulation of petroleum or natural gas, oil or gas well, mineral ",
+        "snipFr": "65(1)Peut être déduite dans le calcul du revenu d’un contribuable pour une année d’imposition toute somme que le contribuable est autorisé, par règlement, à déduire au titre :a)d’un gisement naturel de pétrole ",
+        "r": 11.7
+      },
+      {
+        "id": 109,
+        "s": "66.21",
+        "c": 3,
+        "x": -298.6,
+        "y": 319.1,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "288223",
+        "snipEn": "66.21(1)The definitions in this subsection apply in this section.adjusted cumulative foreign resource expense of a taxpayer, in respect of a country, at the end of a taxation year means the total of(a)the cumul",
+        "snipFr": "66.21(1)Les définitions qui suivent s’appliquent au présent article.frais cumulatifs rajustés relatifs à des ressources à l’étranger S’agissant des frais cumulatifs rajustés relatifs à des ressources à l’étrang",
+        "r": 11.7
+      },
+      {
+        "id": 110,
+        "s": "66.7",
+        "c": 3,
+        "x": -363.7,
+        "y": 360.2,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Successor of Canadian exploration and development expenses",
+        "tFr": "Frais d’exploration et d’aménagement au Canada des sociétés remplaçantes",
+        "part": "PART I — Income Tax",
+        "lidEn": "288480",
+        "snipEn": "66.7(1)Subject to subsections 66.7(6) and 66.7(7), where after 1971 a corporation (in this subsection referred to as the “successor”) acquired a particular Canadian resource property (whether by way of a purcha",
+        "snipFr": "66.7(1)Sous réserve des paragraphes (6) et (7), la société — appelée « société remplaçante » au présent paragraphe — qui a acquis, après 1971, un avoir minier canadien, par achat, fusion, unification, liquidati",
+        "r": 11.7
+      },
+      {
+        "id": 111,
+        "s": "97",
+        "c": 4,
+        "x": 31.5,
+        "y": -297.5,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Contribution of property to partnership",
+        "tFr": "Apport de biens dans une société de personnes",
+        "part": "PART I — Income Tax",
+        "lidEn": "295062",
+        "snipEn": "97(1)Where at any time after 1971 a partnership has acquired property from a taxpayer who was, immediately after that time, a member of the partnership, the partnership shall be deemed to have acquired the prop",
+        "snipFr": "97(1)Lorsque, après 1971, une société de personnes a acquis des biens auprès d’un contribuable qui, immédiatement après le moment de l’acquisition, faisait partie de la société de personnes, cette dernière est ",
+        "r": 11.7
+      },
+      {
+        "id": 112,
+        "s": "120.4",
+        "c": 5,
+        "x": 362.1,
+        "y": -179.6,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299000",
+        "snipEn": "120.4(1)The definitions in this subsection apply in this section.arm’s length capital, of a specified individual, means property of the individual if the property, or property for which it is a substitute, was ",
+        "snipFr": "120.4(1)Les définitions qui suivent s’appliquent au présent article.actions exclues Sont des actions exclues d’un particulier déterminé à un moment donné les actions du capital-actions d’une société qui apparti",
+        "r": 11.7
+      },
+      {
+        "id": 113,
+        "s": "127.48",
+        "c": 5,
+        "x": 444.3,
+        "y": -209.1,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1481580",
+        "snipEn": "127.48(1)The following definitions apply in this section.actual carbon intensity means the carbon intensity of hydrogen that is produced by a qualified clean hydrogen project of a taxpayer, based on the actual ",
+        "snipFr": "127.48(1)Les définitions qui suivent s’appliquent au présent article.aide gouvernementale S’entend au sens du paragraphe 127(9). (government assistance)aide non gouvernementale S’entend au sens du paragraphe 12",
+        "r": 11.7
+      },
+      {
+        "id": 114,
+        "s": "135",
+        "c": 7,
+        "x": 265.8,
+        "y": 371.7,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction in computing income",
+        "tFr": "Déduction dans le calcul du revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "303234",
+        "snipEn": "135(1)Notwithstanding anything in this Part, other than subsections (1.1) to (2.1) and 135.1(3), there may be deducted, in computing the income of a taxpayer for a taxation year, the total of the payments made,",
+        "snipFr": "135(1)Malgré les autres dispositions de la présente partie, à l’exception des paragraphes (1.1) à (2.1) et 135.1(3), est déductible dans le calcul du revenu d’un contribuable pour une année d’imposition le tota",
+        "r": 11.7
+      },
+      {
+        "id": 115,
+        "s": "142.6",
+        "c": 7,
+        "x": 296.7,
+        "y": 362.4,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Becoming or ceasing to be a financial institution",
+        "tFr": "Institution financière nouvelle ou ancienne",
+        "part": "PART I — Income Tax",
+        "lidEn": "304906",
+        "snipEn": "142.6(1)Where, at a particular time after February 22, 1994, a taxpayer becomes or ceases to be a financial institution,(a)where a taxation year of the taxpayer would not, but for this paragraph, end immediatel",
+        "snipFr": "142.6(1)Dans le cas où, à un moment donné après le 22 février 1994, un contribuable devient une institution financière ou cesse d’en être une, les règles suivantes s’appliquent :a)dans le cas où une année d’imp",
+        "r": 11.7
+      },
+      {
+        "id": 116,
+        "s": "207.01",
+        "c": 6,
+        "x": 528.6,
+        "y": 147.9,
+        "inDeg": 11,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313097",
+        "snipEn": "207.01(1)The following definitions and the definitions in subsections 146(1) (other than the definition benefit), 146.1(1), 146.2(1), 146.3(1), 146.4(1) and 146.6(1) apply in this Part and Part XLIX of the Inco",
+        "snipFr": "207.01(1)Les définitions qui suivent et celles figurant aux paragraphes 146(1) (sauf la définition de prestation), 146.1(1), 146.2(1), 146.3(1), 146.4(1) et 146.6(1) s’appliquent à la présente partie ainsi qu’à",
+        "r": 11.7
+      },
+      {
+        "id": 117,
+        "s": "74.1",
+        "c": 3,
+        "x": -348.8,
+        "y": 280.2,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfers and loans to spouse or common-law partner",
+        "tFr": "Transfert ou prêt à l’époux ou au conjoint de fait",
+        "part": "PART I — Income Tax",
+        "lidEn": "289452",
+        "snipEn": "74.1(1)If an individual has transferred or lent property (otherwise than by an assignment of any portion of a retirement pension under section 65.1 of the Canada Pension Plan or a comparable provision of a prov",
+        "snipFr": "74.1(1)Dans le cas où un particulier prête ou transfère un bien — sauf par la cession d’une partie d’une pension de retraite conformément à l’article 65.1 du Régime de pensions du Canada ou à une disposition co",
+        "r": 11.5
+      },
+      {
+        "id": 118,
+        "s": "116",
+        "c": 5,
+        "x": 422.7,
+        "y": -148.0,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition by non-resident person of certain property",
+        "tFr": "Disposition par une personne non-résidente",
+        "part": "PART I — Income Tax",
+        "lidEn": "297636",
+        "snipEn": "116(1)If a non-resident person proposes to dispose of any taxable Canadian property (other than property described in subsection (5.2) and excluded property) the non-resident person may, at any time before the ",
+        "snipFr": "116(1)La personne non-résidente qui se propose de disposer d’un bien canadien imposable, sauf un bien visé au paragraphe (5.2) et un bien exclu, peut envoyer au ministre au préalable un avis contenant les rense",
+        "r": 11.5
+      },
+      {
+        "id": 119,
+        "s": "119",
+        "c": 5,
+        "x": 388.7,
+        "y": -223.7,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Former resident — credit for tax paid",
+        "tFr": "Ancien résident — crédit pour impôt payé",
+        "part": "PART I — Income Tax",
+        "lidEn": "298894",
+        "snipEn": "119If at any particular time an individual was deemed by subsection 128.1(4) to have disposed of a capital property that was a taxable Canadian property of the individual throughout the period that began at the",
+        "snipFr": "119Lorsque, à un moment donné, un particulier est réputé par le paragraphe 128.1(4) avoir disposé d’une immobilisation qui était un bien canadien imposable lui appartenant tout au long de la période ayant comme",
+        "r": 11.5
+      },
+      {
+        "id": 120,
+        "s": "127.45",
+        "c": 5,
+        "x": 468.7,
+        "y": -179.1,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1480580",
+        "snipEn": "127.45(1)The following definitions apply in this section.clean technology investment tax credit of a qualifying taxpayer for a taxation year means(a)the total of all amounts each of which is the specified perce",
+        "snipFr": "127.45(1)Les définitions qui suivent s’appliquent au présent article.aide gouvernementale S’entend au sens du paragraphe 127(9). (government assistance)aide non gouvernementale S’entend au sens du paragraphe 12",
+        "r": 11.5
+      },
+      {
+        "id": 121,
+        "s": "144.1",
+        "c": 6,
+        "x": 573.8,
+        "y": 109.9,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305532",
+        "snipEn": "144.1(1)The following definitions apply in this section.actuary means a Fellow of the Canadian Institute of Actuaries. (actuaire)class of beneficiaries of a trust means a group of beneficiaries who have identic",
+        "snipFr": "144.1(1)Les définitions qui suivent s’appliquent au présent article.actuaire Fellow de l’Institut canadien des actuaires. (actuary)catégorie de bénéficiaires S’entend, relativement à une fiducie, d’un groupe de",
+        "r": 11.5
+      },
+      {
+        "id": 122,
+        "s": "146.2",
+        "c": 6,
+        "x": 571.1,
+        "y": 188.0,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "306518",
+        "snipEn": "146.2(1)The following definitions apply in this section and in Part XI.01.distribution under an arrangement of which an individual is the holder means a payment out of or under the arrangement in satisfaction o",
+        "snipFr": "146.2(1)Les définitions qui suivent s’appliquent au présent article et à la partie XI.01.arrangement admissible Est un arrangement admissible à un moment donné l’arrangement qui répond aux conditions suivantes ",
+        "r": 11.5
+      },
+      {
+        "id": 123,
+        "s": "227",
+        "c": 7,
+        "x": 335.0,
+        "y": 420.2,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Withholding taxes",
+        "tFr": "Retenue des impôts",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315943",
+        "snipEn": "227(1)No action lies against any person for deducting or withholding any sum of money in compliance or intended compliance with this Act.(2)Where a person (in this subsection referred to as the “payer”) is requ",
+        "snipFr": "227(1)Nulle action ne peut être intentée contre une personne pour le fait de déduire ou de retenir une somme d’argent quelconque en conformité, réelle ou intentionnelle, avec la présente loi.(2)Lorsqu’une perso",
+        "r": 11.5
+      },
+      {
+        "id": 124,
+        "s": "233.4",
+        "c": 8,
+        "x": -17.8,
+        "y": 364.7,
+        "inDeg": 10,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reporting entity",
+        "tFr": "Déclarant",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316501",
+        "snipEn": "233.4(1)For the purpose of this section, reporting entity for a taxation year or fiscal period means(a)a taxpayer resident in Canada (other than a taxpayer all of whose taxable income for the year is exempt fro",
+        "snipFr": "233.4(1)Pour l’application du présent article, est un déclarant pour une année d’imposition ou un exercice :a)le contribuable qui réside au Canada (sauf celui dont la totalité du revenu imposable pour l’année e",
+        "r": 11.5
+      },
+      {
+        "id": 125,
+        "s": "12.2",
+        "c": 1,
+        "x": -480.5,
+        "y": -302.3,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amount to be included",
+        "tFr": "Montant à inclure dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "280757",
+        "snipEn": "12.2(1)Where in a taxation year a taxpayer holds an interest, last acquired after 1989, in a life insurance policy that is not(a)an exempt policy,(b)a prescribed annuity contract, and(c)a contract under which t",
+        "snipFr": "12.2(1)Le contribuable qui, au cours d’une année d’imposition, détient un intérêt — acquis pour la dernière fois après 1989 — dans une police d’assurance-vie le jour anniversaire de la police doit inclure dans ",
+        "r": 11.2
+      },
+      {
+        "id": 126,
+        "s": "63",
+        "c": 3,
+        "x": -298.5,
+        "y": 359.9,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Child care expenses",
+        "tFr": "Frais de garde d’enfants.",
+        "part": "PART I — Income Tax",
+        "lidEn": "287270",
+        "snipEn": "63(1)Subject to subsection 63(2), where a prescribed form containing prescribed information is filed with a taxpayer’s return of income (other than a return filed under subsection 70(2) or 104(23), paragraph 12",
+        "snipFr": "63(1)Sous réserve du paragraphe (2), lorsque le formulaire prescrit contenant les renseignements prescrits accompagne la déclaration de revenu d’un contribuable produite en vertu de la présente partie pour une ",
+        "r": 11.2
+      },
+      {
+        "id": 127,
+        "s": "80.4",
+        "c": 4,
+        "x": -0.7,
+        "y": -418.7,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Loans",
+        "tFr": "Prêts",
+        "part": "PART I — Income Tax",
+        "lidEn": "290500",
+        "snipEn": "80.4(1)Where a person or partnership receives a loan or otherwise incurs a debt because of or as a consequence of a previous, the current or an intended office or employment of an individual, or because of the ",
+        "snipFr": "80.4(1)Lorsqu’une personne ou une société de personnes reçoit un prêt ou contracte autrement une dette en raison ou par suite de l’emploi ou de la charge antérieur, actuel ou projeté d’un particulier ou en rais",
+        "r": 11.2
+      },
+      {
+        "id": 128,
+        "s": "84.1",
+        "c": 4,
+        "x": 93.9,
+        "y": -357.4,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-arm’s length sale of shares",
+        "tFr": "Vente d’actions en cas de lien de dépendance",
+        "part": "PART I — Income Tax",
+        "lidEn": "290849",
+        "snipEn": "84.1(1)Where after May 22, 1985 a taxpayer resident in Canada (other than a corporation) disposes of shares that are capital property of the taxpayer (in this section referred to as the “subject shares”) of any",
+        "snipFr": "84.1(1)Lorsque, après le 22 mai 1985, un contribuable qui réside au Canada (à l’exclusion d’une société) dispose d’actions qui sont des immobilisations du contribuable — appelées « actions concernées » au prése",
+        "r": 11.2
+      },
+      {
+        "id": 129,
+        "s": "117",
+        "c": 5,
+        "x": 395.0,
+        "y": -182.3,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 3,
+        "defectNote": "",
+        "tEn": "Tax payable under this Part",
+        "tFr": "Impôt payable en vertu de la présente partie",
+        "part": "PART I — Income Tax",
+        "lidEn": "297736",
+        "snipEn": "117(1)For the purposes of this Division, except section 120 (other than subparagraph (a)(ii) of the definition tax otherwise payable under this Part in subsection 120(4)), tax payable under this Part, tax other",
+        "snipFr": "117(1)Pour l’application de la présente section, à l’exception de l’article 120 (sauf le sous-alinéa a)(ii) de la définition de impôt qu’il est par ailleurs tenu de payer en vertu de la présente partie au parag",
+        "r": 13.4
+      },
+      {
+        "id": 130,
+        "s": "118.01",
+        "c": 5,
+        "x": 423.2,
+        "y": -229.0,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "297934",
+        "snipEn": "118.01(1)The following definitions apply in this section.adoption period, in respect of an eligible child of an individual, means the period that(a)begins at the earlier of the time that an application is made ",
+        "snipFr": "118.01(1)Les définitions qui suivent s’appliquent au présent article.dépense d’adoption admissible En ce qui concerne l’enfant admissible d’un particulier, somme payée au titre de dépenses engagées pendant la p",
+        "r": 11.2
+      },
+      {
+        "id": 131,
+        "s": "122",
+        "c": 5,
+        "x": 443.5,
+        "y": -165.8,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable by trust",
+        "tFr": "Impôt payable par une fiducie",
+        "part": "PART I — Income Tax",
+        "lidEn": "299163",
+        "snipEn": "122(1)Notwithstanding section 117, the tax payable under this Part for a taxation year by a trust (other than a graduated rate estate or qualified disability trust) is the total of(a)the highest individual perc",
+        "snipFr": "122(1)Malgré l’article 117, l’impôt payable en vertu de la présente partie pour une année d’imposition par une fiducie (autre qu’une succession assujettie à l’imposition à taux progressifs ou une fiducie admiss",
+        "r": 11.2
+      },
+      {
+        "id": 132,
+        "s": "122.1",
+        "c": 5,
+        "x": 372.5,
+        "y": -195.1,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299233",
+        "snipEn": "122.1(1)The following definitions apply in this section and in sections 104 and 122.eligible resale property, of an entity, means real or immovable property (other than capital property) of the entity(a)that is",
+        "snipFr": "122.1(1)Les définitions qui suivent s’appliquent au présent article et aux articles 104 et 122.bien admissible de FPI Est un bien admissible de FPI d’une fiducie à un moment donné le bien qu’elle détient à ce m",
+        "r": 11.2
+      },
+      {
+        "id": 133,
+        "s": "122.61",
+        "c": 5,
+        "x": 467.8,
+        "y": -204.5,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed overpayment",
+        "tFr": "Paiement en trop réputé",
+        "part": "PART I — Income Tax",
+        "lidEn": "299609",
+        "snipEn": "122.61(1)If a person and, if the Minister so demands, the person’s cohabiting spouse or common-law partner at the end of a taxation year have filed a return of income for the year, an overpayment on account of ",
+        "snipFr": "122.61(1)Lorsqu’une personne et, sur demande du ministre, son époux ou conjoint de fait visé à la fin d’une année d’imposition produisent une déclaration de revenu pour l’année, un paiement en trop au titre des",
+        "r": 11.2
+      },
+      {
+        "id": 134,
+        "s": "123.4",
+        "c": 5,
+        "x": 405.8,
+        "y": -155.2,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299948",
+        "snipEn": "123.4(1)The definitions in this subsection apply in this section.CCPC rate reduction percentage[Repealed, 2003, c. 15, s. 78(1)]full rate taxable income of a corporation for a taxation year is(a)if the corporat",
+        "snipFr": "123.4(1)Les définitions qui suivent s’appliquent au présent article.pourcentage de réduction du taux des SPCC[Abrogée, 2003, ch. 15, art. 78(1)]pourcentage de réduction du taux général En ce qui concerne une so",
+        "r": 11.2
+      },
+      {
+        "id": 135,
+        "s": "127.491",
+        "c": 5,
+        "x": 398.2,
+        "y": -234.7,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1569487",
+        "snipEn": "127.491(1)The following definitions apply in this section.actual emission intensity means the emission intensity of a specified natural gas energy system of a qualifying entity, based on the actual carbon dioxi",
+        "snipFr": "127.491(1)Les définitions qui suivent s’appliquent au présent article.aide gouvernementale S’entend au sens du paragraphe 127(9). (government assistance)aide non gouvernementale S’entend au sens du paragraphe 1",
+        "r": 11.2
+      },
+      {
+        "id": 136,
+        "s": "142.4",
+        "c": 7,
+        "x": 259.4,
+        "y": 333.2,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "304681",
+        "snipEn": "142.4(1)In this section,tax basis of a specified debt obligation at any time to a taxpayer means the amount, if any, by which the total of all amounts each of which is(a)the cost of the obligation to the taxpay",
+        "snipFr": "142.4(1)Les définitions qui suivent s’appliquent au présent article.montant de base Quant à un titre de créance déterminé pour un contribuable à un moment donné, l’excédent éventuel du total des montants représ",
+        "r": 11.2
+      },
+      {
+        "id": 137,
+        "s": "146.01",
+        "c": 6,
+        "x": 527.9,
+        "y": 116.4,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "306025",
+        "snipEn": "146.01(1)In this section,annuitant has the meaning assigned by subsection 146(1); (rentier)benefit has the meaning assigned by subsection 146(1); (prestation)completion date, in respect of an amount received by",
+        "snipFr": "146.01(1)Les définitions qui suivent s’appliquent au présent article.bien de remplacement Habitation admissible qui remplace une autre habitation admissible relativement à un particulier ou à une personne handi",
+        "r": 11.2
+      },
+      {
+        "id": 138,
+        "s": "146.4",
+        "c": 6,
+        "x": 590.8,
+        "y": 136.3,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "306843",
+        "snipEn": "146.4(1)The following definitions apply in this section.assistance holdback amount, in relation to a disability savings plan, has the meaning assigned under the Canada Disability Savings Act. (montant de retenu",
+        "snipFr": "146.4(1)Les définitions qui suivent s’appliquent au présent article.année déterminée Relativement à un régime d’épargne-invalidité d’un bénéficiaire, l’année civile donnée au cours de laquelle un médecin ou inf",
+        "r": 11.2
+      },
+      {
+        "id": 139,
+        "s": "146.6",
+        "c": 6,
+        "x": 538.7,
+        "y": 173.0,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1393906",
+        "snipEn": "146.6(1)The following definitions apply in this section.annual FHSA limit of a taxpayer for a taxation year is the least of(a)the amount determined by the formulaA + B − CwhereAis the total of all contributions",
+        "snipFr": "146.6(1)Les définitions qui suivent s’appliquent au présent article.arrangement admissible Est un arrangement admissible à un moment donné l’arrangement qui remplit les conditions suivantes :a)il est conclu apr",
+        "r": 11.2
+      },
+      {
+        "id": 140,
+        "s": "225.1",
+        "c": 7,
+        "x": 344.4,
+        "y": 339.9,
+        "inDeg": 9,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Collection restrictions",
+        "tFr": "Restrictions au recouvrement",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315858",
+        "snipEn": "225.1(1)If a taxpayer is liable for the payment of an amount assessed under this Act, other than an amount assessed under subsection 152(4.2), 169(3) or 220(3.1), the Minister shall not, until after the collect",
+        "snipFr": "225.1(1)Si un contribuable est redevable du montant d’une cotisation établie en vertu des dispositions de la présente loi, exception faite des paragraphes 152(4.2), 169(3) et 220(3.1), le ministre, pour recouvr",
+        "r": 11.2
+      },
+      {
+        "id": 141,
+        "s": "14",
+        "c": 1,
+        "x": -432.1,
+        "y": -227.2,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 14",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "281362",
+        "snipEn": "14[Repealed, 2016, c. 12, s. 4]",
+        "snipFr": "14[Abrogé, 2016, ch. 12, art. 4]",
+        "r": 10.9
+      },
+      {
+        "id": 142,
+        "s": "32",
+        "c": 1,
+        "x": -512.0,
+        "y": -254.7,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Insurance agents and brokers",
+        "tFr": "Agents ou courtiers d’assurance",
+        "part": "PART I — Income Tax",
+        "lidEn": "283623",
+        "snipEn": "32(1)In computing a taxpayer’s income for a taxation year from the taxpayer’s business as an insurance agent or broker, no amount may be deducted under paragraph 20(1)(m) for the year in respect of unearned com",
+        "snipFr": "32(1)Dans le calcul du revenu qu’un contribuable tire pour une année d’imposition de son entreprise en qualité d’agent ou de courtier d’assurance, aucun montant n’est déductible en application de l’alinéa 20(1)",
+        "r": 10.9
+      },
+      {
+        "id": 143,
+        "s": "107.4",
+        "c": 4,
+        "x": -15.4,
+        "y": -334.3,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Qualifying disposition",
+        "tFr": "Disposition admissible",
+        "part": "PART I — Income Tax",
+        "lidEn": "295917",
+        "snipEn": "107.4(1)In this section, a qualifying disposition of a property means a disposition of the property before December 21, 2002 by a person or partnership, and a disposition of property after December 20, 2002 by ",
+        "snipFr": "107.4(1)Pour l’application du présent article, disposition admissible s’entend de la disposition d’un bien effectuée par une personne ou une société de personnes avant le 21 décembre 2002, et de la disposition ",
+        "r": 10.9
+      },
+      {
+        "id": 144,
+        "s": "110.61",
+        "c": 5,
+        "x": 464.5,
+        "y": -167.0,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Capital gains deduction for qualifying business transfer – conditions",
+        "tFr": "Déduction pour gains en capital pour le transfert admissible d’entreprise — conditions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1481182",
+        "snipEn": "110.61(1)Subsection (2) applies to an individual (other than a trust) if, at the time of a disposition (referred to in this section as the “disposition time”) of shares of the capital stock (referred to in this",
+        "snipFr": "110.61(1)Le paragraphe (2) s’applique à un particulier (sauf une fiducie) si, au moment d’une disposition (appelé « moment de la disposition » au présent article) des actions du capital-actions (appelées « acti",
+        "r": 10.9
+      },
+      {
+        "id": 145,
+        "s": "127.47",
+        "c": 5,
+        "x": 370.8,
+        "y": -170.0,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1480814",
+        "snipEn": "127.47(1)The following definitions apply in this section.at-risk amount has the meaning assigned by subsection 96(2.2). (fraction à risques)clean economy allocation provision means(a)subsection 127.44(11);(b)su",
+        "snipFr": "127.47(1)Les définitions qui suivent s’appliquent au présent article.commanditaire S’entend au sens du paragraphe 96(2.4) compte non tenu du passage « si sa participation dans celle-ci n’est pas, à ce moment, u",
+        "r": 10.9
+      },
+      {
+        "id": 146,
+        "s": "130.1",
+        "c": 7,
+        "x": 273.8,
+        "y": 388.9,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction from tax",
+        "tFr": "Déduction de l’impôt",
+        "part": "PART I — Income Tax",
+        "lidEn": "302561",
+        "snipEn": "130.1(1)In computing the income for a taxation year of a corporation that was, throughout the year, a mortgage investment corporation,(a)there may be deducted the total of(i)all taxable dividends, other than ca",
+        "snipFr": "130.1(1)Dans le calcul du revenu, pour une année d’imposition, d’une société qui a été, tout au long de l’année, une société de placement hypothécaire :a)peut être déduit le total des montants suivants :(i)les ",
+        "r": 10.9
+      },
+      {
+        "id": 147,
+        "s": "169",
+        "c": 7,
+        "x": 291.4,
+        "y": 338.6,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Appeal",
+        "tFr": "Appel",
+        "part": "PART I — Income Tax",
+        "lidEn": "310528",
+        "snipEn": "169(1)Where a taxpayer has served notice of objection to an assessment under section 165, the taxpayer may appeal to the Tax Court of Canada to have the assessment vacated or varied after either(a)the Minister ",
+        "snipFr": "169(1)Lorsqu’un contribuable a signifié un avis d’opposition à une cotisation, prévu à l’article 165, il peut interjeter appel auprès de la Cour canadienne de l’impôt pour faire annuler ou modifier la cotisatio",
+        "r": 10.9
+      },
+      {
+        "id": 148,
+        "s": "192",
+        "c": 7,
+        "x": 311.9,
+        "y": 372.4,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Corporation to pay tax",
+        "tFr": "Impôt payable par la société",
+        "part": "PART VII — Refundable Tax on Corporations Issuing Qualifying Shares",
+        "lidEn": "311993",
+        "snipEn": "192(1)Every corporation shall pay a tax under this Part for a taxation year equal to the total of all amounts each of which is an amount designated under subsection 192(4) in respect of a share issued by it in ",
+        "snipFr": "192(1)Toute société doit payer en vertu de la présente partie, pour chaque année d’imposition, un impôt égal au total des montants dont chacun représente un montant désigné au paragraphe (4) sur les actions adm",
+        "r": 10.9
+      },
+      {
+        "id": 149,
+        "s": "250",
+        "c": 9,
+        "x": 160.7,
+        "y": 116.1,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Person deemed resident",
+        "tFr": "Personne réputée résider au Canada",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "318928",
+        "snipEn": "250(1)For the purposes of this Act, a person shall, subject to subsection 250(2), be deemed to have been resident in Canada throughout a taxation year if the person(a)sojourned in Canada in the year for a perio",
+        "snipFr": "250(1)Pour l’application de la présente loi, une personne est réputée, sous réserve du paragraphe (2), avoir résidé au Canada tout au long d’une année d’imposition si :a)elle a séjourné au Canada au cours de l’",
+        "r": 10.9
+      },
+      {
+        "id": 150,
+        "s": "257",
+        "c": 9,
+        "x": 136.2,
+        "y": 100.9,
+        "inDeg": 8,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Negative amounts",
+        "tFr": "Résultats négatifs",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319519",
+        "snipEn": "257Except as specifically otherwise provided, where an amount or a number is required under this Act to be determined or calculated by or in accordance with an algebraic formula, if the amount or number when so",
+        "snipFr": "257Sauf disposition contraire, tout montant ou nombre dont la présente loi prévoit le calcul selon une formule algébrique et qui, une fois calculé, est négatif doit être considéré comme égal à zéro.",
+        "r": 13.1
+      },
+      {
+        "id": 151,
+        "s": "4",
+        "c": 0,
+        "x": -7.7,
+        "y": -60.1,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income or loss from a source or from sources in a place",
+        "tFr": "Revenu ou perte provenant d’une source déterminée ou de sources situées dans un endroit déterminé",
+        "part": "PART I — Income Tax",
+        "lidEn": "279765",
+        "snipEn": "4(1)For the purposes of this Act,(a)a taxpayer’s income or loss for a taxation year from an office, employment, business, property or other source, or from sources in a particular place, is the taxpayer’s incom",
+        "snipFr": "4(1)Les règles suivants s’appliquent à la présente loi :a)le revenu ou la perte d’un contribuable pour une année d’imposition provenant d’une charge, d’un emploi, d’une entreprise, de biens ou d’une autre sourc",
+        "r": 10.5
+      },
+      {
+        "id": 152,
+        "s": "17",
+        "c": 1,
+        "x": -432.4,
+        "y": -273.9,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amount owing by non-resident",
+        "tFr": "Somme due par un non-résident",
+        "part": "PART I — Income Tax",
+        "lidEn": "281787",
+        "snipEn": "17(1)If this subsection applies to a corporation resident in Canada in respect of an amount owing to the corporation (in this subsection referred to as the “debt”), the corporation shall include in computing it",
+        "snipFr": "17(1)Si le présent paragraphe s’applique à une société résidant au Canada relativement à une somme qui lui est due (appelée « dette » au présent paragraphe), la société est tenue d’inclure dans le calcul de son",
+        "r": 10.5
+      },
+      {
+        "id": 153,
+        "s": "23",
+        "c": 1,
+        "x": -467.2,
+        "y": -191.5,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Sale of inventory",
+        "tFr": "Vente de biens à porter à l’inventaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "283405",
+        "snipEn": "23(1)Where, on or after disposing of or ceasing to carry on a business or a part of a business, a taxpayer has sold all or any part of the property that was included in the inventory of the business, the proper",
+        "snipFr": "23(1)Lorsque, lors de la disposition d’une entreprise ou d’une partie quelconque d’une entreprise ou après en avoir disposé, ou lors de la cessation de l’exploitation d’une entreprise ou d’une partie quelconque",
+        "r": 10.5
+      },
+      {
+        "id": 154,
+        "s": "34.2",
+        "c": 1,
+        "x": -515.2,
+        "y": -293.8,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "283743",
+        "snipEn": "34.2(1)The definitions in this subsection apply in this section.adjusted stub period accrual of a corporation in respect of a partnership — in which the corporation has a significant interest at the end of the ",
+        "snipFr": "34.2(1)Les définitions qui suivent s’appliquent au présent article.alignement pour paliers multiples Relativement à une société de personnes, alignement, prévu aux paragraphes 249.1(9) ou (11), de l’exercice de",
+        "r": 10.5
+      },
+      {
+        "id": 155,
+        "s": "39.1",
+        "c": 2,
+        "x": -577.0,
+        "y": 60.0,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "284420",
+        "snipEn": "39.1(1)In this section,exempt capital gains balance of an individual for a taxation year that ends before 2005 in respect of a flow-through entity means the amount determined by the formulaA - B - C - FwhereAis",
+        "snipFr": "39.1(1)Les définitions qui suivent s’appliquent au présent article.entité intermédiairea)Société de placement;b)société de placement hypothécaire;c)société de placement à capital variable;d)fiducie de fonds com",
+        "r": 10.5
+      },
+      {
+        "id": 156,
+        "s": "41",
+        "c": 2,
+        "x": -530.5,
+        "y": 86.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable net gain from disposition of listed personal property",
+        "tFr": "Sens de gain net imposable tiré de la disposition de biens meubles déterminés",
+        "part": "PART I — Income Tax",
+        "lidEn": "284828",
+        "snipEn": "41(1)For the purposes of this Part, a taxpayer’s taxable net gain for a taxation year from dispositions of listed personal property is 1/2 of the amount determined under subsection 41(2) to be the taxpayer’s ne",
+        "snipFr": "41(1)Pour l’application de la présente partie, le gain net imposable qu’un contribuable tire, pour une année d’imposition, de la disposition de biens meubles déterminés est égal à la moitié du gain net, détermi",
+        "r": 10.5
+      },
+      {
+        "id": 157,
+        "s": "49",
+        "c": 2,
+        "x": -605.6,
+        "y": 97.2,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Granting of options",
+        "tFr": "Octroi d’options",
+        "part": "PART I — Income Tax",
+        "lidEn": "285186",
+        "snipEn": "49(1)Subject to subsections 49(3) and 49(3.1), for the purposes of this Subdivision, the granting of an option, other than(a)an option to acquire or to dispose of a principal residence,(b)an option granted by a",
+        "snipFr": "49(1)Sous réserve des paragraphes (3) et (3.1) et pour l’application de la présente sous-section, l’octroi d’une option équivaut à la disposition d’un bien dont le prix de base rajusté, pour celui qui donne l’o",
+        "r": 10.5
+      },
+      {
+        "id": 158,
+        "s": "61.3",
+        "c": 3,
+        "x": -376.5,
+        "y": 326.9,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction for insolvency with respect to resident corporations",
+        "tFr": "Déduction pour insolvabilité — sociétés résidant au Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "287167",
+        "snipEn": "61.3(1)There shall be deducted in computing the income for a taxation year of a corporation resident in Canada throughout the year that is not exempt from tax under this Part on its taxable income, the lesser o",
+        "snipFr": "61.3(1)Le moins élevé des montants suivants est à déduire dans le calcul du revenu, pour une année d’imposition, d’une société qui réside au Canada tout au long de l’année et qui n’est pas exonérée de l’impôt p",
+        "r": 10.5
+      },
+      {
+        "id": 159,
+        "s": "90",
+        "c": 4,
+        "x": 51.8,
+        "y": -441.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Dividend from non-resident corporation",
+        "tFr": "Dividendes de sociétés non-résidentes",
+        "part": "PART I — Income Tax",
+        "lidEn": "292583",
+        "snipEn": "90(1)In computing the income for a taxation year of a taxpayer resident in Canada, there is to be included any amount received by the taxpayer at any time in the year as, on account or in lieu of payment of, or",
+        "snipFr": "90(1)Est à inclure dans le calcul du revenu pour une année d’imposition d’un contribuable résidant au Canada toute somme qu’il a reçue au cours de l’année au titre ou en paiement intégral ou partiel d’un divide",
+        "r": 10.5
+      },
+      {
+        "id": 160,
+        "s": "93",
+        "c": 4,
+        "x": 72.1,
+        "y": -325.2,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Election re disposition of share of foreign affiliate",
+        "tFr": "Choix relatif à la disposition de l’action d’une société étrangère affiliée",
+        "part": "PART I — Income Tax",
+        "lidEn": "292925",
+        "snipEn": "93(1)For the purposes of this Act, if a corporation resident in Canada elects, in accordance with prescribed rules, in respect of any share of the capital stock of a particular foreign affiliate of the corporat",
+        "snipFr": "93(1)Pour l’application de la présente loi, dans le cas où une société résidant au Canada (appelée « société cédante » au présent paragraphe) fait un choix, selon les règles prévues par règlement, concernant un",
+        "r": 10.5
+      },
+      {
+        "id": 161,
+        "s": "118.5",
+        "c": 5,
+        "x": 458.8,
+        "y": -222.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tuition credit",
+        "tFr": "Crédit d’impôt pour frais de scolarité",
+        "part": "PART I — Income Tax",
+        "lidEn": "298691",
+        "snipEn": "118.5(1)Subject to subsection (1.2), for the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted,(a)subject to subsection (1.1), where the individual",
+        "snipFr": "118.5(1)Sous réserve du paragraphe (1.2), les montants suivants sont déductibles dans le calcul de l’impôt payable par un particulier en vertu de la présente partie pour une année d’imposition :a)sous réserve d",
+        "r": 10.5
+      },
+      {
+        "id": 162,
+        "s": "123",
+        "c": 5,
+        "x": 435.2,
+        "y": -120.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Rate for corporations",
+        "tFr": "Taux afférents aux sociétés",
+        "part": "PART I — Income Tax",
+        "lidEn": "299919",
+        "snipEn": "123(1)The tax payable under this Part for a taxation year by a corporation on its taxable income or taxable income earned in Canada, as the case may be, (in this section referred to as its “amount taxable”) for",
+        "snipFr": "123(1)L’impôt payable par une société en vertu de la présente partie sur son revenu imposable ou sur son revenu imposable gagné au Canada, selon le cas (appelé le « montant imposable » au présent article), pour",
+        "r": 10.5
+      },
+      {
+        "id": 163,
+        "s": "124",
+        "c": 5,
+        "x": 372.9,
+        "y": -215.2,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction from corporation tax",
+        "tFr": "Déduction de l’impôt des sociétés",
+        "part": "PART I — Income Tax",
+        "lidEn": "299980",
+        "snipEn": "124(1)There may be deducted from the tax otherwise payable by a corporation under this Part for a taxation year an amount equal to 10% of the corporation’s taxable income earned in the year in a province.(3)Not",
+        "snipFr": "124(1)Il peut être déduit de l’impôt par ailleurs payable par une société en vertu de la présente partie, pour une année d’imposition, une somme égale à 10 % du revenu imposable de la société, gagné au cours de",
+        "r": 10.5
+      },
+      {
+        "id": 164,
+        "s": "127.1",
+        "c": 5,
+        "x": 472.2,
+        "y": -190.2,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Refundable investment tax credit",
+        "tFr": "Crédit d’impôt à l’investissement remboursable",
+        "part": "PART I — Income Tax",
+        "lidEn": "301581",
+        "snipEn": "127.1(1)Where a taxpayer (other than a person exempt from tax under section 149) files(a)with the taxpayer’s return of income (other than a return of income filed under subsection 70(2) or 104(23), paragraph 12",
+        "snipFr": "127.1(1)Lorsqu’un contribuable (à l’exception d’une personne exonérée d’impôt en vertu de l’article 149) présente :a)avec sa déclaration de revenu produite pour une année d’imposition, à l’exception d’une décla",
+        "r": 10.5
+      },
+      {
+        "id": 165,
+        "s": "130",
+        "c": 7,
+        "x": 225.7,
+        "y": 375.2,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction from tax",
+        "tFr": "Crédit d’impôt applicable aux sociétés de placement",
+        "part": "PART I — Income Tax",
+        "lidEn": "302512",
+        "snipEn": "130(1)A corporation that was, throughout a taxation year, an investment corporation may deduct from the tax otherwise payable by it under this Part for the year an amount equal to 20% of the amount, if any, by ",
+        "snipFr": "130(1)La société qui est tout au long d’une année d’imposition une société de placement peut déduire de son impôt payable par ailleurs pour l’année en vertu de la présente partie 20 % de l’excédent éventuel de ",
+        "r": 10.5
+      },
+      {
+        "id": 166,
+        "s": "139.1",
+        "c": 7,
+        "x": 320.7,
+        "y": 365.9,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "304334",
+        "snipEn": "139.1(1)The definitions in this subsection apply in this section and sections 139.2 and 147.4.conversion benefit means a benefit received in connection with the demutualization of an insurance corporation becau",
+        "snipFr": "139.1(1)Les définitions qui suivent s’appliquent au présent article et aux articles 139.2 et 147.4.action Est assimilé à l’action du capital-actions d’une société le droit consenti par celle-ci d’acquérir une a",
+        "r": 10.5
+      },
+      {
+        "id": 167,
+        "s": "143",
+        "c": 7,
+        "x": 312.0,
+        "y": 412.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Communal organizations",
+        "tFr": "Organismes communautaires",
+        "part": "PART I — Income Tax",
+        "lidEn": "305129",
+        "snipEn": "143(1)Where a congregation, or one or more business agencies of the congregation, carries on one or more businesses for purposes that include supporting or sustaining the congregation’s members or the members o",
+        "snipFr": "143(1)Lorsqu’une congrégation, ou une ou plusieurs de ses agences commerciales, exploite une ou plusieurs entreprises ayant notamment pour objet de veiller à la subsistance ou à l’entretien des membres de la co",
+        "r": 10.5
+      },
+      {
+        "id": 168,
+        "s": "146.5",
+        "c": 6,
+        "x": 552.7,
+        "y": 98.9,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1310558",
+        "snipEn": "146.5(1)The following definitions apply in this section.advanced life deferred annuity means a contract for an annuity that meets the following conditions:(a)it is issued by a licensed annuities provider;(b)it ",
+        "snipFr": "146.5(1)Les définitions qui suivent s’appliquent au présent article.bénéficiaire Particulier qui détient un droit dans le cadre d’un contrat de rente qui lui permet de recevoir un paiement après le décès du ren",
+        "r": 10.5
+      },
+      {
+        "id": 169,
+        "s": "147.2",
+        "c": 6,
+        "x": 599.7,
+        "y": 166.4,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Pension contributions deductible — employer contributions",
+        "tFr": "Cotisations patronales déductibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "307515",
+        "snipEn": "147.2(1)For a taxation year ending after 1990, there may be deducted in computing the income of a taxpayer who is an employer the total of all amounts each of which is a contribution made by the employer after ",
+        "snipFr": "147.2(1)Le contribuable qui est un employeur peut, pour une année d’imposition se terminant après 1990, déduire dans le calcul de son revenu les cotisations qu’il verse à un régime de pension agréé après 1990, ",
+        "r": 10.5
+      },
+      {
+        "id": 170,
+        "s": "181.2",
+        "c": 7,
+        "x": 277.5,
+        "y": 335.0,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable capital employed in Canada",
+        "tFr": "Capital imposable utilisé au Canada",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "310903",
+        "snipEn": "181.2(1)The taxable capital employed in Canada of a corporation for a taxation year (other than a financial institution or a corporation that was throughout the year not resident in Canada) is the prescribed pr",
+        "snipFr": "181.2(1)Le capital imposable utilisé au Canada, pour une année d’imposition, d’une société, sauf une institution financière ou une société qui tout au long de l’année n’a pas résidé au Canada, correspond à la p",
+        "r": 10.5
+      },
+      {
+        "id": 171,
+        "s": "190.1",
+        "c": 7,
+        "x": 348.0,
+        "y": 371.9,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable",
+        "tFr": "Impôt payable",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311650",
+        "snipEn": "190.1(1)Every corporation that is a financial institution at any time during a taxation year shall pay a tax under this Part for the year equal to 1.25% of the amount, if any, by which its taxable capital emplo",
+        "snipFr": "190.1(1)Toute société qui est une institution financière à un moment donnée d’une année d’imposition doit payer pour cette année en vertu de la présente partie un impôt égal à 1,25 % de l’excédent éventuel de s",
+        "r": 10.5
+      },
+      {
+        "id": 172,
+        "s": "204.81",
+        "c": 6,
+        "x": 525.3,
+        "y": 136.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Conditions for registration",
+        "tFr": "Conditions d’agrément",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312692",
+        "snipEn": "204.81(1)The Minister may register a corporation for the purposes of this Part if the corporation’s application for registration was received before March 21, 2013 and if, in the opinion of the Minister, it com",
+        "snipFr": "204.81(1)Le ministre peut agréer une société pour l’application de la présente partie si la demande d’agrément de celle-ci est reçue avant le 21 mars 2013 et si, de l’avis du ministre, la société remplit les co",
+        "r": 10.5
+      },
+      {
+        "id": 173,
+        "s": "212.3",
+        "c": 7,
+        "x": 248.2,
+        "y": 399.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Foreign affiliate dumping — conditions for application",
+        "tFr": "Opérations de transfert de sociétés étrangères affiliées — conditions d’application",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "314739",
+        "snipEn": "212.3(1)Subsection (2) applies to an investment in a non-resident corporation (in this section referred to as the “subject corporation”) made at any time (in this section referred to as the “investment time”) b",
+        "snipFr": "212.3(1)Le paragraphe (2) s’applique au placement qu’une société résidant au Canada (appelée « société résidente » au présent article) fait, à un moment donné (appelé « moment du placement » au présent article)",
+        "r": 10.5
+      },
+      {
+        "id": 174,
+        "s": "215",
+        "c": 7,
+        "x": 302.3,
+        "y": 335.5,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Withholding and remittance of tax",
+        "tFr": "Déduction et paiement de l’impôt",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315130",
+        "snipEn": "215(1)When a person pays, credits or provides, or is deemed to have paid, credited or provided, an amount on which an income tax is payable under this Part, or would be so payable if this Act were read without ",
+        "snipFr": "215(1)La personne qui verse, crédite ou fournit une somme sur laquelle un impôt sur le revenu est exigible en vertu de la présente partie, ou le serait s’il n’était pas tenu compte du sous-alinéa 94(3)a)(viii) ",
+        "r": 10.5
+      },
+      {
+        "id": 175,
+        "s": "219",
+        "c": 7,
+        "x": 321.1,
+        "y": 386.7,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Additional tax",
+        "tFr": "Impôt supplémentaire",
+        "part": "PART XIV — Additional Tax on Non-resident Corporations",
+        "lidEn": "315333",
+        "snipEn": "219(1)Every corporation that is non-resident in a taxation year shall, on or before its balance-due day for the year, pay a tax under this Part for the year equal to 25% of the amount, if any, by which the tota",
+        "snipFr": "219(1)Toute société qui ne réside pas au Canada au cours d’une année d’imposition est tenue de payer, au plus tard à la date d’exigibilité du solde qui lui est applicable pour l’année, un impôt en vertu de la p",
+        "r": 10.5
+      },
+      {
+        "id": 176,
+        "s": "230",
+        "c": 8,
+        "x": -7.6,
+        "y": 397.0,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Records and books",
+        "tFr": "Livres de comptes et registres",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316116",
+        "snipEn": "230(1)Every person carrying on business and every person who is required, by or pursuant to this Act, to pay or collect taxes or other amounts shall keep records and books of account (including an annual invent",
+        "snipFr": "230(1)Quiconque exploite une entreprise et quiconque est obligé, par ou selon la présente loi, de payer ou de percevoir des impôts ou autres montants doit tenir des registres et des livres de comptes (y compris",
+        "r": 10.5
+      },
+      {
+        "id": 177,
+        "s": "233.2",
+        "c": 8,
+        "x": -33.6,
+        "y": 377.3,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316400",
+        "snipEn": "233.2(1)The definitions in this subsection apply in this section.exempt trust means(a)a trust that is governed by a foreign retirement arrangement;(b)a trust that(i)is resident in a country under the laws of wh",
+        "snipFr": "233.2(1)Les définitions qui suivent s’appliquent au présent article.bénéficiaire déterminé[Abrogée, 2013, ch. 34, art. 21]fiducie étrangère déterminée[Abrogée, 2013, ch. 34, art. 21]fiducie exonéréea)Fiducie ré",
+        "r": 10.5
+      },
+      {
+        "id": 178,
+        "s": "233.3",
+        "c": 8,
+        "x": 0.0,
+        "y": 368.9,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316456",
+        "snipEn": "233.3(1)The definitions in this subsection apply in this section.reporting entity for a taxation year or fiscal period means a specified Canadian entity for the year or period where, at any time (other than a t",
+        "snipFr": "233.3(1)Les définitions qui suivent s’appliquent au présent article.bien étranger déterminé Quant à une personne ou une société de personnes :a)les biens suivants de la personne ou de la société de personnes so",
+        "r": 10.5
+      },
+      {
+        "id": 179,
+        "s": "256",
+        "c": 9,
+        "x": 176.6,
+        "y": 86.1,
+        "inDeg": 7,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Associated corporations",
+        "tFr": "Sociétés associées",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319302",
+        "snipEn": "256(1)For the purposes of this Act, one corporation is associated with another in a taxation year if, at any time in the year,(a)one of the corporations controlled, directly or indirectly in any manner whatever",
+        "snipFr": "256(1)Pour l’application de la présente loi, deux sociétés sont associées l’une à l’autre au cours d’une année d’imposition si, à un moment donné de l’année :a)l’une contrôle l’autre, directement ou indirecteme",
+        "r": 10.5
+      },
+      {
+        "id": 180,
+        "s": "10.1",
+        "c": 1,
+        "x": -419.6,
+        "y": -241.2,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Mark-to-market election",
+        "tFr": "Évaluation à la valeur du marché — choix",
+        "part": "PART I — Income Tax",
+        "lidEn": "280489",
+        "snipEn": "10.1(1)Subsection (4) applies to a taxpayer in respect of a taxation year and subsequent taxation years if the taxpayer elects to have subsection (4) apply to the taxpayer and has filed that election in prescri",
+        "snipFr": "10.1(1)Le paragraphe (4) s’applique à un contribuable relativement à une année d’imposition et aux années d’imposition ultérieures si le contribuable a fait un choix afin que ce paragraphe s’applique à lui et q",
+        "r": 10.1
+      },
+      {
+        "id": 181,
+        "s": "18.4",
+        "c": 1,
+        "x": -512.3,
+        "y": -223.3,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Hybrid mismatch arrangements — definitions",
+        "tFr": "Dispositifs hybrides — définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1478811",
+        "snipEn": "18.4(1)The following definitions apply in this section and paragraph 20(1)(yy).Canadian ordinary income, of a taxpayer for a taxation year in respect of a payment, means an amount that is(a)if the taxpayer is n",
+        "snipFr": "18.4(1)Les définitions qui suivent s’appliquent au présent article et à l’alinéa 20(1)yy).année d’imposition étrangère La période d’une entité dans le cadre de laquelle ses comptes sont habituellement dressés p",
+        "r": 10.1
+      },
+      {
+        "id": 182,
+        "s": "26",
+        "c": 1,
+        "x": -461.0,
+        "y": -297.8,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Banks — inclusions in income",
+        "tFr": "Banques — éléments à inclure dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "283437",
+        "snipEn": "26(1)There shall be included in computing the income of a bank for its first taxation year that commences after June 17, 1987 and ends after 1987 the total of(a)the total of the specific provisions of the bank,",
+        "snipFr": "26(1)Le total des montants suivants est à inclure dans le calcul du revenu d’une banque pour sa première année d’imposition commençant après le 17 juin 1987 et se terminant après 1987:a)le total des provisions ",
+        "r": 10.1
+      },
+      {
+        "id": 183,
+        "s": "37.1",
+        "c": 1,
+        "x": -442.3,
+        "y": -210.8,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 37.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "284179",
+        "snipEn": "37.1[Repealed, 1998, c. 19, s. 87(1)]",
+        "snipFr": "37.1[Abrogé, 1998, ch. 19, art. 87]",
+        "r": 10.1
+      },
+      {
+        "id": 184,
+        "s": "62",
+        "c": 3,
+        "x": -304.0,
+        "y": 296.6,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Moving expenses",
+        "tFr": "Frais de déménagement",
+        "part": "PART I — Income Tax",
+        "lidEn": "287244",
+        "snipEn": "62(1)There may be deducted in computing a taxpayer’s income for a taxation year amounts paid by the taxpayer as or on account of moving expenses incurred in respect of an eligible relocation, to the extent that",
+        "snipFr": "62(1)Un contribuable peut déduire dans le calcul de son revenu pour une année d’imposition les sommes qu’il a payées au titre des frais de déménagement engagés relativement à une réinstallation admissible dans ",
+        "r": 10.1
+      },
+      {
+        "id": 185,
+        "s": "80.01",
+        "c": 4,
+        "x": -35.4,
+        "y": -386.1,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "290074",
+        "snipEn": "80.01(1)In this section,commercial debt obligation has the meaning assigned by subsection 80(1); (créance commerciale)commercial obligation has the meaning assigned by subsection 80(1); (dette commerciale)debto",
+        "snipFr": "80.01(1)Les définitions qui suivent s’appliquent au présent article.action privilégiée de renflouement S’entend au sens du paragraphe 80(1). (distress preferred share)coût déterminé S’agissant du coût déterminé",
+        "r": 10.1
+      },
+      {
+        "id": 186,
+        "s": "94.1",
+        "c": 4,
+        "x": 107.1,
+        "y": -403.6,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Offshore investment fund property",
+        "tFr": "Bien d’un fonds de placement non-résident",
+        "part": "PART I — Income Tax",
+        "lidEn": "293812",
+        "snipEn": "94.1(1)If in a taxation year a taxpayer holds or has an interest in property (referred to in this section as an “offshore investment fund property”)(a)that is a share of the capital stock of, an interest in, or",
+        "snipFr": "94.1(1)Lorsque, au cours d’une année d’imposition, un contribuable détient un bien ou a un droit sur un bien (appelé « bien d’un fonds de placement non-résident » au présent article) qui répond aux conditions s",
+        "r": 10.1
+      },
+      {
+        "id": 187,
+        "s": "100",
+        "c": 4,
+        "x": 15.0,
+        "y": -316.7,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition of interest in partnership",
+        "tFr": "Disposition d’une participation dans une société de personnes",
+        "part": "PART I — Income Tax",
+        "lidEn": "295191",
+        "snipEn": "100(1)If, as part of a transaction or event or series of transactions or events, a taxpayer disposes of an interest in a partnership and an interest in the partnership is acquired by a person or partnership des",
+        "snipFr": "100(1)Si un contribuable dispose d’une participation dans une société de personnes dans le cadre d’une opération, d’un événement ou d’une série d’opérations ou d’événements et qu’une participation dans la socié",
+        "r": 10.1
+      },
+      {
+        "id": 188,
+        "s": "105",
+        "c": 4,
+        "x": 21.9,
+        "y": -421.0,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Benefits under trust",
+        "tFr": "Avantages provenant de fiducies",
+        "part": "PART I — Income Tax",
+        "lidEn": "295667",
+        "snipEn": "105(1)The value of all benefits to a taxpayer during a taxation year from or under a trust, irrespective of when created, shall, subject to subsection 105(2), be included in computing the taxpayer’s income for ",
+        "snipFr": "105(1)Sous réserve du paragraphe (2), la valeur des avantages conférés à un contribuable pendant une année d’imposition par une fiducie ou en vertu d’une fiducie, indépendamment du moment où celle-ci a été cons",
+        "r": 10.1
+      },
+      {
+        "id": 189,
+        "s": "114",
+        "c": 5,
+        "x": 390.0,
+        "y": -150.1,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Individual resident in Canada for only part of year",
+        "tFr": "Particulier résidant au Canada pendant une partie de l’année seulement",
+        "part": "PART I — Income Tax",
+        "lidEn": "297469",
+        "snipEn": "114Notwithstanding subsection 2(2), the taxable income for a taxation year of an individual who is resident in Canada throughout part of the year and non-resident throughout another part of the year is the amou",
+        "snipFr": "114Malgré le paragraphe 2(2), le revenu imposable pour une année d’imposition du particulier qui réside au Canada tout au long d’une partie de l’année mais qui, tout au long d’une autre partie de l’année, est u",
+        "r": 10.1
+      },
+      {
+        "id": 190,
+        "s": "117.1",
+        "c": 5,
+        "x": 424.8,
+        "y": -256.5,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Annual adjustment",
+        "tFr": "Ajustement annuel",
+        "part": "PART I — Income Tax",
+        "lidEn": "297760",
+        "snipEn": "117.1(1)Each specified amount in relation to tax payable under this Part or Part I.2 for a taxation year shall be adjusted so that the amount to be used for the year under the provision for which the amount is ",
+        "snipFr": "117.1(1)Chaque somme déterminée relativement à l’impôt à payer en vertu de la présente partie ou de la partie I.2 pour une année d’imposition est rajustée de façon que la somme applicable à l’année en vertu de ",
+        "r": 12.3
+      },
+      {
+        "id": 191,
+        "s": "122.7",
+        "c": 5,
+        "x": 466.4,
+        "y": -143.8,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299726",
+        "snipEn": "122.7(1)The following definitions apply in this Subdivision.adjusted net income of an individual for a taxation year means the amount that would be the individual’s income for the taxation year if (a)[Repealed,",
+        "snipFr": "122.7(1)Les définitions qui suivent s’appliquent à la présente sous-section.conjoint admissible Est le conjoint admissible d’un particulier admissible pour une année d’imposition le particulier (sauf un particu",
+        "r": 12.3
+      },
+      {
+        "id": 192,
+        "s": "125.4",
+        "c": 5,
+        "x": 351.0,
+        "y": -201.6,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "300340",
+        "snipEn": "125.4(1)The definitions in this subsection apply in this section.assistance means an amount, other than a prescribed amount or an amount deemed under subsection (3) to have been paid, that would be included und",
+        "snipFr": "125.4(1)Les définitions qui suivent s’appliquent au présent article.certificat de production cinématographique ou magnétoscopique canadienne Certificat délivré par le ministre du Patrimoine canadien relativemen",
+        "r": 10.1
+      },
+      {
+        "id": 193,
+        "s": "125.7",
+        "c": 5,
+        "x": 475.5,
+        "y": -230.3,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1244519",
+        "snipEn": "125.7(1)The following definitions apply in this section and in subsections 163(2.901) and (2.902).baseline remuneration, in respect of an eligible employee of an eligible entity, means the average weekly eligib",
+        "snipFr": "125.7(1)Les définitions qui suivent s’appliquent au présent article et aux paragraphes 163(2.901) et (2.902).bien admissible Relativement à une entité déterminée pour une période d’admissibilité, est un bien im",
+        "r": 10.1
+      },
+      {
+        "id": 194,
+        "s": "127.2",
+        "c": 5,
+        "x": 404.3,
+        "y": -129.0,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Share-purchase tax credit",
+        "tFr": "Crédit d’impôt à l’achat d’actions",
+        "part": "PART I — Income Tax",
+        "lidEn": "301647",
+        "snipEn": "127.2(1)There may be deducted from the tax otherwise payable under this Part by a taxpayer for a taxation year an amount not exceeding the total of(a)the taxpayer’s share-purchase tax credit for the year, and(b",
+        "snipFr": "127.2(1)Il peut être déduit de l’impôt payable par ailleurs en vertu de la présente partie pour une année d’imposition par un contribuable un montant non supérieur au total des montants suivants :a)son crédit d",
+        "r": 10.1
+      },
+      {
+        "id": 195,
+        "s": "127.4",
+        "c": 5,
+        "x": 379.9,
+        "y": -249.3,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "301776",
+        "snipEn": "127.4(1)In this section,approved share means a share of the capital stock of a prescribed labour-sponsored venture capital corporation, but does not include(a)a share issued by a registered labour-sponsored ven",
+        "snipFr": "127.4(1)Les définitions qui suivent s’appliquent au présent article.acquisition initiale Opération par laquelle une action est acquise pour la première fois. Toutefois :a)sous réserve des alinéas b) et c), l’ac",
+        "r": 10.1
+      },
+      {
+        "id": 196,
+        "s": "127.49",
+        "c": 5,
+        "x": 485.4,
+        "y": -172.8,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1481964",
+        "snipEn": "127.49(1)The following definitions apply in this section.CTM investment tax credit of a qualifying taxpayer for a taxation year means (a)the total of all amounts each of which is the specified percentage of the",
+        "snipFr": "127.49(1)Les définitions qui suivent s’appliquent au présent article.activité de traitement des minéraux déterminée S’entend d’une activité de traitement des minéraux (notamment le concassage, le broyage, la sé",
+        "r": 10.1
+      },
+      {
+        "id": 197,
+        "s": "127.51",
+        "c": 5,
+        "x": 351.2,
+        "y": -155.1,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Minimum amount determined",
+        "tFr": "Taux de l’impôt minimum",
+        "part": "PART I — Income Tax",
+        "lidEn": "301854",
+        "snipEn": "127.51An individual’s minimum amount for a taxation year is the amount determined by the formulaA(B - C) - DwhereAis 20.5%;Bis the individual’s adjusted taxable income for the year determined under section 127.",
+        "snipFr": "127.51L’impôt minimum applicable à un particulier pour une année d’imposition est le montant calculé selon la formule suivante :A(B - C) - Doù :Areprésente 20,5 %;Ble revenu imposable modifié du particulier pou",
+        "r": 10.1
+      },
+      {
+        "id": 198,
+        "s": "133",
+        "c": 7,
+        "x": 254.4,
+        "y": 362.5,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Computation of income",
+        "tFr": "Calcul du revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "303073",
+        "snipEn": "133(1)In computing the income of a non-resident-owned investment corporation for a taxation year,(a)no deduction may be made in respect of interest on its bonds, debentures, securities or other indebtedness, an",
+        "snipFr": "133(1)Dans le calcul du revenu, pour une année d’imposition, d’une société de placement appartenant à des non-résidents :a)aucune déduction ne peut être faite au titre des intérêts qu’elle a versés sur ses obli",
+        "r": 10.1
+      },
+      {
+        "id": 199,
+        "s": "142.5",
+        "c": 7,
+        "x": 342.0,
+        "y": 340.1,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income treatment for profits and losses",
+        "tFr": "Traitement des bénéfices et pertes",
+        "part": "PART I — Income Tax",
+        "lidEn": "304771",
+        "snipEn": "142.5(1)Where, in a taxation year that begins after October 1994, a taxpayer that is a financial institution in the year disposes of a property that is a mark-to-market property for the year,(a)there shall be i",
+        "snipFr": "142.5(1)Dans le cas où, au cours d’une année d’imposition qui commence après octobre 1994, un contribuable qui est une institution financière au cours de l’année dispose d’un bien qui est un bien évalué à la va",
+        "r": 10.1
+      },
+      {
+        "id": 200,
+        "s": "143.1",
+        "c": 7,
+        "x": 279.6,
+        "y": 411.3,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305214",
+        "snipEn": "143.1(1)The definitions in this subsection apply in this section.amateur athlete at any time means an individual (other than a trust) who is, at that time,(a)a member of a registered Canadian amateur athletic a",
+        "snipFr": "143.1(1)Les définitions qui suivent s’appliquent au présent article.athlète amateur Tout particulier, sauf une fiducie, qui, au moment considéré, répond aux conditions suivantes :a)il est membre d’une associati",
+        "r": 10.1
+      },
+      {
+        "id": 201,
+        "s": "147.3",
+        "c": 6,
+        "x": 588.1,
+        "y": 114.9,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfer — money purchase to money purchase, RRSP or RRIF",
+        "tFr": "Transfert entre cotisations déterminées ou à un REER ou un FERR",
+        "part": "PART I — Income Tax",
+        "lidEn": "307597",
+        "snipEn": "147.3(1)An amount is transferred from a registered pension plan in accordance with this subsection if the amount(a)is a single amount;(b)is transferred on behalf of a member in full or partial satisfaction of t",
+        "snipFr": "147.3(1)Un montant est transféré d’un régime de pension agréé conformément au présent paragraphe si les conditions suivantes sont réunies :a)il s’agit d’un montant unique;b)le montant est transféré pour le comp",
+        "r": 10.1
+      },
+      {
+        "id": 202,
+        "s": "155",
+        "c": 7,
+        "x": 247.9,
+        "y": 306.8,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Farmers and fishermen",
+        "tFr": "Agriculteurs et pêcheurs",
+        "part": "PART I — Income Tax",
+        "lidEn": "309273",
+        "snipEn": "155(1)Subject to section 156.1, every individual whose chief source of income for a taxation year is farming or fishing shall, on or before December 31 in the year, pay to the Receiver General in respect of the",
+        "snipFr": "155(1)Sous réserve de l’article 156.1, tout particulier dont la source principale du revenu pour une année d’imposition est l’agriculture ou la pêche doit payer au receveur général pour l’année, au plus tard le",
+        "r": 10.1
+      },
+      {
+        "id": 203,
+        "s": "207.5",
+        "c": 6,
+        "x": 559.6,
+        "y": 193.5,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313484",
+        "snipEn": "207.5(1)In this Part,advantage, in relation to a retirement compensation arrangement, means(a)any benefit, loan or indebtedness that is conditional in any way on the existence of the arrangement, other than(i)a",
+        "snipFr": "207.5(1)Les définitions qui suivent s’appliquent à la présente partie.avantage Est un avantage relatif à une convention de retraite :a)tout bénéfice ou prêt, ou toute dette, qui est subordonné à l’existence de ",
+        "r": 10.1
+      },
+      {
+        "id": 204,
+        "s": "241",
+        "c": 8,
+        "x": -21.5,
+        "y": 406.2,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provision of information",
+        "tFr": "Communication de renseignements",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316948",
+        "snipEn": "241(1)Except as authorized by this section, no official or other representative of a government entity shall(a)knowingly provide, or knowingly allow to be provided, to any person any taxpayer information;(b)kno",
+        "snipFr": "241(1)Sauf autorisation prévue au présent article, il est interdit à un fonctionnaire ou autre représentant d’une entité gouvernementale :a)de fournir sciemment à quiconque un renseignement confidentiel ou d’en",
+        "r": 10.1
+      },
+      {
+        "id": 205,
+        "s": "251.2",
+        "c": 9,
+        "x": 150.3,
+        "y": 129.7,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319127",
+        "snipEn": "251.2(1)The following definitions apply in this section.beneficiary has the same meaning as in subsection 251.1(3). (bénéficiaire)equity has the same meaning as in subsection 122.1(1) read without reference to ",
+        "snipFr": "251.2(1)Les définitions qui suivent s’appliquent au présent article.bénéficiaire S’entend au sens du paragraphe 251.1(3). (beneficiary)bénéficiaire détenant une participation majoritaire S’entend au sens qu’il ",
+        "r": 10.1
+      },
+      {
+        "id": 206,
+        "s": "260",
+        "c": 9,
+        "x": 133.7,
+        "y": 78.4,
+        "inDeg": 6,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319591",
+        "snipEn": "260(1)In this sectiondealer compensation payment means an amount received by a taxpayer as compensation, for an underlying payment,(a)from a registered securities dealer resident in Canada who paid the amount i",
+        "snipFr": "260(1)Les définitions qui suivent s’appliquent au présent article.mécanisme de prêt de valeurs mobilières Mécanisme dans le cadre duquel, à la fois :a)une personne — appelée « prêteur » au présent article — tra",
+        "r": 10.1
+      },
+      {
+        "id": 207,
+        "s": "9",
+        "c": 1,
+        "x": -529.6,
+        "y": -268.6,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income",
+        "tFr": "Revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "280415",
+        "snipEn": "9(1)Subject to this Part, a taxpayer’s income for a taxation year from a business or property is the taxpayer’s profit from that business or property for the year.(2)Subject to section 31, a taxpayer’s loss for",
+        "snipFr": "9(1)Sous réserve des autres dispositions de la présente partie, le revenu qu’un contribuable tire d’une entreprise ou d’un bien pour une année d’imposition est le bénéfice qu’il en tire pour cette année.(2)Sous",
+        "r": 9.6
+      },
+      {
+        "id": 208,
+        "s": "18.1",
+        "c": 1,
+        "x": -412.0,
+        "y": -274.4,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "282514",
+        "snipEn": "18.1(1)The definitions in this subsection apply in this section.matchable expenditure of a taxpayer means the amount of an expenditure that is made by the taxpayer to(a)acquire a right to receive production,(b)",
+        "snipFr": "18.1(1)Les définitions qui suivent s’appliquent au présent article.abri fiscal Bien qui serait un abri fiscal au sens du paragraphe 237.1(1) si, à la fois :a)le coût d’un droit aux produits correspondait au tot",
+        "r": 9.6
+      },
+      {
+        "id": 209,
+        "s": "24",
+        "c": 1,
+        "x": -486.6,
+        "y": -199.0,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 24",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "283412",
+        "snipEn": "24(1)[Repealed, 2016, c. 12, s. 8](2)If, at any time, an individual ceases to carry on a business and the individual’s spouse or common-law partner, or a corporation controlled directly or indirectly in any man",
+        "snipFr": "24(1)[Abrogé, 2016, ch. 12, art. 8](2)Si, à un moment donné, un particulier cesse d’exploiter une entreprise et que, par la suite, son époux ou conjoint de fait ou une société que le particulier contrôle direct",
+        "r": 9.6
+      },
+      {
+        "id": 210,
+        "s": "34",
+        "c": 1,
+        "x": -494.9,
+        "y": -295.0,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 34",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "1437644",
+        "snipEn": "34[Repealed, 2017, c. 33, s. 7]",
+        "snipFr": "34[Abrogé, 2017, ch. 33, art. 7]",
+        "r": 9.6
+      },
+      {
+        "id": 211,
+        "s": "44",
+        "c": 2,
+        "x": -535.8,
+        "y": 37.5,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exchanges of property",
+        "tFr": "Échanges de biens",
+        "part": "PART I — Income Tax",
+        "lidEn": "284887",
+        "snipEn": "44(1)Where at any time in a taxation year (in this subsection referred to as the “initial year”) an amount has become receivable by a taxpayer as proceeds of disposition of a capital property that is not a shar",
+        "snipFr": "44(1)Lorsque, au cours d’une année d’imposition (appelée « année initiale » au présent paragraphe), une somme est devenue un montant à recevoir par un contribuable à titre de produit de disposition d’une immobi",
+        "r": 9.6
+      },
+      {
+        "id": 212,
+        "s": "56.1",
+        "c": 3,
+        "x": -339.7,
+        "y": 387.4,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Support",
+        "tFr": "Pension alimentaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "286312",
+        "snipEn": "56.1(1)For the purposes of paragraph 56(1)(b) and subsection 118(5), where an order or agreement, or any variation thereof, provides for the payment of an amount to a taxpayer or for the benefit of the taxpayer",
+        "snipFr": "56.1(1)Pour l’application de l’alinéa 56(1)b) et du paragraphe 118(5), dans le cas où une ordonnance ou un accord, ou une modification s’y rapportant, prévoit le paiement d’un montant à un contribuable ou à son",
+        "r": 9.6
+      },
+      {
+        "id": 213,
+        "s": "60.03",
+        "c": 3,
+        "x": -379.5,
+        "y": 289.6,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "287006",
+        "snipEn": "60.03(1)The following definitions apply in this section.eligible pension income, of an individual for a taxation year, means the total of(a)the eligible pension income (as defined in subsection 118(7)) of the i",
+        "snipFr": "60.03(1)Les définitions qui suivent s’appliquent au présent article.cessionnaire Est un cessionnaire pour une année d’imposition le particulier qui, à la fois :a)réside au Canada à celui des moments suivants qu",
+        "r": 9.6
+      },
+      {
+        "id": 214,
+        "s": "66.8",
+        "c": 3,
+        "x": -294.5,
+        "y": 337.1,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Resource expenses of limited partner",
+        "tFr": "Frais relatifs à des ressources d’un commanditaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "288794",
+        "snipEn": "66.8(1)Where a taxpayer is a limited partner of a partnership at the end of a fiscal period of the partnership, the following rules apply:(a)determine the amount, if any, by which(i)the total of all amounts eac",
+        "snipFr": "66.8(1)Les règles suivantes s’appliquent dans le cas où un contribuable est commanditaire d’une société de personnes à la fin d’un exercice de celle-ci :a)il y a lieu de calculer l’excédent éventuel du total vi",
+        "r": 9.6
+      },
+      {
+        "id": 215,
+        "s": "75",
+        "c": 3,
+        "x": -381.7,
+        "y": 357.7,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Trusts",
+        "tFr": "Fiducies",
+        "part": "PART I — Income Tax",
+        "lidEn": "289618",
+        "snipEn": "75(2)If a trust, that is resident in Canada and that was created in any manner whatever since 1934, holds property on condition(a)that it or property substituted therefor may(i)revert to the person from whom th",
+        "snipFr": "75(2)Si une fiducie résidant au Canada, qui a été créée de quelque façon que ce soit depuis 1934, détient des biens à condition :a)soit que ces derniers ou des biens qui leur sont substitués puissent :(i)ou bie",
+        "r": 9.6
+      },
+      {
+        "id": 216,
+        "s": "80.04",
+        "c": 4,
+        "x": 107.9,
+        "y": -336.2,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "290224",
+        "snipEn": "80.04(1)In this section, commercial debt obligation, commercial obligation, debtor, directed person, eligible Canadian partnership, forgiven amount and person have the meanings assigned by subsection 80(1).(2)F",
+        "snipFr": "80.04(1)Au présent article, créance commerciale, débiteur, dette commerciale, montant remis, personne, personne désignée et société de personnes canadienne admissible s’entendent au sens du paragraphe 80(1).(2)",
+        "r": 9.6
+      },
+      {
+        "id": 217,
+        "s": "110.5",
+        "c": 5,
+        "x": 441.0,
+        "y": -239.6,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Additions for foreign tax deductions",
+        "tFr": "Ajout concernant la déduction pour impôt étranger",
+        "part": "PART I — Income Tax",
+        "lidEn": "296454",
+        "snipEn": "110.5There shall be added to a corporation’s taxable income otherwise determined for a taxation year such amount as the corporation may claim to the extent that the addition thereof(a)increases any amount deduc",
+        "snipFr": "110.5Doit être ajouté au revenu imposable d’une société, par ailleurs déterminé pour une année d’imposition, le montant que la société demande dans la mesure où cet ajout :a)d’une part, majore tout montant dédu",
+        "r": 9.6
+      },
+      {
+        "id": 218,
+        "s": "110.62",
+        "c": 5,
+        "x": 445.2,
+        "y": -146.9,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction for qualifying cooperative conversion — conditions",
+        "tFr": "Déduction pour la conversion admissible de coopérative — conditions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1568784",
+        "snipEn": "110.62(1)Subsection (2) applies to an individual (other than a trust) if, at the time of a disposition (referred to in this section as the “disposition time”) of shares of the capital stock (referred to in this",
+        "snipFr": "110.62(1)Le paragraphe (2) s’applique à un particulier (sauf une fiducie) si, au moment d’une disposition (appelé « moment de la disposition » au présent article) des actions du capital-actions (appelées « acti",
+        "r": 9.6
+      },
+      {
+        "id": 219,
+        "s": "118.6",
+        "c": 5,
+        "x": 352.6,
+        "y": -224.6,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "298750",
+        "snipEn": "118.6(1)For the purposes of sections 63 and 64 and this Subdivision,designated educational institution means(a)an educational institution in Canada that is(i)a university, college or other educational instituti",
+        "snipFr": "118.6(1)Les définitions qui suivent s’appliquent aux articles 63 et 64 et à la présente sous-section.établissement d’enseignement agrééa)Un des établissements d’enseignement suivants situés au Canada :(i)univer",
+        "r": 9.6
+      },
+      {
+        "id": 220,
+        "s": "118.8",
+        "c": 5,
+        "x": 487.9,
+        "y": -208.2,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfer of unused credits to spouse or common-law partner",
+        "tFr": "Transfert à l’époux ou au conjoint de fait de certains crédits d’impôt inutilisés",
+        "part": "PART I — Income Tax",
+        "lidEn": "298833",
+        "snipEn": "118.8For the purpose of computing the tax payable under this Part for a taxation year by an individual who, at any time in the year, is a married person or a person who is in a common-law partnership (other tha",
+        "snipFr": "118.8Le particulier qui, à un moment d’une année d’imposition, est marié ou vit en union de fait peut déduire dans le calcul de son impôt payable en vertu de la présente partie pour cette année — sauf si, pour ",
+        "r": 9.6
+      },
+      {
+        "id": 221,
+        "s": "122.5",
+        "c": 5,
+        "x": 372.5,
+        "y": -125.7,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299455",
+        "snipEn": "122.5(1)The following definitions apply in this section.adjusted income, of an individual for a taxation year in relation to a month specified for the taxation year, means the total of the individual’s income f",
+        "snipFr": "122.5(1)Les définitions qui suivent s’appliquent au présent article.déclaration de revenu En ce qui concerne une personne pour une année d’imposition :a)si la personne réside au Canada à la fin de l’année, la d",
+        "r": 9.6
+      },
+      {
+        "id": 222,
+        "s": "123.3",
+        "c": 5,
+        "x": 406.8,
+        "y": -248.7,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Refundable tax — CCPC or substantive CCPC",
+        "tFr": "Impôt remboursable — SPCC ou SPCC en substance",
+        "part": "PART I — Income Tax",
+        "lidEn": "299941",
+        "snipEn": "123.3There shall be added to the tax otherwise payable under this Part for each taxation year by a corporation that is a Canadian-controlled private corporation throughout the year — or a substantive CCPC at an",
+        "snipFr": "123.3Est à ajouter à l’impôt payable par ailleurs en vertu de la présente partie pour chaque année d’imposition par une société qui est une société privée sous contrôle canadien tout au long de l’année — ou une",
+        "r": 9.6
+      },
+      {
+        "id": 223,
+        "s": "125.3",
+        "c": 5,
+        "x": 479.7,
+        "y": -152.3,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction of Part I.3 tax",
+        "tFr": "Déduction de l’impôt de la partie I.3",
+        "part": "PART I — Income Tax",
+        "lidEn": "300293",
+        "snipEn": "125.3(1)There may be deducted in computing the tax payable under this Part for a taxation year by a corporation (other than a corporation that was throughout the year a financial institution, within the meaning",
+        "snipFr": "125.3(1)Est déductible dans le calcul de l’impôt payable en vertu de la présente partie pour une année d’imposition par une société (sauf une société qui est, tout au long de l’année, une institution financière",
+        "r": 9.6
+      },
+      {
+        "id": 224,
+        "s": "127.3",
+        "c": 5,
+        "x": 354.6,
+        "y": -179.8,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Scientific research and experimental development tax credit",
+        "tFr": "Crédit d’impôt pour des activités de recherche scientifique et de développement expérimental",
+        "part": "PART I — Income Tax",
+        "lidEn": "301713",
+        "snipEn": "127.3(1)There may be deducted from the tax otherwise payable under this Part by a taxpayer for a taxation year an amount not exceeding the total of the taxpayer’s(a)scientific research and experimental developm",
+        "snipFr": "127.3(1)Un contribuable peut déduire de l’impôt qu’il est par ailleurs tenu de payer en vertu de la présente partie pour une année d’imposition un montant ne dépassant pas le total des éléments suivants :a)son ",
+        "r": 9.6
+      },
+      {
+        "id": 225,
+        "s": "132.2",
+        "c": 7,
+        "x": 333.0,
+        "y": 373.9,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions re qualifying exchange of mutual funds",
+        "tFr": "Définitions — échange admissible de fonds communs de placement",
+        "part": "PART I — Income Tax",
+        "lidEn": "302962",
+        "snipEn": "132.2(1)The following definitions apply in this section.first post-exchange year, of a fund in respect of a qualifying exchange, means the taxation year of the fund that begins immediately after the acquisition",
+        "snipFr": "132.2(1)Les définitions qui suivent s’appliquent au présent article.action Action du capital-actions d’une société de placement à capital variable ou unité d’une fiducie de fonds commun de placement. (share)éch",
+        "r": 9.6
+      },
+      {
+        "id": 226,
+        "s": "137.1",
+        "c": 7,
+        "x": 251.3,
+        "y": 377.1,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Amounts included in income of deposit insurance corporation",
+        "tFr": "Somme incluse dans le revenu d’une compagnie d’assurance-dépôts",
+        "part": "PART I — Income Tax",
+        "lidEn": "303653",
+        "snipEn": "137.1(1)For the purpose of computing the income for a taxation year of a taxpayer that is a deposit insurance corporation, the following rules apply:(a)the corporation’s income shall, except as otherwise provid",
+        "snipFr": "137.1(1)Pour le calcul du revenu d’un contribuable qui est une compagnie d’assurance-dépôts, pour une année d’imposition, les règles suivantes s’appliquent :a)le revenu de la compagnie est calculé, sauf disposi",
+        "r": 9.6
+      },
+      {
+        "id": 227,
+        "s": "145",
+        "c": 6,
+        "x": 520.8,
+        "y": 102.4,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305617",
+        "snipEn": "145(1)In this section,registered supplementary unemployment benefit plan means a supplementary unemployment benefit plan accepted by the Minister for registration for the purposes of this Act in respect of its ",
+        "snipFr": "145(1)Les définitions qui suivent s’appliquent au présent article.régime de prestations supplémentaires de chômage Arrangement, autre qu’un arrangement visant à constituer une caisse ou un régime de retraite ou",
+        "r": 9.6
+      },
+      {
+        "id": 228,
+        "s": "157",
+        "c": 7,
+        "x": 314.2,
+        "y": 325.7,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Payment by corporation",
+        "tFr": "Versements par les sociétés",
+        "part": "PART I — Income Tax",
+        "lidEn": "309347",
+        "snipEn": "157(1)Subject to subsections (1.1) and (1.5), every corporation shall, in respect of each of its taxation years, pay to the Receiver General(a)either(i)on or before the last day of each month in the year, an am",
+        "snipFr": "157(1)Sous réserve des paragraphes (1.1) et (1.5), toute société doit verser au receveur général, pour chacune de ses années d’imposition :a)l’un des montants suivants :(i)un montant égal à 1/12 du total des mo",
+        "r": 9.6
+      },
+      {
+        "id": 229,
+        "s": "163",
+        "c": 7,
+        "x": 299.8,
+        "y": 400.8,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Repeated failure to report income",
+        "tFr": "Omission répétée de déclarer un revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "309944",
+        "snipEn": "163(1)Every person is liable to a penalty who(a)fails to report an amount, equal to or greater than $500, required to be included in computing the person’s income in a return filed under section 150 for a taxat",
+        "snipFr": "163(1)Est passible d’une pénalité toute personne qui, à la fois :a)ne déclare pas un montant, égal ou supérieur à 500 $, à inclure dans le calcul de son revenu dans une déclaration produite conformément à l’art",
+        "r": 9.6
+      },
+      {
+        "id": 230,
+        "s": "163.2",
+        "c": 7,
+        "x": 250.1,
+        "y": 351.5,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "310112",
+        "snipEn": "163.2(1)The definitions in this subsection apply in this section.culpable conduct means conduct, whether an act or a failure to act, that(a)is tantamount to intentional conduct;(b)shows an indifference as to wh",
+        "snipFr": "163.2(1)Les définitions qui suivent s’appliquent au présent article.activité de planification S’entend notamment des activités suivantes :a)le fait d’organiser ou de créer un arrangement, une entité, un mécanis",
+        "r": 9.6
+      },
+      {
+        "id": 231,
+        "s": "168",
+        "c": 7,
+        "x": 337.8,
+        "y": 357.9,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Notice of intention to revoke registration",
+        "tFr": "Avis d’intention de révoquer l’enregistrement",
+        "part": "PART I — Income Tax",
+        "lidEn": "310504",
+        "snipEn": "168(1)The Minister may, by registered mail, give notice to a person described in any of paragraphs (a) to (c) of the definition qualified donee in subsection 149.1(1) that the Minister proposes to revoke its re",
+        "snipFr": "168(1)Le ministre peut, par lettre recommandée, aviser une personne visée à l’un des alinéas a) à c) de la définition de donataire reconnu au paragraphe 149.1(1) de son intention de révoquer l’enregistrement si",
+        "r": 9.6
+      },
+      {
+        "id": 232,
+        "s": "172",
+        "c": 7,
+        "x": 259.0,
+        "y": 404.3,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Appeal from refusal to register, revocation of registration, etc.",
+        "tFr": "Appel relatif à un refus d’enregistrement, à une révocation d’enregistrement, etc.",
+        "part": "PART I — Income Tax",
+        "lidEn": "310586",
+        "snipEn": "172(3)Where the Minister(a)confirms a proposal or decision in respect of which a notice was issued under any of subsections 149.1(4.2) and (22) and 168(1) by the Minister, to a person that is or was registered ",
+        "snipFr": "172(3)Lorsque le ministre :a)soit confirme une proposition ou une décision à l’égard de laquelle le ministre a délivré, en vertu des paragraphes 149.1(4.2) ou (22) ou 168(1), un avis à une personne qui est ou a",
+        "r": 9.6
+      },
+      {
+        "id": 233,
+        "s": "181",
+        "c": 7,
+        "x": 283.6,
+        "y": 317.2,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "310795",
+        "snipEn": "181(1)For the purposes of this Part,financial institution, in respect of a taxation year, means a corporation that at any time in the year is(a)a bank or credit union,(b)an insurance corporation that carries on",
+        "snipFr": "181(1)Les définitions qui suivent s’appliquent à la présente partie.institution financière Société qui est, à un moment d’une année d’imposition, selon le cas :a)une banque ou une caisse de crédit;b)une compagn",
+        "r": 9.6
+      },
+      {
+        "id": 234,
+        "s": "188.1",
+        "c": 7,
+        "x": 330.1,
+        "y": 394.2,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Penalty — carrying on business",
+        "tFr": "Pénalités — activités d’entreprise",
+        "part": "PART V — Tax and Penalties in Respect of Qualified Donees",
+        "lidEn": "311456",
+        "snipEn": "188.1(1)Subject to subsection (2), a person is liable to a penalty under this Part equal to 5% of its gross revenue for a taxation year from any business that it carries on in the taxation year, if(a)the person",
+        "snipFr": "188.1(1)Sous réserve du paragraphe (2), une personne est passible, en vertu de la présente partie, d’une pénalité égale à 5 % de son revenu brut pour une année d’imposition provenant de toute entreprise qu’elle",
+        "r": 9.6
+      },
+      {
+        "id": 235,
+        "s": "191",
+        "c": 7,
+        "x": 231.4,
+        "y": 400.6,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART VI.1 — Tax on Corporations Paying Dividends on Taxable Preferred Shares",
+        "lidEn": "311821",
+        "snipEn": "191(1)In this Part,excluded dividend means a dividend(a)paid by a corporation to a shareholder that had a substantial interest in the corporation at the time the dividend was paid,(b)paid by a corporation that ",
+        "snipFr": "191(1)Les définitions qui suivent s’appliquent à la présente partie.dividende exclua)Dividende qu’une société verse à un actionnaire qui a alors une participation importante dans la société;b)dividende que vers",
+        "r": 9.6
+      },
+      {
+        "id": 236,
+        "s": "194",
+        "c": 7,
+        "x": 318.8,
+        "y": 345.3,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Corporation to pay tax",
+        "tFr": "Impôt payable par une société",
+        "part": "PART VIII — Refundable Tax on Corporations in Respect of Scientific Research and Experimental Development Tax Credit",
+        "lidEn": "312075",
+        "snipEn": "194(1)Every corporation shall pay a tax under this Part for a taxation year equal to 50% of the total of all amounts each of which is an amount designated under subsection 194(4) in respect of a share or debt o",
+        "snipFr": "194(1)Toute société doit payer en vertu de la présente partie, pour une année d’imposition, un impôt égal à 50 % du total des montants désignés en vertu du paragraphe (4) à l’égard d’une action ou d’une créance",
+        "r": 9.6
+      },
+      {
+        "id": 237,
+        "s": "207.05",
+        "c": 6,
+        "x": 608.8,
+        "y": 143.4,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable in respect of advantage",
+        "tFr": "Impôt à payer relativement à un avantage",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313371",
+        "snipEn": "207.05(1)A tax is payable under this Part for a calendar year if, in the year, an advantage in relation to a registered plan is extended to, or is received or receivable by, the controlling individual of the re",
+        "snipFr": "207.05(1)Un impôt est à payer en vertu de la présente partie pour une année civile si, au cours de l’année, un avantage relatif à un régime enregistré est accordé au particulier contrôlant du régime, à une fidu",
+        "r": 9.6
+      },
+      {
+        "id": 238,
+        "s": "212.1",
+        "c": 7,
+        "x": 288.7,
+        "y": 418.6,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-arm’s length sales of shares by non-residents",
+        "tFr": "Non-résidents avec lien de dépendance — vente d’actions",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "314604",
+        "snipEn": "212.1(1)Subsection (1.1) applies if a non-resident person disposes of shares (in this section referred to as the “subject shares”) of any class of the capital stock of a corporation resident in Canada (in this ",
+        "snipFr": "212.1(1)Le paragraphe (1.1) s’applique si une personne non-résidente dispose d’actions (appelées « actions en cause » au présent article) d’une catégorie du capital-actions d’une société résidant au Canada (app",
+        "r": 9.6
+      },
+      {
+        "id": 239,
+        "s": "214",
+        "c": 7,
+        "x": 242.9,
+        "y": 338.4,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "No deductions",
+        "tFr": "Aucune déduction",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315026",
+        "snipEn": "214(1)The tax payable under section 212 is payable on the amounts described therein without any deduction from those whatever.(2)Where paragraph 16(1)(b) would, if Part I were applicable, result in a part of an",
+        "snipFr": "214(1)L’impôt exigible sous le régime de l’article 212 est payable sur les sommes qui y sont visées, sans qu’il en soit fait une déduction quelconque.(2)Pour l’application de la présente partie, la partie d’un ",
+        "r": 9.6
+      },
+      {
+        "id": 240,
+        "s": "223",
+        "c": 7,
+        "x": 354.1,
+        "y": 375.1,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Sens de",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315731",
+        "snipEn": "223(1)For the purposes of subsection 223(2), an amount payable by a person means any or all of(a)an amount payable under this Act by the person;(b)an amount payable under the Employment Insurance Act by the per",
+        "snipFr": "223(1)Pour l’application du paragraphe (2), le montant payable par une personne peut être constitué d’un ou plusieurs des montants suivants :a)un montant payable par elle en application de la présente loi;b)un ",
+        "r": 9.6
+      },
+      {
+        "id": 241,
+        "s": "231",
+        "c": 8,
+        "x": -35.4,
+        "y": 359.2,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316159",
+        "snipEn": "231In sections 231.1 to 231.8,authorized person means a person authorized by the Minister for the purposes of sections 231.1 to 231.5; (personne autorisée)document includes money, a security and a record; (docu",
+        "snipFr": "231Les définitions qui suivent s’appliquent aux articles 231.1 à 231.8.document Sont compris parmi les documents les registres. Y sont assimilés les titres et les espèces. (document)juge Juge d’une cour supérie",
+        "r": 9.6
+      },
+      {
+        "id": 242,
+        "s": "249.1",
+        "c": 9,
+        "x": 175.9,
+        "y": 106.8,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "318845",
+        "snipEn": "249.1(1)For the purposes of this Act, a fiscal period of a business or a property of a person or partnership means the period for which the person’s or partnership’s accounts in respect of the business or prope",
+        "snipFr": "249.1(1)Pour l’application de la présente loi, l’exercice d’une entreprise ou d’un bien d’une personne ou d’une société de personnes s’entend de la période pour laquelle les comptes correspondants de la personn",
+        "r": 9.6
+      },
+      {
+        "id": 243,
+        "s": "252",
+        "c": 9,
+        "x": 117.7,
+        "y": 112.7,
+        "inDeg": 5,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Extended meaning of",
+        "tFr": "Extension du sens d’",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319230",
+        "snipEn": "252(1)In this Act, words referring to a child of a taxpayer include(a)a person of whom the taxpayer is the legal parent;(b)a person who is wholly dependent on the taxpayer for support and of whom the taxpayer h",
+        "snipFr": "252(1)Dans la présente loi, est considéré comme un enfant d’un contribuable :a)une personne dont le contribuable est légalement le père ou la mère;b)une personne qui est entièrement à la charge du contribuable ",
+        "r": 9.6
+      },
+      {
+        "id": 244,
+        "s": "1",
+        "c": 0,
+        "x": 8.8,
+        "y": -18.3,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Short Title",
+        "tFr": "Titre abrégé",
+        "part": "Short Title",
+        "lidEn": "279728",
+        "snipEn": "1This Act may be cited as the Income Tax Act.",
+        "snipFr": "1Loi de l’impôt sur le revenu.",
+        "r": 9.1
+      },
+      {
+        "id": 245,
+        "s": "16",
+        "c": 1,
+        "x": -413.0,
+        "y": -223.0,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income and capital combined",
+        "tFr": "Revenu et capital réunis",
+        "part": "PART I — Income Tax",
+        "lidEn": "281686",
+        "snipEn": "16(1)Where, under a contract or other arrangement, an amount can reasonably be regarded as being in part interest or other amount of an income nature and in part an amount of a capital nature, the following rul",
+        "snipFr": "16(1)Les règles suivantes s’appliquent dans le cas où, selon un contrat ou un autre arrangement, il est raisonnable de considérer un montant en partie comme des intérêts ou comme un autre montant ayant un carac",
+        "r": 9.1
+      },
+      {
+        "id": 246,
+        "s": "17.1",
+        "c": 1,
+        "x": -527.0,
+        "y": -234.1,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed interest income — sections 15 and 212.3",
+        "tFr": "Revenu d’intérêts réputé — articles 15 et 212.3",
+        "part": "PART I — Income Tax",
+        "lidEn": "281911",
+        "snipEn": "17.1(1)Subject to subsection (2), if — at any time in a taxation year of a corporation resident in Canada (in this section referred to as the “CRIC”) or in a fiscal period of a qualifying Canadian partnership i",
+        "snipFr": "17.1(1)Sous réserve du paragraphe (2), si, au cours d’une année d’imposition d’une société résidant au Canada (appelée « société résidente » au présent article) ou au cours d’un exercice d’une société de person",
+        "r": 9.1
+      },
+      {
+        "id": 247,
+        "s": "19.1",
+        "c": 1,
+        "x": -428.4,
+        "y": -293.5,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Limitation re advertising expense on broadcasting undertaking",
+        "tFr": "Limitation des frais de publicité des entreprises de radiodiffusion",
+        "part": "PART I — Income Tax",
+        "lidEn": "282764",
+        "snipEn": "19.1(1)Subject to subsection 19.1(2), in computing income, no deduction shall be made in respect of an otherwise deductible outlay or expense of a taxpayer made or incurred after September 21, 1976 for an adver",
+        "snipFr": "19.1(1)Sous réserve du paragraphe (2), dans le calcul du revenu, il n’est accordé aucune déduction au titre d’une dépense, déductible par ailleurs, engagée ou effectuée par un contribuable après le 21 septembre",
+        "r": 9.1
+      },
+      {
+        "id": 248,
+        "s": "31",
+        "c": 1,
+        "x": -453.9,
+        "y": -172.4,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Restricted farm loss",
+        "tFr": "Perte agricole restreinte",
+        "part": "PART I — Income Tax",
+        "lidEn": "283602",
+        "snipEn": "31(1)If a taxpayer’s chief source of income for a taxation year is neither farming nor a combination of farming and some other source of income that is a subordinate source of income for the taxpayer, then for ",
+        "snipFr": "31(1)Si le revenu d’un contribuable, pour une année d’imposition, ne provient principalement ni de l’agriculture ni d’une combinaison de l’agriculture et d’une autre source qui est une source secondaire de reve",
+        "r": 9.1
+      },
+      {
+        "id": 249,
+        "s": "34.1",
+        "c": 1,
+        "x": -533.3,
+        "y": -289.9,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Additional Business Income",
+        "tFr": "Revenu d’entreprise supplémentaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "283687",
+        "snipEn": "34.1(1)Where(a)an individual (other than a graduated rate estate) carries on a business in a taxation year,(b)a fiscal period of the business begins in the year and ends after the end of the year (in this subse",
+        "snipFr": "34.1(1)Le particulier, sauf une succession assujettie à l’imposition à taux progressifs, qui exploite, au cours d’une année d’imposition, une entreprise dont un exercice commence dans l’année et se termine aprè",
+        "r": 9.1
+      },
+      {
+        "id": 250,
+        "s": "50",
+        "c": 2,
+        "x": -546.3,
+        "y": 129.0,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Debts established to be bad debts and shares of bankrupt corporation",
+        "tFr": "Créances reconnues comme irrécouvrables et actions d’une société en faillite",
+        "part": "PART I — Income Tax",
+        "lidEn": "285234",
+        "snipEn": "50(1)For the purposes of this Subdivision, where(a)a debt owing to a taxpayer at the end of a taxation year (other than a debt owing to the taxpayer in respect of the disposition of personal-use property) is es",
+        "snipFr": "50(1)Pour l’application de la présente sous-section, lorsque, selon le cas :a)un contribuable établit qu’une créance qui lui est due à la fin d’une année d’imposition (autre qu’une créance qui lui serait due du",
+        "r": 9.1
+      },
+      {
+        "id": 251,
+        "s": "52",
+        "c": 2,
+        "x": -600.0,
+        "y": 51.0,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Cost of certain property the value of which included in income",
+        "tFr": "Coût de certains biens dont la valeur est incluse dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "285328",
+        "snipEn": "52(1)In applying this Subdivision, an amount equal to the particular amount described by paragraph (d) shall be added in computing the cost at any time to a taxpayer of a property if(a)the taxpayer acquired the",
+        "snipFr": "52(1)Pour l’application de la présente sous-section, une somme égale au montant mentionné à l’alinéa d) est ajoutée dans le calcul du coût d’un bien pour un contribuable à un moment donné si les conditions ci-a",
+        "r": 9.1
+      },
+      {
+        "id": 252,
+        "s": "60.011",
+        "c": 3,
+        "x": -332.7,
+        "y": 279.3,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Meaning of",
+        "tFr": "Définition de",
+        "part": "PART I — Income Tax",
+        "lidEn": "286839",
+        "snipEn": "60.011(1)For the purpose of subsection (2), a trust is at any particular time a lifetime benefit trust with respect to a taxpayer and the estate of a deceased individual if(a)immediately before the death of the",
+        "snipFr": "60.011(1)Pour l’application du paragraphe (2), une fiducie est une fiducie de prestations à vie à un moment donné, relativement à un contribuable et à la succession d’un particulier, si les faits ci-après se vé",
+        "r": 9.1
+      },
+      {
+        "id": 253,
+        "s": "78",
+        "c": 3,
+        "x": -318.1,
+        "y": 367.0,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Unpaid amounts",
+        "tFr": "Sommes impayées",
+        "part": "PART I — Income Tax",
+        "lidEn": "289687",
+        "snipEn": "78(1)Where an amount in respect of a deductible outlay or expense that was owing by a taxpayer to a person with whom the taxpayer was not dealing at arm’s length at the time the outlay or expense was incurred a",
+        "snipFr": "78(1)Lorsqu’une somme, relative à des dépenses déductibles et due par un contribuable à une personne avec laquelle il avait un lien de dépendance au moment où les dépenses ont été engagées et à la fin de la deu",
+        "r": 9.1
+      },
+      {
+        "id": 254,
+        "s": "92",
+        "c": 4,
+        "x": -18.3,
+        "y": -354.8,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Adjusted cost base of share of foreign affiliate",
+        "tFr": "Prix de base rajusté d’une action d’une société étrangère affiliée",
+        "part": "PART I — Income Tax",
+        "lidEn": "292877",
+        "snipEn": "92(1)In computing, at any time in a taxation year, the adjusted cost base to a taxpayer resident in Canada of any share owned by the taxpayer of the capital stock of a foreign affiliate of the taxpayer,(a)there",
+        "snipFr": "92(1)Dans le calcul, à un moment donné d’une année d’imposition, du prix de base rajusté, pour un contribuable qui réside au Canada, d’une action lui appartenant du capital-actions d’une de ses sociétés étrangè",
+        "r": 9.1
+      },
+      {
+        "id": 255,
+        "s": "93.1",
+        "c": 4,
+        "x": 84.8,
+        "y": -434.8,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Shares held by partnership",
+        "tFr": "Actions détenues par une société de personnes",
+        "part": "PART I — Income Tax",
+        "lidEn": "293153",
+        "snipEn": "93.1(1)For the purpose of determining whether a non-resident corporation is a foreign affiliate of a corporation resident in Canada for the purposes of a specified provision, if, based on the assumptions contai",
+        "snipFr": "93.1(1)Pour déterminer si une société non-résidente est une société étrangère affiliée d’une société résidant au Canada pour l’application d’une disposition déterminée, les actions d’une catégorie du capital-ac",
+        "r": 9.1
+      },
+      {
+        "id": 256,
+        "s": "121",
+        "c": 5,
+        "x": 473.7,
+        "y": -246.9,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction for taxable dividends",
+        "tFr": "Déduction pour dividendes imposables",
+        "part": "PART I — Income Tax",
+        "lidEn": "299151",
+        "snipEn": "121There may be deducted from the tax otherwise payable under this Part by an individual for a taxation year the total of(a)the product of the amount, if any, that is required by subparagraph 82(1)(b)(i) to be ",
+        "snipFr": "121Est déductible de l’impôt qu’un particulier est par ailleurs tenu de payer en vertu de la présente partie pour une année d’imposition le total des sommes suivantes :a)le produit de la somme qui est à inclure",
+        "r": 9.1
+      },
+      {
+        "id": 257,
+        "s": "125.6",
+        "c": 5,
+        "x": 420.2,
+        "y": -124.0,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1172200",
+        "snipEn": "125.6(1)The following definitions apply in this section.assistance means an amount, other than an amount received from the Aid to Publishers component of the Canada Periodical Fund or an amount deemed under sub",
+        "snipFr": "125.6(1)Les définitions qui suivent s’appliquent au présent article.dépense de main-d’œuvre admissible S’agissant de la dépense de main-d’œuvre admissible d’un contribuable pour une année d’imposition relativem",
+        "r": 9.1
+      },
+      {
+        "id": 258,
+        "s": "132.1",
+        "c": 7,
+        "x": 242.6,
+        "y": 389.1,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amounts designated by mutual fund trust",
+        "tFr": "Montants attribués par une fiducie de fonds commun de placement",
+        "part": "PART I — Income Tax",
+        "lidEn": "302901",
+        "snipEn": "132.1(1)Where a trust in its return of income under this Part for a taxation year throughout which it was a mutual fund trust designates an amount in respect of a particular unit of the trust owned by a taxpaye",
+        "snipFr": "132.1(1)Le montant qu’une fiducie qui est une fiducie de fonds commun de placement tout au long d’une année d’imposition attribue dans sa déclaration de revenu pour l’année produite en vertu de la présente part",
+        "r": 9.1
+      },
+      {
+        "id": 259,
+        "s": "135.1",
+        "c": 7,
+        "x": 301.2,
+        "y": 315.1,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "303295",
+        "snipEn": "135.1(1)The following definitions apply in this section and section 135.agricultural business means a business, carried on in Canada, that consists of one or any combination of(a)farming (including, if the pers",
+        "snipFr": "135.1(1)Les définitions qui suivent s’appliquent au présent article et à l’article 135.coopérative agricole Est une coopérative agricole à un moment donné la société qui répond aux conditions suivantes à ce mom",
+        "r": 9.1
+      },
+      {
+        "id": 260,
+        "s": "137",
+        "c": 7,
+        "x": 322.3,
+        "y": 407.5,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Payments pursuant to allocations in proportion to borrowing",
+        "tFr": "Paiements faits conformément à des répartitions proportionnelles à l’importance des emprunts",
+        "part": "PART I — Income Tax",
+        "lidEn": "303558",
+        "snipEn": "137(2)Notwithstanding anything in this Part, there may be deducted, in computing the income for a taxation year of a credit union, the total of bonus interest payments and payments pursuant to allocations in pr",
+        "snipFr": "137(2)Malgré les autres dispositions de la présente partie, est déductible dans le calcul du revenu, pour une année d’imposition, d’une caisse de crédit, le total des paiements d’intérêts supplémentaires et des",
+        "r": 9.1
+      },
+      {
+        "id": 261,
+        "s": "150.1",
+        "c": 7,
+        "x": 236.1,
+        "y": 361.3,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Transmission électronique",
+        "part": "PART I — Income Tax",
+        "lidEn": "308963",
+        "snipEn": "150.1(1)For the purposes of this section, electronic filing means using electronic media in a manner specified in writing by the Minister.(2)A person who meets the criteria specified in writing by the Minister ",
+        "snipFr": "150.1(1)Pour l’application du présent article, la transmission de documents par voie électronique se fait selon des modalités que le ministre établit par écrit.(2)La personne qui remplit les critères que le min",
+        "r": 9.1
+      },
+      {
+        "id": 262,
+        "s": "156.1",
+        "c": 7,
+        "x": 346.2,
+        "y": 345.0,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "309305",
+        "snipEn": "156.1(1)For the purposes of this section,instalment threshold of an individual for a taxation year means(a)in the case of an individual resident in the Province of Quebec at the end of the year, $1,800, and(b)i",
+        "snipFr": "156.1(1)Les définitions qui suivent s’appliquent au présent article.impôt net à payer L’impôt net à payer d’un particulier pour une année d’imposition correspond au montant suivant :a)dans le cas d’un particuli",
+        "r": 9.1
+      },
+      {
+        "id": 263,
+        "s": "188",
+        "c": 7,
+        "x": 273.6,
+        "y": 428.5,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed year-end on notice of revocation",
+        "tFr": "Fin d’année réputée en cas d’avis de révocation",
+        "part": "PART V — Tax and Penalties in Respect of Qualified Donees",
+        "lidEn": "311390",
+        "snipEn": "188(1)If on a particular day the Minister issues a notice of intention to revoke the registration of a taxpayer as a registered charity under any of subsections 149.1(2) to (4.1) and 168(1), it becomes a listed",
+        "snipFr": "188(1)Si un avis d’intention de révoquer l’enregistrement d’un contribuable comme organisme de bienfaisance enregistré est délivré par le ministre en vertu de l’un des paragraphes 149.1(2) à (4.1) et 168(1), si",
+        "r": 9.1
+      },
+      {
+        "id": 264,
+        "s": "190",
+        "c": 7,
+        "x": 267.0,
+        "y": 326.6,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311629",
+        "snipEn": "190(1)For the purposes of this Part,contractual service margin for a group of insurance contracts of an insurer, or a group of reinsurance contracts held by the insurer, at the end of a taxation year, has the s",
+        "snipFr": "190(1)Les définitions qui suivent s’appliquent à la présente partie.groupe de contrats d’assurance Quant à un assureur, s’entend au sens du paragraphe 138(12). (group of insurance contracts)groupe de contrats d",
+        "r": 9.1
+      },
+      {
+        "id": 265,
+        "s": "191.1",
+        "c": 7,
+        "x": 347.4,
+        "y": 388.3,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on taxable dividends",
+        "tFr": "Impôt sur les dividendes d’actions privilégiées imposables",
+        "part": "PART VI.1 — Tax on Corporations Paying Dividends on Taxable Preferred Shares",
+        "lidEn": "311894",
+        "snipEn": "191.1(1)Every taxable Canadian corporation shall pay a tax under this Part for each taxation year equal to the amount, if any, by which(a)the total of(i)the amount determined by multiplying the amount by which ",
+        "snipFr": "191.1(1)Toute société canadienne imposable est redevable, pour chaque année d’imposition, d’un impôt en application de la présente partie égal à l’excédent éventuel du total visé à l’alinéa a) sur le total visé",
+        "r": 9.1
+      },
+      {
+        "id": 266,
+        "s": "198",
+        "c": 7,
+        "x": 232.4,
+        "y": 378.9,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on non-qualified investments and use of assets as security",
+        "tFr": "Impôt sur les placements non admissibles et utilisation de l’actif comme garantie",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312230",
+        "snipEn": "198(1)Every trust governed by a deferred profit sharing plan or revoked plan that(a)acquires a non-qualified investment, or(b)uses or permits to be used any property of the trust as security for a loan,shall pa",
+        "snipFr": "198(1)Toute fiducie régie par un régime de participation différée aux bénéfices ou par un régime dont l’agrément est retiré, qui :a)soit acquiert un placement non admissible;b)soit utilise ou permet l’utilisati",
+        "r": 9.1
+      },
+      {
+        "id": 267,
+        "s": "202",
+        "c": 7,
+        "x": 324.6,
+        "y": 332.6,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Returns and payment of estimated tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312307",
+        "snipEn": "202(1)Within 90 days from the end of each year after 1965, a trustee of every trust governed by a deferred profit sharing plan or revoked plan shall(a)file with the Minister a return for the year under this Par",
+        "snipFr": "202(1)Dans les 90 jours qui suivent la fin de chacune des années postérieures à 1965, le fiduciaire de toute fiducie régie par un régime de participation différée aux bénéfices ou un régime dont l’agrément est ",
+        "r": 9.1
+      },
+      {
+        "id": 268,
+        "s": "204.82",
+        "c": 6,
+        "x": 525.8,
+        "y": 161.1,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Recovery of credit",
+        "tFr": "Recouvrement du crédit",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312803",
+        "snipEn": "204.82(1)Where, at any time that is both in a taxation year included in the start-up period of a corporation that was registered under this Part and before its venture capital business is first discontinued,(a)",
+        "snipFr": "204.82(1)Dans le cas où, à un moment au cours d’une année d’imposition comprise dans la période de démarrage d’une société agréée en vertu de la présente partie, qui est antérieur au premier abandon de l’entrep",
+        "r": 9.1
+      },
+      {
+        "id": 269,
+        "s": "207.6",
+        "c": 6,
+        "x": 567.7,
+        "y": 96.5,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Creation of trust",
+        "tFr": "Fiducie réputée constituée",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313536",
+        "snipEn": "207.6(1)In respect of the subject property of a retirement compensation arrangement, other than subject property of the arrangement held by a trust governed by a retirement compensation arrangement, for the pur",
+        "snipFr": "207.6(1)Pour l’application de la présente partie et de la partie I, les règles suivantes s’appliquent en ce qui concerne les biens déterminés d’une convention de retraite — sauf ceux détenus par une fiducie pré",
+        "r": 9.1
+      },
+      {
+        "id": 270,
+        "s": "210",
+        "c": 7,
+        "x": 315.7,
+        "y": 433.7,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XII.2 — Tax on Designated Income of Certain Trusts",
+        "lidEn": "313731",
+        "snipEn": "210(1)The following definitions apply in this Part.designated beneficiary, under a particular trust at any time, means a beneficiary, under the particular trust, who is at that time(a)a non-resident person;(b)[",
+        "snipFr": "210(1)Les définitions qui suivent s’appliquent à la présente partie.bénéficiaire étranger ou assimilé Est le bénéficiaire étranger ou assimilé d’une fiducie donnée au moment considéré le bénéficiaire de cette f",
+        "r": 9.1
+      },
+      {
+        "id": 271,
+        "s": "231.1",
+        "c": 8,
+        "x": 1.2,
+        "y": 385.6,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information gathering",
+        "tFr": "Collecte de renseignements",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316169",
+        "snipEn": "231.1(1)An authorized person may, at all reasonable times, for any purpose related to the administration or enforcement of this Act,(a)inspect, audit or examine any document, including books and records, of a t",
+        "snipFr": "231.1(1)Une personne autorisée, à tout moment raisonnable, pour l’application et l’exécution de la présente loi, peut :a)inspecter, vérifier ou examiner tous documents, y compris les livres et registres, d’un c",
+        "r": 9.1
+      },
+      {
+        "id": 272,
+        "s": "237.3",
+        "c": 8,
+        "x": -48.1,
+        "y": 388.4,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316752",
+        "snipEn": "237.3(1)The following definitions apply in this section.advisor, in respect of a transaction or series of transactions, means each person who provides, directly or indirectly in any manner whatever, any contrac",
+        "snipFr": "237.3(1)Les définitions qui suivent s’appliquent au présent article.avantage fiscal S’entend au sens du paragraphe 245(1). (tax benefit)conseiller Personne qui fournit, directement ou indirectement, de quelque ",
+        "r": 9.1
+      },
+      {
+        "id": 273,
+        "s": "247",
+        "c": 8,
+        "x": -6.1,
+        "y": 351.4,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVI.1 — Transfer Pricing",
+        "lidEn": "317371",
+        "snipEn": "247(1)The definitions in this subsection apply in this section.actual conditions, in respect of a transaction or series of transactions, means the conditions that actually apply between any of the participants ",
+        "snipFr": "247(1)Les définitions qui suivent s’appliquent au présent article.arrangement admissible de participation au coût Arrangement dans le cadre duquel les participants font des efforts sérieux pour établir et appli",
+        "r": 9.1
+      },
+      {
+        "id": 274,
+        "s": "283",
+        "c": 9,
+        "x": 165.9,
+        "y": 71.3,
+        "inDeg": 4,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Excluded seller",
+        "tFr": "Vendeur exclu",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437182",
+        "snipEn": "283(1)For the purpose of determining whether a seller is an excluded seller under paragraph (a) or (d) of that definition in subsection 282(1), a reporting platform operator may rely on its available records.(2",
+        "snipFr": "283(1)Afin de déterminer si un vendeur est un vendeur exclu, au sens des alinéas a) ou d) de cette définition au paragraphe 282(1), un opérateur de plateforme soumis à déclaration peut se fonder sur ses propres",
+        "r": 9.1
+      },
+      {
+        "id": 275,
+        "s": "11",
+        "c": 1,
+        "x": -409.0,
+        "y": -255.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Proprietor of business",
+        "tFr": "Propriétaire d’une entreprise",
+        "part": "PART I — Income Tax",
+        "lidEn": "280528",
+        "snipEn": "11(1)Subject to section 34.1, if an individual is a proprietor of a business, the individual’s income from the business for a taxation year is deemed to be the individual’s income from the business for the fisc",
+        "snipFr": "11(1)Sous réserve de l’article 34.1, le revenu qu’un particulier propriétaire d’une entreprise tire de son entreprise pour une année d’imposition est réputé être le revenu qu’il en tire au cours des exercices d",
+        "r": 8.4
+      },
+      {
+        "id": 276,
+        "s": "12.4",
+        "c": 1,
+        "x": -519.7,
+        "y": -197.7,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Bad debt inclusion",
+        "tFr": "Inclusion des créances irrécouvrables",
+        "part": "PART I — Income Tax",
+        "lidEn": "280791",
+        "snipEn": "12.4Where, in a taxation year, a taxpayer disposes of a property that was a property described in an inventory of the taxpayer and in the year or a preceding taxation year an amount has been deducted under para",
+        "snipFr": "12.4Dans le cas où, au cours d’une année d’imposition, un contribuable dispose d’un bien figurant à un de ses inventaires et où un montant est déduit au titre du bien en application de l’alinéa 20(1)p) dans le ",
+        "r": 8.4
+      },
+      {
+        "id": 277,
+        "s": "12.5",
+        "c": 1,
+        "x": -469.7,
+        "y": -322.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "280798",
+        "snipEn": "12.5(1)The definitions in this section apply for the purposes of this section and section 20.4.base year of an insurer means the insurer’s taxation year that immediately precedes its transition year. (année de ",
+        "snipFr": "12.5(1)Les définitions qui suivent s’appliquent au présent article et à l’article 20.4.année de base L’année d’imposition d’un assureur qui précède son année transitoire. (base year)année transitoire La premièr",
+        "r": 8.4
+      },
+      {
+        "id": 278,
+        "s": "16.1",
+        "c": 1,
+        "x": -420.5,
+        "y": -205.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Leasing properties",
+        "tFr": "Biens de location",
+        "part": "PART I — Income Tax",
+        "lidEn": "281730",
+        "snipEn": "16.1(1)Where a taxpayer (in this section referred to as the “lessee”) leases tangible property, or for civil law corporeal property, that is not prescribed property and that would, if the lessee acquired the pr",
+        "snipFr": "16.1(1)Lorsqu’un contribuable (appelé « preneur » au présent article) prend à bail d’une personne résidant au Canada (sauf une personne dont le revenu imposable est exonéré de l’impôt prévu à la présente partie",
+        "r": 8.4
+      },
+      {
+        "id": 279,
+        "s": "18.21",
+        "c": 1,
+        "x": -537.0,
+        "y": -251.8,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Group ratio — definitions",
+        "tFr": "Ratio de groupe — définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1478653",
+        "snipEn": "18.21(1)The following definitions apply in this section.acceptable accounting standards means International Financial Reporting Standards and the generally accepted accounting principles of(a)Canada;(b)Australi",
+        "snipFr": "18.21(1)Les définitions qui suivent s’appliquent au présent article.bénéfice net comptable rajusté du groupe En ce qui concerne un groupe consolidé pour une période pertinente, la somme obtenue par la formule s",
+        "r": 8.4
+      },
+      {
+        "id": 280,
+        "s": "20.01",
+        "c": 1,
+        "x": -408.2,
+        "y": -295.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "PHSP premiums",
+        "tFr": "Primes versées a un régime privé d’assurance-maladie",
+        "part": "PART I — Income Tax",
+        "lidEn": "283183",
+        "snipEn": "20.01(1)Notwithstanding paragraphs 18(1)(a) and (h) and subject to subsection (2), there may be deducted in computing an individual’s income for a taxation year from a business carried on by the individual and ",
+        "snipFr": "20.01(1)Malgré les alinéas 18(1)a) et h) et sous réserve du paragraphe (2), un particulier peut déduire, dans le calcul de son revenu pour une année d’imposition tiré d’une entreprise qu’il exploite et à laquel",
+        "r": 8.4
+      },
+      {
+        "id": 281,
+        "s": "20.2",
+        "c": 1,
+        "x": -487.0,
+        "y": -175.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Interest — authorized foreign bank — interpretation",
+        "tFr": "Intérêts — banque étrangère autorisée — définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "283262",
+        "snipEn": "20.2(1)The following definitions apply in this section.branch advance of an authorized foreign bank means an amount allocated or provided by, or on behalf of, the bank to, or for the benefit of, its Canadian ba",
+        "snipFr": "20.2(1)Les définitions qui suivent s’appliquent au présent article.avance de succursale En ce qui concerne une banque étrangère autorisée, montant attribué ou fourni par la banque, ou en son nom, à son entrepri",
+        "r": 8.4
+      },
+      {
+        "id": 282,
+        "s": "30",
+        "c": 1,
+        "x": -511.2,
+        "y": -316.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Improving land for farming",
+        "tFr": "Défrichement, nivellement et installation d’un système de drainage",
+        "part": "PART I — Income Tax",
+        "lidEn": "283598",
+        "snipEn": "30Notwithstanding paragraphs 18(1)(a) and 18(1)(b), there may be deducted in computing a taxpayer’s income for a taxation year from a farming business any amount paid by the taxpayer before the end of the year ",
+        "snipFr": "30Malgré les alinéas 18(1)a) et b), est déductible dans le calcul du revenu qu’un contribuable tire d’une entreprise agricole pour une année d’imposition tout montant qu’il paye avant la fin de l’année pour le ",
+        "r": 8.4
+      },
+      {
+        "id": 283,
+        "s": "35",
+        "c": 1,
+        "x": -395.9,
+        "y": -236.0,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Prospectors and grubstakers",
+        "tFr": "Prospecteurs et commanditaires en prospection",
+        "part": "PART I — Income Tax",
+        "lidEn": "283983",
+        "snipEn": "35(1)Where a share of the capital stock of a corporation(a)is received in a taxation year by an individual as consideration for the disposition by the individual to the corporation of a mining property or an in",
+        "snipFr": "35(1)Si une action du capital-actions d’une société est :a)soit reçue par un particulier, au cours d’une année d’imposition, en contrepartie d’un bien minier dont il a disposé en faveur de cette société ou d’un",
+        "r": 8.4
+      },
+      {
+        "id": 284,
+        "s": "43",
+        "c": 2,
+        "x": -510.3,
+        "y": 76.0,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General rule for part dispositions",
+        "tFr": "Disposition partielle d’un bien — règle générale",
+        "part": "PART I — Income Tax",
+        "lidEn": "284858",
+        "snipEn": "43(1)For the purpose of computing a taxpayer’s gain or loss for a taxation year from the disposition of part of a property, the adjusted cost base to the taxpayer, immediately before the disposition, of that pa",
+        "snipFr": "43(1)Pour le calcul du gain ou de la perte d’un contribuable pour une année d’imposition, tiré de la disposition d’une partie de bien, le prix de base rajusté, pour lui, immédiatement avant la disposition, de c",
+        "r": 8.4
+      },
+      {
+        "id": 285,
+        "s": "45",
+        "c": 2,
+        "x": -586.2,
+        "y": 116.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Property with more than one use",
+        "tFr": "Bien affecté à plus d’un usage",
+        "part": "PART I — Income Tax",
+        "lidEn": "285052",
+        "snipEn": "45(1)For the purposes of this Subdivision the following rules apply:(a)where a taxpayer,(i)having acquired property for some other purpose, has commenced at a later time to use it for the purpose of gaining or ",
+        "snipFr": "45(1)Les règles suivantes s’appliquent dans le cadre de la présente sous-section :a)un contribuable :(i)soit qui a acquis un bien à une autre fin et qui commence, à un moment postérieur, à l’utiliser en vue de ",
+        "r": 8.4
+      },
+      {
+        "id": 286,
+        "s": "48",
+        "c": 2,
+        "x": -569.1,
+        "y": 28.1,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 48",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "285153",
+        "snipEn": "48[Repealed, 1994, c. 21, s. 19(1)]",
+        "snipFr": "48[Abrogé, 1994, ch. 21, art. 19]",
+        "r": 8.4
+      },
+      {
+        "id": 287,
+        "s": "56.4",
+        "c": 3,
+        "x": -393.7,
+        "y": 321.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "286356",
+        "snipEn": "56.4(1)The following definitions apply in this section.eligible corporation, of a taxpayer, means a taxable Canadian corporation of which the taxpayer holds, directly or indirectly, shares of the capital stock.",
+        "snipFr": "56.4(1)Les définitions qui suivent s’appliquent au présent article.clause restrictive En ce qui concerne un contribuable, accord, engagement ou renonciation à un avantage ou à un droit, ayant force exécutoire o",
+        "r": 8.4
+      },
+      {
+        "id": 288,
+        "s": "60.02",
+        "c": 3,
+        "x": -291.2,
+        "y": 305.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "286880",
+        "snipEn": "60.02(1)The definitions in this subsection apply in this section and section 146.4,eligible individual means a child or grandchild of a deceased annuitant under a registered retirement savings plan or a registe",
+        "snipFr": "60.02(1)Les définitions qui suivent s’appliquent au présent article et à l’article 146.4.paiement de REEI déterminé S’entend, relativement à un particulier admissible, d’un paiement qui, à la fois :a)est fait à",
+        "r": 8.4
+      },
+      {
+        "id": 289,
+        "s": "61.4",
+        "c": 3,
+        "x": -356.7,
+        "y": 378.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reserve for debt forgiveness for corporations and others",
+        "tFr": "Provision pour remise de dette — sociétés et autres",
+        "part": "PART I — Income Tax",
+        "lidEn": "287224",
+        "snipEn": "61.4There may be deducted as a reserve in computing the income for a taxation year of a taxpayer that is a corporation or trust resident in Canada throughout the year or a non-resident person who carried on bus",
+        "snipFr": "61.4Le contribuable — société ou fiducie qui réside au Canada tout au long d’une année d’imposition ou personne non-résidente qui exploitait une entreprise par l’entremise d’un lieu fixe d’affaires au Canada à ",
+        "r": 8.4
+      },
+      {
+        "id": 290,
+        "s": "66.3",
+        "c": 3,
+        "x": -362.1,
+        "y": 285.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exploration and development shares",
+        "tFr": "Actions relatives à l’exploration et à l’aménagement",
+        "part": "PART I — Income Tax",
+        "lidEn": "288334",
+        "snipEn": "66.3(1)Any shares of the capital stock of a corporation or any interest in any such shares or right thereto acquired by a taxpayer under circumstances described in paragraph (i) of the definition Canadian explo",
+        "snipFr": "66.3(1)Toute action du capital-actions d’une société ou tout droit sur une telle action, acquis par un contribuable dans les cas prévus à l’alinéa i) de la définition de frais d’exploration au Canada au paragra",
+        "r": 8.4
+      },
+      {
+        "id": 291,
+        "s": "74.4",
+        "c": 3,
+        "x": -284.3,
+        "y": 353.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "289515",
+        "snipEn": "74.4(1)In this section,designated person, in respect of an individual, has the meaning assigned by subsection 74.5(5); (personne désignée)excluded consideration, at any time, means consideration received by an ",
+        "snipFr": "74.4(1)Les définitions qui suivent s’appliquent au présent article.contrepartie exclue À un moment donné, contrepartie qu’un particulier reçoit sous forme :a)de titre de créance;b)d’action;c)de droit de recevoi",
+        "r": 8.4
+      },
+      {
+        "id": 292,
+        "s": "74.5",
+        "c": 3,
+        "x": -396.4,
+        "y": 341.1,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfers for fair market consideration",
+        "tFr": "Transfert avec contrepartie à la juste valeur marchande",
+        "part": "PART I — Income Tax",
+        "lidEn": "289552",
+        "snipEn": "74.5(1)Notwithstanding any other provision of this Act, subsections 74.1(1) and (2) and section 74.2 do not apply to any income, gain or loss derived in a particular taxation year from transferred property or f",
+        "snipFr": "74.5(1)Malgré les autres dispositions de la présente loi, les paragraphes 74.1(1) et (2) et l’article 74.2 ne s’appliquent pas à un revenu, un gain ou une perte dérivé, au cours d’une année d’imposition donnée,",
+        "r": 8.4
+      },
+      {
+        "id": 293,
+        "s": "80.3",
+        "c": 4,
+        "x": 63.3,
+        "y": -292.0,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "290447",
+        "snipEn": "80.3(1)In this section,breeding animals means deer, elk and other similar grazing ungulates, bovine cattle, bison, goats, sheep and horses that are over 12 months of age and are kept for breeding; (animaux repr",
+        "snipFr": "80.3(1)Les définitions qui suivent s’appliquent au présent article.abeilles reproductrices Abeilles qui ne servent pas principalement à la pollinisation de plantes dans des serres et larves de telles abeilles. ",
+        "r": 8.4
+      },
+      {
+        "id": 294,
+        "s": "86.1",
+        "c": 4,
+        "x": -22.3,
+        "y": -415.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Eligible distribution not included in income",
+        "tFr": "Distribution admissible non comprise dans le revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "291280",
+        "snipEn": "86.1(1)Notwithstanding any other provision of this Part,(a)the amount of an eligible distribution received by a taxpayer shall not be included in computing the income of the taxpayer; and(b)subsection 52(2) doe",
+        "snipFr": "86.1(1)Malgré les autres dispositions de la présente partie :a)le montant d’une distribution admissible qu’un contribuable reçoit n’est pas inclus dans le calcul de son revenu;b)le paragraphe 52(2) ne s’appliqu",
+        "r": 8.4
+      },
+      {
+        "id": 295,
+        "s": "93.4",
+        "c": 4,
+        "x": 111.7,
+        "y": -376.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1568574",
+        "snipEn": "93.4(1)The following definitions apply in this section.FABI surplus, of a foreign affiliate (referred to in this definition as the “subject affiliate”) of a corporation at any time, means the amount that would ",
+        "snipFr": "93.4(1)Les définitions qui suivent s’appliquent au présent article.montant intrinsèque d’impôt REATE S’agissant du montant intrinsèque d’impôt REATE d’une société étrangère affiliée d’une société relativement à",
+        "r": 8.4
+      },
+      {
+        "id": 296,
+        "s": "94.2",
+        "c": 4,
+        "x": -9.9,
+        "y": -319.1,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Investments in non-resident commercial trusts",
+        "tFr": "Placements dans des fiducies commerciales non-résidentes",
+        "part": "PART I — Income Tax",
+        "lidEn": "293868",
+        "snipEn": "94.2(1)Subsection (2) applies to a beneficiary under a trust, and to any particular person of which any such beneficiary is a controlled foreign affiliate, at any time if(a)the trust is at that time an exempt f",
+        "snipFr": "94.2(1)Le paragraphe (2) s’applique, à un moment donné, au bénéficiaire d’une fiducie et à une personne donnée dont un tel bénéficiaire est une société étrangère affiliée contrôlée si les conditions ci-après so",
+        "r": 8.4
+      },
+      {
+        "id": 297,
+        "s": "98.1",
+        "c": 4,
+        "x": 35.5,
+        "y": -440.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Residual interest in partnership",
+        "tFr": "Participation résiduelle dans la société de personnes",
+        "part": "PART I — Income Tax",
+        "lidEn": "295156",
+        "snipEn": "98.1(1)Where, but for this subsection, at any time after 1971 a taxpayer has ceased to be a member of a partnership of which the taxpayer was a member immediately before that time, the following rules apply:(a)",
+        "snipFr": "98.1(1)Lorsque, sans le présent paragraphe, un contribuable a, à un moment donné après 1971, cessé d’être un associé d’une société de personnes dont il était un associé immédiatement avant ce moment, les règles",
+        "r": 8.4
+      },
+      {
+        "id": 298,
+        "s": "102",
+        "c": 4,
+        "x": 93.2,
+        "y": -313.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART I — Income Tax",
+        "lidEn": "295272",
+        "snipEn": "102(1)In this Subdivision, Canadian partnership means a partnership all of the members of which were, at any time in respect of which the expression is relevant, resident in Canada.(2)In this Subdivision, a ref",
+        "snipFr": "102(1)Pour l’application de la présente sous-section, une société de personnes canadienne est une société de personnes dont tous les associés résident au Canada au moment considéré.(2)Pour l’application de la p",
+        "r": 8.4
+      },
+      {
+        "id": 299,
+        "s": "106",
+        "c": 4,
+        "x": -37.9,
+        "y": -369.2,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income interest in trust",
+        "tFr": "Participation au revenu d’une fiducie",
+        "part": "PART I — Income Tax",
+        "lidEn": "295678",
+        "snipEn": "106(1)Where an amount in respect of a taxpayer’s income interest in a trust has been included in computing the taxpayer’s income for a taxation year by reason of subsection 106(2) or 104(13), except to the exte",
+        "snipFr": "106(1)Lorsqu’une somme relative à la participation d’un contribuable au revenu d’une fiducie est incluse en application du paragraphe (2) ou 104(13) dans le calcul du revenu de ce contribuable pour une année d’",
+        "r": 8.4
+      },
+      {
+        "id": 300,
+        "s": "107.3",
+        "c": 4,
+        "x": 99.1,
+        "y": -419.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Treatment of beneficiaries under qualifying environmental trusts",
+        "tFr": "Régime applicable aux bénéficiaires de fiducies pour l’environnement admissibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "295899",
+        "snipEn": "107.3(1)Where a taxpayer is a beneficiary under a qualifying environmental trust in a taxation year of the trust (in this subsection referred to as the “trust’s year”) that ends in a particular taxation year of",
+        "snipFr": "107.3(1)Dans le cas où un contribuable est bénéficiaire d’une fiducie pour l’environnement admissible au cours d’une année d’imposition de celle-ci (appelée « année de la fiducie » au présent paragraphe) qui se",
+        "r": 8.4
+      },
+      {
+        "id": 301,
+        "s": "114.2",
+        "c": 5,
+        "x": 372.3,
+        "y": -232.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deductions in separate returns",
+        "tFr": "Déductions dans des déclarations distinctes",
+        "part": "PART I — Income Tax",
+        "lidEn": "297484",
+        "snipEn": "114.2Where a separate return of income with respect to a taxpayer is filed under subsection 70(2), 104(23) or 150(4) for a particular period and another return of income under this Part with respect to the taxp",
+        "snipFr": "114.2Lorsqu’une déclaration de revenu distincte est produite à l’égard d’un contribuable en application du paragraphe 70(2), 104(23) ou 150(4) pour une période donnée et qu’une autre déclaration de revenu à l’é",
+        "r": 8.4
+      },
+      {
+        "id": 302,
+        "s": "122.51",
+        "c": 5,
+        "x": 492.4,
+        "y": -187.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299534",
+        "snipEn": "122.51(1)The definitions in this subsection apply in this section.adjusted income of an individual for a taxation year has the meaning assigned by section 122.6. (revenu modifié)eligible individual for a taxati",
+        "snipFr": "122.51(1)Les définitions qui suivent s’appliquent au présent article.particulier admissible Est un particulier admissible pour une année d’imposition le particulier, à l’exception d’une fiducie, qui répond aux ",
+        "r": 8.4
+      },
+      {
+        "id": 303,
+        "s": "122.8",
+        "c": 5,
+        "x": 373.5,
+        "y": -154.0,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299821",
+        "snipEn": "122.8(1)The following definitions apply in this section.cohabiting spouse or common-law partner, of an individual at any time, has the same meaning as in section 122.6. (époux ou conjoint de fait visé)eligible ",
+        "snipFr": "122.8(1)Les définitions qui suivent s’appliquent au présent article.déclaration de revenu En ce qui concerne une personne pour une année d’imposition, s’entend de la déclaration de revenu, sauf celle prévue aux",
+        "r": 8.4
+      },
+      {
+        "id": 304,
+        "s": "122.91",
+        "c": 5,
+        "x": 435.4,
+        "y": -256.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Claimed amount",
+        "tFr": "Montant demandé",
+        "part": "PART I — Income Tax",
+        "lidEn": "1171697",
+        "snipEn": "122.91(1)An individual who is resident in Canada throughout a taxation year, files a return of income for the taxation year and makes a claim under this subsection is deemed to have paid, at the end of the taxa",
+        "snipFr": "122.91(1)Le particulier qui réside au Canada tout au long d’une année d’imposition, qui produit une déclaration de revenu pour cette année d’imposition et qui fait une demande en vertu du présent paragraphe est",
+        "r": 8.4
+      },
+      {
+        "id": 305,
+        "s": "123.2",
+        "c": 5,
+        "x": 460.8,
+        "y": -130.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 123.2",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "299938",
+        "snipEn": "123.2[Repealed, 2006, c. 4, s. 72]",
+        "snipFr": "123.2[Abrogé, 2006, ch. 4, art. 72]",
+        "r": 8.4
+      },
+      {
+        "id": 306,
+        "s": "125.1",
+        "c": 5,
+        "x": 345.3,
+        "y": -209.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Manufacturing and processing profits deductions",
+        "tFr": "Déductions pour bénéfices de fabrication et de transformation",
+        "part": "PART I — Income Tax",
+        "lidEn": "300231",
+        "snipEn": "125.1(1)There may be deducted from the tax otherwise payable under this Part by a corporation for a taxation year an amount equal to the corporation’s general rate reduction percentage for the taxation year (wi",
+        "snipFr": "125.1(1)Toute société peut déduire de son impôt payable par ailleurs pour une année d’imposition en vertu de la présente partie le produit du pourcentage de réduction du taux général (au sens du paragraphe 123.",
+        "r": 8.4
+      },
+      {
+        "id": 307,
+        "s": "127.52",
+        "c": 5,
+        "x": 486.6,
+        "y": -223.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Adjusted taxable income determined",
+        "tFr": "Revenu imposable modifié",
+        "part": "PART I — Income Tax",
+        "lidEn": "301866",
+        "snipEn": "127.52(1)Subject to subsection 127.52(2), an individual’s adjusted taxable income for a taxation year is the amount that would be the individual’s taxable income for the year or the individual’s taxable income ",
+        "snipFr": "127.52(1)Sous réserve du paragraphe (2), le revenu imposable modifié d’un particulier pour une année d’imposition correspond à son revenu imposable ou son revenu imposable gagné au Canada, selon le cas, détermi",
+        "r": 8.4
+      },
+      {
+        "id": 308,
+        "s": "132.11",
+        "c": 7,
+        "x": 227.7,
+        "y": 341.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxation year of mutual fund trust",
+        "tFr": "Année d’imposition d’une fiducie de fonds commun de placement",
+        "part": "PART I — Income Tax",
+        "lidEn": "302928",
+        "snipEn": "132.11(1)Notwithstanding any other provision of this Act, where a trust (other than a prescribed trust) that was a mutual fund trust on the 74th day after the end of a particular calendar year so elects in writ",
+        "snipFr": "132.11(1)Malgré les autres dispositions de la présente loi, les règles suivantes s’appliquent à la fiducie (sauf celle qui est visée par règlement) qui est une fiducie de fonds commun de placement le soixante-q",
+        "r": 8.4
+      },
+      {
+        "id": 309,
+        "s": "135.2",
+        "c": 7,
+        "x": 360.2,
+        "y": 355.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "303371",
+        "snipEn": "135.2(1)The following definitions apply in this section.application for continuance means the application for continuance referred to in paragraph (a) of the definition Canadian Wheat Board continuance. (demand",
+        "snipFr": "135.2(1)Les définitions qui suivent s’appliquent au présent article.action admissible Action ordinaire du capital-actions de la Commission canadienne du blé qui est émise dans le cadre de l’échange de la dette ",
+        "r": 8.4
+      },
+      {
+        "id": 310,
+        "s": "142.3",
+        "c": 7,
+        "x": 243.6,
+        "y": 418.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Amounts to be included and deducted",
+        "tFr": "Montants à inclure et à déduire",
+        "part": "PART I — Income Tax",
+        "lidEn": "304661",
+        "snipEn": "142.3(1)Subject to subsections 142.3(3) and (4), where a taxpayer that is, in a taxation year, a financial institution holds a specified debt obligation at any time in the year,(a)there shall be included in com",
+        "snipFr": "142.3(1)Sous réserve des paragraphes (3) et (4), les règles suivantes s’appliquent au contribuable qui, au cours d’une année d’imposition, est une institution financière et détient un titre de créance déterminé",
+        "r": 8.4
+      },
+      {
+        "id": 311,
+        "s": "146.02",
+        "c": 6,
+        "x": 578.3,
+        "y": 169.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "306188",
+        "snipEn": "146.02(1)The definitions in this subsection apply in this section.annuitant has the meaning assigned by subsection 146(1). (rentier)benefit has the meaning assigned by subsection 146(1). (prestation)eligible am",
+        "snipFr": "146.02(1)Les définitions qui suivent s’appliquent au présent article.étudiant à temps plein Quant à une année d’imposition, s’entend notamment du particulier auquel le paragraphe 118.6(3) s’applique aux fins du",
+        "r": 8.4
+      },
+      {
+        "id": 312,
+        "s": "148.1",
+        "c": 6,
+        "x": 507.8,
+        "y": 124.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "308213",
+        "snipEn": "148.1(1)In this section,cemetery care trust means a trust established pursuant to an Act of a province for the care and maintenance of a cemetery; (fiducie pour l’entretien d’un cimetière)cemetery services with",
+        "snipFr": "148.1(1)Les définitions qui suivent s’appliquent au présent article.arrangement de services funéraires À un moment donné, arrangement établi et administré par une personne admissible uniquement en vue du financ",
+        "r": 8.4
+      },
+      {
+        "id": 313,
+        "s": "160",
+        "c": 7,
+        "x": 277.8,
+        "y": 303.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Interpretation",
+        "tFr": "Interprétation",
+        "part": "PART I — Income Tax",
+        "lidEn": "309481",
+        "snipEn": "160(0.1)In this section and section 160.01, a transaction includes an arrangement or event.(1)Where a person has, on or after May 1, 1951, transferred property, either directly or indirectly, by means of a trus",
+        "snipFr": "160(0.1)Pour l’application du présent article et de l’article 160.01, sont assimilés à une opération un mécanisme ou un évènement.(1)Lorsqu’une personne a, depuis le 1er mai 1951, transféré des biens, directeme",
+        "r": 8.4
+      },
+      {
+        "id": 314,
+        "s": "160.1",
+        "c": 7,
+        "x": 349.8,
+        "y": 401.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Where excess refunded",
+        "tFr": "Remboursement en trop",
+        "part": "PART I — Income Tax",
+        "lidEn": "309535",
+        "snipEn": "160.1(1)Where at any time the Minister determines that an amount has been refunded to a taxpayer for a taxation year in excess of the amount to which the taxpayer was entitled as a refund under this Act, the fo",
+        "snipFr": "160.1(1)Lorsque le ministre détermine qu’un contribuable a été remboursé pour une année d’imposition d’un montant supérieur à celui auquel il avait droit en application de la présente loi, les règles suivantes ",
+        "r": 8.4
+      },
+      {
+        "id": 315,
+        "s": "187.2",
+        "c": 7,
+        "x": 221.5,
+        "y": 360.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on dividends on taxable preferred shares",
+        "tFr": "Impôt sur les dividendes des actions privilégiées imposables",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311340",
+        "snipEn": "187.2Every corporation shall, on or before its balance-due day for a taxation year, pay a tax under this Part for the year equal to 10% of the total of all amounts each of which is a dividend, other than an exc",
+        "snipFr": "187.2Toute société est redevable, au plus tard à la date d’exigibilité du solde qui lui est applicable pour une année d’imposition, d’un impôt en vertu de la présente partie pour l’année, au taux de 10 %, sur l",
+        "r": 8.4
+      },
+      {
+        "id": 316,
+        "s": "188.2",
+        "c": 7,
+        "x": 346.9,
+        "y": 327.9,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Notice of suspension with assessment",
+        "tFr": "Avis de suspension avec cotisation",
+        "part": "PART V — Tax and Penalties in Respect of Qualified Donees",
+        "lidEn": "311535",
+        "snipEn": "188.2(1)The Minister shall, with an assessment referred to in this subsection, give notice by registered mail to a registered charity, registered Canadian amateur athletic association or registered journalism o",
+        "snipFr": "188.2(1)Le ministre, s’il a établi à l’égard d’une personne qui est un organisme de bienfaisance enregistré, une association canadienne enregistrée de sport amateur ou une organisation journalistique enregistré",
+        "r": 8.4
+      },
+      {
+        "id": 317,
+        "s": "191.2",
+        "c": 7,
+        "x": 280.3,
+        "y": 436.2,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Election",
+        "tFr": "Choix",
+        "part": "PART VI.1 — Tax on Corporations Paying Dividends on Taxable Preferred Shares",
+        "lidEn": "311928",
+        "snipEn": "191.2(1)For the purposes of determining the tax payable by reason of subparagraphs 191.1(1)(a)(ii) and 191.1(1)(a)(iii), a taxable Canadian corporation (other than a financial intermediary corporation or a priv",
+        "snipFr": "191.2(1)Une société canadienne imposable — sauf s’il s’agit d’un intermédiaire financier constitué en société ou d’une société de portefeuille privée — peut faire un choix pour qu’une catégorie d’actions privil",
+        "r": 8.4
+      },
+      {
+        "id": 318,
+        "s": "191.3",
+        "c": 7,
+        "x": 248.6,
+        "y": 312.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Agreement respecting liability for tax",
+        "tFr": "Solidarité conventionnelle",
+        "part": "PART VI.1 — Tax on Corporations Paying Dividends on Taxable Preferred Shares",
+        "lidEn": "311943",
+        "snipEn": "191.3(1)Where a corporation (in this section referred to as the “transferor corporation”) and a taxable Canadian corporation (in this section referred to as the “transferee corporation”) that was related (other",
+        "snipFr": "191.3(1)Les règles suivantes s’appliquent dans le cas où une société (appelée « société cédante » au présent article) et une société canadienne imposable (appelée « société cessionnaire » au présent article) qu",
+        "r": 8.4
+      },
+      {
+        "id": 319,
+        "s": "197",
+        "c": 7,
+        "x": 369.8,
+        "y": 382.4,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART IX.1 — Tax on Sift Partnerships",
+        "lidEn": "312186",
+        "snipEn": "197(1)The following definitions apply in this Part and in section 96.non-portfolio earnings, of a SIFT partnership for a taxation year, means the total of(a)the amount, if any, by which(i)the total of all amoun",
+        "snipFr": "197(1)Les définitions qui suivent s’appliquent à la présente partie et à l’article 96.gains hors portefeuille Les gains hors portefeuille d’une société de personnes intermédiaire de placement déterminée pour un",
+        "r": 8.4
+      },
+      {
+        "id": 320,
+        "s": "207.02",
+        "c": 6,
+        "x": 607.3,
+        "y": 117.8,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable on excess TFSA amount",
+        "tFr": "Impôt à payer sur l’excédent CÉLI",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313339",
+        "snipEn": "207.02If, at any time in a calendar month, an individual has an excess TFSA amount, the individual shall, in respect of that month, pay a tax under this Part equal to 1% of the highest such amount in that month",
+        "snipFr": "207.02Le particulier qui a un excédent CÉLI au cours d’un mois civil est tenu de payer pour le mois, en vertu de la présente partie, un impôt égal à 1 % du montant le plus élevé de cet excédent pour le mois.",
+        "r": 8.4
+      },
+      {
+        "id": 321,
+        "s": "207.61",
+        "c": 6,
+        "x": 541.4,
+        "y": 187.1,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable on prohibited investment",
+        "tFr": "Impôt payable sur les placements interdits",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313586",
+        "snipEn": "207.61(1)A custodian of a retirement compensation arrangement shall pay a tax under this Part for a calendar year if, at any time in the year,(a)the arrangement acquires property that is a prohibited investment",
+        "snipFr": "207.61(1)Le dépositaire d’une convention de retraite est tenu de payer un impôt en vertu de la présente partie pour une année civile si, à un moment de l’année :a)la convention acquiert un bien qui est un place",
+        "r": 8.4
+      },
+      {
+        "id": 322,
+        "s": "207.7",
+        "c": 6,
+        "x": 537.7,
+        "y": 97.2,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable",
+        "tFr": "Impôt payable",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313627",
+        "snipEn": "207.7(1)Every custodian of a retirement compensation arrangement shall pay a tax under this Part for each taxation year of an RCA trust under the arrangement equal to the amount, if any, by which the refundable",
+        "snipFr": "207.7(1)Le dépositaire d’une convention de retraite doit payer, pour chaque année d’imposition d’une fiducie de convention de retraite, un impôt en vertu de la présente partie égal à l’excédent éventuel de l’im",
+        "r": 8.4
+      },
+      {
+        "id": 323,
+        "s": "210.2",
+        "c": 7,
+        "x": 229.3,
+        "y": 403.1,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on income of trust",
+        "tFr": "Impôt payable par les fiducies",
+        "part": "PART XII.2 — Tax on Designated Income of Certain Trusts",
+        "lidEn": "313793",
+        "snipEn": "210.2(1)Subject to section 210.3, if a trust deducts an amount under paragraph 104(6)(b) in computing its income under Part I for a taxation year, the trust shall pay a tax under this Part in respect of the yea",
+        "snipFr": "210.2(1)Sous réserve de l’article 210.3, si une fiducie déduit un montant en application de l’alinéa 104(6)b) dans le calcul de son revenu en vertu de la partie I pour une année d’imposition, la fiducie paie en",
+        "r": 8.4
+      },
+      {
+        "id": 324,
+        "s": "211.92",
+        "c": 7,
+        "x": 309.4,
+        "y": 306.0,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XII.7 — Carbon Capture, Utilization and Storage",
+        "lidEn": "1482825",
+        "snipEn": "211.92(1)The following definitions apply in this Part and in section 127.44.actual eligible use percentage, in respect of a CCUS project, for a period means the amount, expressed as a percentage, determined by ",
+        "snipFr": "211.92(1)Les définitions qui suivent s’appliquent à la présente partie et à l’article 127.44.année d’imposition de la déclaration S’entend, à la fois :a)de la première année d’imposition d’un contribuable au co",
+        "r": 8.4
+      },
+      {
+        "id": 325,
+        "s": "216",
+        "c": 7,
+        "x": 326.1,
+        "y": 426.2,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Alternatives re rents and timber royalties",
+        "tFr": "Choix relatif aux loyers et redevances forestières",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315147",
+        "snipEn": "216(1)If an amount has been paid during a taxation year to a non-resident person or to a partnership of which that person was a member as, on account of, in lieu of payment of or in satisfaction of, rent on rea",
+        "snipFr": "216(1)Dans le cas où une somme a été versée au cours d’une année d’imposition à une personne non-résidente ou à une société de personnes dont elle était un associé, au titre ou en paiement intégral ou partiel d",
+        "r": 8.4
+      },
+      {
+        "id": 326,
+        "s": "218.3",
+        "c": 7,
+        "x": 223.6,
+        "y": 343.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XIII.2 — Non-resident Investors in Canadian Mutual Funds",
+        "lidEn": "315282",
+        "snipEn": "218.3(1)The following definitions apply in this Part.assessable distribution, in respect of a Canadian property mutual fund investment, means the portion of any amount that is paid or credited (otherwise than a",
+        "snipFr": "218.3(1)Les définitions qui suivent s’appliquent à la présente partie.distribution déterminée En ce qui concerne un placement collectif en biens canadiens, la partie de toute somme que l’organisme de placement ",
+        "r": 8.4
+      },
+      {
+        "id": 327,
+        "s": "219.1",
+        "c": 7,
+        "x": 369.4,
+        "y": 339.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Corporate emigration",
+        "tFr": "Société quittant le Canada",
+        "part": "PART XIV — Additional Tax on Non-resident Corporations",
+        "lidEn": "315440",
+        "snipEn": "219.1(1)If a taxation year of a corporation (in this subsection and subsection (2) referred to as the “emigrating corporation”) is deemed by paragraph 128.1(4)(a) to have ended at any time, the emigrating corpo",
+        "snipFr": "219.1(1)La société (appelée « société émigrante » au présent paragraphe et au paragraphe (2)) dont l’année d’imposition est réputée, en vertu de l’alinéa 128.1(4)a), avoir pris fin à un moment donné est tenue d",
+        "r": 8.4
+      },
+      {
+        "id": 328,
+        "s": "220",
+        "c": 7,
+        "x": 260.6,
+        "y": 424.5,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Minister’s duty",
+        "tFr": "Fonctions du ministre",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315485",
+        "snipEn": "220(1)The Minister shall administer and enforce this Act and the Commissioner of Revenue may exercise all the powers and perform the duties of the Minister under this Act.(2)Such officers, clerks and employees ",
+        "snipFr": "220(1)Le ministre assure l’application et l’exécution de la présente loi. Le commissaire du revenu peut exercer les pouvoirs et fonctions conférés au ministre en vertu de la présente loi.(2)Sont nommés ou emplo",
+        "r": 8.4
+      },
+      {
+        "id": 329,
+        "s": "232",
+        "c": 8,
+        "x": -9.2,
+        "y": 421.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316299",
+        "snipEn": "232(1)In this section,custodian means a person in whose custody a package is placed pursuant to subsection 232(3); (gardien)judge means a judge of a superior court having jurisdiction in the province where the ",
+        "snipFr": "232(1)Les définitions qui suivent s’appliquent au présent article.avocat Dans la province de Québec, un avocat ou notaire et, dans toute autre province, un barrister ou un solicitor. (lawyer)fonctionnaire Perso",
+        "r": 8.4
+      },
+      {
+        "id": 330,
+        "s": "233.8",
+        "c": 8,
+        "x": -53.9,
+        "y": 360.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Country-by-country report — definitions",
+        "tFr": "Déclaration pays par pays — définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316550",
+        "snipEn": "233.8(1)The following definitions apply in this section.business entity means(a)a person (other than an individual that is not a trust) or partnership; and(b)a business that is carried on through a permanent es",
+        "snipFr": "233.8(1)Les définitions qui suivent s’appliquent au présent article.accord admissible Accord qui, à la fois :a)est conclu par des représentants autorisés des juridictions qui sont parties à un accord internatio",
+        "r": 8.4
+      },
+      {
+        "id": 331,
+        "s": "249",
+        "c": 9,
+        "x": 160.3,
+        "y": 144.3,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Sens de",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "318803",
+        "snipEn": "249(1)In this Act, except as expressly otherwise provided, a taxation year is(a)in the case of a corporation or Canadian resident partnership, a fiscal period;(b)in the case of a graduated rate estate, the peri",
+        "snipFr": "249(1)Dans la présente loi, sauf disposition contraire expresse, l’année d’imposition correspond :a)dans le cas d’une société de personnes résidant au Canada ou d’une société, à l’exercice;b)dans le cas d’une s",
+        "r": 8.4
+      },
+      {
+        "id": 332,
+        "s": "254",
+        "c": 9,
+        "x": 114.0,
+        "y": 81.2,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Contract under pension plan",
+        "tFr": "Contrat conclu en vertu d’un régime de pension",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319290",
+        "snipEn": "254Where a document has been issued or a contract has been entered into before July 31, 1997 purporting to create, to establish, to extinguish or to be in substitution for, a taxpayer’s right to an amount or am",
+        "snipFr": "254Lorsqu’un document a été établi ou un contrat conclu avant le 31 juillet 1997 dans le dessein de créer, établir, abolir ou remplacer le droit, immédiat ou futur, d’un contribuable à une ou plusieurs sommes d",
+        "r": 8.4
+      },
+      {
+        "id": 333,
+        "s": "261",
+        "c": 9,
+        "x": 189.5,
+        "y": 93.6,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319709",
+        "snipEn": "261(1)The following definitions apply in this section.Canadian currency year of a taxpayer means a taxation year that precedes the first functional currency year of the taxpayer. (année de déclaration en monnai",
+        "snipFr": "261(1)Les définitions qui suivent s’appliquent au présent article.année de déclaration en monnaie canadienne Toute année d’imposition d’un contribuable qui précède sa première année de déclaration en monnaie fo",
+        "r": 8.4
+      },
+      {
+        "id": 334,
+        "s": "284",
+        "c": 9,
+        "x": 123.5,
+        "y": 125.8,
+        "inDeg": 3,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Seller information – individual",
+        "tFr": "Données sur les vendeurs – non entités",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437189",
+        "snipEn": "284(1)The reporting platform operator must collect the following information for each seller that is an individual (other than a trust) and that is not an excluded seller(a)the first and last name of the indivi",
+        "snipFr": "284(1)L’opérateur de plateforme soumis à déclaration est tenu de collecter les données suivantes sur chaque vendeur qui n’est pas une entité ni un vendeur exclu :a)le nom et le prénom de la personne;b)l’adresse",
+        "r": 8.4
+      },
+      {
+        "id": 335,
+        "s": "12.7",
+        "c": 1,
+        "x": -536.4,
+        "y": -214.8,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Hybrid mismatch arrangements — definitions",
+        "tFr": "Dispositifs hybrides — définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1478032",
+        "snipEn": "12.7(1)The definitions in subsection 18.4(1) apply in this section.(2)Subsection (3) applies in respect of a payment of which a taxpayer is a recipient if(a)the payment arises under a hybrid mismatch arrangemen",
+        "snipFr": "12.7(1)Les définitions figurant au paragraphe 18.4(1) s’appliquent au présent article.(2)Le paragraphe (3) s’applique relativement à un paiement dont le contribuable est un bénéficiaire si, à la fois :a)le paie",
+        "r": 7.5
+      },
+      {
+        "id": 336,
+        "s": "20.1",
+        "c": 1,
+        "x": -443.5,
+        "y": -319.9,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Borrowed money used to earn income from property",
+        "tFr": "Argent emprunté pour tirer un revenu d’un bien",
+        "part": "PART I — Income Tax",
+        "lidEn": "283226",
+        "snipEn": "20.1(1)Where(a)at any time after 1993 borrowed money ceases to be used by a taxpayer for the purpose of earning income from a capital property (other than real or immovable property or depreciable property), an",
+        "snipFr": "20.1(1)Le contribuable qui, à un moment donné, cesse d’utiliser de l’argent emprunté en vue de tirer un revenu d’une immobilisation (sauf un bien immeuble ou réel ou un bien amortissable) est réputé continuer à",
+        "r": 7.5
+      },
+      {
+        "id": 337,
+        "s": "22",
+        "c": 1,
+        "x": -435.2,
+        "y": -180.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Sale of accounts receivable",
+        "tFr": "Vente de créances",
+        "part": "PART I — Income Tax",
+        "lidEn": "283394",
+        "snipEn": "22(1)Where a person who has been carrying on a business has, in a taxation year, sold all or substantially all the property used in carrying on the business, including the debts that have been or will be includ",
+        "snipFr": "22(1)Lorsqu’une personne qui exploitait une entreprise a, au cours d’une année d’imposition, vendu la totalité, ou presque, des biens utilisés dans l’exploitation de l’entreprise, y compris les créances qui ont",
+        "r": 7.5
+      },
+      {
+        "id": 338,
+        "s": "32.1",
+        "c": 1,
+        "x": -548.4,
+        "y": -278.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Employee benefit plan deductions",
+        "tFr": "Déductions relatives à un régime de prestations aux employés",
+        "part": "PART I — Income Tax",
+        "lidEn": "283652",
+        "snipEn": "32.1(1)Where a taxpayer has made contributions to an employee benefit plan in respect of the taxpayer’s employees or former employees, the taxpayer may deduct in computing the taxpayer’s income for a taxation y",
+        "snipFr": "32.1(1)Lorsqu’un contribuable a versé des cotisations à un régime de prestations aux employés à l’égard de ses employés ou de ses anciens employés, il peut déduire dans le calcul de son revenu pour une année d’",
+        "r": 7.5
+      },
+      {
+        "id": 339,
+        "s": "33.1",
+        "c": 1,
+        "x": -390.8,
+        "y": -265.8,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 33.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "283678",
+        "snipEn": "33.1[Repealed, 2013, c. 33, s. 4]",
+        "snipFr": "33.1[Abrogé, 2013, ch. 33, art. 4]",
+        "r": 7.5
+      },
+      {
+        "id": 340,
+        "s": "44.1",
+        "c": 2,
+        "x": -518.9,
+        "y": 106.4,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "284955",
+        "snipEn": "44.1(1)The definitions in this subsection apply in this section.ACB reduction of an individual in respect of a replacement share of the individual in respect of a qualifying disposition of the individual means ",
+        "snipFr": "44.1(1)Les définitions qui suivent s’appliquent au présent article.action de remplacement S’agissant de l’action de remplacement d’un particulier relativement à une disposition admissible qu’il effectue au cour",
+        "r": 7.5
+      },
+      {
+        "id": 341,
+        "s": "47",
+        "c": 2,
+        "x": -616.0,
+        "y": 80.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Identical properties",
+        "tFr": "Biens identiques",
+        "part": "PART I — Income Tax",
+        "lidEn": "285107",
+        "snipEn": "47(1)Where at any particular time after 1971 a taxpayer who owns one property that was or two or more identical properties each of which was, as the case may be, acquired by the taxpayer after 1971, acquires on",
+        "snipFr": "47(1)Lorsque, à un moment donné après 1971, un contribuable qui est propriétaire d’un bien acquis par lui après 1971 ou de plusieurs biens identiques dont chacun a été acquis par lui après 1971 acquiert un ou p",
+        "r": 7.5
+      },
+      {
+        "id": 342,
+        "s": "48.1",
+        "c": 2,
+        "x": -517.6,
+        "y": 43.5,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Gain when small business corporation becomes public",
+        "tFr": "Gain lorsqu’une société exploitant une petite entreprise devient une société publique",
+        "part": "PART I — Income Tax",
+        "lidEn": "285156",
+        "snipEn": "48.1(1)Where(a)at any time in a taxation year an individual owns capital property that is a share of a class of the capital stock of a corporation that,(i)at that time, is a small business corporation, and(ii)i",
+        "snipFr": "48.1(1)Le particulier qui, à un moment donné d’une année d’imposition, est propriétaire d’une immobilisation qui consiste en une action d’une catégorie du capital-actions d’une société qui, à ce moment, est une",
+        "r": 7.5
+      },
+      {
+        "id": 343,
+        "s": "56.3",
+        "c": 3,
+        "x": -306.0,
+        "y": 282.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reserve claimed for debt forgiveness",
+        "tFr": "Provision pour remise de dette — contribuables",
+        "part": "PART I — Income Tax",
+        "lidEn": "286351",
+        "snipEn": "56.3There shall be included in computing a taxpayer’s income for a taxation year during which the taxpayer was not a bankrupt the amount, if any, deducted under section 61.4 in computing the taxpayer’s income f",
+        "snipFr": "56.3Est à inclure dans le calcul du revenu d’un contribuable pour une année d’imposition au cours de laquelle il n’est pas un failli le montant déduit en application de l’article 61.4 dans le calcul de son reve",
+        "r": 7.5
+      },
+      {
+        "id": 344,
+        "s": "59.1",
+        "c": 3,
+        "x": -329.2,
+        "y": 404.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Involuntary disposition of resource property",
+        "tFr": "Disposition involontaire d’un avoir minier",
+        "part": "PART I — Income Tax",
+        "lidEn": "286557",
+        "snipEn": "59.1Where in a particular taxation year an amount is deemed by subsection 44(2) to have become receivable by a taxpayer as proceeds of disposition described in paragraph (d) of the definition proceeds of dispos",
+        "snipFr": "59.1Dans le cas où, au cours d’une année d’imposition donnée, un montant est réputé, en application du paragraphe 44(2), être devenu à recevoir à titre de produit de disposition visé à l’alinéa d) de la définit",
+        "r": 7.5
+      },
+      {
+        "id": 345,
+        "s": "60.1",
+        "c": 3,
+        "x": -395.9,
+        "y": 287.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Support",
+        "tFr": "Pension alimentaire",
+        "part": "PART I — Income Tax",
+        "lidEn": "287050",
+        "snipEn": "60.1(1)For the purposes of paragraph 60(b) and subsection 118(5), where an order or agreement, or any variation thereof, provides for the payment of an amount by a taxpayer to a person or for the benefit of the",
+        "snipFr": "60.1(1)Pour l’application de l’alinéa 60b) et du paragraphe 118(5), dans le cas où une ordonnance ou un accord, ou une modification s’y rapportant, prévoit le paiement d’un montant par un contribuable à une per",
+        "r": 7.5
+      },
+      {
+        "id": 346,
+        "s": "61.1",
+        "c": 3,
+        "x": -278.6,
+        "y": 329.0,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Where income-averaging annuity contract ceases to be such",
+        "tFr": "Cessation d’un contrat de rente à versements invariables",
+        "part": "PART I — Income Tax",
+        "lidEn": "287149",
+        "snipEn": "61.1(1)Where a contract that was at any time an income-averaging annuity contract of an individual has, at a subsequent time, ceased to be an income-averaging annuity contract otherwise than by virtue of the su",
+        "snipFr": "61.1(1)Lorsqu’un contrat d’un particulier, qui était à un moment donné un contrat de rente à versements invariables, a cessé de l’être à un moment postérieur autrement que par abandon, annulation, rachat, vente",
+        "r": 7.5
+      },
+      {
+        "id": 347,
+        "s": "61.2",
+        "c": 3,
+        "x": -388.4,
+        "y": 380.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reserve for debt forgiveness for resident individuals",
+        "tFr": "Provision pour remise de dette — particuliers résidant au Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "287156",
+        "snipEn": "61.2There may be deducted in computing the income for a taxation year of an individual (other than a trust) resident in Canada throughout the year such amount as the individual claims not exceeding the amount d",
+        "snipFr": "61.2Le particulier, à l’exception d’une fiducie, qui réside au Canada tout au long d’une année d’imposition peut déduire dans le calcul de son revenu pour l’année un montant qui ne dépasse pas le résultat du ca",
+        "r": 7.5
+      },
+      {
+        "id": 348,
+        "s": "66.5",
+        "c": 3,
+        "x": -340.0,
+        "y": 258.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deduction from income",
+        "tFr": "Déduction dans le calcul du revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "288461",
+        "snipEn": "66.5(1)In computing its income for a taxation year that ends before 1995, a corporation that has not made a designation for the year under subsection 66(14.1) or (14.2) may deduct such amount as it may claim no",
+        "snipFr": "66.5(1)Une société peut déduire dans le calcul de son revenu pour une année d’imposition se terminant avant 1995 un montant qui ne dépasse pas le solde de son compte compensatoire cumulatif à la fin de l’année ",
+        "r": 7.5
+      },
+      {
+        "id": 349,
+        "s": "67.2",
+        "c": 3,
+        "x": -289.9,
+        "y": 381.0,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Interest on money borrowed for certain vehicles",
+        "tFr": "Intérêts sur l’argent emprunté pour certaines voitures",
+        "part": "PART I — Income Tax",
+        "lidEn": "288890",
+        "snipEn": "67.2For the purposes of this Act, if an amount is paid or payable for a period by a person in respect of interest on borrowed money used to acquire a passenger vehicle or zero-emission passenger vehicle, or on ",
+        "snipFr": "67.2Pour l’application de la présente loi, les intérêts payés ou payables par une personne pour une période sur de l’argent emprunté et utilisé pour acquérir une voiture de tourisme ou une voiture de tourisme z",
+        "r": 7.5
+      },
+      {
+        "id": 350,
+        "s": "67.5",
+        "c": 3,
+        "x": -412.5,
+        "y": 329.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-deductibility of illegal payments",
+        "tFr": "Non-déductibilité des paiements illégaux",
+        "part": "PART I — Income Tax",
+        "lidEn": "288929",
+        "snipEn": "67.5(1)In computing income, no deduction shall be made in respect of an outlay made or expense incurred for the purpose of doing anything that is an offence under section 3 of the Corruption of Foreign Public O",
+        "snipFr": "67.5(1)Aucune déduction ne peut être faite dans le calcul du revenu au titre d’une dépense engagée ou effectuée en vue d’accomplir une chose qui constitue une infraction prévue à l’article 3 de la Loi sur la co",
+        "r": 7.5
+      },
+      {
+        "id": 351,
+        "s": "74.2",
+        "c": 3,
+        "x": -279.9,
+        "y": 287.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Gain or loss deemed that of lender or transferor",
+        "tFr": "Gain ou perte réputé du prêteur ou de l’auteur du transfert",
+        "part": "PART I — Income Tax",
+        "lidEn": "289467",
+        "snipEn": "74.2(1)Where an individual has lent or transferred property (in this section referred to as “lent or transferred property”), either directly or indirectly, by means of a trust or by any other means whatever, to",
+        "snipFr": "74.2(1)Lorsqu’un particulier prête ou transfère un bien — appelé « bien prêté ou transféré » au présent article —, directement ou indirectement, par le biais d’une fiducie ou par tout autre moyen, à une personn",
+        "r": 7.5
+      },
+      {
+        "id": 352,
+        "s": "79.1",
+        "c": 3,
+        "x": -359.3,
+        "y": 399.5,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "289765",
+        "snipEn": "79.1(1)In this section,creditor has the meaning assigned by subsection 79(1); (créancier)debt has the meaning assigned by subsection 79(1); (dette)person has the meaning assigned by subsection 79(1); (personne)",
+        "snipFr": "79.1(1)Les définitions qui suivent s’appliquent au présent article.bien S’entend au sens du paragraphe 79(1). (property)coût déterminé S’agissant du coût déterminé, pour une personne, d’une dette dont elle est ",
+        "r": 7.5
+      },
+      {
+        "id": 353,
+        "s": "99",
+        "c": 4,
+        "x": 11.8,
+        "y": -294.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Fiscal period of terminated partnership",
+        "tFr": "Exercice d’une société de personnes ayant cessé d’exister",
+        "part": "PART I — Income Tax",
+        "lidEn": "295180",
+        "snipEn": "99(1)Subject to subsection (2), if, at any particular time in a fiscal period of a partnership, the partnership would, if this Act were read without reference to subsection 98(1), have ceased to exist, the fisc",
+        "snipFr": "99(1)Sous réserve du paragraphe (2), dans le cas où une société de personnes aurait cessé d’exister à un moment donné de son exercice si la présente loi s’appliquait compte non tenu du paragraphe 98(1), l’exerc",
+        "r": 7.5
+      },
+      {
+        "id": 354,
+        "s": "118.06",
+        "c": 5,
+        "x": 387.7,
+        "y": -127.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART I — Income Tax",
+        "lidEn": "298115",
+        "snipEn": "118.06(1)In this section and section 118.07, eligible volunteer firefighting services means services provided by an individual in the individual’s capacity as a volunteer firefighter to a fire department that c",
+        "snipFr": "118.06(1)Au présent article et à l’article 118.07, services admissibles de pompier volontaire s’entend des services fournis par un particulier en sa qualité de pompier volontaire auprès d’un service d’incendie,",
+        "r": 7.5
+      },
+      {
+        "id": 355,
+        "s": "120.1",
+        "c": 5,
+        "x": 389.5,
+        "y": -258.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 120.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "298944",
+        "snipEn": "120.1[Repealed, 2000, c. 19, s. 28]",
+        "snipFr": "120.1[Abrogé, 2000, ch. 19, art. 28]",
+        "r": 7.5
+      },
+      {
+        "id": 356,
+        "s": "122.72",
+        "c": 5,
+        "x": 498.9,
+        "y": -159.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Advance payment",
+        "tFr": "Paiement anticipé",
+        "part": "PART I — Income Tax",
+        "lidEn": "1416075",
+        "snipEn": "122.72(1)Subject to subsection (5), an individual in relation to a month specified for a taxation year who is an eligible individual for the preceding taxation year who files a return of income for the precedin",
+        "snipFr": "122.72(1)Sous réserve du paragraphe (5), le particulier par rapport à un mois déterminé d’une année d’imposition qui est un particulier admissible pour l’année d’imposition antérieure et qui produit une déclara",
+        "r": 9.7
+      },
+      {
+        "id": 357,
+        "s": "125.5",
+        "c": 5,
+        "x": 346.6,
+        "y": -165.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "300429",
+        "snipEn": "125.5(1)The definitions in this subsection apply in this section.accredited film or video production certificate, in respect of a film or video production, means a certificate issued by the Minister of Canadian",
+        "snipFr": "125.5(1)Les définitions qui suivent s’appliquent au présent article.certificat de production cinématographique ou magnétoscopique agréée Quant à une production cinématographique ou magnétoscopique, certificat d",
+        "r": 7.5
+      },
+      {
+        "id": 358,
+        "s": "127.54",
+        "c": 5,
+        "x": 455.8,
+        "y": -242.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions applicables au crédit spécial pour impôts étrangers",
+        "part": "PART I — Income Tax",
+        "lidEn": "301987",
+        "snipEn": "127.54(1)In this section,foreign income of an individual for a taxation year means the total of(a)the individual’s incomes for the year from businesses carried on by the individual in countries other than Canad",
+        "snipFr": "127.54(1)Les définitions qui suivent s’appliquent au présent article.impôts payés à l’étranger Le total, pour une année d’imposition, des impôts sur le revenu tiré d’une entreprise, au sens du paragraphe 126(7)",
+        "r": 7.5
+      },
+      {
+        "id": 359,
+        "s": "142",
+        "c": 7,
+        "x": 273.0,
+        "y": 310.4,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 142",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "304582",
+        "snipEn": "142[Repealed, 1997, c. 25, s. 40(1)]",
+        "snipFr": "142[Abrogé, 1997, ch. 25, art. 40(1)]",
+        "r": 7.5
+      },
+      {
+        "id": 360,
+        "s": "149.2",
+        "c": 7,
+        "x": 359.3,
+        "y": 409.8,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Material and insignificant interests",
+        "tFr": "Participations notables et négligeables",
+        "part": "PART I — Income Tax",
+        "lidEn": "308820",
+        "snipEn": "149.2(1)In this section and section 149.1,(a)a person has, at any time, a material interest in respect of a class of shares of the capital stock of a corporation if, at that time,(i)the percentage of the shares",
+        "snipFr": "149.2(1)Pour l’application du présent article et de l’article 149.1 :a)une personne a, à un moment donné, une participation notable relativement à une catégorie d’actions du capital-actions d’une société si, à ",
+        "r": 7.5
+      },
+      {
+        "id": 361,
+        "s": "158",
+        "c": 7,
+        "x": 219.5,
+        "y": 384.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Payment of remainder",
+        "tFr": "Paiement du solde",
+        "part": "PART I — Income Tax",
+        "lidEn": "309445",
+        "snipEn": "158Where the Minister mails a notice of assessment of any amount payable by a taxpayer, that part of the amount assessed then remaining unpaid is payable forthwith by the taxpayer to the Receiver General.",
+        "snipFr": "158Lorsque le ministre poste un avis de cotisation pour un montant payable par un contribuable, celui-ci doit immédiatement verser au receveur général la partie alors impayée de ce montant.",
+        "r": 7.5
+      },
+      {
+        "id": 362,
+        "s": "159",
+        "c": 7,
+        "x": 336.3,
+        "y": 323.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Person acting for another",
+        "tFr": "Personne agissant pour le compte d’autrui",
+        "part": "PART I — Income Tax",
+        "lidEn": "309449",
+        "snipEn": "159(1)For the purposes of this Act, where a person is a legal representative of a taxpayer at any time,(a)the legal representative is jointly and severally, or solidarily, liable with the taxpayer(i)to pay each",
+        "snipFr": "159(1)Pour l’application de la présente loi, dans le cas où une personne est le représentant légal d’un contribuable à un moment donné, les règles suivantes s’appliquent :a)le représentant légal est solidaireme",
+        "r": 7.5
+      },
+      {
+        "id": 363,
+        "s": "163.1",
+        "c": 7,
+        "x": 299.3,
+        "y": 428.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Penalty for late or deficient instalments",
+        "tFr": "Acomptes provisionnels en retard ou insuffisants",
+        "part": "PART I — Income Tax",
+        "lidEn": "310103",
+        "snipEn": "163.1Every person who fails to pay all or any part of an instalment of tax for a taxation year on or before the day on or before which the instalment is required by this Part to be paid is liable to a penalty e",
+        "snipFr": "163.1Toute personne qui ne paye pas tout ou partie d’un acompte provisionnel pour une année d’imposition au plus tard le jour où elle en est tenue par la présente partie est passible d’une pénalité égale à 50 %",
+        "r": 7.5
+      },
+      {
+        "id": 364,
+        "s": "181.5",
+        "c": 7,
+        "x": 228.9,
+        "y": 332.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Capital deduction",
+        "tFr": "Abattement de capital",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311062",
+        "snipEn": "181.5(1)Subject to subsection (1.1), the capital deduction of a corporation for a taxation year is $50 million unless the corporation is related to another corporation at any time in the taxation year, in which",
+        "snipFr": "181.5(1)Sous réserve du paragraphe (1.1), l’abattement de capital d’une société pour une année d’imposition correspond à 50 000 000 $, sauf si la société est liée à une autre société à un moment de l’année, auq",
+        "r": 7.5
+      },
+      {
+        "id": 365,
+        "s": "187",
+        "c": 7,
+        "x": 357.8,
+        "y": 371.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information return",
+        "tFr": "Déclaration de renseignements",
+        "part": "PART IV — Tax on Taxable Dividends Received by Private Corporations",
+        "lidEn": "311321",
+        "snipEn": "187(1)Every corporation that is liable to pay tax under this Part for a taxation year in respect of a dividend received by it in the year shall, on or before the day on or before which it is required to file it",
+        "snipFr": "187(1)Toute société tenue de payer l’impôt en vertu de la présente partie pour une année d’imposition relativement à un dividende qu’elle a reçu au cours de l’année doit, au plus tard le jour où elle est tenue ",
+        "r": 7.5
+      },
+      {
+        "id": 366,
+        "s": "189",
+        "c": 7,
+        "x": 237.6,
+        "y": 418.5,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax regarding non-qualified investment",
+        "tFr": "Impôt : placements non admissibles",
+        "part": "PART V — Tax and Penalties in Respect of Qualified Donees",
+        "lidEn": "311564",
+        "snipEn": "189(1)Where at any particular time in a taxation year a debt (other than a debt in respect of which subsection 80.4(1) applies or would apply but for subsection 80.4(3)) is owing by a taxpayer to a registered c",
+        "snipFr": "189(1)Le contribuable qui, au cours d’une année d’imposition, a une dette — autre qu’une dette à laquelle le paragraphe 80.4(1) s’applique ou s’appliquerait si ce n’était du paragraphe 80.4(3) — envers un organ",
+        "r": 7.5
+      },
+      {
+        "id": 367,
+        "s": "190.14",
+        "c": 7,
+        "x": 288.3,
+        "y": 300.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Investment in related institutions",
+        "tFr": "Placement dans des institutions liées",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311759",
+        "snipEn": "190.14(1)A corporation’s investment for a taxation year in a financial institution related to it is(a)in the case of a corporation that was resident in Canada at any time in the year, the total of all amounts e",
+        "snipFr": "190.14(1)Le placement d’une société pour une année d’imposition dans une institution financière qui lui est liée correspond au montant applicable suivant :a)dans le cas d’une société résidant au Canada à un mom",
+        "r": 7.5
+      },
+      {
+        "id": 368,
+        "s": "191.5",
+        "c": 7,
+        "x": 346.7,
+        "y": 415.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition",
+        "tFr": "Définition",
+        "part": "PART VI.2 — Canada Recovery Dividend",
+        "lidEn": "1386673",
+        "snipEn": "191.5(1)The following definition applies in this Part.bank or life insurer group member means a corporation that is(a)a bank;(b)a life insurance corporation that carries on business in Canada; or(c)a financial ",
+        "snipFr": "191.5(1)La définition qui suit s’applique à la présente partie.membre d’un groupe de banques ou d’assureurs-vie S’entend d’une société des sociétés suivantes :a)une banque;b)une société d’assurance-vie qui exer",
+        "r": 7.5
+      },
+      {
+        "id": 369,
+        "s": "193",
+        "c": 7,
+        "x": 206.1,
+        "y": 360.4,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Corporation to file return",
+        "tFr": "Production d’une déclaration",
+        "part": "PART VII — Refundable Tax on Corporations Issuing Qualifying Shares",
+        "lidEn": "312046",
+        "snipEn": "193(1)Every corporation that is liable to pay tax under this Part for a taxation year shall, on or before the day on or before which it is required to file its return of income under Part I for the year, file w",
+        "snipFr": "193(1)Toute société tenue de payer de l’impôt en vertu de la présente partie pour une année d’imposition doit, dans le délai qui lui est accordé pour produire sa déclaration de revenu en vertu de la partie I po",
+        "r": 7.5
+      },
+      {
+        "id": 370,
+        "s": "204.2",
+        "c": 6,
+        "x": 609.9,
+        "y": 160.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Excédent au titre des REER",
+        "part": "PART X.1 — Tax in Respect of Over-contributions to Deferred Income Plans",
+        "lidEn": "312416",
+        "snipEn": "204.2(1)Excess amount for a year in respect of registered retirement savings plans of an individual at a particular time means,(a)where the excess amount is for a year after 1990, nil; and(b)where the excess am",
+        "snipFr": "204.2(1)L’excédent d’un particulier pour une année au titre des régimes enregistrés d’épargne-retraite à un moment donné correspond, pour les années ci-après, au montant suivant :a)années postérieures à 1990, z",
+        "r": 7.5
+      },
+      {
+        "id": 371,
+        "s": "204.4",
+        "c": 6,
+        "x": 508.6,
+        "y": 151.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART X.2 — Tax in Respect of Registered Investments",
+        "lidEn": "312532",
+        "snipEn": "204.4(1)In this Part, registered investment means a trust or a corporation that has applied in prescribed form as of a particular date in the year of application and has been accepted by the Minister as of that",
+        "snipFr": "204.4(1)Dans la présente partie, placement enregistré s’entend d’une fiducie ou d’une société ayant demandé, selon le formulaire prescrit, d’être acceptée, à compter d’une date donnée de l’année de la demande, ",
+        "r": 7.5
+      },
+      {
+        "id": 372,
+        "s": "204.8",
+        "c": 6,
+        "x": 596.0,
+        "y": 95.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312630",
+        "snipEn": "204.8(1)In this Part,annuitant has the meaning assigned by subsection 146(1); (rentier)eligible business entity, at any time, means a particular entity that is(a)a prescribed corporation, or(b)a Canadian partne",
+        "snipFr": "204.8(1)Les définitions qui suivent s’appliquent à la présente partie.acquisition initiale S’entend au sens du paragraphe 127.4(1). (original acquisition)centrale syndicale nationale[Abrogée, 1994, ch. 7, ann. ",
+        "r": 7.5
+      },
+      {
+        "id": 373,
+        "s": "204.83",
+        "c": 6,
+        "x": 577.6,
+        "y": 210.9,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Refunds for federally registered LSVCCs",
+        "tFr": "Remboursements aux sociétés à capital de risque de travailleurs sous régime fédéral",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312883",
+        "snipEn": "204.83(1)If a corporation is required, under subsections 204.82(3) and (4), to pay a tax and a penalty under this Part for a taxation year, it has no monthly deficiency throughout any period of 12 consecutive m",
+        "snipFr": "204.83(1)Lorsqu’une société doit payer, aux termes des paragraphes 204.82(3) et (4), un impôt et une pénalité en vertu de la présente partie pour une année d’imposition et n’a aucune insuffisance mensuelle tout",
+        "r": 7.5
+      },
+      {
+        "id": 374,
+        "s": "204.85",
+        "c": 6,
+        "x": 509.7,
+        "y": 111.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Dissolution of federally registered LSVCCs",
+        "tFr": "Dissolution de sociétés à capital de risque de travailleurs sous régime fédéral",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312916",
+        "snipEn": "204.85(1)A registered labour-sponsored venture capital corporation or a revoked corporation that has issued any Class A shares shall send written notification of any proposed amalgamation, merger, liquidation o",
+        "snipFr": "204.85(1)La société agréée à capital de risque de travailleurs, ou la société dont l’agrément a été retiré en vertu du paragraphe 204.81(6), qui a émis des actions de catégorie A doit envoyer au ministre un avi",
+        "r": 7.5
+      },
+      {
+        "id": 375,
+        "s": "204.9",
+        "c": 6,
+        "x": 616.6,
+        "y": 130.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART X.4 — Tax in Respect of Overpayments to Registered Education Savings Plans",
+        "lidEn": "312965",
+        "snipEn": "204.9(1)The definitions in this subsection apply in this Part.excess amount for a year at any time in respect of an individual means(a)for years before 2007, the amount, if any, by which the total of all contri",
+        "snipFr": "204.9(1)Les définitions qui suivent s’appliquent à la présente partie.excédent L’excédent, à un moment donné pour une année, au titre d’un particulier correspond à celle des sommes suivantes qui est applicable ",
+        "r": 7.5
+      },
+      {
+        "id": 376,
+        "s": "207.021",
+        "c": 6,
+        "x": 518.5,
+        "y": 177.8,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable on excess FHSA amount",
+        "tFr": "Impôt à payer sur l’excédent de CELIAPP",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "1394141",
+        "snipEn": "207.021If, at any time in a calendar month, an individual has an excess FHSA amount, the individual shall, in respect of that month, pay a tax under this Part equal to 1% of the highest such amount in that mont",
+        "snipFr": "207.021Le particulier qui a un excédent de CELIAPP au cours d’un mois civil est tenu de payer pour le mois, en vertu de la présente partie, un impôt égal à 1 % du montant le plus élevé de cet excédent pour le m",
+        "r": 7.5
+      },
+      {
+        "id": 377,
+        "s": "207.04",
+        "c": 6,
+        "x": 562.0,
+        "y": 74.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable on prohibited or non-qualified investment",
+        "tFr": "Impôt à payer sur les placements interdits ou non admissibles",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313351",
+        "snipEn": "207.04(1)The controlling individual of a registered plan that governs a trust shall pay a tax under this Part for a calendar year if, at any time in the year, the trust acquires property that is a prohibited in",
+        "snipFr": "207.04(1)Le particulier contrôlant d’un régime enregistré qui régit une fiducie est tenu de payer un impôt en vertu de la présente partie pour une année civile si, à un moment de l’année, la fiducie acquiert un",
+        "r": 7.5
+      },
+      {
+        "id": 378,
+        "s": "207.06",
+        "c": 6,
+        "x": 604.9,
+        "y": 185.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Waiver of tax payable",
+        "tFr": "Renonciation",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313387",
+        "snipEn": "207.06(1)If an individual would otherwise be liable to pay a tax under this Part because of section 207.02 or 207.03, the Minister may waive or cancel all or part of the liability if(a)the individual establishe",
+        "snipFr": "207.06(1)Le ministre peut renoncer à tout ou partie de l’impôt dont un particulier serait redevable par ailleurs en vertu de la présente partie par l’effet des articles 207.02 ou 207.03, ou l’annuler en tout ou",
+        "r": 7.5
+      },
+      {
+        "id": 379,
+        "s": "207.31",
+        "c": 6,
+        "x": 503.1,
+        "y": 137.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Ecological gift — tax payable",
+        "tFr": "Don de biens écosensibles — impôt payable",
+        "part": "PART XI.2 — Tax in Respect of Dispositions of Certain Properties",
+        "lidEn": "313461",
+        "snipEn": "207.31(1)A charity, municipality in Canada or municipal or public body performing a function of government in Canada (each of which is referred to in this section as the “recipient”) shall, in respect of a prop",
+        "snipFr": "207.31(1)L’organisme de bienfaisance, la municipalité du Canada ou l’organisme municipal ou public remplissant des fonctions gouvernementales au Canada (appelés « bénéficiaire » au présent article) est tenu de ",
+        "r": 7.5
+      },
+      {
+        "id": 380,
+        "s": "209",
+        "c": 7,
+        "x": 350.9,
+        "y": 336.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XII.1 — Tax on Carved-out Income",
+        "lidEn": "313676",
+        "snipEn": "209(1)For the purposes of this Part,carved-out income of a person for a taxation year from a carved-out property means the amount, if any, by which(a)the person’s income for the year attributable to the propert",
+        "snipFr": "209(1)Les définitions qui suivent s’appliquent à la présente partie.bail initial Contrat par lequel un droit, permis ou privilège pour l’exploration, le forage ou l’enlèvement du pétrole, du gaz naturel ou des ",
+        "r": 7.5
+      },
+      {
+        "id": 381,
+        "s": "210.3",
+        "c": 7,
+        "x": 271.5,
+        "y": 442.0,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Where no designated beneficiaries",
+        "tFr": "Exemption sur attestation",
+        "part": "PART XII.2 — Tax on Designated Income of Certain Trusts",
+        "lidEn": "313836",
+        "snipEn": "210.3(1)No tax is payable under this Part by a trust for a taxation year in respect of which the trustee has certified in the trust’s return under this Part for the year that no beneficiary under the trust was ",
+        "snipFr": "210.3(1)Sur attestation des fiduciaires dans la déclaration de la fiducie en vertu de la présente partie pour une année d’imposition, la fiducie n’est redevable d’aucun impôt en vertu de la présente partie pour",
+        "r": 7.5
+      },
+      {
+        "id": 382,
+        "s": "211.8",
+        "c": 7,
+        "x": 247.7,
+        "y": 294.6,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition of approved share",
+        "tFr": "Disposition d’une action approuvée",
+        "part": "PART XII.5 — Recovery of Labour-sponsored Funds Tax Credit",
+        "lidEn": "314074",
+        "snipEn": "211.8(1)If an approved share of the capital stock of a registered labour-sponsored venture capital corporation or a revoked corporation is, before the first discontinuation of its venture capital business, rede",
+        "snipFr": "211.8(1)En cas de rachat, d’acquisition ou d’annulation par une société agréée à capital de risque de travailleurs ou une société radiée d’une action approuvée de son capital-actions avant le premier abandon de",
+        "r": 7.5
+      },
+      {
+        "id": 383,
+        "s": "216.1",
+        "c": 7,
+        "x": 363.1,
+        "y": 391.5,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Alternative re: acting services",
+        "tFr": "Services d’acteur",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315187",
+        "snipEn": "216.1(1)No tax is payable under this Part on any amount described in subsection 212(5.1) that is paid, credited or provided to a non-resident person in a taxation year if the person(a)files with the Minister, o",
+        "snipFr": "216.1(1)Aucun impôt n’est payable en vertu de la présente partie sur une somme visée au paragraphe 212(5.1) qui est payée ou fournie à une personne non-résidente, ou portée à son crédit, au cours d’une année d’",
+        "r": 7.5
+      },
+      {
+        "id": 384,
+        "s": "221",
+        "c": 7,
+        "x": 214.2,
+        "y": 407.5,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Regulations",
+        "tFr": "Règlements",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315634",
+        "snipEn": "221(1)The Governor in Council may make regulations(a)prescribing anything that, by this Act, is to be prescribed or is to be determined or regulated by regulation;(b)prescribing the evidence required to establi",
+        "snipFr": "221(1)Le gouverneur en conseil peut, par règlement :a)prendre les mesures réglementaires prévues par la présente loi;b)déterminer les éléments de preuve requis pour l’établissement des faits se rapportant aux c",
+        "r": 7.5
+      },
+      {
+        "id": 385,
+        "s": "224",
+        "c": 7,
+        "x": 320.9,
+        "y": 307.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Garnishment",
+        "tFr": "Saisie-arrêt",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315792",
+        "snipEn": "224(1)Where the Minister has knowledge or suspects that a person is, or will be within one year, liable to make a payment to another person who is liable to make a payment under this Act (in this subsection and",
+        "snipFr": "224(1)S’il sait ou soupçonne qu’une personne est ou sera, dans les douze mois, tenue de faire un paiement à une autre personne qui, elle-même, est tenue de faire un paiement en vertu de la présente loi (appelée",
+        "r": 7.5
+      },
+      {
+        "id": 386,
+        "s": "225",
+        "c": 7,
+        "x": 324.4,
+        "y": 446.4,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Seizure of goods, chattels or movable property",
+        "tFr": "Saisie de biens meubles ou personnels",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315845",
+        "snipEn": "225(1)If a person has failed to pay an amount as required by this Act, the Minister may give 30 days notice to the person by registered mail addressed to the person’s latest known address of the Minister’s inte",
+        "snipFr": "225(1)Lorsqu’une personne n’a pas payé un montant exigible en vertu de la présente loi, le ministre peut lui donner un avis au moins 30 jours avant qu’il procède, par lettre recommandée à la dernière adresse co",
+        "r": 7.5
+      },
+      {
+        "id": 387,
+        "s": "227.1",
+        "c": 7,
+        "x": 205.7,
+        "y": 336.8,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Liability of directors for failure to deduct",
+        "tFr": "Responsabilité des administrateurs pour défaut d’effectuer les retenues",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316084",
+        "snipEn": "227.1(1)Where a corporation has failed to deduct or withhold an amount as required by subsection 135(3) or 135.1(7) or section 153 or 215, has failed to remit such an amount or has failed to pay an amount of ta",
+        "snipFr": "227.1(1)Lorsqu’une société a omis de déduire ou de retenir une somme, tel que prévu aux paragraphes 135(3) ou 135.1(7) ou aux articles 153 ou 215, ou a omis de verser cette somme ou a omis de payer un montant d",
+        "r": 7.5
+      },
+      {
+        "id": 388,
+        "s": "231.2",
+        "c": 8,
+        "x": 17.7,
+        "y": 375.2,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Requirement to provide documents or information",
+        "tFr": "Production de documents ou fourniture de renseignements",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316190",
+        "snipEn": "231.2(1)Notwithstanding any other provision of this Act, the Minister may, subject to subsection (2), for any purpose related to the administration or enforcement of this Act (including the collection of any am",
+        "snipFr": "231.2(1)Malgré les autres dispositions de la présente loi, le ministre peut, sous réserve du paragraphe (2) et, pour l’application ou l’exécution de la présente loi (y compris la perception d’un montant payable",
+        "r": 7.5
+      },
+      {
+        "id": 389,
+        "s": "233",
+        "c": 8,
+        "x": -41.6,
+        "y": 401.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information return",
+        "tFr": "Déclaration de renseignements",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316365",
+        "snipEn": "233(1)Every person shall, on written demand from the Minister served personally or otherwise, whether or not the person has filed an information return as required by this Act or the regulations, file with the ",
+        "snipFr": "233(1)Toute personne est tenue de fournir au ministre, sur demande écrite de celui-ci signifiée à personne ou autrement et dans le délai raisonnable qui y est fixé, qu’elle ait produit ou non, ou présenté ou no",
+        "r": 7.5
+      },
+      {
+        "id": 390,
+        "s": "233.1",
+        "c": 8,
+        "x": -23.2,
+        "y": 345.0,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316374",
+        "snipEn": "233.1(1)The definitions in this subsection apply in this section.reportable transaction means(a)in the case of(i)a reporting person for a taxation year who is not resident in Canada at any time in the year, or(",
+        "snipFr": "233.1(1)Les définitions qui suivent s’appliquent au présent article.déclarant Pour une année d’imposition, personne qui, au cours de l’année :a)réside au Canada;b)ne réside pas au Canada mais y exploite une ent",
+        "r": 7.5
+      },
+      {
+        "id": 391,
+        "s": "235",
+        "c": 8,
+        "x": 12.8,
+        "y": 401.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Penalty for failing to file corporate returns",
+        "tFr": "Pénalité pour non-production de déclaration",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316620",
+        "snipEn": "235Every large corporation (within the meaning assigned by subsection 225.1(8)) that fails to file a return for a taxation year as and when required by section 150 or 190.2 is liable, in addition to any penalty",
+        "snipFr": "235Toute grande société, au sens du paragraphe 225.1(8), qui omet de produire une déclaration pour une année d’imposition selon les modalités et dans le délai prévus aux articles 150 ou 190.2 encourt, outre tou",
+        "r": 7.5
+      },
+      {
+        "id": 392,
+        "s": "238",
+        "c": 8,
+        "x": -57.2,
+        "y": 377.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Offences and punishment",
+        "tFr": "Infractions et peines",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316852",
+        "snipEn": "238(1)Every person who has failed to file or make a return — other than a return under section 237.3 or 237.4 — as and when required by or under this Act or a regulation or who has failed to comply with subsect",
+        "snipFr": "238(1)Toute personne qui omet de produire, de présenter ou de remplir une déclaration, sauf une déclaration en vertu des articles 237.3 ou 237.4, de la manière et dans le délai prévus par la présente loi ou par",
+        "r": 7.5
+      },
+      {
+        "id": 393,
+        "s": "258",
+        "c": 9,
+        "x": 143.9,
+        "y": 55.8,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed dividend on term preferred share",
+        "tFr": "Montant réputé constituer un dividende sur une action privilégiée à terme",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319523",
+        "snipEn": "258(2)Notwithstanding subsection 15(3), an amount paid or payable after 1978 as interest on or as an amount in lieu of interest in respect of(a)any interest or dividend payable after November 16, 1978 on an inc",
+        "snipFr": "258(2)Malgré le paragraphe 15(3), est réputé, pour l’application des paragraphes 112(2.1) et 138(6), constituer un dividende reçu sur une action privilégiée à terme un montant payé ou payable après 1978 à titre",
+        "r": 7.5
+      },
+      {
+        "id": 394,
+        "s": "264",
+        "c": 9,
+        "x": 181.5,
+        "y": 123.1,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Designation of account",
+        "tFr": "Désignation de comptes",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "320014",
+        "snipEn": "264(1)Subject to subsection (2), a reporting Canadian financial institution may designate a financial account to not be a U.S. reportable account for a calendar year if the account is(a)a preexisting individual",
+        "snipFr": "264(1)Sous réserve du paragraphe (2), les comptes financiers ci-après peuvent être désignés par une institution financière canadienne déclarante comme n’étant pas des comptes déclarables américains pour une ann",
+        "r": 7.5
+      },
+      {
+        "id": 395,
+        "s": "270",
+        "c": 9,
+        "x": 111.4,
+        "y": 97.7,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320103",
+        "snipEn": "270(1)The following definitions apply in this Part.account holder means(a)the person listed or identified as the holder of a financial account by the financial institution that maintains the account, other than",
+        "snipFr": "270(1)Les définitions qui suivent s’appliquent à la présente partie.actif financiera)D’une part, comprend les actifs suivants :(i)un titre, notamment les titres suivants :(A)une action du capital-actions d’une ",
+        "r": 7.5
+      },
+      {
+        "id": 396,
+        "s": "271",
+        "c": 9,
+        "x": 181.9,
+        "y": 70.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General reporting requirements",
+        "tFr": "Déclarations — règles générales",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320403",
+        "snipEn": "271(1)Subject to subsections (3) and (4), each reporting financial institution must report the following information to the Minister with respect to each of its reportable accounts:(a)the name, address, jurisdi",
+        "snipFr": "271(1)Sous réserve des paragraphes (3) et (4), chaque institution financière déclarante communique au ministre les renseignements ci-après relativement à chacun de ses comptes déclarables :a)les nom, adresse, j",
+        "r": 7.5
+      },
+      {
+        "id": 397,
+        "s": "272",
+        "c": 9,
+        "x": 144.7,
+        "y": 153.4,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General due diligence rules",
+        "tFr": "Diligence raisonnable — règles générales",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320434",
+        "snipEn": "272(1)An account is treated as a reportable account as of the date it is identified as a reportable account under the due diligence procedures set out in this section and in sections 273 to 277.(2)The balance o",
+        "snipFr": "272(1)Un compte est considéré comme un compte déclarable à partir de la date à laquelle il est identifié comme tel en application des procédures de diligence raisonnable visées au présent article et aux article",
+        "r": 7.5
+      },
+      {
+        "id": 398,
+        "s": "277",
+        "c": 9,
+        "x": 117.6,
+        "y": 64.3,
+        "inDeg": 2,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Special due diligence rules",
+        "tFr": "Diligence raisonnable — règles spéciales",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320588",
+        "snipEn": "277(1)A reporting financial institution may not rely on a self-certification or documentary evidence if the reporting financial institution knows or has reason to know that the self-certification or documentary",
+        "snipFr": "277(1)Une institution financière déclarante ne peut se fier à une autocertification ou à une preuve documentaire si elle sait ou a des raisons de savoir que l’autocertification ou la preuve est inexacte ou non ",
+        "r": 7.5
+      },
+      {
+        "id": 399,
+        "s": "18.3",
+        "c": 1,
+        "x": -505.5,
+        "y": -194.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "282611",
+        "snipEn": "18.3(1)The following definitions apply in this section.entity has the same meaning as in subsection 122.1(1). (entité)equity value has the same meaning as in subsection 122.1(1). (valeur des capitaux propres)re",
+        "snipFr": "18.3(1)Les définitions qui suivent s’appliquent au présent article.entité S’entend au sens du paragraphe 122.1(1). (entity)fiducie de placement immobilier S’entend au sens du paragraphe 122.1(1). (real estate i",
+        "r": 6.3
+      },
+      {
+        "id": 400,
+        "s": "19",
+        "c": 1,
+        "x": -486.3,
+        "y": -323.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Limitation re advertising expense — newspapers",
+        "tFr": "Restriction — frais de publicité — journaux",
+        "part": "PART I — Income Tax",
+        "lidEn": "282676",
+        "snipEn": "19(1)In computing income, no deduction shall be made in respect of an otherwise deductible outlay or expense of a taxpayer for advertising space in an issue of a newspaper for an advertisement directed primaril",
+        "snipFr": "19(1)La dépense, déductible par ailleurs, qu’un contribuable engage ou effectue pour obtenir un espace publicitaire dans un numéro d’un journal en vue de la publication d’une annonce destinée principalement au ",
+        "r": 6.3
+      },
+      {
+        "id": 401,
+        "s": "20.4",
+        "c": 1,
+        "x": -403.8,
+        "y": -205.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "283346",
+        "snipEn": "20.4(1)The definitions in section 12.5 apply for the purposes of this section.(2)There shall be deducted in computing an insurer’s income for its transition year from an insurance business carried on by it in C",
+        "snipFr": "20.4(1)Les définitions figurant à l’article 12.5 s’appliquent au présent article.(2)Est à déduire dans le calcul du revenu d’un assureur pour son année transitoire provenant d’une entreprise d’assurance qu’il e",
+        "r": 6.3
+      },
+      {
+        "id": 402,
+        "s": "27",
+        "c": 1,
+        "x": -549.9,
+        "y": -239.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of Part I to Crown corporation",
+        "tFr": "Application de la partie I aux sociétés d’État",
+        "part": "PART I — Income Tax",
+        "lidEn": "283466",
+        "snipEn": "27(1)This Part applies to a federal Crown corporation as if(a)any income or loss from a business carried on by the corporation as agent of Her Majesty, or from a property of Her Majesty administered by the corp",
+        "snipFr": "27(1)La présente partie s’applique à une société d’État fédérale comme si, à la fois :a)le revenu ou la perte provenant d’une entreprise qu’elle exploite à titre de mandataire de Sa Majesté ou d’un bien de Sa M",
+        "r": 6.3
+      },
+      {
+        "id": 403,
+        "s": "36",
+        "c": 1,
+        "x": -419.2,
+        "y": -312.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 36",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "284006",
+        "snipEn": "36[Repealed, 2013, c. 40, s. 17]",
+        "snipFr": "36[Abrogé, 2013, ch. 40, art. 17]",
+        "r": 6.3
+      },
+      {
+        "id": 404,
+        "s": "38.1",
+        "c": 2,
+        "x": -563.7,
+        "y": 133.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax-deferred transaction — flow-through shares",
+        "tFr": "Opération à imposition différée — actions accréditives",
+        "part": "PART I — Income Tax",
+        "lidEn": "284217",
+        "snipEn": "38.1If a taxpayer acquires a property (in this section referred to as the “acquired property”) that is included in a flow-through share class of property in the course of a transaction or series of transactions",
+        "snipFr": "38.1Dans le cas où un contribuable acquiert, dans le cadre d’une opération ou d’une série d’opérations à laquelle s’appliquent l’article 51, les paragraphes 73(1), 85(1) ou (2) ou 85.1(1), les articles 86 ou 87",
+        "r": 6.3
+      },
+      {
+        "id": 405,
+        "s": "42",
+        "c": 2,
+        "x": -587.6,
+        "y": 38.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Dispositions subject to warranty",
+        "tFr": "Disposition avec garantie",
+        "part": "PART I — Income Tax",
+        "lidEn": "284843",
+        "snipEn": "42(1)For the purposes of this Subdivision,(a)an amount received or receivable by a person or partnership (referred to in this subsection as the “vendor”), as the case may be, as consideration for a warranty, co",
+        "snipFr": "42(1)Les règles ci-après s’appliquent à la présente sous-section :a)toute somme reçue ou à recevoir par une personne ou une société de personnes (appelées « vendeur » au présent paragraphe) en contrepartie d’un",
+        "r": 6.3
+      },
+      {
+        "id": 406,
+        "s": "43.1",
+        "c": 2,
+        "x": -508.9,
+        "y": 92.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Life estates in real property",
+        "tFr": "Domaine viager sur un bien réel",
+        "part": "PART I — Income Tax",
+        "lidEn": "284874",
+        "snipEn": "43.1(1)Notwithstanding any other provision of this Act, if at any time a taxpayer disposes of a remainder interest in real property (except as a result of a transaction to which subsection 73(3) would otherwise",
+        "snipFr": "43.1(1)Malgré les autres dispositions de la présente loi, le contribuable qui, à un moment donné, dispose d’un domaine résiduel sur un bien réel (sauf par suite d’une opération à laquelle le paragraphe 73(3) s’",
+        "r": 6.3
+      },
+      {
+        "id": 407,
+        "s": "46",
+        "c": 2,
+        "x": -602.6,
+        "y": 115.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Personal-use property",
+        "tFr": "Bien à usage personnel",
+        "part": "PART I — Income Tax",
+        "lidEn": "285080",
+        "snipEn": "46(1)Where a taxpayer has disposed of a personal-use property (other than an excluded property disposed of in circumstances to which subsection 110.1(1), or the definition total charitable gifts, total cultural",
+        "snipFr": "46(1)Lorsqu’un contribuable a disposé d’un bien à usage personnel lui appartenant (à l’exception d’un bien exclu dont il est disposé dans les circonstances visées au paragraphe 110.1(1) ou aux définitions de to",
+        "r": 6.3
+      },
+      {
+        "id": 408,
+        "s": "49.1",
+        "c": 2,
+        "x": -551.1,
+        "y": 28.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "No disposition where obligation satisfied",
+        "tFr": "Aucune disposition en cas d’exécution d’obligation",
+        "part": "PART I — Income Tax",
+        "lidEn": "285230",
+        "snipEn": "49.1For greater certainty, where a taxpayer acquires a particular property in satisfaction of an absolute or contingent obligation of a person or partnership to provide the particular property pursuant to a con",
+        "snipFr": "49.1Il est entendu que lorsqu’un contribuable acquiert un bien en exécution de l’obligation absolue ou conditionnelle d’une personne ou d’une société de personnes de fournir le bien conformément à un contrat ou",
+        "r": 6.3
+      },
+      {
+        "id": 409,
+        "s": "51.1",
+        "c": 2,
+        "x": -529.1,
+        "y": 122.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Conversion of debt obligation",
+        "tFr": "Conversion d’un titre de créance",
+        "part": "PART I — Income Tax",
+        "lidEn": "285320",
+        "snipEn": "51.1Where(a)a taxpayer acquires a bond, debenture or note of a debtor (in this section referred to as the “new obligation”) in exchange for a capital property of the taxpayer that is another bond, debenture or ",
+        "snipFr": "51.1Le coût, pour un contribuable, de l’obligation ou du billet qu’il acquiert auprès d’un débiteur (appelé « nouveau titre » au présent article) en échange d’une immobilisation du contribuable qui constitue un",
+        "r": 6.3
+      },
+      {
+        "id": 410,
+        "s": "54.1",
+        "c": 2,
+        "x": -612.5,
+        "y": 62.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exception to principal residence rules",
+        "tFr": "Exception aux règles de la résidence principale",
+        "part": "PART I — Income Tax",
+        "lidEn": "285799",
+        "snipEn": "54.1(1)A taxation year in which a taxpayer does not ordinarily inhabit the taxpayer’s property as a consequence of the relocation of the place of employment of the taxpayer or the taxpayer’s spouse or common-la",
+        "snipFr": "54.1(1)L’année d’imposition au cours de laquelle le contribuable n’habite pas habituellement son bien en raison du changement du lieu de son emploi ou de celui de son époux ou conjoint de fait pendant la durée ",
+        "r": 6.3
+      },
+      {
+        "id": 411,
+        "s": "54.2",
+        "c": 2,
+        "x": -510.5,
+        "y": 59.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Certain shares deemed to be capital property",
+        "tFr": "Actions réputées être des immobilisations",
+        "part": "PART I — Income Tax",
+        "lidEn": "285812",
+        "snipEn": "54.2Where any person has disposed of property that consisted of all or substantially all of the assets used in an active business carried on by that person to a corporation for consideration that included share",
+        "snipFr": "54.2Dans le cas où une personne dispose de la totalité, ou presque, de l’actif qu’elle utilisait dans une entreprise qu’elle exploitait activement, en faveur d’une société, pour une contrepartie comprenant des ",
+        "r": 6.3
+      },
+      {
+        "id": 412,
+        "s": "56.2",
+        "c": 3,
+        "x": -378.1,
+        "y": 268.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reserve claimed for debt forgiveness",
+        "tFr": "Provision pour remise de dette — particuliers",
+        "part": "PART I — Income Tax",
+        "lidEn": "286347",
+        "snipEn": "56.2There shall be included in computing an individual’s income for a taxation year during which the individual was not a bankrupt the amount, if any, deducted under section 61.2 in computing the individual’s i",
+        "snipFr": "56.2Est à inclure dans le calcul du revenu d’un particulier pour une année d’imposition au cours de laquelle il n’est pas un failli le montant déduit en application de l’article 61.2 dans le calcul de son reven",
+        "r": 6.3
+      },
+      {
+        "id": 413,
+        "s": "57",
+        "c": 3,
+        "x": -269.8,
+        "y": 343.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Certain superannuation or pension benefits",
+        "tFr": "Régime de retraite ou de pension",
+        "part": "PART I — Income Tax",
+        "lidEn": "286454",
+        "snipEn": "57(1)Notwithstanding subparagraph 56(1)(a)(i), there shall be included in computing the income of a taxpayer in respect of a payment received by the taxpayer out of or under a superannuation or pension fund or ",
+        "snipFr": "57(1)Malgré le sous-alinéa 56(1)a)(i), seule est à inclure dans le calcul du revenu d’un contribuable, en ce qui concerne tout paiement reçu par lui dans le cadre d’une caisse ou d’un régime de retraite ou de p",
+        "r": 6.3
+      },
+      {
+        "id": 414,
+        "s": "60.01",
+        "c": 3,
+        "x": -401.3,
+        "y": 361.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Eligible amount",
+        "tFr": "Montant admissible",
+        "part": "PART I — Income Tax",
+        "lidEn": "286831",
+        "snipEn": "60.01For the purpose of paragraph 60(j), the amount, if any, by which(a)the amount of any payment received by a taxpayer in a taxation year out of or under a foreign retirement arrangement and included in compu",
+        "snipFr": "60.01Pour l’application de l’alinéa 60j), est un montant admissible quant à un contribuable pour une année d’imposition l’excédent éventuel du montant visé à l’alinéa a) sur le montant visé à l’alinéa b):a)le m",
+        "r": 6.3
+      },
+      {
+        "id": 415,
+        "s": "60.022",
+        "c": 3,
+        "x": -316.6,
+        "y": 269.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Additions to clause 60(l)(v)(B.2) for 2015",
+        "tFr": "Libellé de la div. 60l)(v)(B.2) pour 2015",
+        "part": "PART I — Income Tax",
+        "lidEn": "286963",
+        "snipEn": "60.022(1)In determining the amount that may be deducted because of paragraph 60(l) in computing a taxpayer’s income for the 2015 taxation year, clause 60(l)(v)(B.2) is to be read as follows:(B.2)the total of al",
+        "snipFr": "60.022(1)Pour déterminer la somme qui peut être déduite par l’effet de l’alinéa 60l) dans le calcul du revenu d’un contribuable pour l’année d’imposition 2015, la division 60l)(v)(B.2) est réputée avoir le libe",
+        "r": 6.3
+      },
+      {
+        "id": 416,
+        "s": "60.2",
+        "c": 3,
+        "x": -304.9,
+        "y": 390.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Refund of undeducted past service AVCs",
+        "tFr": "Remboursement de cotisations facultatives non déduites",
+        "part": "PART I — Income Tax",
+        "lidEn": "287077",
+        "snipEn": "60.2(1)There may be deducted in computing a taxpayer’s income for a taxation year an amount equal to the total of(a)where the taxation year ends before 1991, the total of all amounts each of which is that porti",
+        "snipFr": "60.2(1)Le total des montants suivants est déductible dans le calcul du revenu d’un contribuable pour une année d’imposition :a)si l’année d’imposition se termine avant 1991, l’ensemble des montants dont chacun ",
+        "r": 6.3
+      },
+      {
+        "id": 417,
+        "s": "61",
+        "c": 3,
+        "x": -405.5,
+        "y": 306.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Payment made as consideration for income-averaging annuity",
+        "tFr": "Paiement effectué en contrepartie d’une rente à versements invariables",
+        "part": "PART I — Income Tax",
+        "lidEn": "287096",
+        "snipEn": "61(1)In computing the income for a taxation year of an individual resident in Canada, there may be deducted an amount equal to the lesser of(a)such amount as the individual may claim, not exceeding the total of",
+        "snipFr": "61(1)Peut être déduit dans le calcul du revenu, pour une année d’imposition, d’un particulier résidant au Canada, le moins élevé des montants suivants :a)le montant qu’il peut déduire dans la limite du total de",
+        "r": 6.3
+      },
+      {
+        "id": 418,
+        "s": "67",
+        "c": 3,
+        "x": -274.5,
+        "y": 311.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "General limitation re expenses",
+        "tFr": "Restriction générale relative aux dépenses",
+        "part": "PART I — Income Tax",
+        "lidEn": "288839",
+        "snipEn": "67In computing income, no deduction shall be made in respect of an outlay or expense in respect of which any amount is otherwise deductible under this Act, except to the extent that the outlay or expense was re",
+        "snipFr": "67Dans le calcul du revenu, aucune déduction ne peut être faite relativement à une dépense à l’égard de laquelle une somme est déductible par ailleurs en vertu de la présente loi, sauf dans la mesure où cette d",
+        "r": 6.3
+      },
+      {
+        "id": 419,
+        "s": "67.1",
+        "c": 3,
+        "x": -373.5,
+        "y": 379.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Expenses for food, etc.",
+        "tFr": "Frais de représentation",
+        "part": "PART I — Income Tax",
+        "lidEn": "288843",
+        "snipEn": "67.1(1)Subject to subsection (1.1), for the purposes of this Act, other than sections 62, 63, 118.01 and 118.2, an amount paid or payable in respect of the human consumption of food or beverages or the enjoymen",
+        "snipFr": "67.1(1)Sous réserve du paragraphe (1.1), pour l’application de la présente loi, sauf les articles 62, 63, 118.01 et 118.2, la somme payée ou payable pour des aliments, des boissons ou des divertissements pris p",
+        "r": 6.3
+      },
+      {
+        "id": 420,
+        "s": "67.3",
+        "c": 3,
+        "x": -356.2,
+        "y": 259.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Limitation re cost of leasing passenger vehicle",
+        "tFr": "Limitation du coût de location d’une voiture de tourisme",
+        "part": "PART I — Income Tax",
+        "lidEn": "288898",
+        "snipEn": "67.3Notwithstanding any other section of this Act, where(a)in a taxation year all or part of the actual lease charges in respect of a passenger vehicle are paid or payable, directly or indirectly, by a taxpayer",
+        "snipFr": "67.3Malgré les autres articles de la présente loi, dans le cas où, au cours d’une année d’imposition, tout ou partie des frais réels de location d’une voiture de tourisme sont payés ou payables, directement ou ",
+        "r": 6.3
+      },
+      {
+        "id": 421,
+        "s": "67.7",
+        "c": 3,
+        "x": -278.1,
+        "y": 370.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1483510",
+        "snipEn": "67.7(1)The following definitions apply in this section.non-compliant amount, for a taxation year, means the amount determined by the formulaA × B ÷ CwhereAis the total of all amounts that would, if subsection (",
+        "snipFr": "67.7(1)Les définitions qui suivent s’appliquent au présent article.bien résidentiel Tout ou partie d’une maison, d’un appartement, d’une unité de copropriété, d’un chalet, d’une maison mobile, d’une roulotte, d",
+        "r": 6.3
+      },
+      {
+        "id": 422,
+        "s": "68",
+        "c": 3,
+        "x": -418.8,
+        "y": 343.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Allocation of amounts in consideration for property, services or restrictive covenants",
+        "tFr": "Contrepartie mixte",
+        "part": "PART I — Income Tax",
+        "lidEn": "288940",
+        "snipEn": "68If an amount received or receivable from a person can reasonably be regarded as being in part the consideration for the disposition of a particular property of a taxpayer, for the provision of particular serv",
+        "snipFr": "68Dans le cas où il est raisonnable de considérer que le montant reçu ou à recevoir d’une personne représente en partie la contrepartie de la disposition d’un bien d’un contribuable, la contrepartie de la prest",
+        "r": 6.3
+      },
+      {
+        "id": 423,
+        "s": "75.1",
+        "c": 3,
+        "x": -290.9,
+        "y": 275.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Gain or loss deemed that of transferor",
+        "tFr": "Gain ou perte présumés pour l’auteur du transfert",
+        "part": "PART I — Income Tax",
+        "lidEn": "289638",
+        "snipEn": "75.1(1)Where(a)subsection 73(3) or (4) applied to the transfer of property (in this subsection referred to as “transferred property”) by a taxpayer to a child of the taxpayer,(b)the transfer was made at less th",
+        "snipFr": "75.1(1)Lorsque :a)les paragraphes 73(3) ou (4) s’appliquent au transfert de biens d’un contribuable à son enfant;b)le transfert a été fait pour une somme inférieure à la juste valeur marchande que les biens tra",
+        "r": 6.3
+      },
+      {
+        "id": 424,
+        "s": "75.2",
+        "c": 3,
+        "x": -345.9,
+        "y": 407.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Rules applicable with respect to “qualifying trust annuity”",
+        "tFr": "Règles applicables aux rentes admissibles de fiducie",
+        "part": "PART I — Income Tax",
+        "lidEn": "289656",
+        "snipEn": "75.2If an amount paid to acquire a qualifying trust annuity with respect to a taxpayer was deductible under paragraph 60(l) in computing the taxpayer’s income,(a)any amount that is paid out of or under the annu",
+        "snipFr": "75.2Dans le cas où une somme versée pour l’acquisition d’une rente admissible de fiducie relativement à un contribuable est déductible en application de l’alinéa 60l) dans le calcul du revenu du contribuable, l",
+        "r": 6.3
+      },
+      {
+        "id": 425,
+        "s": "76",
+        "c": 3,
+        "x": -392.1,
+        "y": 272.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Security in satisfaction of income debt",
+        "tFr": "Titres en acquittement de dette",
+        "part": "PART I — Income Tax",
+        "lidEn": "289664",
+        "snipEn": "76(1)Where a person receives a security or other right or a certificate of indebtedness or other evidence of indebtedness wholly or partially as payment of, in lieu of payment of or in satisfaction of, a debt t",
+        "snipFr": "76(1)Dans le cas où une personne reçoit un titre ou autre droit, un titre de créance ou toute autre preuve de créance au titre ou en paiement intégral ou partiel d’une dette qui est alors payable et dont le mon",
+        "r": 6.3
+      },
+      {
+        "id": 426,
+        "s": "76.1",
+        "c": 3,
+        "x": -258.8,
+        "y": 332.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-resident moving debt from Canadian business",
+        "tFr": "Retrait d’une dette d’une entreprise canadienne par un non-résident",
+        "part": "PART I — Income Tax",
+        "lidEn": "289677",
+        "snipEn": "76.1(1)If at any time a debt obligation of a non-resident taxpayer that is denominated in a foreign currency ceases to be an obligation of the taxpayer in respect of a business or part of a business carried on ",
+        "snipFr": "76.1(1)Lorsqu’un titre de créance sur un contribuable non-résident, libellé en monnaie étrangère, cesse, à un moment donné, de représenter une obligation du contribuable relativement à une entreprise ou à une p",
+        "r": 6.3
+      },
+      {
+        "id": 427,
+        "s": "80.02",
+        "c": 4,
+        "x": 6.3,
+        "y": -435.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "290160",
+        "snipEn": "80.02(1)In this section, commercial debt obligation, commercial obligation, distress preferred share and person have the meanings assigned by subsection 80(1).(2)For the purpose of applying the provisions of th",
+        "snipFr": "80.02(1)Au présent article, action privilégiée de renflouement, créance commerciale, dette commerciale et personne s’entendent au sens du paragraphe 80(1).(2)Pour l’application des dispositions de la présente l",
+        "r": 6.3
+      },
+      {
+        "id": 428,
+        "s": "80.03",
+        "c": 4,
+        "x": 118.0,
+        "y": -351.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "290195",
+        "snipEn": "80.03(1)In this section, commercial debt obligation, commercial obligation, distress preferred share, forgiven amount and person have the meanings assigned by subsection 80(1).(2)Where at any time in a taxation",
+        "snipFr": "80.03(1)Les définitions qui suivent s’appliquent au présent article.action privilégiée de renflouement S’entend au sens du paragraphe 80(1). (distress preferred share)créance commerciale S’entend au sens du par",
+        "r": 6.3
+      },
+      {
+        "id": 429,
+        "s": "80.1",
+        "c": 4,
+        "x": -33.8,
+        "y": -340.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Expropriation assets acquired as compensation for, or as consideration for sale of, foreign property taken by or sold to foreign issuer",
+        "tFr": "Contre-valeurs de biens expropriés acquises en compensation ou en contrepartie de la vente de biens étrangers pris ou achetés par l’émetteur étranger",
+        "part": "PART I — Income Tax",
+        "lidEn": "290300",
+        "snipEn": "80.1(1)Where in a taxation year ending coincidentally with or after December 31, 1971 a taxpayer resident in Canada has acquired any bonds, debentures, mortgages, hypothecary claims, notes or similar obligation",
+        "snipFr": "80.1(1)Lorsque, au cours d’une année d’imposition se terminant le 31 décembre 1971 ou après, un contribuable résidant au Canada a acquis des obligations, créances hypothécaires, billets ou titres semblables (ap",
+        "r": 6.3
+      },
+      {
+        "id": 430,
+        "s": "80.2",
+        "c": 4,
+        "x": 67.4,
+        "y": -437.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application",
+        "tFr": "Application",
+        "part": "PART I — Income Tax",
+        "lidEn": "290386",
+        "snipEn": "80.2(1)Subsections (2) to (13) apply if(a)in a taxation year, a taxpayer, under the terms of a contract, pays to a person (referred to in this section as the “recipient”) an amount (referred to in this section ",
+        "snipFr": "80.2(1)Les paragraphes (2) à (13) s’appliquent dans le cas où les faits ci-après se vérifient :a)au cours d’une année d’imposition, un contribuable verse à une personne (appelée « bénéficiaire » au présent arti",
+        "r": 6.3
+      },
+      {
+        "id": 431,
+        "s": "84.2",
+        "c": 4,
+        "x": 77.2,
+        "y": -304.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Computation of paid-up capital in respect of particular class of shares",
+        "tFr": "Calcul du capital versé d’une catégorie donnée d’actions",
+        "part": "PART I — Income Tax",
+        "lidEn": "290922",
+        "snipEn": "84.2(1)In computing the paid-up capital in respect of any particular class of shares of the capital stock of a corporation at any particular time after March 31, 1977,(a)there shall be deducted that proportion ",
+        "snipFr": "84.2(1)Dans le calcul du capital versé à l’égard d’une catégorie particulière d’actions du capital-actions d’une société à un moment donné après le 31 mars 1977:a)il doit être déduit la fraction de l’excédent é",
+        "r": 6.3
+      },
+      {
+        "id": 432,
+        "s": "88.1",
+        "c": 4,
+        "x": -30.9,
+        "y": -401.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application",
+        "tFr": "Application",
+        "part": "PART I — Income Tax",
+        "lidEn": "292188",
+        "snipEn": "88.1(1)Subsection (2) applies to a trust’s distribution of property to a taxpayer if(a)the distribution is a SIFT trust wind-up event;(b)the trust is(i)a SIFT wind-up entity whose only beneficiary, at all times",
+        "snipFr": "88.1(1)Le paragraphe (2) s’applique à une distribution de biens, effectuée par une fiducie au profit d’un contribuable, si les conditions suivantes sont réunies :a)la distribution constitue un fait lié à la con",
+        "r": 6.3
+      },
+      {
+        "id": 433,
+        "s": "98.2",
+        "c": 4,
+        "x": 116.6,
+        "y": -390.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfer of interest on death",
+        "tFr": "Transfert d’une participation en cas de décès",
+        "part": "PART I — Income Tax",
+        "lidEn": "295173",
+        "snipEn": "98.2Where by virtue of the death of an individual a taxpayer has acquired a property that was an interest in a partnership to which, immediately before the individual’s death, section 98.1 applied,(a)the taxpay",
+        "snipFr": "98.2Lorsque, par suite du décès d’un particulier, un contribuable a acquis un bien constituant une participation dans une société de personnes à laquelle, immédiatement avant le décès du particulier, l’article ",
+        "r": 6.3
+      },
+      {
+        "id": 434,
+        "s": "101",
+        "c": 4,
+        "x": -3.2,
+        "y": -303.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposition of farmland by partnership",
+        "tFr": "Disposition d’un fonds de terre utilisé dans une exploitation agricole d’une société de personnes",
+        "part": "PART I — Income Tax",
+        "lidEn": "295255",
+        "snipEn": "101Where a taxpayer was a member of a partnership at the end of a taxation year of the partnership in which the partnership disposed of land used in a farming business of the partnership, there may be deducted ",
+        "snipFr": "101Lorsque, à la fin d’une année d’imposition d’une société de personnes, un contribuable en est un associé et qu’au cours de cette année la société de personnes dispose d’un fonds de terre utilisé dans une exp",
+        "r": 6.3
+      },
+      {
+        "id": 435,
+        "s": "107.1",
+        "c": 4,
+        "x": 19.4,
+        "y": -444.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Distribution by certain employment-related trusts",
+        "tFr": "Distribution par certaines fiducies liées à l’emploi",
+        "part": "PART I — Income Tax",
+        "lidEn": "295872",
+        "snipEn": "107.1If at any time any property of an employee life and health trust, an employee trust, a trust governed by an employee benefit plan or a trust described in paragraph (a.1) of the definition trust in subsecti",
+        "snipFr": "107.1Lorsque, à un moment donné, des biens d’une fiducie d’employés, d’une fiducie de soins de santé au bénéfice d’employés, d’une fiducie régie par un régime de prestations aux employés ou d’une fiducie visée ",
+        "r": 6.3
+      },
+      {
+        "id": 436,
+        "s": "110.2",
+        "c": 5,
+        "x": 442.9,
+        "y": -125.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "296428",
+        "snipEn": "110.2(1)The definitions in this subsection apply in this section and section 120.31.eligible taxation year, in respect of a qualifying amount received by an individual, means a taxation year(a)that ended after ",
+        "snipFr": "110.2(1)Les définitions qui suivent s’appliquent au présent article et à l’article 120.31.année d’imposition admissible Quant à un montant admissible reçu par un particulier, l’année d’imposition qui remplit le",
+        "r": 6.3
+      },
+      {
+        "id": 437,
+        "s": "110.7",
+        "c": 5,
+        "x": 353.9,
+        "y": -234.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Residing in prescribed zone",
+        "tFr": "Habitants des régions visées par règlement",
+        "part": "PART I — Income Tax",
+        "lidEn": "296845",
+        "snipEn": "110.7(1)Where, throughout a period (in this section referred to as the “qualifying period”) of not less than 6 consecutive months beginning or ending in a taxation year, a taxpayer who is an individual has resi",
+        "snipFr": "110.7(1)Le contribuable, étant un particulier, qui, tout au long d’une période (appelée « période admissible » au présent article) d’au moins six mois consécutifs commençant ou se terminant au cours d’une année",
+        "r": 6.3
+      },
+      {
+        "id": 438,
+        "s": "118.02",
+        "c": 5,
+        "x": 497.5,
+        "y": -200.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1215159",
+        "snipEn": "118.02(1)The following definitions apply in this section.digital news subscription, of an individual with a qualified Canadian journalism organization, means an agreement entered into between the individual and",
+        "snipFr": "118.02(1)Les définitions qui suivent s’appliquent au présent article.abonnement aux nouvelles numériques S’agissant d’un abonnement aux nouvelles numériques d’un particulier auprès d’une organisation journalist",
+        "r": 6.3
+      },
+      {
+        "id": 439,
+        "s": "118.04",
+        "c": 5,
+        "x": 368.3,
+        "y": -134.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "297974",
+        "snipEn": "118.04(1)The following definitions apply in this section.eligible dwelling of an individual, at any time, means a housing unit (including the land subjacent to the housing unit and the immediately contiguous la",
+        "snipFr": "118.04(1)Les définitions qui suivent s’appliquent au présent article.dépense admissible Est une dépense admissible d’un particulier toute dépense engagée ou effectuée par lui ou par son proche admissible au cou",
+        "r": 6.3
+      },
+      {
+        "id": 440,
+        "s": "118.07",
+        "c": 5,
+        "x": 414.0,
+        "y": -277.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "298128",
+        "snipEn": "118.07(1)The following definitions apply in this section and section 118.06.eligible search and rescue organization means a search and rescue organization(a)that is a member of the Search and Rescue Volunteer A",
+        "snipFr": "118.07(1)Les définitions qui suivent s’appliquent au présent article et à l’article 118.06.organisme admissible de recherche et sauvetage Organisme de recherche et sauvetage à l’égard duquel l’un des énoncés ci",
+        "r": 6.3
+      },
+      {
+        "id": 441,
+        "s": "118.4",
+        "c": 5,
+        "x": 485.2,
+        "y": -127.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Nature of impairment",
+        "tFr": "Déficience grave et prolongée",
+        "part": "PART I — Income Tax",
+        "lidEn": "298662",
+        "snipEn": "118.4(1)For the purposes of subsection 6(16), sections 118.2 and 118.3 and this subsection,(a)an impairment is prolonged where it has lasted, or can reasonably be expected to last, for a continuous period of at",
+        "snipFr": "118.4(1)Pour l’application du paragraphe 6(16), des articles 118.2 et 118.3 et du présent paragraphe :a)une déficience est prolongée si elle dure au moins 12 mois d’affilée ou s’il est raisonnable de s’attendre",
+        "r": 6.3
+      },
+      {
+        "id": 442,
+        "s": "118.61",
+        "c": 5,
+        "x": 345.6,
+        "y": -192.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Unused tuition, textbook and education tax credits",
+        "tFr": "Crédits d’impôt inutilisés pour études, frais de scolarité et manuels",
+        "part": "PART I — Income Tax",
+        "lidEn": "298786",
+        "snipEn": "118.61(1)In this section, an individual’s unused tuition, textbook and education tax credits at the end of a taxation year is the amount determined by the formulaA + (B - C) - (D + E)whereAis the amount determi",
+        "snipFr": "118.61(1)Pour l’application du présent article, la partie inutilisée des crédits d’impôt pour études, pour frais de scolarité et pour manuels d’un particulier à la fin d’une année d’imposition correspond à la s",
+        "r": 6.3
+      },
+      {
+        "id": 443,
+        "s": "118.62",
+        "c": 5,
+        "x": 485.6,
+        "y": -246.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Credit for interest on student loan",
+        "tFr": "Crédit pour intérêts sur les prêts aux étudiants",
+        "part": "PART I — Income Tax",
+        "lidEn": "298810",
+        "snipEn": "118.62For the purpose of computing an individual’s tax payable under this Part for a taxation year, there may be deducted the amount determined by the formulaA × BwhereAis the appropriate percentage for the yea",
+        "snipFr": "118.62Le montant obtenu par la formule suivante est déductible dans le calcul de l’impôt payable par un particulier en vertu de la présente partie pour une année d’imposition :A × Boù :Areprésente le taux de ba",
+        "r": 6.3
+      },
+      {
+        "id": 444,
+        "s": "118.7",
+        "c": 5,
+        "x": 409.9,
+        "y": -104.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Credit for EI and QPIP premiums and CPP contributions",
+        "tFr": "Crédit pour cotisations à l’A-E, au RQAP et au RPC",
+        "part": "PART I — Income Tax",
+        "lidEn": "298818",
+        "snipEn": "118.7For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formulaA × BwhereAis the appropriate percentage for the",
+        "snipFr": "118.7La somme obtenue par la formule ci-après est déductible dans le calcul de l’impôt à payer par un particulier en vertu de la présente partie pour une année d’imposition :A × Boù :Areprésente le taux de base",
+        "r": 6.3
+      },
+      {
+        "id": 445,
+        "s": "118.94",
+        "c": 5,
+        "x": 362.2,
+        "y": -261.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable by non-residents (credits restricted)",
+        "tFr": "Impôt payable par les non-résidents",
+        "part": "PART I — Income Tax",
+        "lidEn": "298883",
+        "snipEn": "118.94Sections 118 to 118.07 and 118.2, subsections 118.3(2) and (3) and sections 118.8 and 118.9 do not apply for the purpose of computing the tax payable under this Part for a taxation year by an individual w",
+        "snipFr": "118.94Les articles 118 à 118.07 et 118.2, les paragraphes 118.3(2) et (3) et les articles 118.8 et 118.9 ne s’appliquent pas aux fins du calcul de l’impôt payable en vertu de la présente partie pour une année d",
+        "r": 6.3
+      },
+      {
+        "id": 446,
+        "s": "120.2",
+        "c": 5,
+        "x": 499.7,
+        "y": -177.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Minimum tax carry-over",
+        "tFr": "Report de l’impôt minimum",
+        "part": "PART I — Income Tax",
+        "lidEn": "298947",
+        "snipEn": "120.2(1)There may be deducted from the amount that, but for this section, section 120 and subsection 120.4(2), would be an individual’s tax payable under this Part for a particular taxation year such amount as ",
+        "snipFr": "120.2(1)Est déductible de l’impôt payable en vertu de la présente partie par un particulier, compte non tenu du présent article, de l’article 120 et du paragraphe 120.4(2), pour une année d’imposition donnée, u",
+        "r": 6.3
+      },
+      {
+        "id": 447,
+        "s": "120.3",
+        "c": 5,
+        "x": 355.8,
+        "y": -144.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "CPP/QPP disability benefits for previous years",
+        "tFr": "Prestations d’invalidité du RPC/RRQ pour années antérieures",
+        "part": "PART I — Income Tax",
+        "lidEn": "298972",
+        "snipEn": "120.3There shall be added in computing an individual’s tax payable under this Part for a particular taxation year the total of all amounts each of which is the amount, if any, by which(a)the amount that would h",
+        "snipFr": "120.3Est ajouté dans le calcul de l’impôt payable par un particulier en vertu de la présente partie pour une année d’imposition donnée le total des montants représentant chacun l’excédent éventuel du montant vi",
+        "r": 6.3
+      },
+      {
+        "id": 448,
+        "s": "120.31",
+        "c": 5,
+        "x": 450.0,
+        "y": -269.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "298980",
+        "snipEn": "120.31(1)The definitions in subsection 110.2(1) apply in this section.(2)There shall be added in computing an individual’s tax payable under this Part for a particular taxation year the total of all amounts eac",
+        "snipFr": "120.31(1)Les définitions figurant au paragraphe 110.2(1) s’appliquent au présent article.(2)Est ajouté dans le calcul de l’impôt payable en vertu de la présente partie par un particulier pour une année d’imposi",
+        "r": 6.3
+      },
+      {
+        "id": 449,
+        "s": "122.2",
+        "c": 5,
+        "x": 454.4,
+        "y": -111.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 122.2",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "299386",
+        "snipEn": "122.2[Repealed, 1994, c. 7, Sch. VII, s. 10]",
+        "snipFr": "122.2[Abrogé, 1994, ch. 7, ann. VII, art. 10]",
+        "r": 6.3
+      },
+      {
+        "id": 450,
+        "s": "122.3",
+        "c": 5,
+        "x": 331.4,
+        "y": -223.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Overseas employment tax credit",
+        "tFr": "Crédit d’impôt pour emploi à l’étranger",
+        "part": "PART I — Income Tax",
+        "lidEn": "299389",
+        "snipEn": "122.3(1)If an individual is resident in Canada in a taxation year and, throughout any period of more than six consecutive months that began before the end of the year and included any part of the year (in this ",
+        "snipFr": "122.3(1)Si un particulier réside au Canada au cours d’une année d’imposition et que, tout au long d’une période de plus de six mois consécutifs ayant commencé avant la fin de l’année et comprenant une partie de",
+        "r": 6.3
+      },
+      {
+        "id": 451,
+        "s": "122.62",
+        "c": 5,
+        "x": 506.1,
+        "y": -220.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Eligible individuals",
+        "tFr": "Particuliers admissibles",
+        "part": "PART I — Income Tax",
+        "lidEn": "299687",
+        "snipEn": "122.62(1)For the purposes of this Subdivision, a person may be considered to be an eligible individual in respect of a particular qualified dependant at the beginning of a month only if the person has, no later",
+        "snipFr": "122.62(1)Pour l’application de la présente sous-section, une personne ne peut être considérée comme un particulier admissible à l’égard d’une personne à charge admissible au début d’un mois que si elle a présen",
+        "r": 6.3
+      },
+      {
+        "id": 452,
+        "s": "122.63",
+        "c": 5,
+        "x": 376.7,
+        "y": -110.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Agreement",
+        "tFr": "Accord",
+        "part": "PART I — Income Tax",
+        "lidEn": "299713",
+        "snipEn": "122.63(1)The Minister of Finance may enter into an agreement with the government of a province whereby the amounts determined under the description of E in subsection 122.61(1) with respect to persons resident ",
+        "snipFr": "122.63(1)Le ministre des Finances peut conclure avec le gouvernement d’une province un accord aux termes duquel les montants déterminés selon l’élément E de la formule applicable figurant au paragraphe 122.61(1",
+        "r": 6.3
+      },
+      {
+        "id": 453,
+        "s": "122.9",
+        "c": 5,
+        "x": 396.8,
+        "y": -276.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "299876",
+        "snipEn": "122.9(1)The following definitions apply in this section.eligible educator, in respect of a taxation year, means an individual who, at any time during the taxation year,(a)is employed in Canada as a teacher or a",
+        "snipFr": "122.9(1)Les définitions qui suivent s’appliquent au présent article.déclaration de revenu En ce qui concerne un éducateur admissible pour une année d’imposition, la déclaration de revenu, sauf celle prévue aux ",
+        "r": 6.3
+      },
+      {
+        "id": 454,
+        "s": "122.93",
+        "c": 5,
+        "x": 503.6,
+        "y": -139.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1568931",
+        "snipEn": "122.93(1)The following definitions apply in this section.eligible health care establishment means a hospital, nursing care facility, residential care facility, community care facility for the elderly, home heal",
+        "snipFr": "122.93(1)Les définitions qui suivent s’appliquent au présent article.déclaration de revenu Déclaration de revenu produite par un préposé aux services de soutien à la personne admissible pour une année d’imposit",
+        "r": 6.3
+      },
+      {
+        "id": 455,
+        "s": "123.1",
+        "c": 5,
+        "x": 330.1,
+        "y": -174.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Corporation surtax",
+        "tFr": "Surtaxe des sociétés",
+        "part": "PART I — Income Tax",
+        "lidEn": "299925",
+        "snipEn": "123.1There shall be added to the tax otherwise payable under this Part for each taxation year by a corporation (other than a corporation that was throughout the year an investment corporation or a non-resident-",
+        "snipFr": "123.1Doit être ajouté à l’impôt payable par ailleurs en vertu de la présente partie pour chaque année d’imposition par une société (à l’exclusion d’une société qui a été tout au long de l’année une société de p",
+        "r": 6.3
+      },
+      {
+        "id": 456,
+        "s": "125.2",
+        "c": 5,
+        "x": 466.6,
+        "y": -264.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1367302",
+        "snipEn": "125.2(1)The following definitions apply in this section.adjusted business income, of a corporation for a taxation year, has the same meaning as in Part LII of the Income Tax Regulations. (revenu rajusté tiré d’",
+        "snipFr": "125.2(1)Les définitions qui suivent s’appliquent au présent article.bénéfices de fabrication de technologies à zéro émission En ce qui concerne une société pour une année d’imposition, la somme correspondant à ",
+        "r": 6.3
+      },
+      {
+        "id": 457,
+        "s": "126.1",
+        "c": 5,
+        "x": 432.7,
+        "y": -100.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 126.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "300777",
+        "snipEn": "126.1[Repealed, 2013, c. 34, s. 268]",
+        "snipFr": "126.1[Abrogé, 2013, ch. 34, art. 268]",
+        "r": 6.3
+      },
+      {
+        "id": 458,
+        "s": "127.41",
+        "c": 5,
+        "x": 348.1,
+        "y": -251.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Part XII.4 tax credit",
+        "tFr": "Crédit d’impôt de la partie XII.4",
+        "part": "PART I — Income Tax",
+        "lidEn": "301825",
+        "snipEn": "127.41(1)In this section, the Part XII.4 tax credit of a taxpayer for a particular taxation year means the total of(a)all amounts each of which is an amount determined by the formulaA × B/CwhereAis the tax paya",
+        "snipFr": "127.41(1)Pour l’application du présent article, le crédit d’impôt de la partie XII.4 d’un contribuable pour une année d’imposition donnée correspond au total des montants suivants :a)le total des montants repré",
+        "r": 6.3
+      },
+      {
+        "id": 459,
+        "s": "127.43",
+        "c": 5,
+        "x": 514.5,
+        "y": -196.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1352822",
+        "snipEn": "127.43(1)The following definitions apply in this section.assistance means an amount, other than a prescribed amount or an amount deemed under subsection (2) to have been paid, that would be included under parag",
+        "snipFr": "127.43(1)Les définitions qui suivent s’appliquent au présent article.dépense admissible S’entend de toute dépense visée par règlement engagée ou effectuée par une entité déterminée pendant la période d’admissib",
+        "r": 6.3
+      },
+      {
+        "id": 460,
+        "s": "127.46",
+        "c": 5,
+        "x": 350.0,
+        "y": -128.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1480709",
+        "snipEn": "127.46(1)The following definitions apply in this section.apprenticeship requirements means the requirements set out in subsection (5). (exigences à l’égard d’apprentis)benefits means vacation, pension, health a",
+        "snipFr": "127.46(1)Les définitions qui suivent s’appliquent au présent article.année d’imposition de l’installation Relativement à un crédit d’impôt déterminé, s’entend d’une année d’imposition au cours de laquelle la pr",
+        "r": 6.3
+      },
+      {
+        "id": 461,
+        "s": "127.5",
+        "c": 5,
+        "x": 427.8,
+        "y": -278.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Obligation to pay minimum tax",
+        "tFr": "Assujettissement à l’impôt minimum",
+        "part": "PART I — Income Tax",
+        "lidEn": "301845",
+        "snipEn": "127.5Notwithstanding any other provision of this Act but subject to subsection 120.4(3) and section 127.55, where the amount that, but for section 120, would be determined under Division E to be an individual’s",
+        "snipFr": "127.5Malgré les autres dispositions de la présente loi, mais sous réserve du paragraphe 120.4(3) et de l’article 127.55, lorsque l’impôt payable par un particulier, calculé selon la section E compte non tenu de",
+        "r": 6.3
+      },
+      {
+        "id": 462,
+        "s": "127.531",
+        "c": 5,
+        "x": 475.3,
+        "y": -120.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Basic minimum tax credit determined",
+        "tFr": "Crédit d’impôt minimum de base",
+        "part": "PART I — Income Tax",
+        "lidEn": "301981",
+        "snipEn": "127.531An individual’s basic minimum tax credit for a taxation year is the total of all amounts each of which is(a)1/2 of an amount deducted under any of subsections 118(1), (2), (3) and (10), sections 118.01 t",
+        "snipFr": "127.531Le crédit d’impôt minimum de base d’un particulier pour une année d’imposition correspond au total des sommes représentant chacune :a)la moitié de la somme déduite, en application des paragraphes 118(1),",
+        "r": 6.3
+      },
+      {
+        "id": 463,
+        "s": "127.55",
+        "c": 5,
+        "x": 328.5,
+        "y": -197.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of s. 127.5",
+        "tFr": "Impôt minimum inapplicable",
+        "part": "PART I — Income Tax",
+        "lidEn": "302006",
+        "snipEn": "127.55Section 127.5 does not apply in respect of(a)a return of income of an individual filed under subsection 70(2), paragraph 104(23)(d) or 128(2)(e) or subsection 150(4);(b)[Repealed, 2001, c. 17, s. 121(1)](",
+        "snipFr": "127.55L’article 127.5 ne s’applique :a)ni à une déclaration de revenu d’un particulier produite en vertu du paragraphe 70(2), de l’alinéa 104(23)d) ou 128(2)e) ou du paragraphe 150(4);b)[Abrogé, 2001, ch. 17, a",
+        "r": 6.3
+      },
+      {
+        "id": 464,
+        "s": "134.1",
+        "c": 7,
+        "x": 369.2,
+        "y": 351.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "NRO — transition",
+        "tFr": "Sociétés de placement appartenant à des non-résidents — transition",
+        "part": "PART I — Income Tax",
+        "lidEn": "303210",
+        "snipEn": "134.1(1)This section applies to a corporation that(a)was a non-resident-owned investment corporation in a taxation year;(b)is not a non-resident-owned investment corporation in the following taxation year (in t",
+        "snipFr": "134.1(1)Le présent article s’applique à la société qui répond aux conditions suivantes :a)elle a été une société de placement appartenant à des non-résidents au cours d’une année d’imposition;b)elle n’est pas u",
+        "r": 6.3
+      },
+      {
+        "id": 465,
+        "s": "138.2",
+        "c": 7,
+        "x": 249.7,
+        "y": 431.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Qualifying transfer of funds",
+        "tFr": "Transfert admissible d’organismes de placement collectif",
+        "part": "PART I — Income Tax",
+        "lidEn": "304291",
+        "snipEn": "138.2(1)For the purposes of this section, a qualifying transfer occurs at a particular time (in this section referred to as the “transfer time”) if(a)all of the property that, immediately before the transfer ti",
+        "snipFr": "138.2(1)Pour l’application du présent article, est un transfert admissible le transfert qui se produit à un moment quelconque (appelé « moment du transfert » au présent article) et à l’égard duquel les énoncés ",
+        "r": 6.3
+      },
+      {
+        "id": 466,
+        "s": "139.2",
+        "c": 7,
+        "x": 273.2,
+        "y": 293.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Mutual holding corporations",
+        "tFr": "Sociétés mutuelles de portefeuille",
+        "part": "PART I — Income Tax",
+        "lidEn": "304540",
+        "snipEn": "139.2Where at any time a mutual holding corporation (as defined in subsection 139.1(1)) in respect of an insurance corporation distributes property to a policyholder of the insurance corporation, the mutual hol",
+        "snipFr": "139.2Lorsqu’une société mutuelle de portefeuille, au sens du paragraphe 139.1(1), quant à une compagnie d’assurance distribue des biens à un titulaire de police de la compagnie, elle est réputée avoir payé et l",
+        "r": 6.3
+      },
+      {
+        "id": 467,
+        "s": "140",
+        "c": 7,
+        "x": 358.6,
+        "y": 415.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deductions in computing income",
+        "tFr": "Déduction dans le calcul du revenu",
+        "part": "PART I — Income Tax",
+        "lidEn": "304544",
+        "snipEn": "140(1)In computing the income for a taxation year of an insurance corporation, whether a mutual corporation or a joint stock company, from carrying on an insurance business other than a life insurance business,",
+        "snipFr": "140(1)Est déductible dans le calcul du revenu, pour une année d’imposition, que tire une compagnie d’assurance — mutuelle ou compagnie par actions — de l’exploitation d’une entreprise d’assurance autre qu’une e",
+        "r": 6.3
+      },
+      {
+        "id": 468,
+        "s": "141.1",
+        "c": 7,
+        "x": 211.4,
+        "y": 377.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed not to be a private corporation",
+        "tFr": "Compagnie d’assurance réputée ne pas être une société privée",
+        "part": "PART I — Income Tax",
+        "lidEn": "304578",
+        "snipEn": "141.1Notwithstanding any other provision of this Act, an insurance corporation (other than a life insurance corporation) that would, but for this section, be a private corporation is deemed not to be a private ",
+        "snipFr": "141.1Malgré les autres dispositions de la présente loi, la compagnie d’assurance, sauf une compagnie d’assurance-vie, qui serait une société privée si ce n’était le présent article est réputée ne pas en être un",
+        "r": 6.3
+      },
+      {
+        "id": 469,
+        "s": "142.51",
+        "c": 7,
+        "x": 346.3,
+        "y": 313.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "304829",
+        "snipEn": "142.51(1)The following definitions apply for the purposes of this section and subsections 142.5(8.1) and (8.2).base year of a taxpayer means the taxpayer’s taxation year that immediately precedes its transition",
+        "snipFr": "142.51(1)Les définitions qui suivent s’appliquent au présent article et aux paragraphes 142.5(8.1) et (8.2).année de base L’année d’imposition d’un contribuable qui précède son année transitoire. (base year)ann",
+        "r": 6.3
+      },
+      {
+        "id": 470,
+        "s": "143.4",
+        "c": 7,
+        "x": 285.7,
+        "y": 445.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305381",
+        "snipEn": "143.4(1)The following definitions apply in this section.contingent amount, of a taxpayer at any time (other than a time at which the taxpayer is a bankrupt), includes an amount to the extent that the taxpayer, ",
+        "snipFr": "143.4(1)Les définitions qui suivent s’appliquent au présent article.contribuable Y sont assimilées les sociétés de personnes. (taxpayer)dépense Dépense engagée ou effectuée par un contribuable, ou coût ou coût ",
+        "r": 6.3
+      },
+      {
+        "id": 471,
+        "s": "147.4",
+        "c": 6,
+        "x": 607.7,
+        "y": 103.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "RPP annuity contract",
+        "tFr": "Contrat de rente acquis dans le cadre d’un RPA",
+        "part": "PART I — Income Tax",
+        "lidEn": "307714",
+        "snipEn": "147.4(1)Where(a)at any time an individual acquires, in full or partial satisfaction of the individual’s entitlement to benefits under a registered pension plan, an interest in an annuity contract (other than an",
+        "snipFr": "147.4(1)Dans le cas où les conditions suivantes sont réunies :a)un particulier acquiert, en règlement total ou partiel de son droit à des prestations prévues par un régime de pension agréé, un droit dans un con",
+        "r": 6.3
+      },
+      {
+        "id": 472,
+        "s": "151",
+        "c": 7,
+        "x": 231.6,
+        "y": 313.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Estimate of tax",
+        "tFr": "Estimation de l’impôt",
+        "part": "PART I — Income Tax",
+        "lidEn": "308988",
+        "snipEn": "151Every person required by section 150 to file a return of income shall in the return estimate the amount of tax payable.",
+        "snipFr": "151Quiconque est tenu de produire une déclaration de revenu en vertu de l’article 150 doit, dans la déclaration, estimer le montant de l’impôt payable.",
+        "r": 6.3
+      },
+      {
+        "id": 473,
+        "s": "156",
+        "c": 7,
+        "x": 381.8,
+        "y": 376.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Other individuals",
+        "tFr": "Autres particuliers",
+        "part": "PART I — Income Tax",
+        "lidEn": "309282",
+        "snipEn": "156(1)Subject to section 156.1, in respect of each taxation year every individual (other than one to whom section 155 applies for the year) shall pay to the Receiver General(a)on or before March 15, June 15, Se",
+        "snipFr": "156(1)Sous réserve de l’article 156.1, pour chaque année d’imposition, tout particulier, sauf celui auquel l’article 155 s’applique pour l’année, doit payer les montants suivants au receveur général :a)au plus ",
+        "r": 6.3
+      },
+      {
+        "id": 474,
+        "s": "157.1",
+        "c": 7,
+        "x": 218.7,
+        "y": 418.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Instalment deferral for January, February and March 2002 - definitions",
+        "tFr": "Report des acomptes provisionnels de janvier, février et mars 2002 — définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "309424",
+        "snipEn": "157.1(1)The following definitions apply in this section.eligible corporation, for a particular taxation year, means a corporation(a)that is resident in Canada throughout the particular taxation year; and(b)of w",
+        "snipFr": "157.1(1)Les définitions qui suivent s’appliquent au présent article.jour admissible Pour ce qui est d’une société admissible, un jour de janvier, février ou mars 2002 où un acompte provisionnel au titre de l’im",
+        "r": 6.3
+      },
+      {
+        "id": 475,
+        "s": "160.01",
+        "c": 7,
+        "x": 311.6,
+        "y": 290.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1386590",
+        "snipEn": "160.01(1)The following definitions apply in this section.gross entitlements of a person at any time, in respect of a planning activity of the person, means all amounts to which the person, or another person not",
+        "snipFr": "160.01(1)Les définitions qui suivent s’appliquent au présent article.activité de planification S’entend au sens du paragraphe 163.2(1). (planning activity)attribut fiscal S’entend d’un solde, d’un compte ou d’u",
+        "r": 6.3
+      },
+      {
+        "id": 476,
+        "s": "160.4",
+        "c": 7,
+        "x": 338.5,
+        "y": 439.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Liability in respect of transfers by insolvent corporations",
+        "tFr": "Responsabilité en cas de transfert par des sociétés insolvables",
+        "part": "PART I — Income Tax",
+        "lidEn": "309619",
+        "snipEn": "160.4(1)If property is transferred at any time by a corporation to a taxpayer with whom the corporation does not deal at arm’s length at that time and the corporation is not entitled because of subsection 61.3(",
+        "snipFr": "160.4(1)Si une société transfère un bien à un contribuable avec lequel elle a un lien de dépendance au moment du transfert et qu’elle n’a pas le droit, par l’effet du paragraphe 61.3(3), de déduire un montant e",
+        "r": 6.3
+      },
+      {
+        "id": 477,
+        "s": "160.5",
+        "c": 7,
+        "x": 208.4,
+        "y": 354.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1437075",
+        "snipEn": "160.5(1)The following definitions apply in this section.designated financial institution has the same meaning as in subsection 153(6). (institution financière désignée)electronic payment means any payment or re",
+        "snipFr": "160.5(1)Les définitions qui suivent s’appliquent au présent article.institution financière désignée S’entend au sens du paragraphe 153(6). (designated financial institution)paiement électronique S’entend de tou",
+        "r": 6.3
+      },
+      {
+        "id": 478,
+        "s": "163.3",
+        "c": 7,
+        "x": 376.5,
+        "y": 326.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "310193",
+        "snipEn": "163.3(1)The following definitions apply in this section.electronic cash register means a device that keeps a register or supporting documents through the means of an electronic device or computer system designe",
+        "snipFr": "163.3(1)Les définitions qui suivent s’appliquent au présent article.appareil de suppression électronique des ventesa)Logiciel qui falsifie les registres de caisses enregistreuses électroniques, y compris les do",
+        "r": 6.3
+      },
+      {
+        "id": 479,
+        "s": "164.1",
+        "c": 7,
+        "x": 253.2,
+        "y": 441.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 164.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "310373",
+        "snipEn": "164.1[Repealed, 1994, c. 7, Sch. VII, s. 19]",
+        "snipFr": "164.1[Abrogé, 1994, ch. 7, ann. VII, art. 19]",
+        "r": 6.3
+      },
+      {
+        "id": 480,
+        "s": "166",
+        "c": 7,
+        "x": 256.6,
+        "y": 295.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Irregularities",
+        "tFr": "Irrégularités",
+        "part": "PART I — Income Tax",
+        "lidEn": "310431",
+        "snipEn": "166An assessment shall not be vacated or varied on appeal by reason only of any irregularity, informality, omission or error on the part of any person in the observation of any directory provision of this Act.",
+        "snipFr": "166Une cotisation ne peut être annulée ni modifiée lors d’un appel uniquement par suite d’irrégularité, de vice de forme, d’omission ou d’erreur de la part de qui que ce soit dans l’observation d’une dispositio",
+        "r": 6.3
+      },
+      {
+        "id": 481,
+        "s": "166.1",
+        "c": 7,
+        "x": 376.7,
+        "y": 406.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Extension of time by Minister",
+        "tFr": "Prorogation du délai par le ministre",
+        "part": "PART I — Income Tax",
+        "lidEn": "310435",
+        "snipEn": "166.1(1)Where no notice of objection to an assessment has been served under section 165, nor any request under subsection 245(6) made, within the time limited by those provisions for doing so, the taxpayer may ",
+        "snipFr": "166.1(1)Le contribuable qui n’a pas signifié d’avis d’opposition à une cotisation en application de l’article 165 ni présenté de requête en application du paragraphe 245(6) dans le délai imparti peut demander a",
+        "r": 6.3
+      },
+      {
+        "id": 482,
+        "s": "173",
+        "c": 7,
+        "x": 203.7,
+        "y": 389.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "References to Tax Court of Canada",
+        "tFr": "Renvoi des questions de droit, etc. à la Cour canadienne de l’impôt",
+        "part": "PART I — Income Tax",
+        "lidEn": "310627",
+        "snipEn": "173(1)Where the Minister and a taxpayer agree in writing that a question of law, fact or mixed law and fact arising under this Act, in respect of any assessment, proposed assessment, determination or proposed d",
+        "snipFr": "173(1)Lorsque le ministre et un contribuable conviennent, par écrit, de faire trancher par la Cour canadienne de l’impôt une question de droit, de fait ou de droit et de fait, portant sur une cotisation ou une ",
+        "r": 6.3
+      },
+      {
+        "id": 483,
+        "s": "174",
+        "c": 7,
+        "x": 333.0,
+        "y": 303.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Common questions",
+        "tFr": "Questions communes",
+        "part": "PART I — Income Tax",
+        "lidEn": "310638",
+        "snipEn": "174(1)The Minister may apply to the Tax Court of Canada for a determination of a question if the Minister is of the opinion that the question is common to assessments or proposed assessments in respect of two o",
+        "snipFr": "174(1)Le ministre peut demander à la Cour canadienne de l’impôt de se prononcer sur une question s’il est d’avis qu’elle se rapporte à des cotisations, réelles ou projetées, relatives à plusieurs contribuables ",
+        "r": 6.3
+      },
+      {
+        "id": 484,
+        "s": "180",
+        "c": 6,
+        "x": 540.5,
+        "y": 207.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Appeals to Federal Court of Appeal",
+        "tFr": "Appels à la Cour d’appel fédérale",
+        "part": "PART I — Income Tax",
+        "lidEn": "310694",
+        "snipEn": "180(1)An appeal to the Federal Court of Appeal pursuant to subsection 172(3) may be instituted by filing a notice of appeal in the Court within 30 days from(a)the day on which the Minister notifies a person und",
+        "snipFr": "180(1)Un appel à la Cour d’appel fédérale prévu au paragraphe 172(3) est introduit en déposant un avis d’appel à la cour dans les 30 jours suivant, selon le cas :a)la date à laquelle le ministre avise une perso",
+        "r": 6.3
+      },
+      {
+        "id": 485,
+        "s": "180.01",
+        "c": 6,
+        "x": 523.9,
+        "y": 81.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Election — special tax and relief for deferral of stock option benefits",
+        "tFr": "Choix — impôt spécial et allègement pour report des avantages liés aux options d’achat d’actions",
+        "part": "PART I.01 — Tax in Respect of Stock Option Benefit Deferral",
+        "lidEn": "310711",
+        "snipEn": "180.01(1)A taxpayer may make an election in prescribed form to have subsection (2) apply for a taxation year in respect of particular securities if(a)the taxpayer elected to have subsection 7(8) apply, as that ",
+        "snipFr": "180.01(1)Un contribuable peut faire, sur le formulaire prescrit, un choix afin que le paragraphe (2) s’applique pour une année d’imposition relativement à des titres si les conditions suivantes sont réunies :a)",
+        "r": 6.3
+      },
+      {
+        "id": 486,
+        "s": "181.3",
+        "c": 7,
+        "x": 299.5,
+        "y": 446.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable capital employed in Canada of financial institution",
+        "tFr": "Capital imposable utilisé au Canada d’une institution financière",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "310961",
+        "snipEn": "181.3(1)The taxable capital employed in Canada of a financial institution for a taxation year is the total of(a)the total of all amounts each of which is the carrying value at the end of the year of an asset of",
+        "snipFr": "181.3(1)Le capital imposable utilisé au Canada d’une institution financière pour une année d’imposition correspond au total des montants suivants :a)le total des montants représentant chacun la valeur comptable",
+        "r": 6.3
+      },
+      {
+        "id": 487,
+        "s": "181.4",
+        "c": 7,
+        "x": 215.5,
+        "y": 324.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable capital employed in Canada of non-resident",
+        "tFr": "Capital imposable utilisé au Canada d’un non-résident",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311050",
+        "snipEn": "181.4The taxable capital employed in Canada for a taxation year of a corporation (other than a financial institution) that was throughout the year not resident in Canada is the amount, if any, by which(a)the to",
+        "snipFr": "181.4Le capital imposable utilisé au Canada, pour une année d’imposition, d’une société, sauf une institution financière, qui tout au long de l’année n’a pas résidé au Canada correspond à l’excédent éventuel :a",
+        "r": 6.3
+      },
+      {
+        "id": 488,
+        "s": "182",
+        "c": 7,
+        "x": 375.3,
+        "y": 361.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 182",
+        "tFr": "",
+        "part": "PART II — [Repealed, 2017, c. 20, s. 27]",
+        "lidEn": "311108",
+        "snipEn": "182[Repealed, 2017, c. 20, s. 27]",
+        "snipFr": "182[Abrogé, 2017, ch. 20, art. 27]",
+        "r": 6.3
+      },
+      {
+        "id": 489,
+        "s": "184",
+        "c": 7,
+        "x": 227.8,
+        "y": 437.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on excessive elections",
+        "tFr": "Impôt sur les excédents résultant d’un choix",
+        "part": "PART III — Additional Tax on Excessive Elections",
+        "lidEn": "311151",
+        "snipEn": "184(2)If a corporation has elected in accordance with subsection 83(2), 130.1(4) or 131(1) in respect of the full amount of any dividend payable by it on shares of any class of its capital stock (in this sectio",
+        "snipFr": "184(2)La société qui fait un choix en vertu du paragraphe 83(2), 130.1(4) ou 131(1) relativement au montant total d’un dividende payable par elle sur des actions d’une catégorie de son capital-actions (appelé «",
+        "r": 6.3
+      },
+      {
+        "id": 490,
+        "s": "185.1",
+        "c": 7,
+        "x": 291.8,
+        "y": 287.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on excessive eligible dividend designations",
+        "tFr": "Impôt sur les désignations excessives de dividendes déterminés",
+        "part": "PART III.1 — Additional Tax on Excessive Eligible Dividend Designations",
+        "lidEn": "311208",
+        "snipEn": "185.1(1)A corporation that has made an excessive eligible dividend designation in respect of an eligible dividend paid by it at any time in a taxation year shall, on or before the corporation’s balance-due day ",
+        "snipFr": "185.1(1)La société qui a effectué une désignation excessive de dividende déterminé relativement à un dividende déterminé qu’elle a versé au cours d’une année d’imposition est tenue de payer, au plus tard à la d",
+        "r": 6.3
+      },
+      {
+        "id": 491,
+        "s": "185.2",
+        "c": 7,
+        "x": 349.8,
+        "y": 431.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration",
+        "part": "PART III.1 — Additional Tax on Excessive Eligible Dividend Designations",
+        "lidEn": "311240",
+        "snipEn": "185.2(1)Every corporation resident in Canada that pays a taxable dividend (other than a capital gains dividend within the meaning assigned by subsection 130.1(4) or 131(1)) in a taxation year shall file with th",
+        "snipFr": "185.2(1)Toute société résidant au Canada qui verse un dividende imposable, sauf un dividende sur les gains en capital au sens du paragraphe 130.1(4) ou 131(1), au cours d’une année d’imposition est tenue de pré",
+        "r": 6.3
+      },
+      {
+        "id": 492,
+        "s": "187.3",
+        "c": 7,
+        "x": 192.7,
+        "y": 367.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on dividends on taxable RFI shares",
+        "tFr": "Impôt sur les dividendes des actions particulières aux institutions financières",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311344",
+        "snipEn": "187.3(1)Every restricted financial institution shall, on or before its balance-due day for a taxation year, pay a tax under this Part for the year equal to 10% of the total of all amounts each of which is a div",
+        "snipFr": "187.3(1)Toute institution financière véritable est redevable, au plus tard à la date d’exigibilité du solde qui lui est applicable pour une année d’imposition, d’un impôt en vertu de la présente partie pour l’a",
+        "r": 6.3
+      },
+      {
+        "id": 493,
+        "s": "190.23",
+        "c": 7,
+        "x": 358.1,
+        "y": 318.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 190.23",
+        "tFr": "",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311814",
+        "snipEn": "190.23[Repealed, 1994, c. 7, Sch. VIII, s. 114(1)]",
+        "snipFr": "190.23[Abrogé, 1994, ch. 7, ann. VIII, art. 114(1)]",
+        "r": 6.3
+      },
+      {
+        "id": 494,
+        "s": "196",
+        "c": 7,
+        "x": 273.7,
+        "y": 455.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax in respect of cumulative offset account",
+        "tFr": "Impôt payable",
+        "part": "PART IX — Tax on Deduction Under Section 66.5",
+        "lidEn": "312172",
+        "snipEn": "196(1)Every corporation shall pay a tax under this Part for each taxation year equal to 30% of the amount deducted under subsection 66.5(1) in computing its income for the year.(2)Every corporation that is liab",
+        "snipFr": "196(1)Toute société doit payer, pour chaque année d’imposition, un impôt en vertu de la présente partie qui correspond à 30 % du montant qu’elle déduit selon le paragraphe 66.5(1) dans le calcul de son revenu p",
+        "r": 6.3
+      },
+      {
+        "id": 495,
+        "s": "201",
+        "c": 7,
+        "x": 241.7,
+        "y": 304.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax where inadequate consideration on purchase or sale",
+        "tFr": "Impôt en cas de contrepartie insuffisante pour l’achat ou la vente",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312303",
+        "snipEn": "201Every trust governed by a deferred profit sharing plan or a revoked plan shall, for each calendar year after 1990, pay a tax equal to 50% of the total of all amounts each of which is, by reason of subsection",
+        "snipFr": "201La fiducie régie par un régime de participation différée aux bénéfices ou un régime dont l’agrément est retiré doit payer, pour chaque année civile postérieure à 1990, un impôt égal à 50 % du total des monta",
+        "r": 6.3
+      },
+      {
+        "id": 496,
+        "s": "203",
+        "c": 7,
+        "x": 383.6,
+        "y": 391.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application to other taxes",
+        "tFr": "Imputation à d’autres impôts",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312329",
+        "snipEn": "203Instead of making a refund to which a trust is entitled under subsection 198(4) or 198(5) or 199(2), the Minister may, where the trust is liable or about to become liable to make another payment under this A",
+        "snipFr": "203Au lieu de procéder à un remboursement auquel une fiducie a droit en vertu du paragraphe 198(4) ou (5) ou 199(2), le ministre peut, lorsque la fiducie est tenue de faire un autre paiement en vertu de la prés",
+        "r": 6.3
+      },
+      {
+        "id": 497,
+        "s": "204.6",
+        "c": 6,
+        "x": 628.5,
+        "y": 156.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable",
+        "tFr": "Impôt payable",
+        "part": "PART X.2 — Tax in Respect of Registered Investments",
+        "lidEn": "312598",
+        "snipEn": "204.6(1)If at the end of any month a taxpayer that is a registered investment described in paragraph 204.4(2)(b), (d) or (f) holds property that is not a prescribed investment for that taxpayer, it shall, in re",
+        "snipFr": "204.6(1)Le contribuable qui, à la fin d’un mois donné, est un placement enregistré visé à l’alinéa 204.4(2)b), d) ou f) et qui détient des biens qui ne constituent pas, pour lui, un placement visé par règlement",
+        "r": 6.3
+      },
+      {
+        "id": 498,
+        "s": "204.7",
+        "c": 6,
+        "x": 507.6,
+        "y": 161.9,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART X.2 — Tax in Respect of Registered Investments",
+        "lidEn": "312617",
+        "snipEn": "204.7(1)Within 90 days from the end of each taxation year commencing after 1980, a registered investment shall(a)file with the Minister a return for the year under this Part in prescribed form and containing pr",
+        "snipFr": "204.7(1)Dans les 90 jours qui suivent la fin de chaque année d’imposition commençant après 1980, un placement enregistré doit :a)produire auprès du ministre, sans avis ni mise en demeure, une déclaration pour l",
+        "r": 6.3
+      },
+      {
+        "id": 499,
+        "s": "204.841",
+        "c": 6,
+        "x": 583.1,
+        "y": 89.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Penalty tax where venture capital business discontinued",
+        "tFr": "Pénalité — abandon d’une entreprise à capital de risque",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312903",
+        "snipEn": "204.841Where, at a particular time in a taxation year, a particular corporation that is a registered labour-sponsored venture capital corporation or a revoked corporation first discontinues its venture capital ",
+        "snipFr": "204.841La société agréée à capital de risque de travailleurs ou la société dont l’agrément a été retiré en vertu du paragraphe 204.81(6) qui, à un moment donné d’une année d’imposition, abandonne pour la premiè",
+        "r": 6.3
+      },
+      {
+        "id": 500,
+        "s": "204.91",
+        "c": 6,
+        "x": 586.7,
+        "y": 189.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable by subscribers",
+        "tFr": "Impôt payable par le souscripteur",
+        "part": "PART X.4 — Tax in Respect of Overpayments to Registered Education Savings Plans",
+        "lidEn": "313015",
+        "snipEn": "204.91(1)Every subscriber under a registered education savings plan shall pay a tax under this Part in respect of each month equal to 1% of the amount, if any, by which(a)the total of all amounts each of which ",
+        "snipFr": "204.91(1)Chaque souscripteur d’un régime enregistré d’épargne-études est tenu de payer, pour chaque mois, un impôt en vertu de la présente partie égal à 1 % de l’excédent éventuel du total visé à l’alinéa a) su",
+        "r": 6.3
+      },
+      {
+        "id": 501,
+        "s": "205",
+        "c": 6,
+        "x": 491.4,
+        "y": 113.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "1312056",
+        "snipEn": "205(1)The following definitions apply in this section.ALDA dollar limit, for a calendar year, means(a)for 2020, $150,000; and(b)for each year after 2020, the amount (rounded to the nearest multiple of $10,000, ",
+        "snipFr": "205(1)Les définitions qui suivent s’appliquent au présent article.excédent cumulatif En ce qui concerne un particulier, l’excédent à un moment donné au cours d’une année civile, calculé selon la formule suivant",
+        "r": 6.3
+      },
+      {
+        "id": 502,
+        "s": "206",
+        "c": 6,
+        "x": 630.7,
+        "y": 119.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "1312096",
+        "snipEn": "206(1)Every person who is liable to pay tax under this Part for all or part of a calendar year shall,(a)on or before the person’s filing-due date for the year, file with the Minister a return for the year under",
+        "snipFr": "206(1)Toute personne qui est redevable d’un impôt en vertu de la présente partie pour tout ou partie d’une année civile doit :a)présenter au ministre, au plus tard à la date d’échéance de production qui lui est",
+        "r": 6.3
+      },
+      {
+        "id": 503,
+        "s": "207",
+        "c": 6,
+        "x": 523.3,
+        "y": 190.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 207",
+        "tFr": "",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "313093",
+        "snipEn": "207[Repealed, 2017, c. 33, s. 66]",
+        "snipFr": "207[Abrogé, 2017, ch. 33, art. 66]",
+        "r": 6.3
+      },
+      {
+        "id": 504,
+        "s": "207.061",
+        "c": 6,
+        "x": 547.8,
+        "y": 80.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Income inclusion",
+        "tFr": "Somme à inclure dans le revenu",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313404",
+        "snipEn": "207.061A holder of a TFSA shall include in computing the holder’s income for a taxation year under Part I any portion of a distribution made in the year that is described in subparagraph (a)(ii) of the definiti",
+        "snipFr": "207.061Le titulaire d’un compte d’épargne libre d’impôt est tenu d’inclure dans le calcul de son revenu pour une année d’imposition en vertu de la partie I toute partie d’une distribution effectuée au cours de ",
+        "r": 6.3
+      },
+      {
+        "id": 505,
+        "s": "207.3",
+        "c": 6,
+        "x": 617.0,
+        "y": 177.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax Payable by institution or public authority",
+        "tFr": "Impôt payable par un établissement ou une administration",
+        "part": "PART XI.2 — Tax in Respect of Dispositions of Certain Properties",
+        "lidEn": "313457",
+        "snipEn": "207.3Every institution or public authority that, at any time in a year, disposes of an object within 10 years after the object became an object described in subparagraph 39(1)(a)(i.1) shall pay a tax under this",
+        "snipFr": "207.3L’établissement ou l’administration qui, au cours d’une année, dispose d’un objet visé au sous-alinéa 39(1)a)(i.1) depuis moins de dix ans, doit payer pour cette année, en vertu de la présente partie, un i",
+        "r": 6.3
+      },
+      {
+        "id": 506,
+        "s": "207.71",
+        "c": 6,
+        "x": 488.9,
+        "y": 150.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "1482797",
+        "snipEn": "207.71(1)The following definitions apply in this section.eligible employer means an employer that paid an amount, or that has a predecessor employer (as defined in subsection 8500(1) of the Income Tax Regulatio",
+        "snipFr": "207.71(1)Les définitions qui suivent s’appliquent au présent article.employeur admissible Est un employeur qui a payé une somme, ou qui a un employeur remplacé (au sens du paragraphe 8500(1) du Règlement de l’i",
+        "r": 6.3
+      },
+      {
+        "id": 507,
+        "s": "207.8",
+        "c": 6,
+        "x": 610.9,
+        "y": 86.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Excess EPSP amount",
+        "tFr": "Excédent RPEB",
+        "part": "PART XI.4 — Tax on Excess EPSP Amounts",
+        "lidEn": "313644",
+        "snipEn": "207.8(1)In this Part, excess EPSP amount, of a specified employee for a taxation year in respect of an employer, means the amount determined by the formulaA – (20% × B)whereAis the portion of the total of all a",
+        "snipFr": "207.8(1)Pour l’application de la présente partie, l’excédent RPEB d’un employé déterminé pour une année d’imposition relativement à un employeur correspond à la somme obtenue par la formule suivante :A – (20 % ",
+        "r": 6.3
+      },
+      {
+        "id": 508,
+        "s": "211",
+        "c": 7,
+        "x": 199.7,
+        "y": 411.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XII.3 — Tax on Investment Income of Life Insurers",
+        "lidEn": "313844",
+        "snipEn": "211(1)For the purposes of this Part,existing guaranteed life insurance policy, at any time, means a non-participating life insurance policy in Canada in respect of which(a)the amount of every premium that becam",
+        "snipFr": "211(1)Les définitions qui suivent s’appliquent à la présente partie.avance sur police S’entend au sens du paragraphe 138(12). (policy loan)fonds réservé S’entend au sens du paragraphe 138(12). (segregated fund)",
+        "r": 6.3
+      },
+      {
+        "id": 509,
+        "s": "211.1",
+        "c": 7,
+        "x": 319.0,
+        "y": 287.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable",
+        "tFr": "Impôt payable",
+        "part": "PART XII.3 — Tax on Investment Income of Life Insurers",
+        "lidEn": "313903",
+        "snipEn": "211.1(1)Every life insurer shall pay a tax under this Part for each taxation year equal to 15% of its taxable Canadian life investment income for the year.(2)For the purposes of this Part, the taxable Canadian ",
+        "snipFr": "211.1(1)Tout assureur sur la vie est redevable pour chaque année d’imposition d’un impôt, au taux de 15 %, sur son revenu imposable de placements en assurance-vie au Canada pour l’année.(2)Pour l’application de",
+        "r": 6.3
+      },
+      {
+        "id": 510,
+        "s": "211.6",
+        "c": 7,
+        "x": 333.1,
+        "y": 463.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XII.4 — Tax on Qualifying Environmental Trusts",
+        "lidEn": "313991",
+        "snipEn": "211.6(1)The definitions in this section apply for the purposes of this Part.excluded trust, at any time, means a trust that(a)relates at that time to the reclamation of a well;(b)is not maintained at that time ",
+        "snipFr": "211.6(1)Les définitions qui suivent s’appliquent à la présente partie.contrat admissible Relativement à une fiducie, contrat conclu avec Sa Majesté du chef du Canada ou d’une province au plus tard le 1er janvie",
+        "r": 6.3
+      },
+      {
+        "id": 511,
+        "s": "211.9",
+        "c": 7,
+        "x": 192.4,
+        "y": 327.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 211.9",
+        "tFr": "",
+        "part": "PART XII.5 — Recovery of Labour-sponsored Funds Tax Credit",
+        "lidEn": "314114",
+        "snipEn": "211.9[Repealed, 2013, c. 34, s. 346]",
+        "snipFr": "211.9[Abrogé, 2013, ch. 34, art. 346]",
+        "r": 6.3
+      },
+      {
+        "id": 512,
+        "s": "211.91",
+        "c": 7,
+        "x": 379.5,
+        "y": 344.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax imposed",
+        "tFr": "Assujettissement",
+        "part": "PART XII.6 — Tax on Flow-through Shares",
+        "lidEn": "314118",
+        "snipEn": "211.91(1)Every corporation shall pay a tax under this Part in respect of each month (other than January) in a calendar year equal to the amount determined by the formula(A + B/2 - C - D/2) × (E/12 + F/10)whereA",
+        "snipFr": "211.91(1)Toute société doit payer en vertu de la présente partie pour chaque mois, sauf janvier, d’une année civile un impôt égal au résultat du calcul suivant :(A + B/2 - C - D/2) × (E/12 + F/10)où :Areprésent",
+        "r": 6.3
+      },
+      {
+        "id": 513,
+        "s": "219.2",
+        "c": 7,
+        "x": 243.5,
+        "y": 445.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Limitation on rate of branch tax",
+        "tFr": "Restriction au taux de l’impôt de succursale",
+        "part": "PART XIV — Additional Tax on Non-resident Corporations",
+        "lidEn": "315472",
+        "snipEn": "219.2Notwithstanding any other provision of this Act, where an agreement or convention between the Government of Canada and the government of another country that has the force of law in Canada(a)does not limit",
+        "snipFr": "219.2Malgré les autres dispositions de la présente loi, lorsqu’un accord ou une convention conclu entre le gouvernement du Canada et le gouvernement d’un autre pays et ayant force de loi au Canada :a)d’une part",
+        "r": 6.3
+      },
+      {
+        "id": 514,
+        "s": "222",
+        "c": 7,
+        "x": 265.5,
+        "y": 276.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315688",
+        "snipEn": "222(1)The following definitions apply in this section.action means an action to collect a tax debt of a taxpayer and includes a proceeding in a court and anything done by the Minister under subsection 129(2), 1",
+        "snipFr": "222(1)Les définitions qui suivent s’appliquent au présent article.action Toute action en recouvrement d’une dette fiscale d’un contribuable, y compris les procédures judiciaires et toute mesure prise par le min",
+        "r": 6.3
+      },
+      {
+        "id": 515,
+        "s": "224.3",
+        "c": 7,
+        "x": 371.8,
+        "y": 424.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Payment of moneys seized from tax debtor",
+        "tFr": "Fonds saisis entre les mains d’un débiteur fiscal",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315838",
+        "snipEn": "224.3(1)Where the Minister has knowledge or suspects that a particular person is holding moneys that were seized by a police officer in the course of administering or enforcing the criminal law of Canada from a",
+        "snipFr": "224.3(1)S’il sait ou soupçonne qu’une personne donnée détient des fonds qui ont été saisis par un membre d’un corps policier, dans le cadre de l’application du droit criminel du Canada, entre les mains d’une au",
+        "r": 6.3
+      },
+      {
+        "id": 516,
+        "s": "225.2",
+        "c": 7,
+        "x": 193.9,
+        "y": 389.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315903",
+        "snipEn": "225.2(1)In this section, judge means a judge or a local judge of a superior court of a province or a judge of the Federal Court.(2)Notwithstanding section 225.1, where, on ex parte application by the Minister, ",
+        "snipFr": "225.2(1)Au présent article, juge s’entend d’un juge ou d’un juge local d’une cour supérieure d’une province ou d’un juge de la Cour fédérale.(2)Malgré l’article 225.1, sur requête ex parte du ministre, le juge ",
+        "r": 6.3
+      },
+      {
+        "id": 517,
+        "s": "226",
+        "c": 7,
+        "x": 351.5,
+        "y": 296.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxpayer leaving Canada",
+        "tFr": "Contribuable quittant le Canada",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315936",
+        "snipEn": "226(1)Where the Minister suspects that a taxpayer has left or is about to leave Canada, the Minister may, before the day otherwise fixed for payment, by notice served personally or by registered letter addresse",
+        "snipFr": "226(1)Si le ministre soupçonne qu’un contribuable a quitté le Canada ou est sur le point de le faire, il peut, avant le jour par ailleurs fixé pour le paiement, par avis signifié à personne ou par lettre recomm",
+        "r": 6.3
+      },
+      {
+        "id": 518,
+        "s": "231.3",
+        "c": 8,
+        "x": 9.4,
+        "y": 353.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Search warrant",
+        "tFr": "Requête pour mandat de perquisition",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316205",
+        "snipEn": "231.3(1)A judge may, on ex parte application by the Minister, issue a warrant in writing authorizing any person named therein to enter and search any building, receptacle or place for any document or thing that",
+        "snipFr": "231.3(1)Sur requête ex parte du ministre, un juge peut décerner un mandat écrit qui autorise toute personne qui y est nommée à pénétrer dans tout bâtiment, contenant ou endroit et y perquisitionner pour y cherc",
+        "r": 6.3
+      },
+      {
+        "id": 519,
+        "s": "231.32",
+        "c": 8,
+        "x": -24.7,
+        "y": 427.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Things seized",
+        "tFr": "Choses saisies",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "1483167",
+        "snipEn": "231.32(1)Subsection (2) applies to an authorized person who has seized anything(a)under a warrant issued under the Criminal Code;(b)under section 487.11 or 489 of the Criminal Code; or(c)in the execution of dut",
+        "snipFr": "231.32(1)Le paragraphe (2) s’applique à la personne autorisée qui a saisi des choses :a)en vertu d’un mandat décerné en application du Code criminel;b)en vertu des articles 487.11 ou 489 du Code criminel;c)dans",
+        "r": 6.3
+      },
+      {
+        "id": 520,
+        "s": "231.7",
+        "c": 8,
+        "x": -52.2,
+        "y": 345.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Compliance order",
+        "tFr": "Ordonnance",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316278",
+        "snipEn": "231.7(1)On summary application by the Minister, a judge may, notwithstanding subsection 238(2), order a person to provide any access, assistance, information or document sought by the Minister under section 231",
+        "snipFr": "231.7(1)Sur demande sommaire du ministre, un juge peut, malgré le paragraphe 238(2), ordonner à une personne de fournir l’accès, l’aide, les renseignements ou les documents que le ministre cherche à obtenir en ",
+        "r": 6.3
+      },
+      {
+        "id": 521,
+        "s": "233.5",
+        "c": 8,
+        "x": 21.4,
+        "y": 389.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence exception",
+        "tFr": "Exception",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316523",
+        "snipEn": "233.5The information required in a return filed under section 233.2 or 233.4 does not include information that is not available, on the day on which the return is filed, to the person or partnership required to",
+        "snipFr": "233.5Ne comptent pas parmi les renseignements à indiquer dans la déclaration produite ou présentée en application des articles 233.2 ou 233.4 ceux dont la personne ou la société de personnes tenue de présenter ",
+        "r": 6.3
+      },
+      {
+        "id": 522,
+        "s": "233.6",
+        "c": 8,
+        "x": -58.2,
+        "y": 405.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Returns respecting distributions from non-resident trusts",
+        "tFr": "Déclaration lorsqu’une distribution est effectuée par une fiducie non-résidente",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316533",
+        "snipEn": "233.6(1)Where a specified Canadian entity (as defined by subsection 233.3(1)) for a taxation year or fiscal period receives a distribution of property from, or is indebted to, a non-resident trust (other than a",
+        "snipFr": "233.6(1)L’entité canadienne déterminée pour une année d’imposition ou un exercice, au sens du paragraphe 233.3(1), qui, au cours de l’année ou de l’exercice, a un droit de bénéficiaire dans une fiducie non-rési",
+        "r": 6.3
+      },
+      {
+        "id": 523,
+        "s": "234",
+        "c": 8,
+        "x": -9.9,
+        "y": 334.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Ownership certificates",
+        "tFr": "Certificats de propriété",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316611",
+        "snipEn": "234(1)Before the bearer coupon or warrant representing either interest or dividends payable by any debtor or cheque representing dividends or interest payable by a non-resident debtor is negotiated by or on beh",
+        "snipFr": "234(1)Avant qu’un coupon ou titre au porteur, représentant l’intérêt ou les dividendes payables par tout débiteur, ou qu’un chèque représentant l’intérêt ou les dividendes payables par un débiteur non-résident ",
+        "r": 6.3
+      },
+      {
+        "id": 524,
+        "s": "237.4",
+        "c": 8,
+        "x": 4.3,
+        "y": 413.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "1416356",
+        "snipEn": "237.4(1)The following definitions apply in this section.advisor, in respect of a notifiable transaction, means each person who provides, directly or indirectly in any manner whatever, any assistance or advice w",
+        "snipFr": "237.4(1)Les définitions qui suivent s’appliquent au présent article.avantage fiscal S’entend au sens du paragraphe 245(1). (tax benefit)conseiller Personne qui fournit, directement ou indirectement, de quelque ",
+        "r": 6.3
+      },
+      {
+        "id": 525,
+        "s": "237.5",
+        "c": 8,
+        "x": -73.6,
+        "y": 369.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "1416430",
+        "snipEn": "237.5(1)The following definitions apply in this section.consolidated financial statements has the same meaning as in subsection 233.8(1). (états financiers consolidés)person includes a partnership. (personne)re",
+        "snipFr": "237.5(1)Les définitions qui suivent s’appliquent au présent article.états financiers consolidés S’entend au sens du paragraphe 233.8(1). (consolidated financial statements)états financiers de référence Les état",
+        "r": 6.3
+      },
+      {
+        "id": 526,
+        "s": "239",
+        "c": 8,
+        "x": 23.3,
+        "y": 360.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Other offences and punishment",
+        "tFr": "Autres infractions et peines",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316863",
+        "snipEn": "239(1)Every person who has(a)made, or participated in, assented to or acquiesced in the making of, false or deceptive statements in a return, certificate, statement or answer filed or made as required by or und",
+        "snipFr": "239(1)Toute personne qui, selon le cas :a)a fait des déclarations fausses ou trompeuses, ou a participé, consenti ou acquiescé à leur énonciation dans une déclaration, un certificat, un état ou une réponse prod",
+        "r": 6.3
+      },
+      {
+        "id": 527,
+        "s": "244",
+        "c": 8,
+        "x": -36.2,
+        "y": 416.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information or complaint",
+        "tFr": "Dénonciation ou plainte",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "317178",
+        "snipEn": "244(1)An information or complaint under this Act may be laid or made by any officer of the Canada Revenue Agency, by a member of the Royal Canadian Mounted Police or by any person thereto authorized by the Mini",
+        "snipFr": "244(1)Une dénonciation ou plainte relative à la présente loi peut être déposée ou faite par tout fonctionnaire de l’Agence du revenu du Canada, par un membre de la Gendarmerie royale du Canada, ou par toute per",
+        "r": 6.3
+      },
+      {
+        "id": 528,
+        "s": "244.1",
+        "c": 8,
+        "x": -38.2,
+        "y": 340.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317235",
+        "snipEn": "244.1The following definitions apply in this Part.cash means coins referred to in section 7 of the Currency Act, notes issued by the Bank of Canada pursuant to the Bank of Canada Act that are intended for circu",
+        "snipFr": "244.1Les définitions qui suivent s’appliquent à la présente partie.casinoa)Le gouvernement d’une province qui, dans le cadre de l’alinéa 207(1)a) du Code criminel :(i)met sur pied et exploite une loterie dans u",
+        "r": 6.3
+      },
+      {
+        "id": 529,
+        "s": "244.2",
+        "c": 8,
+        "x": 30.5,
+        "y": 404.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Electronic funds transfer",
+        "tFr": "Télévirement",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317265",
+        "snipEn": "244.2(1)Every reporting entity shall file with the Minister an information return in prescribed form in respect of(a)the sending out of Canada, at the request of a client, of an electronic funds transfer of $10",
+        "snipFr": "244.2(1)Toute entité déclarante est tenue de présenter au ministre une déclaration de renseignements établie sur le formulaire prescrit concernant :a)le télévirement vers l’étranger, à la demande d’un client, d",
+        "r": 6.3
+      },
+      {
+        "id": 530,
+        "s": "246",
+        "c": 8,
+        "x": -67.3,
+        "y": 392.4,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Benefit conferred on a person",
+        "tFr": "Avantage conféré à un contribuable",
+        "part": "PART XVI — Tax Avoidance",
+        "lidEn": "317361",
+        "snipEn": "246(1)Where at any time a person confers a benefit, either directly or indirectly, by any means whatever, on a taxpayer, the amount of the benefit shall, to the extent that it is not otherwise included in the t",
+        "snipFr": "246(1)La valeur de l’avantage qu’une personne confère à un moment donné, directement ou indirectement, de quelque manière que ce soit à un contribuable doit, dans la mesure où elle n’est pas par ailleurs inclus",
+        "r": 6.3
+      },
+      {
+        "id": 531,
+        "s": "256.1",
+        "c": 9,
+        "x": 200.2,
+        "y": 106.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319491",
+        "snipEn": "256.1(1)The following definitions apply in this section.attribute trading restriction means a restriction on the use of a tax attribute arising on the application, either alone or in combination with other prov",
+        "snipFr": "256.1(1)Les définitions qui suivent s’appliquent au présent article.dispositions déterminées Les paragraphes 10(10) et 13(24), l’alinéa 37(1)h), les paragraphes 66(11.4) et (11.5), 66.7(10) et (11), 69(11) et 1",
+        "r": 6.3
+      },
+      {
+        "id": 532,
+        "s": "262",
+        "c": 9,
+        "x": 106.6,
+        "y": 131.2,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Authority to designate stock exchange",
+        "tFr": "Pouvoir de désignation",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319955",
+        "snipEn": "262(1)The Minister of Finance may designate a stock exchange, or a part of a stock exchange, for the purposes of this Act.(2)The Minister of Finance may revoke the designation of a stock exchange, or a part of ",
+        "snipFr": "262(1)Le ministre des Finances peut désigner une bourse de valeurs, ou une partie de bourse de valeurs, pour l’application de la présente loi.(2)Le ministre des Finances peut révoquer la désignation d’une bours",
+        "r": 6.3
+      },
+      {
+        "id": 533,
+        "s": "263",
+        "c": 9,
+        "x": 157.3,
+        "y": 60.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "319969",
+        "snipEn": "263(1)The following definitions apply in this Part.agreement has the same meaning as in section 2 of the Canada–United States Enhanced Tax Information Exchange Agreement Implementation Act. (accord)electronic f",
+        "snipFr": "263(1)Les définitions qui suivent s’appliquent à la présente partie.accord S’entend au sens de l’article 2 de la Loi de mise en oeuvre de l’Accord Canada–États-Unis pour un meilleur échange de renseignements fi",
+        "r": 6.3
+      },
+      {
+        "id": 534,
+        "s": "273",
+        "c": 9,
+        "x": 171.2,
+        "y": 134.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence for preexisting individual accounts",
+        "tFr": "Diligence raisonnable — compte de particulier préexistant",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320451",
+        "snipEn": "273(1)A preexisting individual account that is a cash value insurance contract or an annuity contract is not required to be reviewed, identified or reported, if the reporting financial institution is effectivel",
+        "snipFr": "273(1)Un compte de particulier préexistant qui est un contrat d’assurance avec valeur de rachat ou un contrat de rente n’a pas à être examiné, identifié ou déclaré si l’institution financière déclarante est emp",
+        "r": 6.3
+      },
+      {
+        "id": 535,
+        "s": "275",
+        "c": 9,
+        "x": 94.9,
+        "y": 87.0,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence – preexisting entity accounts",
+        "tFr": "Diligence raisonnable — comptes d’entités préexistants",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320541",
+        "snipEn": "275(1)Unless the reporting financial institution elects otherwise — either with respect to all preexisting entity accounts or, separately, with respect to any clearly identified group of those accounts — a pree",
+        "snipFr": "275(1)Sauf si une institution financière déclarante fait le choix de procéder autrement, soit relativement à tous les comptes d’entités préexistants ou, séparément, relativement à tout groupe de tels comptes cl",
+        "r": 6.3
+      },
+      {
+        "id": 536,
+        "s": "281",
+        "c": 9,
+        "x": 196.9,
+        "y": 78.8,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Production of TIN",
+        "tFr": "Communication du NIF",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320644",
+        "snipEn": "281(1)Every reportable person shall provide their TIN at the request of a reporting financial institution that is required under this Part to make an information return requiring the TIN.(2)A person required to",
+        "snipFr": "281(1)Toute personne devant faire l’objet d’une déclaration communique sur demande son NIF à l’institution financière déclarante qui est tenue en vertu de la présente partie de remplir une déclaration de rensei",
+        "r": 6.3
+      },
+      {
+        "id": 537,
+        "s": "282",
+        "c": 9,
+        "x": 136.3,
+        "y": 137.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437118",
+        "snipEn": "282(1)The following definitions apply in this Part.active seller means a seller that either provides relevant services or sells goods during the reportable period or is paid or credited consideration in connect",
+        "snipFr": "282(1)Les définitions qui suivent s’appliquent à la présente partie.activité visée Désigne selon le cas :a)un service visé;b)la vente de biens moyennant le versement d’une rémunération. (relevant activity)adres",
+        "r": 6.3
+      },
+      {
+        "id": 538,
+        "s": "286",
+        "c": 9,
+        "x": 131.7,
+        "y": 58.1,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Residence",
+        "tFr": "Résidence",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437221",
+        "snipEn": "286(1)A reporting platform operator must consider a seller resident in the jurisdiction of the seller’s primary address.(2)Notwithstanding subsection (1), a reporting platform operator must consider a seller re",
+        "snipFr": "286(1)Un opérateur de plateforme soumis à déclaration doit considérer qu’un vendeur a sa résidence dans la juridiction qui correspond à son adresse principale.(2)Malgré le paragraphe (1), un opérateur de platef",
+        "r": 6.3
+      },
+      {
+        "id": 539,
+        "s": "287",
+        "c": 9,
+        "x": 194.4,
+        "y": 120.6,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Rented immovable property",
+        "tFr": "Biens immobiliers loués",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437230",
+        "snipEn": "287Where a seller provides relevant services for the rental of immovable property, the reporting platform operator must collect the address of each property listing.",
+        "snipFr": "287Lorsqu’un vendeur assure des services visés au titre de la location de biens immobiliers, l’opérateur de plateforme soumis à déclaration doit se procurer l’adresse de chaque lot.",
+        "r": 6.3
+      },
+      {
+        "id": 540,
+        "s": "288",
+        "c": 9,
+        "x": 100.6,
+        "y": 111.3,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence",
+        "tFr": "Diligence raisonnable",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437235",
+        "snipEn": "288(1)A reporting platform operator must complete the due diligence procedures set out in sections 283 to 287 by December 31 of the reportable period.(2)Despite subsection (1), the due diligence procedures set ",
+        "snipFr": "288(1)Un opérateur de plateforme soumis à déclaration est tenu de mettre en œuvre les procédures de diligence raisonnable visées aux articles 283 à 287 au plus tard le 31 décembre de la période de déclaration.(",
+        "r": 6.3
+      },
+      {
+        "id": 541,
+        "s": "291",
+        "c": 9,
+        "x": 178.7,
+        "y": 52.7,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reporting to Minister",
+        "tFr": "Déclaration au ministre",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437262",
+        "snipEn": "291(1)A reporting platform operator must report to the Minister the information set out in section 292 with respect to the reportable period no later than January 31 of the year following the calendar year in w",
+        "snipFr": "291(1)Un opérateur de plateforme soumis à déclaration doit déclarer au ministre les informations énumérées à l’article 292 concernant la période de déclaration, au plus tard le 31 janvier de l’exercice suivant ",
+        "r": 6.3
+      },
+      {
+        "id": 542,
+        "s": "292",
+        "c": 9,
+        "x": 171.4,
+        "y": 159.5,
+        "inDeg": 1,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information reported",
+        "tFr": "Informations à déclarer",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437282",
+        "snipEn": "292Each reporting platform operator must report the following information:(a)the name, registered office address and TIN of the reporting platform operator, as well as any business names of any platforms in res",
+        "snipFr": "292Chaque opérateur de plateforme soumis à déclaration doit déclarer les informations suivantes :a)le nom, l’adresse du siège social et le NIF de l’opérateur de plateforme soumis à déclaration, ainsi que la rai",
+        "r": 6.3
+      },
+      {
+        "id": 543,
+        "s": "12.1",
+        "c": 1,
+        "x": -472.3,
+        "y": -172.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Cash bonus on Canada Savings Bonds",
+        "tFr": "Primes en argent comptant sur les obligations d’épargne du Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "280753",
+        "snipEn": "12.1Notwithstanding any other provision of this Act, where in a taxation year a taxpayer receives an amount from the Government of Canada in respect of a Canada Savings Bond as a cash bonus that the Government ",
+        "snipFr": "12.1Malgré les autres dispositions de la présente loi, le contribuable qui, au cours d’une année d’imposition, reçoit du gouvernement du Canada, sur une obligation d’épargne du Canada, une prime en argent compt",
+        "r": 4.2
+      },
+      {
+        "id": 544,
+        "s": "12.3",
+        "c": 1,
+        "x": -526.7,
+        "y": -304.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 12.3",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "280788",
+        "snipEn": "12.3[Repealed, 2013, c. 34, s. 174]",
+        "snipFr": "12.3[Abrogé, 2013, ch. 34, art. 174]",
+        "r": 4.2
+      },
+      {
+        "id": 545,
+        "s": "12.6",
+        "c": 1,
+        "x": -392.7,
+        "y": -250.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "280854",
+        "snipEn": "12.6(1)The definitions in section 18.3 apply in this section.(2)Subsection (3) applies for a taxation year of an entity in respect of a security of the entity if(a)the security becomes, at a particular time in ",
+        "snipFr": "12.6(1)Les définitions figurant à l’article 18.3 s’appliquent au présent article.(2)Le paragraphe (3) s’applique pour l’année d’imposition d’une entité relativement à un titre de celle-ci si les conditions ci-a",
+        "r": 4.2
+      },
+      {
+        "id": 546,
+        "s": "15.1",
+        "c": 1,
+        "x": -523.0,
+        "y": -210.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 15.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "1415920",
+        "snipEn": "15.1[Repealed, 2023, c. 26, s. 7]",
+        "snipFr": "15.1[Abrogé, 2023, ch. 26, art. 7]",
+        "r": 4.2
+      },
+      {
+        "id": 547,
+        "s": "15.2",
+        "c": 1,
+        "x": -457.6,
+        "y": -313.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 15.2",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "1415921",
+        "snipEn": "15.2[Repealed, 2023, c. 26, s. 7]",
+        "snipFr": "15.2[Abrogé, 2023, ch. 26, art. 7]",
+        "r": 4.2
+      },
+      {
+        "id": 548,
+        "s": "19.01",
+        "c": 1,
+        "x": -431.1,
+        "y": -195.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "282734",
+        "snipEn": "19.01(1)The definitions in this subsection apply in this section.advertisement directed at the Canadian market has the same meaning as the expression directed at the Canadian market in section 2 of the Foreign ",
+        "snipFr": "19.01(1)Les définitions qui suivent s’appliquent au présent article.annonce destinée au marché canadien S’entend de services publicitaires destinés au marché canadien, au sens de l’article 2 de la Loi sur les s",
+        "r": 4.2
+      },
+      {
+        "id": 549,
+        "s": "20.3",
+        "c": 1,
+        "x": -549.0,
+        "y": -262.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Weak currency debt — interpretation",
+        "tFr": "Dette en devise faible — définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "283314",
+        "snipEn": "20.3(1)The definitions in this subsection apply in this section.exchange date in respect of a debt of a taxpayer that is at any time a weak currency debt means, if the debt is incurred or assumed by the taxpaye",
+        "snipFr": "20.3(1)Les définitions qui suivent s’appliquent au présent article.date de l’échange En ce qui concerne la dette d’un contribuable qui est une dette en devise faible à un moment quelconque :a)si la dette est co",
+        "r": 4.2
+      },
+      {
+        "id": 550,
+        "s": "24.1",
+        "c": 1,
+        "x": -397.1,
+        "y": -283.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 24.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "283424",
+        "snipEn": "24.1[Repealed, 1996, c. 21, s. 6(1)]",
+        "snipFr": "24.1[Abrogé, 1996, ch. 21, art. 6]",
+        "r": 4.2
+      },
+      {
+        "id": 551,
+        "s": "25",
+        "c": 1,
+        "x": -498.9,
+        "y": -182.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Fiscal period of business disposed of by individual",
+        "tFr": "Exercice d’une entreprise dont il a été disposé",
+        "part": "PART I — Income Tax",
+        "lidEn": "283427",
+        "snipEn": "25(1)Where an individual was the proprietor of a business and disposed of it during a fiscal period of the business, the fiscal period may, if the individual so elects and subsection 249.1(4) does not apply in ",
+        "snipFr": "25(1)Lorsqu’un particulier propriétaire d’une entreprise dispose de l’entreprise au cours d’un exercice de celle-ci, l’exercice peut, si le particulier en fait le choix et que le paragraphe 249.1(4) ne s’appliq",
+        "r": 4.2
+      },
+      {
+        "id": 552,
+        "s": "27.1",
+        "c": 1,
+        "x": -495.6,
+        "y": -311.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Emissions allowances",
+        "tFr": "Droits d’émissions",
+        "part": "PART I — Income Tax",
+        "lidEn": "283477",
+        "snipEn": "27.1(1)Notwithstanding section 10, for the purpose of computing a taxpayer’s income from a business, an emissions allowance shall be valued at the cost at which the taxpayer acquired it.(2)If at any particular ",
+        "snipFr": "27.1(1)Malgré l’article 10, pour le calcul du revenu d’un contribuable tiré d’une entreprise, un droit d’émissions est évalué à son coût d’acquisition pour le contribuable.(2)Si, à un moment donné, un contribua",
+        "r": 4.2
+      },
+      {
+        "id": 553,
+        "s": "34.3",
+        "c": 1,
+        "x": -395.0,
+        "y": -221.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "283945",
+        "snipEn": "34.3(1)The definitions in this subsection and in subsection 34.2(1) apply in this section.actual stub period accrual, of a corporation in respect of a qualifying partnership for a taxation year, means the posit",
+        "snipFr": "34.3(1)Les définitions qui suivent et celles figurant au paragraphe 34.2(1) s’appliquent au présent article.année de base L’année de base d’une société relativement à une société de personnes admissible pour un",
+        "r": 4.2
+      },
+      {
+        "id": 554,
+        "s": "37.2",
+        "c": 1,
+        "x": -542.8,
+        "y": -226.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 37.2",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "284182",
+        "snipEn": "37.2[Repealed, 1998, c. 19, s. 87(1)]",
+        "snipFr": "37.2[Abrogé, 1998, ch. 19, art. 87]",
+        "r": 4.2
+      },
+      {
+        "id": 555,
+        "s": "37.3",
+        "c": 1,
+        "x": -433.4,
+        "y": -310.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 37.3",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "284185",
+        "snipEn": "37.3[Repealed, 1998, c. 19, s. 87(1)]",
+        "snipFr": "37.3[Abrogé, 1998, ch. 19, art. 87]",
+        "r": 4.2
+      },
+      {
+        "id": 556,
+        "s": "38.2",
+        "c": 2,
+        "x": -575.7,
+        "y": 125.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Allocation of gain re certain gifts",
+        "tFr": "Attribution du gain provenant de certains dons",
+        "part": "PART I — Income Tax",
+        "lidEn": "284229",
+        "snipEn": "38.2If a taxpayer is entitled to an amount of an advantage in respect of a gift of property described in paragraph 38(a.1) or (a.2),(a)those paragraphs apply only to that proportion of the taxpayer’s capital ga",
+        "snipFr": "38.2Si un contribuable a droit au montant d’un avantage au titre d’un don de bien visé aux alinéas 38a.1) ou a.2), les règles ci-après s’appliquent :a)ces alinéas ne s’appliquent qu’à la proportion du gain en c",
+        "r": 4.2
+      },
+      {
+        "id": 557,
+        "s": "47.1",
+        "c": 2,
+        "x": -574.4,
+        "y": 43.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 47.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "285133",
+        "snipEn": "47.1(26.1)Words and expressions used in subsections 47.1(27) and 47.1(28) have the meanings assigned to them by subsections 47.1(1) to (26) of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, ",
+        "snipFr": "47.1(26.1)Les termes figurant aux paragraphes (27) et (28) s’entendent au sens des paragraphes 47.1(1) à (26) de la Loi de l’impôt sur le revenu, chapitre 148 des Statuts révisé du Canada de 1952, dans leur ver",
+        "r": 4.2
+      },
+      {
+        "id": 558,
+        "s": "58",
+        "c": 3,
+        "x": -397.1,
+        "y": 372.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Government annuities and like annuities",
+        "tFr": "Rentes sur l’État et rentes similaires",
+        "part": "PART I — Income Tax",
+        "lidEn": "286470",
+        "snipEn": "58(1)In determining the amount that shall be included in computing the income of a taxpayer in respect of payments received by the taxpayer in a taxation year under contracts entered into before May 26, 1932 wi",
+        "snipFr": "58(1)Pour la détermination de la somme à inclure dans le calcul du revenu d’un contribuable relativement aux paiements qu’il a reçus au cours d’une année d’imposition en vertu de contrats conclus, avant le 26 m",
+        "r": 4.2
+      },
+      {
+        "id": 559,
+        "s": "60.001",
+        "c": 3,
+        "x": -326.7,
+        "y": 260.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 60.001",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "286828",
+        "snipEn": "60.001[Repealed, 2013, c. 40, s. 27]",
+        "snipFr": "60.001[Abrogé, 2013, ch. 40, art. 27]",
+        "r": 4.2
+      },
+      {
+        "id": 560,
+        "s": "60.021",
+        "c": 3,
+        "x": -305.5,
+        "y": 376.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Additions to clause 60(l)(v)(B.2) for 2008",
+        "tFr": "Libellé de la div. 60l)(v)(B.2) pour 2008",
+        "part": "PART I — Income Tax",
+        "lidEn": "286928",
+        "snipEn": "60.021(1)In determining the amount that may be deducted because of paragraph 60(l) in computing a taxpayer’s income for the 2008 taxation year, clause 60(l)(v)(B.2) shall be read as follows:(B.2)the total of al",
+        "snipFr": "60.021(1)Lorsqu’il s’agit de déterminer la somme qui peut être déduite par l’effet de l’alinéa 60l) dans le calcul du revenu d’un contribuable pour l’année d’imposition 2008, la division 60l)(v)(B.2) est réputé",
+        "r": 4.2
+      },
+      {
+        "id": 561,
+        "s": "60.11",
+        "c": 3,
+        "x": -412.9,
+        "y": 317.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 60.11",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "287074",
+        "snipEn": "60.11[Repealed, 2013, c. 40, s. 29]",
+        "snipFr": "60.11[Abrogé, 2013, ch. 40, art. 29]",
+        "r": 4.2
+      },
+      {
+        "id": 562,
+        "s": "64.01",
+        "c": 3,
+        "x": -273.3,
+        "y": 299.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "COVID-19 – disability supports deduction",
+        "tFr": "COVID-19 – coûts de soutien pour personnes handicapées",
+        "part": "PART I — Income Tax",
+        "lidEn": "1309924",
+        "snipEn": "64.01For the purpose of applying section 64 in respect of a taxpayer for the 2020 or 2021 taxation year,(a)the description of A in paragraph 64(a) is to be read without reference to its subparagraph (i) if at a",
+        "snipFr": "64.01Pour l’application de l’article 64 relativement à un contribuable pour l’année d’imposition 2020 ou 2021 :a)l’élément A de la formule figurant à l’alinéa 64a) s’applique compte non tenu de son sous-alinéa ",
+        "r": 4.2
+      },
+      {
+        "id": 563,
+        "s": "64.1",
+        "c": 3,
+        "x": -370.0,
+        "y": 393.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Individuals absent from Canada",
+        "tFr": "Particulier absent du Canada",
+        "part": "PART I — Income Tax",
+        "lidEn": "287418",
+        "snipEn": "64.1In applying sections 63 and 64 in respect of a taxpayer who is, throughout all or part of a taxation year, absent from but resident in Canada, the following rules apply for the year or that part of the year",
+        "snipFr": "64.1Pour l’application des articles 63 et 64 au contribuable qui, tout au long d’une année d’imposition ou d’une partie d’année d’imposition, est absent du Canada mais y réside, les règles suivantes s’appliquen",
+        "r": 4.2
+      },
+      {
+        "id": 564,
+        "s": "66.6",
+        "c": 3,
+        "x": -364.8,
+        "y": 270.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Acquisition from tax-exempt",
+        "tFr": "Acquisition des avoirs d’une personne exonérée",
+        "part": "PART I — Income Tax",
+        "lidEn": "288476",
+        "snipEn": "66.6Where a corporation acquires, by purchase, amalgamation, merger, winding-up or otherwise, all or substantially all of the Canadian resource properties or foreign resource properties of a person whose taxabl",
+        "snipFr": "66.6Le paragraphe 29(25) des R revenu et les paragraphes 66.7(1) à (5) ne s’appliquent pas à la société qui acquiert, par achat, fusion, unification, liquidation ou autrement, la totalité ou la presque totalité",
+        "r": 4.2
+      },
+      {
+        "id": 565,
+        "s": "67.4",
+        "c": 3,
+        "x": -266.6,
+        "y": 357.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "More than one owner or lessee",
+        "tFr": "Propriété conjointe ou location conjointe",
+        "part": "PART I — Income Tax",
+        "lidEn": "288925",
+        "snipEn": "67.4Where a person owns or leases a motor vehicle jointly with one or more other persons, the reference in paragraph 13(7)(g) to the amount of $20,000, in section 67.2 to the amount of $250 and in section 67.3 ",
+        "snipFr": "67.4Dans le cas où une personne, conjointement avec une ou plusieurs autres personnes, loue un véhicule à moteur ou en est propriétaire, le montant de 20 000 $ à l’alinéa 13(7)g) et de 250 $ à l’article 67.2 et",
+        "r": 4.2
+      },
+      {
+        "id": 566,
+        "s": "67.41",
+        "c": 3,
+        "x": -407.7,
+        "y": 352.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "More than one owner",
+        "tFr": "Propriété conjointe",
+        "part": "PART I — Income Tax",
+        "lidEn": "1171610",
+        "snipEn": "67.41If a person owns a zero-emission passenger vehicle jointly with one or more other persons, any reference in paragraph 13(7)(i) to the prescribed amount and in section 67.2 to the amount of $250 or such oth",
+        "snipFr": "67.41Dans le cas où une personne, conjointement avec une ou plusieurs autres personnes, est propriétaire d’une voiture de tourisme zéro émission, le montant fixé par règlement à l’alinéa 13(7)i) ainsi que le mo",
+        "r": 4.2
+      },
+      {
+        "id": 567,
+        "s": "67.6",
+        "c": 3,
+        "x": -303.9,
+        "y": 265.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-deductibility of fines and penalties",
+        "tFr": "Non-déductibilité des amendes et pénalités",
+        "part": "PART I — Income Tax",
+        "lidEn": "288936",
+        "snipEn": "67.6In computing income, no deduction shall be made in respect of any amount that is a fine or penalty (other than a prescribed fine or penalty) imposed under a law of a country or of a political subdivision of",
+        "snipFr": "67.6Aucune déduction ne peut être faite dans le calcul du revenu au titre de toute amende ou pénalité (sauf celles visées par règlement) imposée sous le régime des lois d’un pays, ou d’une de ses subdivisions p",
+        "r": 4.2
+      },
+      {
+        "id": 568,
+        "s": "72",
+        "c": 3,
+        "x": -315.2,
+        "y": 399.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reserves, etc., for year of death",
+        "tFr": "Provisions, etc. pour l’année du décès",
+        "part": "PART I — Income Tax",
+        "lidEn": "289328",
+        "snipEn": "72(1)Where in a taxation year a taxpayer has died,(a)paragraph 20(1)(n) does not apply to allow, in computing the income of the taxpayer for the year from a business, the deduction of any amount as a reserve in",
+        "snipFr": "72(1)Lorsque, au cours d’une année d’imposition, un contribuable est décédé :a)l’alinéa 20(1)n) n’autorise pas, dans le calcul du revenu du contribuable pour l’année, tiré d’une entreprise, la déduction d’une s",
+        "r": 4.2
+      },
+      {
+        "id": 569,
+        "s": "74.3",
+        "c": 3,
+        "x": -406.9,
+        "y": 294.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfers or loans to a trust",
+        "tFr": "Transfert ou prêt à une fiducie.",
+        "part": "PART I — Income Tax",
+        "lidEn": "289495",
+        "snipEn": "74.3(1)Where an individual has lent or transferred property (in this section referred to as “lent or transferred property”), either directly or indirectly, by means of a trust or by any other means whatever, to",
+        "snipFr": "74.3(1)Lorsqu’un particulier prête ou transfère un bien — appelé « bien prêté ou transféré » au présent article —, directement ou indirectement, par le biais d’une fiducie ou par tout autre moyen, à une fiducie",
+        "r": 4.2
+      },
+      {
+        "id": 570,
+        "s": "77",
+        "c": 3,
+        "x": -264.5,
+        "y": 319.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 77",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "289684",
+        "snipEn": "77[Repealed, 1995, c. 21, s. 52]",
+        "snipFr": "77[Abrogé, 1995, ch. 21, art. 52]",
+        "r": 4.2
+      },
+      {
+        "id": 571,
+        "s": "80.5",
+        "c": 4,
+        "x": 92.8,
+        "y": -330.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed interest",
+        "tFr": "Intérêts réputés",
+        "part": "PART I — Income Tax",
+        "lidEn": "290571",
+        "snipEn": "80.5Where a benefit is deemed by section 80.4 to have been received in a taxation year by(a)an individual or corporation under subsection 80.4(1), or(b)a person or partnership under subsection 80.4(2),the amoun",
+        "snipFr": "80.5Lorsque, en vertu de l’article 80.4, un avantage est réputé avoir été reçu au cours d’une année d’imposition par :a)soit un particulier ou une société, aux termes du paragraphe 80.4(1);b)soit une personne o",
+        "r": 4.2
+      },
+      {
+        "id": 572,
+        "s": "80.6",
+        "c": 4,
+        "x": -37.4,
+        "y": -353.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Synthetic disposition",
+        "tFr": "Disposition factice",
+        "part": "PART I — Income Tax",
+        "lidEn": "290578",
+        "snipEn": "80.6(1)If a synthetic disposition arrangement is entered into in respect of a property owned by a taxpayer and the synthetic disposition period of the arrangement is one year or more, the taxpayer is deemed(a)t",
+        "snipFr": "80.6(1)Si un arrangement de disposition factice est conclu relativement à un bien appartenant à un contribuable et que la période de disposition factice relative à l’arrangement dure un an ou plus, le contribua",
+        "r": 4.2
+      },
+      {
+        "id": 573,
+        "s": "93.2",
+        "c": 4,
+        "x": 82.9,
+        "y": -416.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "293206",
+        "snipEn": "93.2(1)The definitions in this subsection apply in this section.equity interest, in a non-resident corporation without share capital, means any right, whether absolute or contingent, conferred by the non-reside",
+        "snipFr": "93.2(1)Les définitions qui suivent s’appliquent au présent article.participation Est une participation dans une société non-résidente sans capital-actions tout droit, absolu ou conditionnel, conféré par la soci",
+        "r": 4.2
+      },
+      {
+        "id": 574,
+        "s": "93.3",
+        "c": 4,
+        "x": 48.4,
+        "y": -298.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART I — Income Tax",
+        "lidEn": "293226",
+        "snipEn": "93.3(1)In this section, specified trust, at any time, means a trust in respect of which the following apply at that time:(a)in the absence of subsection (3), the trust would be described in paragraph (h) of the",
+        "snipFr": "93.3(1)Au présent article, fiducie déterminée, à un moment donné, s’entend d’une fiducie à l’égard de laquelle les énoncés ci-après se vérifient à ce moment :a)en l’absence du paragraphe (3), la fiducie serait ",
+        "r": 4.2
+      },
+      {
+        "id": 575,
+        "s": "103",
+        "c": 4,
+        "x": -16.0,
+        "y": -428.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Agreement to share income, etc., so as to reduce or postpone tax otherwise payable",
+        "tFr": "Entente au sujet du partage des revenus, etc. visant à réduire l’impôt ou en différer le paiement",
+        "part": "PART I — Income Tax",
+        "lidEn": "295279",
+        "snipEn": "103(1)Where the members of a partnership have agreed to share, in a specified proportion, any income or loss of the partnership from any source or from sources in a particular place, as the case may be, or any ",
+        "snipFr": "103(1)Lorsque les associés d’une société de personnes sont convenus de partager en proportions déterminées tout revenu ou perte de la société de personnes provenant d’une source donnée ou de sources situées dan",
+        "r": 4.2
+      },
+      {
+        "id": 576,
+        "s": "107.2",
+        "c": 4,
+        "x": 112.0,
+        "y": -364.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Distribution by a retirement compensation arrangement",
+        "tFr": "Montant provenant d’une fiducie de convention de retraite",
+        "part": "PART I — Income Tax",
+        "lidEn": "295888",
+        "snipEn": "107.2Where, at any time, any property of a trust governed by a retirement compensation arrangement has been distributed by the trust to a taxpayer who was a beneficiary under the trust in satisfaction of all or",
+        "snipFr": "107.2Pour l’application de la présente partie et de la partie XI.3, dans le cas où, à un moment donné, une fiducie régie par une convention de retraite distribue un de ses biens à un contribuable bénéficiaire d",
+        "r": 4.2
+      },
+      {
+        "id": 577,
+        "s": "110.4",
+        "c": 5,
+        "x": 494.2,
+        "y": -239.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 110.4",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "296451",
+        "snipEn": "110.4[Repealed, 2000, c. 19, s. 18]",
+        "snipFr": "110.4[Abrogé, 2000, ch. 19, art. 18]",
+        "r": 4.2
+      },
+      {
+        "id": 578,
+        "s": "111.1",
+        "c": 5,
+        "x": 401.3,
+        "y": -112.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Order of applying provisions",
+        "tFr": "Ordre d’application",
+        "part": "PART I — Income Tax",
+        "lidEn": "1568898",
+        "snipEn": "111.1(1)In computing an individual’s taxable income for a taxation year, the provisions of this Division shall be applied in the following order: sections 110, 110.2, 111, 110.61, 110.62, 110.6 and 110.7.(2)No ",
+        "snipFr": "111.1(1)Le calcul du revenu imposable d’un particulier pour une année d’imposition s’effectue par l’application des dispositions de la présente section dans l’ordre suivant : articles 110, 110.2, 111, 110.61, 1",
+        "r": 4.2
+      },
+      {
+        "id": 579,
+        "s": "114.1",
+        "c": 5,
+        "x": 374.7,
+        "y": -266.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 114.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "297481",
+        "snipEn": "114.1[Repealed, 2001, c. 17, s. 89]",
+        "snipFr": "114.1[Abrogé, 2001, ch. 17, art. 89]",
+        "r": 4.2
+      },
+      {
+        "id": 580,
+        "s": "115.1",
+        "c": 5,
+        "x": 512.0,
+        "y": -169.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Competent authority agreements",
+        "tFr": "Conventions entre autorités compétentes",
+        "part": "PART I — Income Tax",
+        "lidEn": "297578",
+        "snipEn": "115.1(1)Notwithstanding any other provision of this Act, where the Minister and another person have, under a provision contained in a tax convention or agreement with another country that has the force of law i",
+        "snipFr": "115.1(1)Malgré les autres dispositions de la présente loi, les montants déterminés et les décisions prises en conformité avec une convention qui est conclue entre le ministre et une autre personne, en conformit",
+        "r": 4.2
+      },
+      {
+        "id": 581,
+        "s": "115.2",
+        "c": 5,
+        "x": 335.7,
+        "y": -151.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "297586",
+        "snipEn": "115.2(1)The definitions in this subsection apply in this section.Canadian investor, at any time in respect of a non-resident person, means a person that the non-resident person knows, or ought to know after rea",
+        "snipFr": "115.2(1)Les définitions qui suivent s’appliquent au présent article.fournisseur de services canadien Société résidant au Canada, fiducie résidant au Canada ou société de personnes canadienne. (Canadian service ",
+        "r": 4.2
+      },
+      {
+        "id": 582,
+        "s": "118.03",
+        "c": 5,
+        "x": 455.6,
+        "y": -255.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 118.03",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "297968",
+        "snipEn": "118.03[Repealed, 2014, c. 39, s. 32]",
+        "snipFr": "118.03[Abrogé, 2014, ch. 39, art. 32]",
+        "r": 4.2
+      },
+      {
+        "id": 583,
+        "s": "118.031",
+        "c": 5,
+        "x": 443.2,
+        "y": -109.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 118.031",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "297971",
+        "snipEn": "118.031[Repealed, 2016, c. 7, s. 15]",
+        "snipFr": "118.031[Abrogé, 2016, ch. 7, art. 15]",
+        "r": 4.2
+      },
+      {
+        "id": 584,
+        "s": "118.041",
+        "c": 5,
+        "x": 339.9,
+        "y": -236.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "298014",
+        "snipEn": "118.041(1)The following definitions apply in this section.eligible dwelling of an individual, at any time in a taxation year, means a housing unit (including the land subjacent to the housing unit and the immed",
+        "snipFr": "118.041(1)Les définitions qui suivent s’appliquent au présent article.dépense admissible Est une dépense admissible d’un particulier toute dépense engagée ou effectuée, au cours d’une année d’imposition, qui es",
+        "r": 4.2
+      },
+      {
+        "id": 585,
+        "s": "118.05",
+        "c": 5,
+        "x": 509.4,
+        "y": -208.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "298087",
+        "snipEn": "118.05(1)The following definitions apply in this section.qualifying home in respect of an individual, means a qualifying home as defined in subsection 146.01(1) that is acquired, whether jointly or otherwise, a",
+        "snipFr": "118.05(1)Les définitions qui suivent s’appliquent au présent article.habitation admissible S’entend, relativement à un particulier, d’une habitation admissible, au sens du paragraphe 146.01(1), qui est acquise,",
+        "r": 4.2
+      },
+      {
+        "id": 586,
+        "s": "118.81",
+        "c": 5,
+        "x": 361.3,
+        "y": -121.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tuition tax credit transferred",
+        "tFr": "Transfert du crédit d’impôt pour frais de scolarité",
+        "part": "PART I — Income Tax",
+        "lidEn": "298846",
+        "snipEn": "118.81In this Subdivision, the tuition tax credit transferred for a taxation year by a person to an individual is the lesser of(a)the amount determined by the formulaA - BwhereAis the lesser of(i)the total of a",
+        "snipFr": "118.81Pour l’application de la présente sous-section, le montant du crédit d’impôt pour frais de scolarité qu’une personne transfère à un particulier pour une année d’imposition est la moins élevée des sommes s",
+        "r": 4.2
+      },
+      {
+        "id": 587,
+        "s": "118.9",
+        "c": 5,
+        "x": 404.8,
+        "y": -265.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Transfer to parent or grandparent",
+        "tFr": "Transfert à l’un des parents ou grands-parents",
+        "part": "PART I — Income Tax",
+        "lidEn": "298862",
+        "snipEn": "118.9If for a taxation year a parent or grandparent of an individual (other than an individual in respect of whom the individual’s spouse or common-law partner deducts an amount under section 118 or 118.8 for t",
+        "snipFr": "118.9Si, pour une année d’imposition, la personne qui est le père, la mère, le grand-père ou la grand-mère d’un particulier (à l’exception d’un particulier dont l’époux ou le conjoint de fait déduit une somme à",
+        "r": 4.2
+      },
+      {
+        "id": 588,
+        "s": "118.91",
+        "c": 5,
+        "x": 489.4,
+        "y": -138.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Part-year residents",
+        "tFr": "Particulier résidant au Canada pendant une partie de l’année seulement",
+        "part": "PART I — Income Tax",
+        "lidEn": "298866",
+        "snipEn": "118.91Notwithstanding sections 118 to 118.9, where an individual is resident in Canada throughout part of a taxation year and throughout another part of the year is non-resident, for the purpose of computing th",
+        "snipFr": "118.91Malgré les articles 118 à 118.9, dans le cas où un particulier réside au Canada tout au long d’une partie d’une année d’imposition et, tout au long d’une autre partie de l’année, est un non-résident, les ",
+        "r": 4.2
+      },
+      {
+        "id": 589,
+        "s": "118.92",
+        "c": 5,
+        "x": 333.4,
+        "y": -185.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Ordering of credits",
+        "tFr": "Ordre d’application des crédits",
+        "part": "PART I — Income Tax",
+        "lidEn": "1215179",
+        "snipEn": "118.92In computing an individual’s tax payable under this Part, the following provisions shall be applied in the following order: subsections 118(1) and (2), section 118.7, subsections 118(3) and (10) and secti",
+        "snipFr": "118.92Pour le calcul de l’impôt payable par un particulier en vertu de la présente partie, les dispositions ci-après sont appliquées dans l’ordre suivant : paragraphes 118(1) et (2), article 118.7, paragraphes ",
+        "r": 4.2
+      },
+      {
+        "id": 590,
+        "s": "118.93",
+        "c": 5,
+        "x": 480.5,
+        "y": -258.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Credits in separate returns",
+        "tFr": "Crédits dans des déclarations de revenu distinctes",
+        "part": "PART I — Income Tax",
+        "lidEn": "298879",
+        "snipEn": "118.93If a separate return of income with respect to a taxpayer is filed under subsection 70(2), 104(23) or 150(4) for a particular period and another return of income under this Part with respect to the taxpay",
+        "snipFr": "118.93Lorsqu’une déclaration de revenu distincte est produite à l’égard d’un contribuable en application des paragraphes 70(2), 104(23) ou 150(4) pour une période donnée et qu’une autre déclaration de revenu à ",
+        "r": 4.2
+      },
+      {
+        "id": 591,
+        "s": "118.95",
+        "c": 5,
+        "x": 420.8,
+        "y": -107.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Credits in year of bankruptcy",
+        "tFr": "Crédits au cours de l’année de la faillite",
+        "part": "PART I — Income Tax",
+        "lidEn": "298887",
+        "snipEn": "118.95Notwithstanding sections 118 to 118.9, for the purpose of computing an individual’s tax payable under this Part for a taxation year that ends in a calendar year in which the individual becomes bankrupt, t",
+        "snipFr": "118.95Malgré les paragraphes 118 à 118.9, un particulier ne peut opérer que les déductions suivantes dans le calcul de son impôt payable en vertu de la présente partie pour une année d’imposition qui se termine",
+        "r": 4.2
+      },
+      {
+        "id": 592,
+        "s": "119.1",
+        "c": 5,
+        "x": 361.8,
+        "y": -246.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 119.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "298906",
+        "snipEn": "119.1[Repealed, 2016, c. 7, s. 25]",
+        "snipFr": "119.1[Abrogé, 2016, ch. 7, art. 25]",
+        "r": 4.2
+      },
+      {
+        "id": 593,
+        "s": "122.64",
+        "c": 5,
+        "x": 513.1,
+        "y": -183.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 122.64",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "299722",
+        "snipEn": "122.64[Repealed, 2013, c. 40, s. 53]",
+        "snipFr": "122.64[Abrogé, 2013, ch. 40, art. 53]",
+        "r": 4.2
+      },
+      {
+        "id": 594,
+        "s": "122.71",
+        "c": 5,
+        "x": 339.7,
+        "y": -138.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 2,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Modification for purposes of provincial program",
+        "tFr": "Programme provincial",
+        "part": "PART I — Income Tax",
+        "lidEn": "299816",
+        "snipEn": "122.71The Minister of Finance may enter into an agreement with the government of a province whereby the amounts determined under subsections 122.7(2) and (3) with respect to an eligible individual resident in t",
+        "snipFr": "122.71Le ministre des Finances peut conclure, avec le gouvernement d’une province, un accord selon lequel les sommes déterminées selon les paragraphes 122.7(2) et (3) relativement à un particulier admissible ré",
+        "r": 6.4
+      },
+      {
+        "id": 595,
+        "s": "122.92",
+        "c": 5,
+        "x": 441.3,
+        "y": -273.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1388833",
+        "snipEn": "122.92(1)The following definitions apply in this section.eligible dwelling, of a qualifying individual, for a renovation period taxation year, means a housing unit (including the land subjacent to the housing u",
+        "snipFr": "122.92(1)Les définitions suivantes s’appliquent au présent article.année d’imposition de la période de rénovation Année d’imposition dans laquelle prend fin la période de rénovation relativement aux travaux de ",
+        "r": 4.2
+      },
+      {
+        "id": 596,
+        "s": "123.5",
+        "c": 5,
+        "x": 463.8,
+        "y": -111.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on personal services business income",
+        "tFr": "Entreprise de prestation de services personnels – impôt",
+        "part": "PART I — Income Tax",
+        "lidEn": "299976",
+        "snipEn": "123.5There shall be added to the tax otherwise payable under this Part for each taxation year by a corporation an amount equal to 5% of the corporation’s taxable income for the year from a personal services bus",
+        "snipFr": "123.5Est à ajouter à l’impôt par ailleurs payable en vertu de la présente partie pour chaque année d’imposition par une société la somme égale à 5 % de son revenu imposable pour l’année provenant d’une entrepri",
+        "r": 4.2
+      },
+      {
+        "id": 597,
+        "s": "123.6",
+        "c": 5,
+        "x": 328.8,
+        "y": -210.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition",
+        "tFr": "Définition",
+        "part": "PART I — Income Tax",
+        "lidEn": "1386439",
+        "snipEn": "123.6(1)The following definition applies in this section.bank or life insurer group member means a corporation that is(a)a bank;(b)a life insurance corporation that carries on business in Canada; or(c)a financi",
+        "snipFr": "123.6(1)La définition qui suit s’applique au présent article.membre d’un groupe de banques ou d’assureurs-vie S’entend d’une des sociétés suivantes :a)une banque;b)une société d’assurance-vie qui exerce ses act",
+        "r": 4.2
+      },
+      {
+        "id": 598,
+        "s": "125.11",
+        "c": 5,
+        "x": 503.2,
+        "y": -231.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 125.11",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "300280",
+        "snipEn": "125.11[Repealed, 2003, c. 28, s. 13(2)]",
+        "snipFr": "125.11[Abrogé, 2003, ch. 28, art. 13(2)]",
+        "r": 4.2
+      },
+      {
+        "id": 599,
+        "s": "125.21",
+        "c": 5,
+        "x": 389.0,
+        "y": -112.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Part XIII tax — eligible bank affiliate",
+        "tFr": "Impôt de la partie XIII — filiale bancaire admissible",
+        "part": "PART I — Income Tax",
+        "lidEn": "300286",
+        "snipEn": "125.21There may be deducted in computing the tax payable under this Part for a taxation year by a particular corporation that is throughout the year an eligible Canadian bank (as defined in subsection 95(2.43))",
+        "snipFr": "125.21Est déductible dans le calcul de l’impôt payable en vertu de la présente partie pour une année d’imposition par une société donnée qui est une banque canadienne admissible, au sens du paragraphe 95(2.43),",
+        "r": 4.2
+      },
+      {
+        "id": 600,
+        "s": "127.42",
+        "c": 5,
+        "x": 384.1,
+        "y": -274.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1352367",
+        "snipEn": "127.42(1)The following definitions apply in this section.designated province means a province specified by the Minister of Finance for a calendar year. (province déterminée)eligible farming expenses, of a taxpa",
+        "snipFr": "127.42(1)Les définitions qui suivent s’appliquent au présent article.activités agricoles S’entend d’une entreprise agricole, incluant ou excluant les activités visées par règlement. (farming activities)dépenses",
+        "r": 4.2
+      },
+      {
+        "id": 601,
+        "s": "127.421",
+        "c": 5,
+        "x": 512.8,
+        "y": -148.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "1481531",
+        "snipEn": "127.421(1)The following definitions apply in this section.designated province means a province specified by the Minister of Finance for a calendar year. (province déterminée)fuel return specified, for a designa",
+        "snipFr": "127.421(1)Les définitions qui suivent s’appliquent au présent article.montant lié aux carburants spécifié S’entend, relativement à une province déterminée pour une année civile, de la somme prévue par le minist",
+        "r": 4.2
+      },
+      {
+        "id": 602,
+        "s": "127.53",
+        "c": 5,
+        "x": 330.9,
+        "y": -162.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 127.53",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "301978",
+        "snipEn": "127.53[Repealed, 2014, c. 39, s. 45]",
+        "snipFr": "127.53[Abrogé, 2014, ch. 39, art. 45]",
+        "r": 4.2
+      },
+      {
+        "id": 603,
+        "s": "128.2",
+        "c": 7,
+        "x": 297.4,
+        "y": 456.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Cross-border mergers",
+        "tFr": "Unifications transfrontalières — Société résident",
+        "part": "PART I — Income Tax",
+        "lidEn": "302341",
+        "snipEn": "128.2(1)Where a corporation formed at a particular time by the amalgamation or merger of, or by a plan of arrangement or other corporate reorganization in respect of, 2 or more corporations (each of which is re",
+        "snipFr": "128.2(1)Lorsqu’une société issue, à un moment donné, de la fusion ou de l’unification de plusieurs sociétés (chacune étant appelée « société remplacée » au présent article), ou de la mise sur pied d’un arrangem",
+        "r": 4.2
+      },
+      {
+        "id": 604,
+        "s": "128.3",
+        "c": 7,
+        "x": 226.2,
+        "y": 319.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Former resident — replaced shares",
+        "tFr": "Ancien résident — actions remplacées",
+        "part": "PART I — Income Tax",
+        "lidEn": "302350",
+        "snipEn": "128.3If, in a transaction to which section 51, subparagraphs 85.1(1)(a)(i) and (ii), subsection 85.1(8) or section 86 or 87 applies, a person acquires a share (in this section referred to as the “new share”) in",
+        "snipFr": "128.3La personne qui, dans le cadre d’une opération à laquelle s’appliquent l’article 51, les sous-alinéas 85.1(1)a)(i) et (ii), le paragraphe 85.1(8) ou les articles 86 ou 87, acquiert une action (appelée « no",
+        "r": 4.2
+      },
+      {
+        "id": 605,
+        "s": "134",
+        "c": 7,
+        "x": 369.8,
+        "y": 370.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-resident-owned corporation not a Canadian corporation, etc.",
+        "tFr": "Absence de qualité de société canadienne, etc.",
+        "part": "PART I — Income Tax",
+        "lidEn": "303206",
+        "snipEn": "134Notwithstanding any other provision of this Act, a non-resident-owned investment corporation that would, but for this section, be a Canadian corporation, taxable Canadian corporation or private corporation s",
+        "snipFr": "134Malgré les autres dispositions de la présente loi, une société de placement appartenant à des non-résidents qui serait, sans le présent article, une société canadienne, une société canadienne imposable ou un",
+        "r": 4.2
+      },
+      {
+        "id": 606,
+        "s": "134.2",
+        "c": 7,
+        "x": 223.8,
+        "y": 427.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Revocation",
+        "tFr": "Révocation",
+        "part": "PART I — Income Tax",
+        "lidEn": "303220",
+        "snipEn": "134.2(1)This section applies to a corporation that(a)revokes at any time (in this section described as the “revocation time”) its election to be taxed under section 133;(b)elects to have this section apply, by ",
+        "snipFr": "134.2(1)Le présent article s’applique à la société qui, à la fois :a)révoque, à un moment donné (appelé « moment de révocation » au présent article), son choix d’être imposée en vertu de l’article 133;b)choisit",
+        "r": 4.2
+      },
+      {
+        "id": 607,
+        "s": "137.2",
+        "c": 7,
+        "x": 302.0,
+        "y": 289.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Computation of income for 1975 and subsequent years",
+        "tFr": "Calcul du revenu pour les années 1975 et suivantes",
+        "part": "PART I — Income Tax",
+        "lidEn": "303758",
+        "snipEn": "137.2For the purpose of computing the income of a deposit insurance corporation for the 1975 and subsequent taxation years,(a)property of the corporation that is a bond, debenture, mortgage, hypothecary claim, ",
+        "snipFr": "137.2Pour le calcul du revenu d’une compagnie d’assurance-dépôts pour les années d’imposition 1975 et suivantes, les règles suivantes s’appliquent :a)un bien de la compagnie qui est une obligation, une créance ",
+        "r": 4.2
+      },
+      {
+        "id": 608,
+        "s": "139",
+        "c": 7,
+        "x": 339.2,
+        "y": 427.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Conversion of insurance corporations into mutual corporations",
+        "tFr": "Conversion en mutuelle d’une compagnie d’assurance",
+        "part": "PART I — Income Tax",
+        "lidEn": "304327",
+        "snipEn": "139Where an insurance corporation that is a Canadian corporation applies an amount in payment for shares of the corporation purchased or otherwise acquired by it under a mutualization proposal under Division II",
+        "snipFr": "139Lorsqu’une compagnie d’assurance constituée au Canada affecte une somme au paiement de ses actions qu’elle a achetées ou acquises d’une autre façon aux termes d’une proposition de mutualisation sous le régim",
+        "r": 4.2
+      },
+      {
+        "id": 609,
+        "s": "141",
+        "c": 7,
+        "x": 197.8,
+        "y": 355.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "304556",
+        "snipEn": "141(1)In this section, demutualization and holding corporation have the same meaning as in subsection 139.1(1).(2)Notwithstanding any other provision of this Act, a life insurance corporation that is resident i",
+        "snipFr": "141(1)Au présent article, démutualisation et société de portefeuille s’entendent au sens du paragraphe 139.1(1).(2)Malgré les autres dispositions de la présente loi, la compagnie d’assurance-vie qui réside au C",
+        "r": 4.2
+      },
+      {
+        "id": 610,
+        "s": "142.1",
+        "c": 7,
+        "x": 361.3,
+        "y": 327.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 142.1",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "304585",
+        "snipEn": "142.1[Repealed, 1997, c. 25, s. 40(1)]",
+        "snipFr": "142.1[Abrogé, 1997, ch. 25, art. 40(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 611,
+        "s": "142.7",
+        "c": 7,
+        "x": 261.9,
+        "y": 451.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305008",
+        "snipEn": "142.7(1)The definitions in this subsection apply in this section.Canadian affiliate of an entrant bank at any particular time means a Canadian corporation that was, immediately before the particular time, affil",
+        "snipFr": "142.7(1)Les définitions qui suivent s’appliquent au présent article.banque entrante Société non-résidente qui est une banque étrangère autorisée ou qui a présenté une demande pour le devenir au surintendant des",
+        "r": 4.2
+      },
+      {
+        "id": 612,
+        "s": "143.3",
+        "c": 7,
+        "x": 261.7,
+        "y": 304.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "305350",
+        "snipEn": "143.3(1)The following definitions apply in this section.expenditure of a taxpayer means an expense, expenditure or outlay made or incurred by the taxpayer, or a cost or capital cost of property acquired by the ",
+        "snipFr": "143.3(1)Les définitions qui suivent s’appliquent au présent article.contribuable Y sont assimilées les sociétés de personnes. (taxpayer)dépense Dépense effectuée ou engagée par un contribuable, ou coût ou coût ",
+        "r": 4.2
+      },
+      {
+        "id": 613,
+        "s": "149.01",
+        "c": 7,
+        "x": 374.3,
+        "y": 394.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 149.01",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "308531",
+        "snipEn": "149.01[Repealed, 2017, c. 12, s. 12]",
+        "snipFr": "149.01[Abrogé, 2017, ch. 12, art. 12]",
+        "r": 4.2
+      },
+      {
+        "id": 614,
+        "s": "154",
+        "c": 7,
+        "x": 208.6,
+        "y": 399.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Agreements providing for tax transfer payments",
+        "tFr": "Accords relatifs aux transferts d’impôt",
+        "part": "PART I — Income Tax",
+        "lidEn": "309256",
+        "snipEn": "154(1)The Minister may, with the approval of the Governor in Council, enter into an agreement with the government of a province to provide for tax transfer payments and the terms and conditions relating to such",
+        "snipFr": "154(1)Avec l’approbation du gouverneur en conseil, le ministre peut conclure un accord avec le gouvernement d’une province prévoyant les paiements relatifs au transfert d’impôt et les modalités de ces paiements",
+        "r": 4.2
+      },
+      {
+        "id": 615,
+        "s": "160.2",
+        "c": 7,
+        "x": 330.7,
+        "y": 291.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Joint and several liability in respect of amounts received out of or under RRSP",
+        "tFr": "Responsabilité solidaire à l’égard des sommes reçues dans le cadre d’un régime enregistré d’épargne-retraite",
+        "part": "PART I — Income Tax",
+        "lidEn": "309556",
+        "snipEn": "160.2(1)Where(a)an amount is received out of or under a registered retirement savings plan by a taxpayer other than an annuitant (within the meaning assigned by subsection 146(1)) under the plan, and(b)that amo",
+        "snipFr": "160.2(1)Lorsque :a)une somme est reçue dans le cadre d’un régime enregistré d’épargne-retraite par un contribuable autre qu’un rentier (au sens du paragraphe 146(1)) en vertu du régime;b)cette somme serait en t",
+        "r": 4.2
+      },
+      {
+        "id": 616,
+        "s": "160.21",
+        "c": 7,
+        "x": 316.0,
+        "y": 449.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Joint and several liability — registered disability savings plan",
+        "tFr": "Responsabilité solidaire à l’égard d’un régime enregistré d’épargne-invalidité",
+        "part": "PART I — Income Tax",
+        "lidEn": "309589",
+        "snipEn": "160.21(1)Where, in computing income for a taxation year, a taxpayer is required to include an amount in respect of a disability assistance payment (as defined in subsection 146.4(1)) that is deemed by subsectio",
+        "snipFr": "160.21(1)Le contribuable qui est tenu d’inclure dans le calcul de son revenu pour une année d’imposition une somme au titre d’un paiement d’aide à l’invalidité, au sens du paragraphe 146.4(1), qui est réputé, e",
+        "r": 4.2
+      },
+      {
+        "id": 617,
+        "s": "160.3",
+        "c": 7,
+        "x": 209.3,
+        "y": 331.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Liability in respect of amounts received out of or under RCA trust",
+        "tFr": "Responsabilité pour les montants provenant d’une fiducie de convention de retraite",
+        "part": "PART I — Income Tax",
+        "lidEn": "309608",
+        "snipEn": "160.3(1)If an amount required to be included in the income of a taxpayer because of paragraph 56(1)(x) is received by a person with whom the taxpayer is not dealing at arm’s length, that person is jointly and s",
+        "snipFr": "160.3(1)Le contribuable et la personne — avec laquelle il a un lien de dépendance — qui reçoit un montant à inclure en application de l’alinéa 56(1)x) dans le calcul du revenu du contribuable sont débiteurs sol",
+        "r": 4.2
+      },
+      {
+        "id": 618,
+        "s": "161.1",
+        "c": 7,
+        "x": 384.1,
+        "y": 355.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I — Income Tax",
+        "lidEn": "309748",
+        "snipEn": "161.1(1)The definitions in this subsection apply in this section.accumulated overpayment amount, of a corporation for a period, means the overpayment amount of the corporation for the period together with refun",
+        "snipFr": "161.1(1)Les définitions qui suivent s’appliquent au présent article.intérêts créditeurs Les intérêts calculés selon les paragraphes 129(2.1), 131(3.1), 132(2.1), 133(7.01) ou 164(3) ou (3.2). (refund interest)i",
+        "r": 4.2
+      },
+      {
+        "id": 619,
+        "s": "161.2",
+        "c": 7,
+        "x": 239.2,
+        "y": 434.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Period where interest not payable",
+        "tFr": "Intérêts non payables",
+        "part": "PART I — Income Tax",
+        "lidEn": "309791",
+        "snipEn": "161.2Notwithstanding any other provision of this Act, if the Minister notifies a taxpayer that the taxpayer is required to pay a specified amount under this Act and the taxpayer pays the specified amount in ful",
+        "snipFr": "161.2Malgré les autres dispositions de la présente loi, si le ministre avise un contribuable qu’il est tenu de payer, en vertu de la présente loi, une somme déterminée et que le contribuable verse la totalité d",
+        "r": 4.2
+      },
+      {
+        "id": 620,
+        "s": "161.3",
+        "c": 7,
+        "x": 277.9,
+        "y": 287.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Interest and penalty amounts of $25 or less",
+        "tFr": "Intérêts et pénalités de 25 $ ou moins",
+        "part": "PART I — Income Tax",
+        "lidEn": "309796",
+        "snipEn": "161.3If, at any time, a person pays an amount not less than the total of all amounts, other than interest and penalty, owing at that time to Her Majesty in right of Canada under this Act for a taxation year of ",
+        "snipFr": "161.3Si, à un moment donné, une personne paie une somme égale ou supérieure au total des sommes, sauf les intérêts et pénalités, dont elle est débitrice à ce moment envers Sa Majesté du chef du Canada en vertu ",
+        "r": 4.2
+      },
+      {
+        "id": 621,
+        "s": "161.4",
+        "c": 7,
+        "x": 360.9,
+        "y": 428.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxpayer",
+        "tFr": "Contribuable",
+        "part": "PART I — Income Tax",
+        "lidEn": "309800",
+        "snipEn": "161.4(1)If the Minister determines, at any time, that the total of all amounts owing by a person to Her Majesty in right of Canada under this Act does not exceed two dollars, those amounts are deemed to be nil.",
+        "snipFr": "161.4(1)Les sommes dont une personne est redevable à Sa Majesté du chef du Canada en vertu de la présente loi sont réputées nulles si le total de ces sommes, déterminé par le ministre à un moment donné, est éga",
+        "r": 4.2
+      },
+      {
+        "id": 622,
+        "s": "166.2",
+        "c": 7,
+        "x": 200.0,
+        "y": 376.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Extension of time by Tax Court",
+        "tFr": "Prorogation du délai par la Cour canadienne de l’impôt",
+        "part": "PART I — Income Tax",
+        "lidEn": "310459",
+        "snipEn": "166.2(1)A taxpayer who has made an application under subsection 166.1 may apply to the Tax Court of Canada to have the application granted after either(a)the Minister has refused the application, or(b)90 days h",
+        "snipFr": "166.2(1)Le contribuable qui a présenté une demande en application de l’article 166.1 peut demander à la Cour canadienne de l’impôt d’y faire droit après :a)le rejet de la demande par le ministre;b)l’expiration ",
+        "r": 4.2
+      },
+      {
+        "id": 623,
+        "s": "167",
+        "c": 7,
+        "x": 354.5,
+        "y": 309.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Extension of time to appeal",
+        "tFr": "Prorogation du délai d’appel",
+        "part": "PART I — Income Tax",
+        "lidEn": "310482",
+        "snipEn": "167(1)Where an appeal to the Tax Court of Canada has not been instituted by a taxpayer under section 169 within the time limited by that section for doing so, the taxpayer may make an application to the Court f",
+        "snipFr": "167(1)Le contribuable qui n’a pas interjeté appel en application de l’article 169 dans le délai imparti peut présenter à la Cour canadienne de l’impôt une demande de prorogation du délai pour interjeter appel. ",
+        "r": 4.2
+      },
+      {
+        "id": 624,
+        "s": "168.1",
+        "c": 7,
+        "x": 283.9,
+        "y": 456.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Date of designation",
+        "tFr": "Date de la désignation",
+        "part": "PART I — Income Tax",
+        "lidEn": "1310681",
+        "snipEn": "168.1(1)If an organization is designated for the purpose of the definition qualified Canadian journalism organization in subsection 248(1), the organization is deemed to have become designated on the date that ",
+        "snipFr": "168.1(1)Si une organisation est désignée pour l’application de la définition de organisation journalistique canadienne qualifiée au paragraphe 248(1), l’organisation est réputée avoir obtenu la désignation à la",
+        "r": 4.2
+      },
+      {
+        "id": 625,
+        "s": "170",
+        "c": 7,
+        "x": 229.4,
+        "y": 301.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Notice to Deputy Minister",
+        "tFr": "Avis au sous-ministre",
+        "part": "PART I — Income Tax",
+        "lidEn": "310558",
+        "snipEn": "170(1)Where an appeal is made to the Tax Court of Canada under section 18 of the Tax Court of Canada Act, the Court shall forthwith send a copy of the notice of the appeal to the office of the Commissioner of R",
+        "snipFr": "170(1)Lorsqu’un appel visé à l’article 18 de la Loi sur la Cour canadienne de l’impôt est interjeté auprès de la Cour canadienne de l’impôt celle-ci adresse immédiatement un avis de l’appel au bureau du commiss",
+        "r": 4.2
+      },
+      {
+        "id": 626,
+        "s": "171",
+        "c": 7,
+        "x": 386.7,
+        "y": 380.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Disposal of Appeal",
+        "tFr": "Règlement d’un appel",
+        "part": "PART I — Income Tax",
+        "lidEn": "310564",
+        "snipEn": "171(1)The Tax Court of Canada may dispose of an appeal by(a)dismissing it; or(b)allowing it and(i)vacating the assessment,(ii)varying the assessment, or(iii)referring the assessment back to the Minister for rec",
+        "snipFr": "171(1)La Cour canadienne de l’impôt peut statuer sur un appel :a)en le rejetant;b)en l’admettant et en :(i)annulant la cotisation,(ii)modifiant la cotisation,(iii)déférant la cotisation au ministre pour nouvel ",
+        "r": 4.2
+      },
+      {
+        "id": 627,
+        "s": "175",
+        "c": 7,
+        "x": 209.1,
+        "y": 419.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Institution of appeals",
+        "tFr": "Appels",
+        "part": "PART I — Income Tax",
+        "lidEn": "310679",
+        "snipEn": "175An appeal to the Tax Court of Canada under this Act, other than one referred to in section 18 of the Tax Court of Canada Act, shall be instituted in the manner set out in that Act or in any rules made under ",
+        "snipFr": "175Un appel à la Cour canadienne de l’impôt, sauf un appel visé à l’article 18 de la Loi sur la Cour canadienne de l’impôt, est interjeté de la manière indiquée par cette loi ou par les règles établies au titre",
+        "r": 4.2
+      },
+      {
+        "id": 628,
+        "s": "176",
+        "c": 7,
+        "x": 312.6,
+        "y": 276.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 176",
+        "tFr": "",
+        "part": "PART I — Income Tax",
+        "lidEn": "310683",
+        "snipEn": "176[Repealed, 2013, c. 34, s. 323]",
+        "snipFr": "176[Abrogé, 2013, ch. 34, art. 323]",
+        "r": 4.2
+      },
+      {
+        "id": 629,
+        "s": "179",
+        "c": 7,
+        "x": 333.8,
+        "y": 446.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Hearings",
+        "tFr": "Huis clos",
+        "part": "PART I — Income Tax",
+        "lidEn": "310686",
+        "snipEn": "179Proceedings in the Federal Court of Appeal under this Division may, on the application of the taxpayer, be held in camera if the taxpayer establishes to the satisfaction of the Court that the circumstances o",
+        "snipFr": "179Les audiences devant la Cour d’appel fédérale prévues par la présente section peuvent, à la demande du contribuable, se tenir à huis clos si le contribuable démontre, à la satisfaction de la cour, que les ci",
+        "r": 4.2
+      },
+      {
+        "id": 630,
+        "s": "179.1",
+        "c": 7,
+        "x": 193.9,
+        "y": 343.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "No reasonable grounds for appeal",
+        "tFr": "Appel non fondé",
+        "part": "PART I — Income Tax",
+        "lidEn": "310690",
+        "snipEn": "179.1Where the Tax Court of Canada disposes of an appeal by a taxpayer in respect of an amount payable under this Part or where such an appeal has been discontinued or dismissed without trial, the Court may, on",
+        "snipFr": "179.1Lorsque la Cour canadienne de l’impôt se prononce sur un appel interjeté par un contribuable à l’égard d’un montant payable en vertu de la présente partie ou lorsqu’il y a désistement ou rejet sans procès ",
+        "r": 4.2
+      },
+      {
+        "id": 631,
+        "s": "180.1",
+        "c": 6,
+        "x": 563.4,
+        "y": 206.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 180.1",
+        "tFr": "",
+        "part": "PART I.1 — Individual Surtax",
+        "lidEn": "310739",
+        "snipEn": "180.1[Repealed, 2001, c. 17, s. 161(1)]",
+        "snipFr": "180.1[Abrogé, 2001, ch. 17, art. 161(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 632,
+        "s": "180.2",
+        "c": 6,
+        "x": 505.4,
+        "y": 94.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 1,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART I.2 — Tax on Old Age Security Benefits",
+        "lidEn": "310743",
+        "snipEn": "180.2(1)The definitions in this subsection apply in this Part.adjusted income of an individual for a taxation year means the amount that would be the individual’s income under Part I for the year if in computin",
+        "snipFr": "180.2(1)Les définitions qui suivent s’appliquent à la présente partie.année de base S’entend, par rapport à un mois, de l’année d’imposition suivante :a)si le mois compte parmi les six premiers mois d’une année",
+        "r": 4.2
+      },
+      {
+        "id": 633,
+        "s": "181.6",
+        "c": 7,
+        "x": 382.7,
+        "y": 332.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311086",
+        "snipEn": "181.6Every corporation that is or would, but for subsection 181.1(4), be liable to pay tax under this Part for a taxation year shall file with the Minister, not later than the day on or before which the corpora",
+        "snipFr": "181.6La société qui est ou serait, sans le paragraphe 181.1(4), redevable de l’impôt prévu par la présente partie pour une année d’imposition doit produire auprès du ministre une déclaration de capital pour cet",
+        "r": 4.2
+      },
+      {
+        "id": 634,
+        "s": "181.7",
+        "c": 7,
+        "x": 247.5,
+        "y": 458.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable to Part",
+        "tFr": "Dispositions applicables",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311090",
+        "snipEn": "181.7Sections 152, 158 and 159, subsection 161(11), sections 162 to 167 and Division J of Part I apply to this Part with such modifications as the circumstances require and, for the purpose of this section, par",
+        "snipFr": "181.7Les articles 152, 158 et 159, le paragraphe 161(11), les articles 162 à 167 et la section J de la partie I s’appliquent à la présente partie, avec les adaptations nécessaires. Toutefois, pour l’application",
+        "r": 4.2
+      },
+      {
+        "id": 635,
+        "s": "181.71",
+        "c": 7,
+        "x": 256.7,
+        "y": 287.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable — Crown corporations",
+        "tFr": "Disposition applicable aux sociétés d’État",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311097",
+        "snipEn": "181.71Section 27 applies to this Part with any modifications that the circumstances require.",
+        "snipFr": "181.71L’article 27 s’applique à la présente partie, avec les modifications nécessaires.",
+        "r": 4.2
+      },
+      {
+        "id": 636,
+        "s": "181.8",
+        "c": 7,
+        "x": 374.4,
+        "y": 412.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 181.8",
+        "tFr": "",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311101",
+        "snipEn": "181.8[Repealed, 1994, c. 7, Sch. VIII, s. 109(1)]",
+        "snipFr": "181.8[Abrogé, 1994, ch. 7, ann. VIII, art. 109(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 637,
+        "s": "181.9",
+        "c": 7,
+        "x": 183.3,
+        "y": 396.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 181.9",
+        "tFr": "",
+        "part": "PART I.3 — Tax on Large Corporations",
+        "lidEn": "311104",
+        "snipEn": "181.9[Repealed, 1994, c. 7, Sch. VIII, s. 109(1)]",
+        "snipFr": "181.9[Abrogé, 1994, ch. 7, ann. VIII, art. 109(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 638,
+        "s": "183",
+        "c": 7,
+        "x": 342.9,
+        "y": 295.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 183",
+        "tFr": "",
+        "part": "PART II — [Repealed, 2017, c. 20, s. 27]",
+        "lidEn": "311111",
+        "snipEn": "183[Repealed, 2017, c. 20, s. 27]",
+        "snipFr": "183[Abrogé, 2017, ch. 20, art. 27]",
+        "r": 4.2
+      },
+      {
+        "id": 639,
+        "s": "183.1",
+        "c": 7,
+        "x": 306.3,
+        "y": 457.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of Part",
+        "tFr": "Application",
+        "part": "PART II.1 — Tax on Corporate Distributions",
+        "lidEn": "311115",
+        "snipEn": "183.1(1)This Part applies to a corporation (other than a mutual fund corporation) for a taxation year in which the corporation, at any time in the year,(a)was a public corporation; or(b)was resident in Canada a",
+        "snipFr": "183.1(1)La présente partie s’applique à une société, à l’exclusion d’une société de placement à capital variable, qui, à un moment d’une année d’imposition :a)soit est une société publique;b)soit réside au Cana",
+        "r": 4.2
+      },
+      {
+        "id": 640,
+        "s": "183.2",
+        "c": 7,
+        "x": 219.7,
+        "y": 312.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration",
+        "part": "PART II.1 — Tax on Corporate Distributions",
+        "lidEn": "311143",
+        "snipEn": "183.2(1)Every corporation liable to pay tax under this Part for a taxation year shall, on or before the day on or before which it is required to file its return of income under Part I for the year, file with th",
+        "snipFr": "183.2(1)Toute société redevable de l’impôt prévu par la présente partie pour une année d’imposition doit produire auprès du ministre une déclaration relative à la présente partie pour cette année sur le formula",
+        "r": 4.2
+      },
+      {
+        "id": 641,
+        "s": "183.3",
+        "c": 7,
+        "x": 389.5,
+        "y": 366.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART II.2 — Tax on Repurchases of Equity",
+        "lidEn": "1482594",
+        "snipEn": "183.3(1)The following definitions apply in this Part.covered entity for a taxation year, means an entity that is a corporation, trust or partnership if at any time in the taxation year(a)equity of the entity is",
+        "snipFr": "183.3(1)Les définitions qui suivent s’appliquent à la présente partie.capitaux propres Relativement à une entité, s’entend des biens suivants :a)si elle est une société, une action de son capital-actions;b)si e",
+        "r": 4.2
+      },
+      {
+        "id": 642,
+        "s": "183.4",
+        "c": 7,
+        "x": 216.3,
+        "y": 434.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration",
+        "part": "PART II.2 — Tax on Repurchases of Equity",
+        "lidEn": "1482699",
+        "snipEn": "183.4(1)If a covered entity redeems, acquires or cancels equity of the entity in a taxation year,(a)if the entity is a corporation, on or before the day it is required to file its return of income under Part I ",
+        "snipFr": "183.4(1)Si une entité visée rachète, acquiert ou annule ses capitaux propres au cours d’une année d’imposition, elle doit remplir les conditions suivantes :a)lorsqu’elle est une société, elle produit, au plus t",
+        "r": 4.2
+      },
+      {
+        "id": 643,
+        "s": "185",
+        "c": 7,
+        "x": 293.7,
+        "y": 271.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Assessment of tax",
+        "tFr": "Cotisation",
+        "part": "PART III — Additional Tax on Excessive Elections",
+        "lidEn": "311178",
+        "snipEn": "185(1)The Minister shall, with all due dispatch, examine each election made by a corporation in accordance with subsection 83(2), 130.1(4) or 131(1), assess the tax, if any, payable under this Part in respect o",
+        "snipFr": "185(1)Le ministre examine avec diligence chaque choix que fait une société conformément au paragraphe 83(2), 130.1(4) ou 131(1), établit en tenant compte de ce choix l’impôt éventuel payable en vertu de la prés",
+        "r": 4.2
+      },
+      {
+        "id": 644,
+        "s": "186.1",
+        "c": 7,
+        "x": 357.4,
+        "y": 442.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exempt corporations",
+        "tFr": "Sociétés exonérées",
+        "part": "PART IV — Tax on Taxable Dividends Received by Private Corporations",
+        "lidEn": "311304",
+        "snipEn": "186.1No tax is payable under this Part for a taxation year by a corporation(a)that was, at any time in the year, a bankrupt; or(b)that was, throughout the year,(i)a bank,(ii)a corporation licensed or otherwise ",
+        "snipFr": "186.1Aucun impôt n’est payable en vertu de la présente partie pour une année d’imposition par une société qui était, selon le cas :a)un failli à un moment donné de l’année;b)l’une des sociétés suivantes tout au",
+        "r": 4.2
+      },
+      {
+        "id": 645,
+        "s": "186.2",
+        "c": 7,
+        "x": 183.5,
+        "y": 357.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exempt dividends",
+        "tFr": "Dividendes exonérés",
+        "part": "PART IV — Tax on Taxable Dividends Received by Private Corporations",
+        "lidEn": "311317",
+        "snipEn": "186.2For the purposes of subsection 186(1), dividends received in a taxation year by a corporation that was, throughout the year, a prescribed venture capital corporation from a corporation that was a prescribe",
+        "snipFr": "186.2Pour l’application du paragraphe 186(1), sont réputés ne pas être des dividendes imposables les dividendes qu’une société — qui est, tout au long d’une année d’imposition, une société à capital de risque v",
+        "r": 4.2
+      },
+      {
+        "id": 646,
+        "s": "187.1",
+        "c": 7,
+        "x": 372.8,
+        "y": 317.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définition de",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311331",
+        "snipEn": "187.1In this Part, excepted dividend means a dividend(a)received by a corporation on a share of the capital stock of a foreign affiliate of the corporation, other than a dividend received by a specified financi",
+        "snipFr": "187.1Dans la présente partie, dividende exclu s’entend, selon le cas :a)d’un dividende qu’une société reçoit sur une action du capital-actions d’une société étrangère affiliée à la société, à l’exception d’un d",
+        "r": 4.2
+      },
+      {
+        "id": 647,
+        "s": "187.4",
+        "c": 7,
+        "x": 267.3,
+        "y": 465.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Partnerships",
+        "tFr": "Sociétés de personnes",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311366",
+        "snipEn": "187.4For the purposes of this Part,(a)all amounts received in a fiscal period by a partnership as, on account or in lieu of payment of, or in satisfaction of, dividends shall be deemed to have been received by ",
+        "snipFr": "187.4Pour l’application de la présente partie :a)les montants qu’une société de personnes reçoit au cours d’un exercice au titre de dividendes sont réputés reçus par chaque associé de la société de personnes, à",
+        "r": 4.2
+      },
+      {
+        "id": 648,
+        "s": "187.5",
+        "c": 7,
+        "x": 235.9,
+        "y": 289.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information return",
+        "tFr": "Déclaration de renseignements",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311373",
+        "snipEn": "187.5Every corporation liable to pay tax under this Part for a taxation year shall file with the Minister, not later than the day on or before which it is required by section 150 to file its return of income fo",
+        "snipFr": "187.5Toute société redevable d’un impôt en application de la présente partie pour une année d’imposition doit produire auprès du ministre, au plus tard à la date où elle est tenue par l’article 150 de produire ",
+        "r": 4.2
+      },
+      {
+        "id": 649,
+        "s": "187.6",
+        "c": 7,
+        "x": 391.8,
+        "y": 400.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable to Part",
+        "tFr": "Dispositions applicables",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311377",
+        "snipEn": "187.6Sections 152, 158 and 159, subsections 161(1), 161(2) and 161(11), sections 162 to 167 and Division J of Part I are applicable to this Part with such modifications as the circumstances require.",
+        "snipFr": "187.6Les articles 152, 158 et 159, les paragraphes 161(1), (2) et (11), les articles 162 à 167 ainsi que la section J de la partie I s’appliquent à la présente partie, avec les adaptations nécessaires.",
+        "r": 4.2
+      },
+      {
+        "id": 650,
+        "s": "187.61",
+        "c": 7,
+        "x": 188.2,
+        "y": 409.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable — Crown corporations",
+        "tFr": "Disposition applicable aux sociétés d’État",
+        "part": "PART IV.1 — Taxes on Dividends on Certain Preferred Shares Received by Corporations",
+        "lidEn": "311381",
+        "snipEn": "187.61Section 27 applies to this Part with any modifications that the circumstances require.",
+        "snipFr": "187.61L’article 27 s’applique à la présente partie, avec les modifications nécessaires.",
+        "r": 4.2
+      },
+      {
+        "id": 651,
+        "s": "187.7",
+        "c": 7,
+        "x": 333.6,
+        "y": 279.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of s. 149.1(1)",
+        "tFr": "Application du par. 149.1(1)",
+        "part": "PART V — Tax and Penalties in Respect of Qualified Donees",
+        "lidEn": "311386",
+        "snipEn": "187.7The definitions in subsection 149.1(1) apply to this Part.",
+        "snipFr": "187.7Les définitions figurant au paragraphe 149.1(1) s’appliquent à la présente partie.",
+        "r": 4.2
+      },
+      {
+        "id": 652,
+        "s": "190.11",
+        "c": 7,
+        "x": 322.2,
+        "y": 461.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable capital employed in Canada",
+        "tFr": "Capital imposable utilisé au Canada",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311706",
+        "snipEn": "190.11For the purposes of this Part, the taxable capital employed in Canada of a financial institution for a taxation year is,(a)in the case of a financial institution other than a life insurance corporation, t",
+        "snipFr": "190.11Pour l’application de la présente partie, le capital imposable utilisé au Canada d’une institution financière pour une année d’imposition correspond au montant suivant :a)dans le cas d’une institution fin",
+        "r": 4.2
+      },
+      {
+        "id": 653,
+        "s": "190.12",
+        "c": 7,
+        "x": 203.2,
+        "y": 322.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Taxable capital",
+        "tFr": "Capital imposable",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311722",
+        "snipEn": "190.12For the purposes of this Part, the taxable capital of a corporation for a taxation year is the amount, if any, by which its capital for the year exceeds the total determined under section 190.14 in respec",
+        "snipFr": "190.12Pour l’application de la présente partie, le capital imposable d’une société pour une année d’imposition correspond à l’excédent éventuel de son capital pour l’année sur le total calculé à l’article 190.1",
+        "r": 4.2
+      },
+      {
+        "id": 654,
+        "s": "190.13",
+        "c": 7,
+        "x": 394.3,
+        "y": 348.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Capital",
+        "tFr": "Capital",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311726",
+        "snipEn": "190.13For the purposes of this Part, the capital of a financial institution for a taxation year is,(a)in the case of a financial institution, other than an authorized foreign bank or a life insurance corporatio",
+        "snipFr": "190.13Pour l’application de la présente partie, le capital d’une institution financière pour une année d’imposition correspond au montant suivant :a)dans le cas d’une institution financière, sauf une banque étr",
+        "r": 4.2
+      },
+      {
+        "id": 655,
+        "s": "190.15",
+        "c": 7,
+        "x": 230.4,
+        "y": 448.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Capital deduction",
+        "tFr": "Abattement de capital",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311771",
+        "snipEn": "190.15(1)For the purposes of this Part, the capital deduction of a corporation for a taxation year during which it was at any time a financial institution is $1 billion unless the corporation was related to ano",
+        "snipFr": "190.15(1)Pour l’application de la présente partie, l’abattement de capital d’une société pour une année d’imposition au cours de laquelle elle est une institution financière correspond à 1 000 000 000 $, sauf s",
+        "r": 4.2
+      },
+      {
+        "id": 656,
+        "s": "190.16",
+        "c": 7,
+        "x": 274.5,
+        "y": 276.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 190.16",
+        "tFr": "",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311789",
+        "snipEn": "190.16[Repealed, 2013, c. 34, s. 331]",
+        "snipFr": "190.16[Abrogé, 2013, ch. 34, art. 331]",
+        "r": 4.2
+      },
+      {
+        "id": 657,
+        "s": "190.17",
+        "c": 7,
+        "x": 374.5,
+        "y": 433.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 190.17",
+        "tFr": "",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311792",
+        "snipEn": "190.17[Repealed, 2007, c. 2, s. 42]",
+        "snipFr": "190.17[Abrogé, 2007, ch. 2, art. 42]",
+        "r": 4.2
+      },
+      {
+        "id": 658,
+        "s": "190.2",
+        "c": 7,
+        "x": 189.9,
+        "y": 374.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration de capital",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311796",
+        "snipEn": "190.2A corporation that is or would, but for subsection 190.1(3), be liable to pay tax under this Part for a taxation year shall file with the Minister, not later than the day on or before which the corporation",
+        "snipFr": "190.2La société qui est ou serait, sans le paragraphe 190.1(3), redevable de l’impôt prévu par la présente partie pour une année d’imposition doit produire auprès du ministre une déclaration de capital pour cet",
+        "r": 4.2
+      },
+      {
+        "id": 659,
+        "s": "190.21",
+        "c": 7,
+        "x": 361.4,
+        "y": 300.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable to Part",
+        "tFr": "Dispositions applicables",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311800",
+        "snipEn": "190.21Sections 152, 158 and 159, subsection 161(11), sections 162 to 167 and Division J of Part I apply to this Part with such modifications as the circumstances require and, for the purpose of this section, pa",
+        "snipFr": "190.21Les articles 152, 158 et 159, le paragraphe 161(11), les articles 162 à 167 et la section J de la partie I s’appliquent à la présente partie, avec les adaptations nécessaires. Toutefois, pour l’applicatio",
+        "r": 4.2
+      },
+      {
+        "id": 660,
+        "s": "190.211",
+        "c": 7,
+        "x": 291.1,
+        "y": 468.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable -- Crown corporations",
+        "tFr": "Disposition applicable aux sociétés d’État",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311807",
+        "snipEn": "190.211Section 27 applies to this Part with any modifications that the circumstances require.",
+        "snipFr": "190.211L’article 27 s’applique à la présente partie, avec les modifications nécessaires.",
+        "r": 4.2
+      },
+      {
+        "id": 661,
+        "s": "190.22",
+        "c": 7,
+        "x": 218.2,
+        "y": 299.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 190.22",
+        "tFr": "",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311811",
+        "snipEn": "190.22[Repealed, 1994, c. 7, s. 114(1)]",
+        "snipFr": "190.22[Abrogé, 1994, ch. 7, ann. VIII, art. 114(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 662,
+        "s": "190.24",
+        "c": 7,
+        "x": 398.0,
+        "y": 374.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 190.24",
+        "tFr": "",
+        "part": "PART VI — Tax on Capital of Financial Institutions",
+        "lidEn": "311817",
+        "snipEn": "190.24[Repealed, 1994, c. 7, Sch. VIII, s. 114(1)]",
+        "snipFr": "190.24[Abrogé, 1994, ch. 7, ann. VIII, art. 114(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 663,
+        "s": "191.4",
+        "c": 7,
+        "x": 206.4,
+        "y": 432.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Information return",
+        "tFr": "Déclaration",
+        "part": "PART VI.1 — Tax on Corporations Paying Dividends on Taxable Preferred Shares",
+        "lidEn": "311983",
+        "snipEn": "191.4(1)Every corporation that is or would, but for section 191.3, be liable to pay tax under this Part for a taxation year shall, not later than the day on or before which it is required by section 150 to file",
+        "snipFr": "191.4(1)Toute société qui est redevable d’un impôt en application de la présente partie pour une année d’imposition ou le serait sans l’article 191.3 doit, au plus tard à la date où elle est tenue par l’article",
+        "r": 4.2
+      },
+      {
+        "id": 664,
+        "s": "191.6",
+        "c": 7,
+        "x": 302.6,
+        "y": 278.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Administrative provisions — Part VI.2",
+        "tFr": "Dispositions d’ordre administratif — partie VI.2",
+        "part": "PART VI.2 — Canada Recovery Dividend",
+        "lidEn": "1386708",
+        "snipEn": "191.6Sections 152, 158 and 159, subsection 161(11), sections 162 to 167 and Division J of Part I apply to this Part with such modifications as the circumstances require.",
+        "snipFr": "191.6Les articles 152, 158 et 159, le paragraphe 161(11), les articles 162 à 167 et la section J de la partie I s’appliquent à la présente partie avec les adaptations nécessaires.",
+        "r": 4.2
+      },
+      {
+        "id": 665,
+        "s": "195",
+        "c": 7,
+        "x": 349.9,
+        "y": 445.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Corporation to file return",
+        "tFr": "Production d’une déclaration",
+        "part": "PART VIII — Refundable Tax on Corporations in Respect of Scientific Research and Experimental Development Tax Credit",
+        "lidEn": "312143",
+        "snipEn": "195(1)Every corporation that is liable to pay tax under this Part for a taxation year shall, on or before the day on or before which it is required to file its return of income under Part I for the year, file w",
+        "snipFr": "195(1)Toute société tenue de payer l’impôt en vertu de la présente partie pour une année d’imposition doit, au plus tard le jour où elle doit produire sa déclaration de revenu en vertu de la partie I pour l’ann",
+        "r": 4.2
+      },
+      {
+        "id": 666,
+        "s": "199",
+        "c": 7,
+        "x": 182.4,
+        "y": 346.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax on initial non-qualified investments not disposed of",
+        "tFr": "Impôt sur les placements initiaux non admissibles dont il n’a pas été disposé",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312276",
+        "snipEn": "199(1)Every trust governed by a deferred profit sharing plan or revoked plan shall pay a tax(a)for 1967, equal to the amount, if any, by which 20% of the initial base of the trust exceeds the proceeds of dispos",
+        "snipFr": "199(1)Toute fiducie régie par un régime de participation différée aux bénéfices ou un régime dont l’agrément est retiré doit payer un impôt :a)pour 1967, égal à l’excédent éventuel de 20 % de la base initiale d",
+        "r": 4.2
+      },
+      {
+        "id": 667,
+        "s": "200",
+        "c": 7,
+        "x": 387.6,
+        "y": 321.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Distribution deemed disposition",
+        "tFr": "Distribution assimilée à une disposition",
+        "part": "PART X — Taxes on Deferred Profit Sharing Plans and Revoked Plans",
+        "lidEn": "312299",
+        "snipEn": "200For the purposes of this Part, a distribution by a trust of a non-qualified investment to a beneficiary of the trust shall be deemed to be a disposition of that non-qualified investment and the proceeds of d",
+        "snipFr": "200Pour l’application de la présente partie, la distribution par une fiducie d’un placement non admissible à un bénéficiaire de la fiducie est réputée être une disposition du placement, et le produit de disposi",
+        "r": 4.2
+      },
+      {
+        "id": 668,
+        "s": "204.1",
+        "c": 6,
+        "x": 624.2,
+        "y": 142.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable by individuals",
+        "tFr": "Impôt payable par les particuliers",
+        "part": "PART X.1 — Tax in Respect of Over-contributions to Deferred Income Plans",
+        "lidEn": "312400",
+        "snipEn": "204.1(1)Where, at the end of any month after May, 1976, an individual has an excess amount for a year in respect of registered retirement savings plans, the individual shall, in respect of that month, pay a tax",
+        "snipFr": "204.1(1)Le particulier qui, à la fin d’un mois donné postérieur au mois de mai 1976, a un excédent pour une année relativement à des régimes enregistrés d’épargne-retraite doit, pour ce mois, payer un impôt en ",
+        "r": 4.2
+      },
+      {
+        "id": 669,
+        "s": "204.3",
+        "c": 6,
+        "x": 507.9,
+        "y": 176.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART X.1 — Tax in Respect of Over-contributions to Deferred Income Plans",
+        "lidEn": "312521",
+        "snipEn": "204.3(1)Within 90 days after the end of each year after 1975, a taxpayer to whom this Part applies shall(a)file with the Minister a return for the year under this Part in prescribed form and containing prescrib",
+        "snipFr": "204.3(1)Les contribuables visés par la présente partie doivent, dans les 90 jours qui suivent la fin de chaque année postérieure à 1975:a)produire auprès du ministre, sans avis ni mise en demeure, une déclarati",
+        "r": 4.2
+      },
+      {
+        "id": 670,
+        "s": "204.5",
+        "c": 6,
+        "x": 572.1,
+        "y": 78.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Publication",
+        "tFr": "Publication de la liste",
+        "part": "PART X.2 — Tax in Respect of Registered Investments",
+        "lidEn": "1416251",
+        "snipEn": "204.5Each year the Minister shall make available to the public, in such a manner as the Minister deems appropriate, the names of all registered investments as of December 31 of the preceding year.",
+        "snipFr": "204.5Le ministre publie chaque année, de la manière qu’il estime appropriée, une liste des placements enregistrés au 31 décembre de l’année précédente.",
+        "r": 4.2
+      },
+      {
+        "id": 671,
+        "s": "204.84",
+        "c": 6,
+        "x": 591.0,
+        "y": 177.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Penalty",
+        "tFr": "Pénalité",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312896",
+        "snipEn": "204.84Every corporation that for a taxation year issues an information return described in paragraph 204.81(6)(c) in respect of(a)the issuance of a share when the corporation was a revoked corporation, or(b)a s",
+        "snipFr": "204.84Toute société qui délivre pour une année d’imposition la déclaration de renseignements visée à l’alinéa 204.81(6)c) au titre :a)soit de l’émission d’une action après le retrait de l’agrément de la société",
+        "r": 4.2
+      },
+      {
+        "id": 672,
+        "s": "204.86",
+        "c": 6,
+        "x": 491.0,
+        "y": 126.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax for federally-registered LSVCCs",
+        "tFr": "Déclaration et paiement de l’impôt — sociétés à capital de risque de travailleurs sous régime fédéral",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312947",
+        "snipEn": "204.86(1)Every registered labour-sponsored venture capital corporation and every revoked corporation shall(a)on or before its filing-due date for a taxation year, file with the Minister a return for the year un",
+        "snipFr": "204.86(1)Toute société agréée à capital de risque de travailleurs ou toute société dont l’agrément a été retiré doit, à la fois :a)au plus tard à la date d’échéance de production qui lui est applicable pour une",
+        "r": 4.2
+      },
+      {
+        "id": 673,
+        "s": "204.87",
+        "c": 6,
+        "x": 622.0,
+        "y": 108.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable to Part",
+        "tFr": "Dispositions applicables",
+        "part": "PART X.3 — Labour-sponsored Venture Capital Corporations",
+        "lidEn": "312960",
+        "snipEn": "204.87Subsection 150(3), sections 152 and 158, subsections 161(1) and 161(11), sections 162 to 164 and 165 to 167, Division J of Part I and section 227.1 apply to this Part, with such modifications as the circu",
+        "snipFr": "204.87Le paragraphe 150(3), les articles 152 et 158, les paragraphes 161(1) et (11), les articles 162 à 164 et 165 à 167, la section J de la partie I et l’article 227.1 s’appliquent à la présente partie, avec l",
+        "r": 4.2
+      },
+      {
+        "id": 674,
+        "s": "204.92",
+        "c": 6,
+        "x": 531.1,
+        "y": 201.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART X.4 — Tax in Respect of Overpayments to Registered Education Savings Plans",
+        "lidEn": "313032",
+        "snipEn": "204.92Every person who is liable to pay tax under this Part in respect of a month in a year shall, within 90 days after the end of the year,(a)file with the Minister a return for the year under this Part in pre",
+        "snipFr": "204.92Chaque personne qui est redevable d’un impôt en vertu de la présente partie pour un mois d’une année est tenue, dans les 90 jours suivant la fin de l’année :a)de présenter au ministre, sans avis ni mise e",
+        "r": 4.2
+      },
+      {
+        "id": 675,
+        "s": "204.93",
+        "c": 6,
+        "x": 534.4,
+        "y": 80.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable to Part",
+        "tFr": "Dispositions applicables",
+        "part": "PART X.4 — Tax in Respect of Overpayments to Registered Education Savings Plans",
+        "lidEn": "313039",
+        "snipEn": "204.93Subsections 150(2) and 150(3), sections 152, 158 and 159, subsections 161(1) and 161(11), sections 162 to 167 and Division J of Part I are applicable to this Part, with such modifications as the circumsta",
+        "snipFr": "204.93Les paragraphes 150(2) et (3), les articles 152, 158 et 159, les paragraphes 161(1) et (11), les articles 162 à 167 et la section J de la partie I s’appliquent à la présente partie, avec les adaptations n",
+        "r": 4.2
+      },
+      {
+        "id": 676,
+        "s": "204.94",
+        "c": 6,
+        "x": 625.4,
+        "y": 167.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART X.5 — Payments Under Registered Education Savings Plans",
+        "lidEn": "313044",
+        "snipEn": "204.94(1)The definitions in subsection 146.1(1) apply for the purposes of this Part, except that the definition subscriber in that subsection shall be read without reference to paragraph (c).(2)Every person (ot",
+        "snipFr": "204.94(1)Les définitions énoncées au paragraphe 146.1(1) s’appliquent dans le cadre de la présente partie. Toutefois, il n’est pas tenu compte de l’alinéa c) de la définition de souscripteur au paragraphe 146.1",
+        "r": 4.2
+      },
+      {
+        "id": 677,
+        "s": "206.1",
+        "c": 6,
+        "x": 493.7,
+        "y": 162.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 206.1",
+        "tFr": "",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "313081",
+        "snipEn": "206.1[Repealed, 2017, c. 33, s. 66]",
+        "snipFr": "206.1[Abrogé, 2017, ch. 33, art. 66]",
+        "r": 4.2
+      },
+      {
+        "id": 678,
+        "s": "206.2",
+        "c": 6,
+        "x": 593.9,
+        "y": 79.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 206.2",
+        "tFr": "",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "313084",
+        "snipEn": "206.2[Repealed, 2017, c. 33, s. 66]",
+        "snipFr": "206.2[Abrogé, 2017, ch. 33, art. 66]",
+        "r": 4.2
+      },
+      {
+        "id": 679,
+        "s": "206.3",
+        "c": 6,
+        "x": 586.5,
+        "y": 202.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 206.3",
+        "tFr": "",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "313087",
+        "snipEn": "206.3[Repealed, 2017, c. 33, s. 66]",
+        "snipFr": "206.3[Abrogé, 2017, ch. 33, art. 66]",
+        "r": 4.2
+      },
+      {
+        "id": 680,
+        "s": "206.4",
+        "c": 6,
+        "x": 495.4,
+        "y": 101.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 206.4",
+        "tFr": "",
+        "part": "PART XI — Tax in Respect of Advanced Life Deferred Annuity",
+        "lidEn": "313090",
+        "snipEn": "206.4[Repealed, 2017, c. 33, s. 66]",
+        "snipFr": "206.4[Abrogé, 2017, ch. 33, art. 66]",
+        "r": 4.2
+      },
+      {
+        "id": 681,
+        "s": "207.022",
+        "c": 6,
+        "x": 634.0,
+        "y": 133.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Survivor as successor holder",
+        "tFr": "Titulaire remplaçant",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "1394145",
+        "snipEn": "207.022If an individual’s survivor becomes the holder of a FHSA as a consequence of the individual’s death and, immediately before the individual’s death, the individual had an excess FHSA amount, the survivor ",
+        "snipFr": "207.022Lorsque le survivant d’un particulier devient le titulaire d’un CELIAPP par suite du décès du particulier et que celui-ci avait un excédent de CELIAPP immédiatement avant son décès, le survivant est répu",
+        "r": 4.2
+      },
+      {
+        "id": 682,
+        "s": "207.03",
+        "c": 6,
+        "x": 510.7,
+        "y": 192.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable on non-resident contributions",
+        "tFr": "Impôt à payer sur les cotisations de non-résidents",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313343",
+        "snipEn": "207.03If, at a particular time, a non-resident individual makes a contribution under a TFSA (other than a contribution that is a qualifying transfer or an exempt contribution), the individual shall pay a tax un",
+        "snipFr": "207.03Le particulier non-résident qui verse une cotisation à un compte d’épargne libre d’impôt à un moment donné (sauf une cotisation qui constitue un transfert admissible ou une cotisation exclue) est tenu de ",
+        "r": 4.2
+      },
+      {
+        "id": 683,
+        "s": "207.062",
+        "c": 6,
+        "x": 549.0,
+        "y": 67.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Special limit on tax payable",
+        "tFr": "Restriction",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313408",
+        "snipEn": "207.062If an individual is liable to pay an amount of tax under section 207.05 and under sections 207.02 or 207.03 in respect of the same contribution for the same calendar year, the tax payable under section 2",
+        "snipFr": "207.062Si un particulier est redevable d’un impôt en vertu de l’article 207.05 et d’un impôt en vertu de l’article 207.02 ou 207.03 relativement à la même cotisation pour la même année civile, l’impôt à payer p",
+        "r": 4.2
+      },
+      {
+        "id": 684,
+        "s": "207.07",
+        "c": 6,
+        "x": 615.9,
+        "y": 189.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART XI.01 — Taxes in Respect of Registered Plans",
+        "lidEn": "313412",
+        "snipEn": "207.07(1)A person who is liable to pay tax under this Part for all or any part of a calendar year shall before July of the following calendar year(a)file with the Minister a return for the year under this subse",
+        "snipFr": "207.07(1)Toute personne qui est redevable d’un impôt en vertu de la présente partie pour tout ou partie d’une année civile doit, avant juillet de l’année civile subséquente :a)produire auprès du ministre pour l",
+        "r": 4.2
+      },
+      {
+        "id": 685,
+        "s": "207.1",
+        "c": 6,
+        "x": 486.5,
+        "y": 138.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 207.1",
+        "tFr": "",
+        "part": "PART XI.1 — Tax in Respect of Deferred Income Plans and Other Tax Exempt Persons",
+        "lidEn": "313432",
+        "snipEn": "207.1(1)[Repealed, 2011, c. 24, s. 68](2)Where, at the end of any month, a trust governed by a deferred profit sharing plan holds property that is neither a qualified investment (within the meaning assigned by ",
+        "snipFr": "207.1(1)[Abrogé, 2011, ch. 24, art. 68](2)La fiducie régie par un régime de participation différée aux bénéfices et qui, à la fin d’un mois donné, détient des biens qui ne sont ni un placement admissible (au se",
+        "r": 4.2
+      },
+      {
+        "id": 686,
+        "s": "207.2",
+        "c": 6,
+        "x": 621.0,
+        "y": 96.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART XI.1 — Tax in Respect of Deferred Income Plans and Other Tax Exempt Persons",
+        "lidEn": "313444",
+        "snipEn": "207.2(1)Within 90 days after the end of each year, a taxpayer to whom this Part applies shall(a)file with the Minister a return for the year under this Part in prescribed form and containing prescribed informat",
+        "snipFr": "207.2(1)Le contribuable assujetti à la présente partie doit, dans les 90 jours qui suivent la fin de chaque année :a)produire auprès du ministre, sans avis ni mise en demeure, une déclaration pour l’année en ve",
+        "r": 4.2
+      },
+      {
+        "id": 687,
+        "s": "207.4",
+        "c": 6,
+        "x": 552.0,
+        "y": 211.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return and payment of tax",
+        "tFr": "Déclaration et paiement de l’impôt",
+        "part": "PART XI.2 — Tax in Respect of Dispositions of Certain Properties",
+        "lidEn": "313473",
+        "snipEn": "207.4(1)Any institution, public authority, charity or municipality that is liable to pay a tax under subsection 207.3 or 207.31 in respect of a year shall, within 90 days after the end of the year,(a)file with ",
+        "snipFr": "207.4(1)L’établissement, l’administration, l’organisme de bienfaisance ou la municipalité qui est redevable de l’impôt prévu aux articles 207.3 ou 207.31 pour une année doit, dans les 90 jours suivant la fin de",
+        "r": 4.2
+      },
+      {
+        "id": 688,
+        "s": "207.62",
+        "c": 6,
+        "x": 512.5,
+        "y": 85.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax payable in respect of advantage",
+        "tFr": "Impôt payable relativement à un avantage",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313603",
+        "snipEn": "207.62(1)A custodian of a retirement compensation arrangement shall pay a tax under this Part for a calendar year if, in the year, an advantage in relation to the arrangement is extended to, or is received or r",
+        "snipFr": "207.62(1)Le dépositaire d’une convention de retraite est tenu de payer un impôt en vertu de la présente partie pour une année civile si, au cours de l’année, un avantage relatif à la convention est accordé à un",
+        "r": 4.2
+      },
+      {
+        "id": 689,
+        "s": "207.63",
+        "c": 6,
+        "x": 636.5,
+        "y": 145.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Joint liability",
+        "tFr": "Responsabilité solidaire",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313613",
+        "snipEn": "207.63If a custodian of a retirement compensation arrangement is liable to pay a tax under section 207.61 or 207.62, a specified beneficiary of the arrangement is jointly and severally, or solidarily, liable fo",
+        "snipFr": "207.63Si le dépositaire d’une convention de retraite est redevable de l’impôt prévu aux articles 207.61 ou 207.62, tout bénéficiaire déterminé de la convention est débiteur solidaire de cet impôt dans la mesure",
+        "r": 4.2
+      },
+      {
+        "id": 690,
+        "s": "207.64",
+        "c": 6,
+        "x": 495.8,
+        "y": 175.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Waiver of tax payable",
+        "tFr": "Renonciation",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313617",
+        "snipEn": "207.64If a person would otherwise be liable to pay a tax under this Part because of any of sections 207.61 to 207.63, the Minister may waive or cancel all or part of the liability if the Minister considers it j",
+        "snipFr": "207.64Le ministre peut renoncer à tout ou partie de l’impôt dont une personne serait redevable par ailleurs en vertu de la présente partie par l’effet des articles 207.61 à 207.63, ou l’annuler en tout ou en pa",
+        "r": 4.2
+      },
+      {
+        "id": 691,
+        "s": "207.65",
+        "c": 6,
+        "x": 583.2,
+        "y": 73.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed distribution",
+        "tFr": "Distribution réputée",
+        "part": "PART XI.3 — Tax in Respect of Retirement Compensation Arrangements",
+        "lidEn": "313623",
+        "snipEn": "207.65For the purposes of the definition refundable tax in subsection 207.5(1), tax paid under section 207.61 or 207.62 by a custodian of a retirement compensation arrangement out of property held in connection",
+        "snipFr": "207.65Pour l’application de la définition de impôt remboursable au paragraphe 207.5(1), l’impôt payé en vertu des articles 207.61 ou 207.62 par le dépositaire d’une convention de retraite sur les biens détenus ",
+        "r": 4.2
+      },
+      {
+        "id": 692,
+        "s": "207.9",
+        "c": 6,
+        "x": 598.0,
+        "y": 197.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XI.5 — Tax in Respect of Employee Life and Health Trust",
+        "lidEn": "1310931",
+        "snipEn": "207.9(1)The following definitions apply in this Part.participating employer of an employee life and health trust means an employer that provides designated employee benefits for its employees through a trust th",
+        "snipFr": "207.9(1)Les définitions qui suivent s’appliquent à la présente partie.employeur participant Employeur qui verse des prestations désignées pour ses employés par l’intermédiaire d’une fiducie qui remplit les cond",
+        "r": 4.2
+      },
+      {
+        "id": 693,
+        "s": "208",
+        "c": 7,
+        "x": 255.6,
+        "y": 462.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 208",
+        "tFr": "",
+        "part": "PART XII — Tax in Respect of Certain Royalties, Taxes, Lease Rentals, Etc., Paid to a Government by a Tax Exempt Person",
+        "lidEn": "313672",
+        "snipEn": "208[Repealed, 2003, c. 28, s. 15(1)]",
+        "snipFr": "208[Abrogé, 2003, ch. 28, art. 15(1)]",
+        "r": 4.2
+      },
+      {
+        "id": 694,
+        "s": "210.1",
+        "c": 7,
+        "x": 242.4,
+        "y": 281.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 210.1",
+        "tFr": "",
+        "part": "PART XII.2 — Tax on Designated Income of Certain Trusts",
+        "lidEn": "313790",
+        "snipEn": "210.1[Repealed, 2013, c. 34, s. 341]",
+        "snipFr": "210.1[Abrogé, 2013, ch. 34, art. 341]",
+        "r": 4.2
+      },
+      {
+        "id": 695,
+        "s": "211.2",
+        "c": 7,
+        "x": 389.9,
+        "y": 410.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration",
+        "part": "PART XII.3 — Tax on Investment Income of Life Insurers",
+        "lidEn": "313958",
+        "snipEn": "211.2Every life insurer shall file with the Minister, not later than the day on or before which it is required by section 150 to file its return of income for a taxation year under Part I, a return of taxable C",
+        "snipFr": "211.2Tout assureur sur la vie doit produire auprès du ministre une déclaration sur son revenu imposable de placements en assurance-vie au Canada pour une année d’imposition, sur le formulaire prescrit — qui doi",
+        "r": 4.2
+      },
+      {
+        "id": 696,
+        "s": "211.3",
+        "c": 7,
+        "x": 195.7,
+        "y": 399.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Instalments",
+        "tFr": "Acomptes provisionnels",
+        "part": "PART XII.3 — Tax on Investment Income of Life Insurers",
+        "lidEn": "313962",
+        "snipEn": "211.3(1)Every life insurer shall, in respect of each of its taxation years, pay to the Receiver General on or before the last day of each month in the year, an amount equal to 1/12 of the lesser of(a)the amount",
+        "snipFr": "211.3(1)Tout assureur sur la vie est tenu de payer au receveur général pour chacune de ses années d’imposition, au plus tard le dernier jour de chaque mois de l’année, le douzième du moins élevé des montants su",
+        "r": 4.2
+      },
+      {
+        "id": 697,
+        "s": "211.4",
+        "c": 7,
+        "x": 344.7,
+        "y": 284.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Payment of remainder of tax",
+        "tFr": "Paiement du solde",
+        "part": "PART XII.3 — Tax on Investment Income of Life Insurers",
+        "lidEn": "313977",
+        "snipEn": "211.4Every life insurer shall pay, on or before its balance-due day for a taxation year, the remainder, if any, of the tax payable under this Part by the insurer for the year.",
+        "snipFr": "211.4Tout assureur sur la vie doit payer, au plus tard à la date d’exigibilité du solde qui lui est applicable pour une année d’imposition, le solde de l’impôt dont il est redevable pour l’année en vertu de la ",
+        "r": 4.2
+      },
+      {
+        "id": 698,
+        "s": "211.5",
+        "c": 7,
+        "x": 313.1,
+        "y": 467.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Provisions applicable to Part",
+        "tFr": "Dispositions applicables",
+        "part": "PART XII.3 — Tax on Investment Income of Life Insurers",
+        "lidEn": "313981",
+        "snipEn": "211.5(1)Section 152, subsection 157(2.1), sections 158 and 159, subsections 161(1), 161(2), 161(2.1), 161(2.2) and 161(11), sections 162 to 167 and Division J of Part I apply to this Part, with such modificatio",
+        "snipFr": "211.5(1)L’article 152, le paragraphe 157(2.1), les articles 158 et 159, les paragraphes 161(1), (2), (2.1), (2.2) et (11), les articles 162 à 167 et la section J de la partie I s’appliquent à la présente partie",
+        "r": 4.2
+      },
+      {
+        "id": 699,
+        "s": "211.7",
+        "c": 7,
+        "x": 208.5,
+        "y": 314.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XII.5 — Recovery of Labour-sponsored Funds Tax Credit",
+        "lidEn": "314053",
+        "snipEn": "211.7(1)The definitions in this section apply for the purposes of this Part.approved share has the meaning assigned by subsection 127.4(1). (action approuvée)labour-sponsored funds tax credit in respect of a sh",
+        "snipFr": "211.7(1)Les définitions qui suivent s’appliquent à la présente partie.acquisition initiale S’entend au sens du paragraphe 127.4(1). (original acquisition)action approuvée S’entend au sens du paragraphe 127.4(1)",
+        "r": 4.2
+      },
+      {
+        "id": 700,
+        "s": "211.81",
+        "c": 7,
+        "x": 398.9,
+        "y": 359.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax for failure to reacquire certain shares",
+        "tFr": "Impôt pour défaut d’acquérir de nouveau certaines actions",
+        "part": "PART XII.5 — Recovery of Labour-sponsored Funds Tax Credit",
+        "lidEn": "314103",
+        "snipEn": "211.81If a particular amount is payable under a prescribed provision of a provincial law for a taxation year of an individual as determined for the purposes of that provincial law (referred to in this section a",
+        "snipFr": "211.81Si une somme donnée est payable en vertu d’une disposition visée par règlement d’une loi provinciale pour une année d’imposition d’un particulier, déterminée pour l’application de cette loi (appelée « ann",
+        "r": 4.2
+      },
+      {
+        "id": 701,
+        "s": "211.82",
+        "c": 7,
+        "x": 218.5,
+        "y": 445.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Return",
+        "tFr": "Déclaration",
+        "part": "PART XII.5 — Recovery of Labour-sponsored Funds Tax Credit",
+        "lidEn": "314107",
+        "snipEn": "211.82(1)Every person that is liable to pay tax under this Part for a taxation year shall, not later than the day on or before which the person is required by section 150 to file a return of income for the year",
+        "snipFr": "211.82(1)Toute personne qui est redevable d’un impôt en application de la présente partie pour une année d’imposition doit, au plus tard à la date où elle est tenue par l’article 150 de produire une déclaration",
+        "r": 4.2
+      },
+      {
+        "id": 702,
+        "s": "211.93",
+        "c": 7,
+        "x": 286.1,
+        "y": 272.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reporting requirements",
+        "tFr": "Exigences en matière de déclaration",
+        "part": "PART XII.7 — Carbon Capture, Utilization and Storage",
+        "lidEn": "1482952",
+        "snipEn": "211.93(1)A taxpayer shall(a)if the taxpayer is a knowledge sharing taxpayer, submit in respect of each reporting period a knowledge sharing report to the Minister of Natural Resources on or before the reporting",
+        "snipFr": "211.93(1)Un contribuable doit, à la fois :a)s’il est un contribuable échangeant des connaissances, soumettre relativement à chaque période de déclaration, au plus tard à la date d’échéance du rapport applicable",
+        "r": 4.2
+      },
+      {
+        "id": 703,
+        "s": "211.94",
+        "c": 7,
+        "x": 365.0,
+        "y": 441.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Administration",
+        "tFr": "Administration",
+        "part": "PART XII.7 — Carbon Capture, Utilization and Storage",
+        "lidEn": "1482983",
+        "snipEn": "211.94Subsection 150(2) and (3), sections 152, 158, 159 and 161 to 167 and Division J of Part I apply to this Part, with such modification as the circumstances require, except that, in the application of subsec",
+        "snipFr": "211.94Les paragraphes 150(2) et (3), les articles 152, 158, 159 et 161 à 167 et la section J de la partie I s’appliquent à la présente partie, avec les adaptations nécessaires, sauf que, pour l’application du p",
+        "r": 4.2
+      },
+      {
+        "id": 704,
+        "s": "211.95",
+        "c": 7,
+        "x": 178.8,
+        "y": 368.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Records and books",
+        "tFr": "Livres de comptes et registres",
+        "part": "PART XII.7 — Carbon Capture, Utilization and Storage",
+        "lidEn": "1482987",
+        "snipEn": "211.95Every person required by section 230 to keep records and books of account on behalf of a taxpayer shall retain all records and books of account referred to in that section as are necessary to verify infor",
+        "snipFr": "211.95Quiconque est obligé, par l’article 230, de tenir des registres et livres de comptes pour le compte d’un contribuable doit conserver tous les registres et livres comptables visés à cet article nécessaires",
+        "r": 4.2
+      },
+      {
+        "id": 705,
+        "s": "212.2",
+        "c": 7,
+        "x": 370.4,
+        "y": 307.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application",
+        "tFr": "Conditions d’application",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "314711",
+        "snipEn": "212.2(1)This section applies where(a)a taxpayer disposes at a particular time of a share of the capital stock of a corporation resident in Canada (or any property more than 10% of the fair market value of which",
+        "snipFr": "212.2(1)Le présent article s’applique dans le cas où les conditions suivantes sont réunies :a)un contribuable dispose d’une action du capital-actions d’une société résidant au Canada (ou d’un bien dont plus de ",
+        "r": 4.2
+      },
+      {
+        "id": 706,
+        "s": "213",
+        "c": 7,
+        "x": 279.7,
+        "y": 469.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Tax non-payable by non-resident person",
+        "tFr": "Impôt non exigible d’un non-résident",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315015",
+        "snipEn": "213(1)Tax is not payable by a non-resident person under subsection 212(2) on a dividend in respect of a share of the capital stock of a foreign business corporation if not less than 90% of the total of the rece",
+        "snipFr": "213(1)L’impôt n’est pas payable par une personne non-résidente, en vertu du paragraphe 212(2), sur un dividende afférent à une action du capital-actions d’une société exploitant une entreprise à l’étranger, si ",
+        "r": 4.2
+      },
+      {
+        "id": 707,
+        "s": "217",
+        "c": 7,
+        "x": 223.9,
+        "y": 289.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Alternative re Canadian benefits",
+        "tFr": "Prestations canadiennes",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315198",
+        "snipEn": "217(1)In this section, a non-resident person’s “Canadian benefits” for a taxation year is the total of all amounts each of which is an amount paid or credited in the year and in respect of which tax under this ",
+        "snipFr": "217(1)Au présent article, les prestations canadiennes d’une personne non-résidente pour une année d’imposition correspondent au total des montants représentant chacun un montant payé ou crédité au cours de l’an",
+        "r": 4.2
+      },
+      {
+        "id": 708,
+        "s": "218",
+        "c": 7,
+        "x": 397.1,
+        "y": 387.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Loan to wholly-owned subsidiary",
+        "tFr": "Prêt à une filiale à cent pour cent",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315238",
+        "snipEn": "218(1)For the purposes of this Act, where(a)a non-resident corporation (in this section referred to as the “parent corporation”) is indebted to(i)a person resident in Canada, or(ii)a non-resident insurance corp",
+        "snipFr": "218(1)Pour l’application de la présente loi, si les conditions suivantes sont réunies :a)une société non-résidente (appelée la « société mère » au présent article) a contracté une dette envers :(i)soit une pers",
+        "r": 4.2
+      },
+      {
+        "id": 709,
+        "s": "218.1",
+        "c": 7,
+        "x": 197.0,
+        "y": 424.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of s. 138.1",
+        "tFr": "Application de l’art. 138.1",
+        "part": "PART XIII — Tax on Income from Canada of Non-resident Persons",
+        "lidEn": "315255",
+        "snipEn": "218.1In respect of life insurance policies for which all or any part of an insurer’s reserves vary in amount depending on the fair market value of a specified group of properties, the rules contained in section",
+        "snipFr": "218.1Dans le cadre de la présente partie, les règles figurant à l’article 138.1 s’appliquent aux polices d’assurance-vie à l’égard desquelles la totalité ou une partie des provisions d’un assureur varie en fonc",
+        "r": 4.2
+      },
+      {
+        "id": 710,
+        "s": "218.2",
+        "c": 7,
+        "x": 322.6,
+        "y": 274.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Branch interest tax",
+        "tFr": "Impôt sur les intérêts de succursale",
+        "part": "PART XIII.1 — Additional Tax on Authorized Foreign Banks",
+        "lidEn": "315260",
+        "snipEn": "218.2(1)Every authorized foreign bank shall pay a tax under this Part for each taxation year equal to 25% of its taxable interest expense for the year.(2)The taxable interest expense of an authorized foreign ba",
+        "snipFr": "218.2(1)Toute banque étrangère autorisée est tenue de payer, en vertu de la présente partie pour chaque année d’imposition, un impôt égal à 25 % de ses frais d’intérêts imposables pour l’année.(2)Les frais d’in",
+        "r": 4.2
+      },
+      {
+        "id": 711,
+        "s": "219.3",
+        "c": 7,
+        "x": 342.4,
+        "y": 455.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Effect of tax treaty",
+        "tFr": "Effet",
+        "part": "PART XIV — Additional Tax on Non-resident Corporations",
+        "lidEn": "315479",
+        "snipEn": "219.3For the purpose of section 219.1, where an agreement or convention between the Government of Canada and the government of another country that has the force of law in Canada provides that the rate of tax i",
+        "snipFr": "219.3Pour l’application de l’article 219.1, lorsqu’un accord ou une convention conclu entre le gouvernement du Canada et le gouvernement d’un autre pays et ayant force de loi au Canada limite à un taux détermin",
+        "r": 4.2
+      },
+      {
+        "id": 712,
+        "s": "221.01",
+        "c": 7,
+        "x": 185.2,
+        "y": 334.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Providing information returns in electronic format",
+        "tFr": "Déclaration de renseignements — version électronique",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315666",
+        "snipEn": "221.01A person may provide an information return electronically under subsection 209(5) of the Income Tax Regulations if the criteria specified by the Minister are met.",
+        "snipFr": "221.01Une personne peut fournir une déclaration de renseignements selon le paragraphe 209(5) du Règlement de l’impôt sur le revenu si les critères déterminés par le ministre sont remplis.",
+        "r": 4.2
+      },
+      {
+        "id": 713,
+        "s": "221.1",
+        "c": 7,
+        "x": 394.0,
+        "y": 336.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of interest",
+        "tFr": "Intérêt",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315670",
+        "snipEn": "221.1For greater certainty, where an amendment to this Act or an amendment or enactment that relates to this Act applies to or in respect of any transaction, event or time, or any taxation year, fiscal period o",
+        "snipFr": "221.1Sauf intention contraire évidente, il est entendu qu’une modification apportée à la présente loi ou une modification ou un texte afférent à cette loi qui s’applique à quelque opération, événement ou moment",
+        "r": 4.2
+      },
+      {
+        "id": 714,
+        "s": "221.2",
+        "c": 7,
+        "x": 237.1,
+        "y": 460.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Re-appropriation of amounts",
+        "tFr": "Réaffectation de montants",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315674",
+        "snipEn": "221.2(1)Where a particular amount was appropriated to an amount (in this section referred to as the “debt”) that is or may become payable by a person under any enactment referred to in paragraphs 223(1)(a) to 2",
+        "snipFr": "221.2(1)Lorsqu’un montant est affecté à une somme (appelée « dette » au présent article) qui est ou peut devenir payable par une personne en application d’une loi visée aux alinéas 223(1)a) à d), le ministre pe",
+        "r": 4.2
+      },
+      {
+        "id": 715,
+        "s": "222.1",
+        "c": 7,
+        "x": 253.5,
+        "y": 275.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Court costs",
+        "tFr": "Frais de justice",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315727",
+        "snipEn": "222.1Where an amount is payable by a person to Her Majesty because of an order, judgment or award of a court in respect of the costs of litigation relating to a matter to which this Act applies, subsections 220",
+        "snipFr": "222.1Dans le cas où un montant est payable par une personne à Sa Majesté en exécution d’une ordonnance, d’un jugement ou d’une décision d’un tribunal concernant l’attribution des frais de justice relatifs à une",
+        "r": 4.2
+      },
+      {
+        "id": 716,
+        "s": "223.1",
+        "c": 7,
+        "x": 383.6,
+        "y": 421.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of ss. 223(1) to (8) and (12)",
+        "tFr": "Application des par. 223(1) à (8) et (12)",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315785",
+        "snipEn": "223.1(1)Subsections 223(1) to 223(8) and 223(12) are applicable with respect to certificates made under section 223 or section 223 of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952, aft",
+        "snipFr": "223.1(1)Les paragraphes 223(1) à (8) et (12) s’appliquent aux certificats faits en application de l’article 223 ou de l’article 223 de la Loi de l’impôt sur le revenu, chapitre 148 des Statuts revisés du Canada",
+        "r": 4.2
+      },
+      {
+        "id": 717,
+        "s": "224.1",
+        "c": 7,
+        "x": 180.1,
+        "y": 382.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Recovery by deduction or set-off",
+        "tFr": "Recouvrement par voie de déduction ou de compensation",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315830",
+        "snipEn": "224.1Where a person is indebted to Her Majesty under this Act or under an Act of a province with which the Minister of Finance has entered into an agreement for the collection of the taxes payable to the provin",
+        "snipFr": "224.1Lorsqu’une personne est endettée envers Sa Majesté, en vertu de la présente loi ou en vertu d’une loi d’une province avec laquelle le ministre des Finances a conclu un accord en vue de recouvrer les impôts",
+        "r": 4.2
+      },
+      {
+        "id": 718,
+        "s": "224.2",
+        "c": 7,
+        "x": 361.5,
+        "y": 289.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Acquisition of debtor’s property",
+        "tFr": "Acquisition de biens du débiteur",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "315834",
+        "snipEn": "224.2For the purpose of collecting debts owed by a person to Her Majesty under this Act or under an Act of a province with which the Minister of Finance has entered into an agreement for the collection of taxes",
+        "snipFr": "224.2Pour recouvrer les dettes qu’une personne doit à Sa Majesté en vertu de la présente loi ou d’une loi d’une province avec laquelle le ministre des Finances a conclu un accord pour le recouvrement des impôts",
+        "r": 4.2
+      },
+      {
+        "id": 719,
+        "s": "228",
+        "c": 7,
+        "x": 300.8,
+        "y": 469.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Applying payments under collection agreements",
+        "tFr": "Imputation des paiements selon des accords de perception",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316104",
+        "snipEn": "228Where a payment is made to the Minister on account of tax under this Act, an Act of a province that imposes a tax similar to the tax imposed under this Act, or any two or more such Acts, such part of that pa",
+        "snipFr": "228Lorsqu’un paiement est fait au ministre à valoir sur l’impôt prévu par la présente loi, par une loi provinciale qui prévoit un impôt semblable à celui que prévoit la présente loi ou par plusieurs telles lois",
+        "r": 4.2
+      },
+      {
+        "id": 720,
+        "s": "229.1",
+        "c": 7,
+        "x": 207.3,
+        "y": 302.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Repeal of s. 229",
+        "tFr": "Abrogation de l’art. 229",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316108",
+        "snipEn": "229.1(1)Section 229 is repealed.(2)Subsection 229.1(1) shall come into force on a day to be fixed by proclamation.",
+        "snipFr": "229.1(1)L’article 229 est abrogé.(2)Le paragraphe (1) entre en vigueur à la date fixée par proclamation.",
+        "r": 4.2
+      },
+      {
+        "id": 721,
+        "s": "230.1",
+        "c": 8,
+        "x": 11.8,
+        "y": 340.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Records re monetary contributions -",
+        "tFr": "Registres des contributions monétaires :",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316146",
+        "snipEn": "230.1(1)Every agent authorized under the Canada Elections Act to accept monetary contributions referred to in that Act shall keep records, sufficient to enable each monetary contribution within the meaning assi",
+        "snipFr": "230.1(1)Tout agent autorisé par la Loi électorale du Canada à accepter des contributions monétaires visées par cette loi tient des registres propres à permettre le contrôle de chaque contribution monétaire, au ",
+        "r": 4.2
+      },
+      {
+        "id": 722,
+        "s": "231.31",
+        "c": 8,
+        "x": -13.9,
+        "y": 435.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Warrant under",
+        "tFr": "Mandat en vertu du",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "1483160",
+        "snipEn": "231.31(1)For the purposes of this Act and subject to subsection (2), a warrant may be issued under subsection 487.01(1) of the Criminal Code to an authorized person even though that person is not a peace office",
+        "snipFr": "231.31(1)Pour les fins de la présente loi et sous réserve du paragraphe (2), un mandat peut être décerné en vertu du paragraphe 487.01(1) du Code criminel à une personne autorisée même si cette personne n’est p",
+        "r": 4.2
+      },
+      {
+        "id": 723,
+        "s": "231.4",
+        "c": 8,
+        "x": -64.0,
+        "y": 346.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Inquiry",
+        "tFr": "Enquête",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316229",
+        "snipEn": "231.4(1)The Minister may, for any purpose related to the administration or enforcement of this Act, authorize any person, whether or not the person is an officer of the Canada Revenue Agency, to make such inqui",
+        "snipFr": "231.4(1)Le ministre peut, pour l’application et l’exécution de la présente loi, autoriser une personne, qu’il s’agisse ou non d’un fonctionnaire de l’Agence du revenu du Canada, à faire toute enquête que celle-",
+        "r": 4.2
+      },
+      {
+        "id": 724,
+        "s": "231.5",
+        "c": 8,
+        "x": 33.8,
+        "y": 380.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Copies",
+        "tFr": "Copies",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316244",
+        "snipEn": "231.5(1)Where any document is seized, inspected, audited, examined or provided under any of sections 231.1 to 231.4, the person by whom it is seized, inspected, audited or examined or to whom it is provided or ",
+        "snipFr": "231.5(1)Lorsque, en vertu de l’un des articles 231.1 à 231.4, des documents font l’objet d’une opération de saisie, d’inspection, de vérification ou d’examen ou sont produits, la personne qui effectue cette opé",
+        "r": 4.2
+      },
+      {
+        "id": 725,
+        "s": "231.6",
+        "c": 8,
+        "x": -52.3,
+        "y": 414.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Sens de",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316251",
+        "snipEn": "231.6(1)For the purposes of this section, foreign-based information or document means any information or document that is available or located outside Canada and that may be relevant to the administration or en",
+        "snipFr": "231.6(1)Pour l’application du présent article, un renseignement ou document étranger s’entend d’un renseignement accessible, ou d’un document situé, à l’étranger, qui peut être pris en compte pour l’application",
+        "r": 4.2
+      },
+      {
+        "id": 726,
+        "s": "231.8",
+        "c": 8,
+        "x": -20.2,
+        "y": 327.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Time period not to count",
+        "tFr": "Suspension du délai",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316293",
+        "snipEn": "231.8The following periods of time shall not be counted in the computation of the period of time within which an assessment may be made for a taxation year of a taxpayer under subsection 152(4):(a)where the tax",
+        "snipFr": "231.8Les délais ci-après ne comptent pas dans le calcul du délai dans lequel une cotisation peut être établie pour une année d’imposition d’un contribuable en vertu du paragraphe 152(4) :a)si l’avis visé au par",
+        "r": 4.2
+      },
+      {
+        "id": 727,
+        "s": "233.7",
+        "c": 8,
+        "x": 18.6,
+        "y": 416.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Exception for first-year residents",
+        "tFr": "Exception — Première année de résidence",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316546",
+        "snipEn": "233.7Notwithstanding sections 233.2, 233.3, 233.4 and 233.6, a person who, but for this section, would be required under any of those sections to file an information return for a taxation year, is not required ",
+        "snipFr": "233.7Malgré les articles 233.2, 233.3, 233.4 et 233.6, la personne qui, si ce n’était le présent article, serait tenue par l’un de ces articles de présenter ou de produire une déclaration de renseignements pour",
+        "r": 4.2
+      },
+      {
+        "id": 728,
+        "s": "236",
+        "c": 8,
+        "x": -74.2,
+        "y": 381.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Execution of documents by corporations",
+        "tFr": "Validation des documents par les sociétés",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316630",
+        "snipEn": "236A return, certificate or other document made by a corporation pursuant to this Act or a regulation shall be signed on its behalf by the President, Secretary or Treasurer of the corporation or by any other of",
+        "snipFr": "236Une déclaration, un certificat ou tout autre document fait par une société en conformité avec la présente loi ou avec son règlement doit être signé en son nom par le président, le secrétaire ou le trésorier ",
+        "r": 4.2
+      },
+      {
+        "id": 729,
+        "s": "237",
+        "c": 8,
+        "x": 23.7,
+        "y": 346.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Social Insurance Number",
+        "tFr": "Numéro d’assurance sociale",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316634",
+        "snipEn": "237(1)Every individual (other than a trust) who was resident or employed in Canada at any time in a taxation year and who files a return of income under Part I for the year, or in respect of whom an information",
+        "snipFr": "237(1)Tout particulier, à l’exclusion d’une fiducie, qui réside ou est employé au Canada à un moment donné d’une année d’imposition et qui produit une déclaration de revenu en vertu de la partie I pour l’année ",
+        "r": 4.2
+      },
+      {
+        "id": 730,
+        "s": "237.2",
+        "c": 8,
+        "x": -37.4,
+        "y": 431.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Application of s. 237.1",
+        "tFr": "Application de l’art. 237.1",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316748",
+        "snipEn": "237.2Section 237.1 is applicable with respect to interests acquired after August 31, 1989.",
+        "snipFr": "237.2L’article 237.1 s’applique aux parts acquises après le 31 août 1989.",
+        "r": 4.2
+      },
+      {
+        "id": 731,
+        "s": "239.1",
+        "c": 8,
+        "x": -48.9,
+        "y": 331.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definitions",
+        "tFr": "Définitions",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316919",
+        "snipEn": "239.1(1)The definitions in subsection 163.3(1) apply in this section.(2)Every person that, without lawful excuse, the proof of which lies on the person,(a)uses an electronic suppression of sales device or a sim",
+        "snipFr": "239.1(1)Les définitions figurant au paragraphe 163.3(1) s’appliquent au présent article.(2)Commet une infraction et encourt, sur déclaration de culpabilité par procédure sommaire et outre toute pénalité prévue ",
+        "r": 4.2
+      },
+      {
+        "id": 732,
+        "s": "240",
+        "c": 8,
+        "x": 36.6,
+        "y": 392.2,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Definition of",
+        "tFr": "Définitions de",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "316938",
+        "snipEn": "240(1)In this section, taxable obligation means any bond, debenture or similar obligation the interest on which would, if paid by the issuer to a non-resident person, be subject to the payment of tax under Part",
+        "snipFr": "240(1)Au présent article, obligation imposable s’entend d’un bon ou d’un autre titre semblable dont l’intérêt serait, s’il était payé par l’émetteur à un non-résident, assujetti au paiement de l’impôt en vertu ",
+        "r": 4.2
+      },
+      {
+        "id": 733,
+        "s": "242",
+        "c": 8,
+        "x": -71.9,
+        "y": 404.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Officers, etc., of corporations",
+        "tFr": "Responsabilité pénale des dirigeants, etc. de sociétés",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "317169",
+        "snipEn": "242Where a corporation commits an offence under this Act, any officer, director or agent of the corporation who directed, authorized, assented to, acquiesced in or participated in the commission of the offence ",
+        "snipFr": "242En cas de perpétration par une société d’une infraction à la présente loi, ceux de ses dirigeants, administrateurs ou mandataires qui l’ont ordonnée ou autorisée, ou qui y ont consenti ou participé, sont con",
+        "r": 4.2
+      },
+      {
+        "id": 734,
+        "s": "243",
+        "c": 8,
+        "x": 1.9,
+        "y": 333.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Power to decrease punishment",
+        "tFr": "Pouvoir de diminuer les peines",
+        "part": "PART XV — Administration and Enforcement",
+        "lidEn": "317173",
+        "snipEn": "243Notwithstanding the Criminal Code or any other statute or law in force on June 30, 1948, the court has, in any prosecution or proceeding under this Act, no power to impose less than the minimum fine or impri",
+        "snipFr": "243Malgré le Code criminel ou toute autre loi ou règle de droit en vigueur le 30 juin 1948, le tribunal n’a, dans toute poursuite ou procédure engagée sous le régime de la présente loi, aucun pouvoir d’imposer ",
+        "r": 4.2
+      },
+      {
+        "id": 735,
+        "s": "244.3",
+        "c": 8,
+        "x": 6.9,
+        "y": 428.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Casino",
+        "tFr": "Casino",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317282",
+        "snipEn": "244.3An electronic funds transfer in respect of which subsection 244.2(1) applies that occurs in the course of a business, temporarily conducted for charitable purposes in the establishment of a casino by a reg",
+        "snipFr": "244.3Tout télévirement relativement auquel le paragraphe 244.2(1) s’applique qui se produit pendant une activité qu’un organisme de bienfaisance enregistré exerce à des fins de bienfaisance temporairement, dans",
+        "r": 4.2
+      },
+      {
+        "id": 736,
+        "s": "244.4",
+        "c": 8,
+        "x": -71.3,
+        "y": 356.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Single transaction",
+        "tFr": "Opérations effectuées le même jour",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317286",
+        "snipEn": "244.4(1)For the purposes of this Part, two or more electronic funds transfers of less than $10,000 each that are made within 24 consecutive hours and that total $10,000 or more are considered to be made in the ",
+        "snipFr": "244.4(1)Pour l’application de la présente partie, sont considérés comme une seule opération de 10 000 $ ou plus, deux ou plusieurs télévirements de moins de 10 000 $ chacun effectués au cours d’une période de v",
+        "r": 4.2
+      },
+      {
+        "id": 737,
+        "s": "244.5",
+        "c": 8,
+        "x": 33.9,
+        "y": 368.9,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Foreign currency",
+        "tFr": "Devises",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317300",
+        "snipEn": "244.5If an electronic funds transfer is carried out by a reporting entity in a foreign currency, the amount of the transfer is to be converted into Canadian dollars using(a)the official conversion rate of the B",
+        "snipFr": "244.5Si une entité déclarante effectue un télévirement en devises, le montant du télévirement est converti en dollars canadiens selon :a)le taux de conversion officiel de la Banque du Canada publié dans son Bul",
+        "r": 4.2
+      },
+      {
+        "id": 738,
+        "s": "244.6",
+        "c": 8,
+        "x": -48.6,
+        "y": 426.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Filing of return",
+        "tFr": "Déclaration",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317306",
+        "snipEn": "244.6An information return in respect of an electronic funds transfer that is required to be filed by a reporting entity under this Part shall be filed(a)not later than five working days after the day of the tr",
+        "snipFr": "244.6Toute déclaration de renseignements relative à un télévirement qu’une entité déclarante est tenue de produire aux termes de la présente partie doit :a)d’une part, être produite dans les cinq jours ouvrable",
+        "r": 4.2
+      },
+      {
+        "id": 739,
+        "s": "244.7",
+        "c": 8,
+        "x": -32.5,
+        "y": 328.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Record keeping",
+        "tFr": "Tenue de registres",
+        "part": "PART XV.1 — Reporting of Electronic Funds Transfer",
+        "lidEn": "317312",
+        "snipEn": "244.7(1)Every reporting entity that is required to file an information return under this Part shall keep such records as will enable the Minister to determine whether the entity has complied with its duties and",
+        "snipFr": "244.7(1)Toute entité déclarante qui est tenue de produire une déclaration de renseignements aux termes de la présente partie doit tenir des registres qui permettent au ministre de déterminer si elle s’est confo",
+        "r": 4.2
+      },
+      {
+        "id": 740,
+        "s": "250.1",
+        "c": 9,
+        "x": 105.0,
+        "y": 68.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Non-resident person’s taxation year and income",
+        "tFr": "Année d’imposition et revenu d’une personne non-résidente",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319016",
+        "snipEn": "250.1For greater certainty, unless the context requires otherwise(a)a taxation year of a non-resident person shall be determined, except as otherwise permitted by the Minister, in the same manner as the taxatio",
+        "snipFr": "250.1Il est entendu, sauf indication contraire du contexte :a)que l’année d’imposition d’une personne non-résidente est déterminée, sauf permission contraire du ministre, de la même manière que l’année d’imposi",
+        "r": 4.2
+      },
+      {
+        "id": 741,
+        "s": "252.1",
+        "c": 9,
+        "x": 209.2,
+        "y": 99.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Union employer",
+        "tFr": "Syndicats",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319261",
+        "snipEn": "252.1All the structural units of a trade union, including each local, branch, national and international unit, shall be deemed to be a single employer and a single entity for the purposes of the provisions of t",
+        "snipFr": "252.1Les éléments constitutifs d’un syndicat, notamment ses sections locales, divisions et unités nationales et internationales, sont réputés constituer un seul employeur et une seule entité pour l’application ",
+        "r": 4.2
+      },
+      {
+        "id": 742,
+        "s": "253",
+        "c": 9,
+        "x": 112.0,
+        "y": 141.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Extended meaning of",
+        "tFr": "Extension du sens de",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319269",
+        "snipEn": "253For the purposes of this Act, where in a taxation year a person who is a non-resident person or a trust to which Part XII.2 applies(a)produces, grows, mines, creates, manufactures, fabricates, improves, pack",
+        "snipFr": "253Pour l’application de la présente loi, la personne — personne non-résidente ou fiducie à laquelle la partie XII.2 s’applique — qui exerce les activités ou effectue les dispositions suivantes au cours d’une a",
+        "r": 4.2
+      },
+      {
+        "id": 743,
+        "s": "253.1",
+        "c": 9,
+        "x": 154.4,
+        "y": 45.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Investments in limited partnerships",
+        "tFr": "Placements dans des sociétés de personnes en commandite",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319280",
+        "snipEn": "253.1(1)For the purposes of subparagraph 108(2)(b)(ii), paragraphs 130.1(6)(b), 131(8)(b), 132(6)(b) and 146.1(2.1)(c), subsection 146.2(6), paragraph 146.4(5)(b), subsections 146.6(3) and 147.5(8), paragraph 1",
+        "snipFr": "253.1(1)Pour l’application du sous-alinéa 108(2)b)(ii), des alinéas 130.1(6)b), 131(8)b), 132(6)b) et 146.1(2.1)c), du paragraphe 146.2(6), de l’alinéa 146.4(5)b), des paragraphes 146.6(3) et 147.5(8), de l’ali",
+        "r": 4.2
+      },
+      {
+        "id": 744,
+        "s": "255",
+        "c": 9,
+        "x": 185.6,
+        "y": 138.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "ITA s. 255",
+        "tFr": "",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319296",
+        "snipEn": "255For the purposes of this Act, Canada is hereby declared to include and to have always included(a)the sea bed and subsoil of the submarine areas adjacent to the coasts of Canada in respect of which the Govern",
+        "snipFr": "255Pour l’application de la présente loi, il est entendu que le terme Canada vise et a toujours visé :a)le fond et le sous-sol de la mer dans les régions sous-marines contiguës au littoral du Canada relativemen",
+        "r": 4.2
+      },
+      {
+        "id": 745,
+        "s": "259",
+        "c": 9,
+        "x": 94.8,
+        "y": 98.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Proportional holdings in trust property",
+        "tFr": "Partie déterminée d’un bien de fiducie",
+        "part": "PART XVII — Interpretation",
+        "lidEn": "319547",
+        "snipEn": "259(1)For the purposes of designated provisions, if at any time a specified taxpayer acquires, holds or disposes of a particular unit in a qualified trust and the qualified trust elects for any period that incl",
+        "snipFr": "259(1)Pour l’application des dispositions désignées, si, à un moment donné, un contribuable déterminé acquiert ou détient une unité donnée dans une fiducie admissible, ou dispose d’une telle unité, et que la fi",
+        "r": 4.2
+      },
+      {
+        "id": 746,
+        "s": "265",
+        "c": 9,
+        "x": 198.0,
+        "y": 65.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 1,
+        "defectNote": "Official EN XML typo (paren_or_label): ",
+        "tEn": "Identification obligation — financial accounts",
+        "tFr": "Obligation d’identification — comptes financiers",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "320027",
+        "snipEn": "265(1)Every reporting Canadian financial institution shall establish, maintain and document the due diligence procedures set out in subsections (2) and (3).(2)Every reporting Canadian financial institution shal",
+        "snipFr": "265(1)Toute institution financière canadienne déclarante est tenue d’établir, de tenir à jour et de documenter les procédures de diligence raisonnable visées aux paragraphes (2) et (3).(2)Toute institution fina",
+        "r": 4.2
+      },
+      {
+        "id": 747,
+        "s": "266",
+        "c": 9,
+        "x": 131.5,
+        "y": 152.3,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reporting — U.S. reportable accounts",
+        "tFr": "Déclaration — comptes déclarables américains",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "320074",
+        "snipEn": "266(1)Every reporting Canadian financial institution shall file with the Minister, before May 2 of each calendar year, an information return in prescribed form relating to each U.S. reportable account maintaine",
+        "snipFr": "266(1)Toute institution financière canadienne déclarante est tenue de présenter au ministre, avant le 2 mai de chaque année civile, une déclaration de renseignements sur le formulaire prescrit concernant chaque",
+        "r": 4.2
+      },
+      {
+        "id": 748,
+        "s": "267",
+        "c": 9,
+        "x": 120.8,
+        "y": 48.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Record keeping",
+        "tFr": "Tenue de registres",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "320083",
+        "snipEn": "267(1)Every reporting Canadian financial institution shall keep, at the institution’s place of business or at such other place as may be designated by the Minister, records that the institution obtains or creat",
+        "snipFr": "267(1)L’institution financière canadienne déclarante doit tenir, à son lieu d’affaires ou à tout autre lieu désigné par le ministre, les registres qu’elle obtient ou crée pour se conformer à la présente partie,",
+        "r": 4.2
+      },
+      {
+        "id": 749,
+        "s": "268",
+        "c": 9,
+        "x": 208.5,
+        "y": 119.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Anti-avoidance",
+        "tFr": "Anti-évitement",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "320094",
+        "snipEn": "268If a person enters into an arrangement or engages in a practice, the primary purpose of which can reasonably be considered to be to avoid an obligation under this Part, the person is subject to the obligatio",
+        "snipFr": "268La personne qui conclut une entente ou qui se livre à une pratique dont il est raisonnable de considérer que l’objet principal consiste à éviter une obligation prévue par la présente partie est assujettie à ",
+        "r": 4.2
+      },
+      {
+        "id": 750,
+        "s": "269",
+        "c": 9,
+        "x": 97.6,
+        "y": 123.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Deemed-compliant FFI",
+        "tFr": "IFE réputée conforme",
+        "part": "PART XVIII — Enhanced International Information Reporting",
+        "lidEn": "320098",
+        "snipEn": "269If a Canadian financial institution makes a reasonable determination that it is to be treated as a deemed-compliant FFI under Annex II to the agreement, this Part applies to the institution, with such modifi",
+        "snipFr": "269Si une institution financière canadienne démontre de façon adéquate qu’elle doit être traitée comme une IFE réputée conforme en vertu de l’annexe II de l’accord, la présente partie s’applique à elle, avec le",
+        "r": 4.2
+      },
+      {
+        "id": 751,
+        "s": "274",
+        "c": 9,
+        "x": 166.1,
+        "y": 49.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence – new individual accounts",
+        "tFr": "Diligence raisonnable — nouveaux comptes de particuliers",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320526",
+        "snipEn": "274(1)Upon opening a new individual account, the reporting financial institution must obtain a self-certification (which may be a part of the account opening documentation) that allows the reporting financial i",
+        "snipFr": "274(1)Une institution financière déclarante obtient à l’ouverture d’un nouveau compte de particulier une autocertification (qui peut faire partie des documents relatifs à l’ouverture du compte) lui permettant, ",
+        "r": 4.2
+      },
+      {
+        "id": 752,
+        "s": "276",
+        "c": 9,
+        "x": 178.5,
+        "y": 148.1,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence for new entity accounts",
+        "tFr": "Diligence raisonnable — nouveaux comptes d’entités",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320573",
+        "snipEn": "276For new entity accounts, a reporting financial institution must apply the following review procedures to determine whether the account is held by one or more reportable persons or by passive NFEs with one or",
+        "snipFr": "276Une institution financière déclarante applique les procédures d’examen ci-après à un nouveau compte d’entité pour déterminer si le compte est détenu par une ou plusieurs personnes devant faire l’objet d’une ",
+        "r": 4.2
+      },
+      {
+        "id": 753,
+        "s": "278",
+        "c": 9,
+        "x": 95.5,
+        "y": 75.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Reporting",
+        "tFr": "Déclaration",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320622",
+        "snipEn": "278(1)Every reporting financial institution shall file with the Minister, before May 2 of each calendar year, an information return in prescribed form relating to each reportable account maintained by the insti",
+        "snipFr": "278(1)Toute institution financière déclarante présente au ministre, avant le 2 mai de chaque année civile, une déclaration de renseignements sur le formulaire prescrit concernant chaque compte déclarable tenu p",
+        "r": 4.2
+      },
+      {
+        "id": 754,
+        "s": "279",
+        "c": 9,
+        "x": 206.4,
+        "y": 87.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Record keeping",
+        "tFr": "Tenue de registres",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320629",
+        "snipEn": "279(1)Every reporting financial institution shall keep, at the institution’s place of business or at such other place as may be designated by the Minister, records that the institution obtains or creates for th",
+        "snipFr": "279(1)L’institution financière déclarante tient, à son lieu d’affaires ou à tout autre lieu désigné par le ministre, les registres qu’elle obtient ou crée pour se conformer à la présente partie, notamment les a",
+        "r": 4.2
+      },
+      {
+        "id": 755,
+        "s": "280",
+        "c": 9,
+        "x": 122.7,
+        "y": 143.8,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Anti-avoidance",
+        "tFr": "Anti-évitement",
+        "part": "PART XIX — Common Reporting Standard",
+        "lidEn": "320640",
+        "snipEn": "280If a person enters into an arrangement or engages in a practice, the primary purpose of which can reasonably be considered to be to avoid an obligation under this Part, the person is subject to the obligatio",
+        "snipFr": "280La personne qui conclut une entente ou qui se livre à une pratique dont il est raisonnable de considérer que l’objet principal consiste à éviter une obligation prévue par la présente partie est assujettie à ",
+        "r": 4.2
+      },
+      {
+        "id": 756,
+        "s": "285",
+        "c": 9,
+        "x": 135.5,
+        "y": 43.7,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Verification of seller information",
+        "tFr": "Vérification des données sur les vendeurs",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437211",
+        "snipEn": "285(1)The reporting platform operator must determine whether the information collected under subsection 283(2) and sections 284 and 287 is reliable, using all records available to the reporting platform operato",
+        "snipFr": "285(1)L’opérateur de plateforme soumis à déclaration est tenu de déterminer si les informations collectées conformément au paragraphe 283(2) et aux articles 284 et 287 sont fiables, en utilisant à cet effet tou",
+        "r": 4.2
+      },
+      {
+        "id": 757,
+        "s": "289",
+        "c": 9,
+        "x": 196.0,
+        "y": 134.4,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Active sellers",
+        "tFr": "Vendeurs actifs",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437249",
+        "snipEn": "289A reporting platform operator may elect to complete the due diligence procedures under sections 283 to 288 in respect of active sellers only.",
+        "snipFr": "289Un opérateur de plateforme soumis à déclaration peut choisir de n’appliquer les procédures de diligence raisonnable visées aux articles 283 à 288 qu’aux vendeurs actifs.",
+        "r": 4.2
+      },
+      {
+        "id": 758,
+        "s": "290",
+        "c": 9,
+        "x": 86.3,
+        "y": 107.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Due diligence by third parties",
+        "tFr": "Diligence raisonnable par des tiers",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437253",
+        "snipEn": "290(1)A reporting platform operator may rely on a third-party service provider to fulfil the due diligence obligations under sections 291 and 292, but such obligations remain the responsibility of the reporting",
+        "snipFr": "290(1)Un opérateur de plateforme soumis à déclaration peut avoir recours à un prestataire de services tiers pour accomplir les obligations de diligence raisonnable visées aux articles 291 et 292, étant entendu ",
+        "r": 4.2
+      },
+      {
+        "id": 759,
+        "s": "293",
+        "c": 9,
+        "x": 191.0,
+        "y": 55.6,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Production of TIN",
+        "tFr": "Communication du NIF",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437307",
+        "snipEn": "293(1)Every reportable seller shall provide their TIN at the request of a reporting platform operator that is required under this Part to make an information return requiring the TIN.(2)A reporting platform ope",
+        "snipFr": "293(1)Tout vendeur soumis à déclaration communique sur demande son NIF à l’opérateur de plateforme qui est tenu en vertu de la présente partie de remplir une déclaration de renseignements devant comporter ce NI",
+        "r": 4.2
+      },
+      {
+        "id": 760,
+        "s": "294",
+        "c": 9,
+        "x": 156.8,
+        "y": 158.5,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Record keeping",
+        "tFr": "Tenue de registres",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437321",
+        "snipEn": "294(1)Every reporting platform operator shall keep, at its place of business or at such other place as may be designated by the Minister, records that it obtains or creates for the purpose of complying with thi",
+        "snipFr": "294(1)L’opérateur de plateforme soumis à déclaration doit tenir, à son lieu d’affaires ou à tout autre lieu désigné par le ministre, les registres qu’il obtient ou crée pour se conformer à la présente partie, n",
+        "r": 4.2
+      },
+      {
+        "id": 761,
+        "s": "295",
+        "c": 9,
+        "x": 103.5,
+        "y": 57.0,
+        "inDeg": 0,
+        "tcc": 0,
+        "lean": 0,
+        "defect": 0,
+        "defectNote": "",
+        "tEn": "Anti-avoidance",
+        "tFr": "Anti-évitement",
+        "part": "PART XX — Reporting Rules for Digital Platform Operators",
+        "lidEn": "1437332",
+        "snipEn": "295If a person enters into an arrangement or engages in a practice, the primary purpose of which can reasonably be considered to be to avoid an obligation under this Part, the person is subject to the obligatio",
+        "snipFr": "295La personne qui conclut une entente ou qui se livre à une pratique dont il est raisonnable de considérer que l’objet principal consiste à éviter une obligation prévue par la présente partie est assujettie à ",
+        "r": 4.2
+      }
+    ],
+    "edges": [
+      [
+        11,
+        1,
+        3
+      ],
+      [
+        21,
+        1,
+        3
+      ],
+      [
+        21,
+        6,
+        3
+      ],
+      [
+        485,
+        11,
+        3
+      ],
+      [
+        370,
+        14,
+        3
+      ],
+      [
+        1,
+        21,
+        3
+      ],
+      [
+        6,
+        40,
+        3
+      ],
+      [
+        191,
+        78,
+        3
+      ],
+      [
+        131,
+        129,
+        3
+      ],
+      [
+        14,
+        137,
+        3
+      ],
+      [
+        5,
+        0,
+        3
+      ],
+      [
+        94,
+        0,
+        3
+      ],
+      [
+        14,
+        0,
+        3
+      ],
+      [
+        59,
+        0,
+        3
+      ],
+      [
+        12,
+        1,
+        3
+      ],
+      [
+        13,
+        1,
+        3
+      ],
+      [
+        36,
+        1,
+        3
+      ],
+      [
+        12,
+        4,
+        3
+      ],
+      [
+        37,
+        4,
+        3
+      ],
+      [
+        2,
+        4,
+        3
+      ],
+      [
+        166,
+        4,
+        3
+      ],
+      [
+        308,
+        4,
+        3
+      ],
+      [
+        179,
+        4,
+        3
+      ],
+      [
+        439,
+        4,
+        3
+      ],
+      [
+        12,
+        5,
+        3
+      ],
+      [
+        6,
+        7,
+        3
+      ],
+      [
+        7,
+        6,
+        3
+      ],
+      [
+        260,
+        6,
+        3
+      ],
+      [
+        114,
+        8,
+        3
+      ],
+      [
+        4,
+        18,
+        3
+      ],
+      [
+        235,
+        20,
+        3
+      ],
+      [
+        90,
+        22,
+        3
+      ],
+      [
+        297,
+        22,
+        3
+      ],
+      [
+        280,
+        21,
+        3
+      ],
+      [
+        211,
+        22,
+        3
+      ],
+      [
+        136,
+        21,
+        3
+      ],
+      [
+        149,
+        27,
+        3
+      ],
+      [
+        49,
+        29,
+        3
+      ],
+      [
+        21,
+        37,
+        3
+      ],
+      [
+        97,
+        40,
+        3
+      ],
+      [
+        187,
+        57,
+        3
+      ],
+      [
+        385,
+        59,
+        3
+      ],
+      [
+        30,
+        59,
+        3
+      ],
+      [
+        26,
+        57,
+        3
+      ],
+      [
+        13,
+        59,
+        3
+      ],
+      [
+        187,
+        74,
+        3
+      ],
+      [
+        221,
+        92,
+        3
+      ],
+      [
+        439,
+        91,
+        3
+      ],
+      [
+        116,
+        237,
+        3
+      ],
+      [
+        4,
+        315,
+        3
+      ],
+      [
+        4,
+        393,
+        3
+      ],
+      [
+        133,
+        452,
+        3
+      ],
+      [
+        318,
+        0,
+        3
+      ],
+      [
+        524,
+        0,
+        3
+      ],
+      [
+        50,
+        0,
+        3
+      ],
+      [
+        19,
+        0,
+        3
+      ],
+      [
+        72,
+        0,
+        3
+      ],
+      [
+        470,
+        0,
+        3
+      ],
+      [
+        490,
+        0,
+        3
+      ],
+      [
+        107,
+        0,
+        3
+      ],
+      [
+        86,
+        0,
+        3
+      ],
+      [
+        279,
+        0,
+        3
+      ],
+      [
+        216,
+        0,
+        3
+      ],
+      [
+        485,
+        0,
+        3
+      ],
+      [
+        328,
+        0,
+        3
+      ],
+      [
+        525,
+        0,
+        3
+      ],
+      [
+        351,
+        0,
+        3
+      ],
+      [
+        68,
+        0,
+        3
+      ],
+      [
+        489,
+        0,
+        3
+      ],
+      [
+        294,
+        0,
+        3
+      ],
+      [
+        319,
+        0,
+        3
+      ],
+      [
+        344,
+        0,
+        3
+      ],
+      [
+        421,
+        0,
+        3
+      ],
+      [
+        147,
+        0,
+        3
+      ],
+      [
+        350,
+        0,
+        3
+      ],
+      [
+        115,
+        0,
+        3
+      ],
+      [
+        618,
+        0,
+        3
+      ],
+      [
+        317,
+        0,
+        3
+      ],
+      [
+        272,
+        0,
+        3
+      ],
+      [
+        17,
+        0,
+        3
+      ],
+      [
+        106,
+        0,
+        3
+      ],
+      [
+        95,
+        2,
+        3
+      ],
+      [
+        18,
+        2,
+        3
+      ],
+      [
+        309,
+        2,
+        3
+      ],
+      [
+        308,
+        2,
+        3
+      ],
+      [
+        107,
+        3,
+        3
+      ],
+      [
+        297,
+        7,
+        3
+      ],
+      [
+        13,
+        12,
+        3
+      ],
+      [
+        333,
+        12,
+        3
+      ],
+      [
+        62,
+        13,
+        3
+      ],
+      [
+        272,
+        15,
+        3
+      ],
+      [
+        283,
+        15,
+        3
+      ],
+      [
+        260,
+        18,
+        3
+      ],
+      [
+        429,
+        27,
+        3
+      ],
+      [
+        39,
+        27,
+        3
+      ],
+      [
+        160,
+        26,
+        3
+      ],
+      [
+        70,
+        29,
+        3
+      ],
+      [
+        2,
+        37,
+        3
+      ],
+      [
+        77,
+        37,
+        3
+      ],
+      [
+        231,
+        38,
+        3
+      ],
+      [
+        0,
+        38,
+        3
+      ],
+      [
+        55,
+        48,
+        3
+      ],
+      [
+        260,
+        51,
+        3
+      ],
+      [
+        106,
+        50,
+        3
+      ],
+      [
+        93,
+        51,
+        3
+      ],
+      [
+        13,
+        54,
+        3
+      ],
+      [
+        490,
+        54,
+        3
+      ],
+      [
+        393,
+        64,
+        3
+      ],
+      [
+        232,
+        65,
+        3
+      ],
+      [
+        231,
+        65,
+        3
+      ],
+      [
+        107,
+        68,
+        3
+      ],
+      [
+        272,
+        68,
+        3
+      ],
+      [
+        225,
+        70,
+        3
+      ],
+      [
+        37,
+        77,
+        3
+      ],
+      [
+        304,
+        78,
+        3
+      ],
+      [
+        303,
+        78,
+        3
+      ],
+      [
+        453,
+        78,
+        3
+      ],
+      [
+        17,
+        77,
+        3
+      ],
+      [
+        406,
+        75,
+        3
+      ],
+      [
+        292,
+        75,
+        3
+      ],
+      [
+        255,
+        82,
+        3
+      ],
+      [
+        87,
+        85,
+        3
+      ],
+      [
+        552,
+        85,
+        3
+      ],
+      [
+        240,
+        99,
+        3
+      ],
+      [
+        292,
+        117,
+        3
+      ],
+      [
+        516,
+        140,
+        3
+      ],
+      [
+        147,
+        140,
+        3
+      ],
+      [
+        2,
+        143,
+        3
+      ],
+      [
+        37,
+        143,
+        3
+      ],
+      [
+        26,
+        154,
+        3
+      ],
+      [
+        50,
+        157,
+        3
+      ],
+      [
+        609,
+        166,
+        3
+      ],
+      [
+        62,
+        157,
+        3
+      ],
+      [
+        97,
+        160,
+        3
+      ],
+      [
+        251,
+        175,
+        3
+      ],
+      [
+        13,
+        179,
+        3
+      ],
+      [
+        39,
+        180,
+        3
+      ],
+      [
+        606,
+        198,
+        3
+      ],
+      [
+        103,
+        182,
+        3
+      ],
+      [
+        111,
+        180,
+        3
+      ],
+      [
+        65,
+        204,
+        3
+      ],
+      [
+        48,
+        239,
+        3
+      ],
+      [
+        107,
+        241,
+        3
+      ],
+      [
+        26,
+        242,
+        3
+      ],
+      [
+        520,
+        271,
+        3
+      ],
+      [
+        429,
+        251,
+        3
+      ],
+      [
+        323,
+        270,
+        3
+      ],
+      [
+        12,
+        277,
+        3
+      ],
+      [
+        26,
+        297,
+        3
+      ],
+      [
+        36,
+        310,
+        3
+      ],
+      [
+        292,
+        351,
+        3
+      ],
+      [
+        123,
+        385,
+        3
+      ],
+      [
+        174,
+        383,
+        3
+      ],
+      [
+        520,
+        392,
+        3
+      ],
+      [
+        232,
+        484,
+        3
+      ],
+      [
+        485,
+        446,
+        3
+      ],
+      [
+        261,
+        527,
+        3
+      ],
+      [
+        371,
+        497,
+        3
+      ],
+      [
+        707,
+        445,
+        3
+      ],
+      [
+        756,
+        540,
+        3
+      ],
+      [
+        328,
+        418,
+        3
+      ],
+      [
+        11,
+        6,
+        2
+      ],
+      [
+        6,
+        1,
+        2
+      ],
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        4,
+        6,
+        2
+      ],
+      [
+        9,
+        11,
+        2
+      ],
+      [
+        151,
+        16,
+        2
+      ],
+      [
+        10,
+        33,
+        2
+      ],
+      [
+        6,
+        49,
+        2
+      ],
+      [
+        333,
+        1,
+        2
+      ],
+      [
+        123,
+        1,
+        2
+      ],
+      [
+        393,
+        5,
+        2
+      ],
+      [
+        2,
+        14,
+        2
+      ],
+      [
+        47,
+        16,
+        2
+      ],
+      [
+        6,
+        19,
+        2
+      ],
+      [
+        430,
+        21,
+        2
+      ],
+      [
+        323,
+        28,
+        2
+      ],
+      [
+        381,
+        28,
+        2
+      ],
+      [
+        4,
+        32,
+        2
+      ],
+      [
+        38,
+        34,
+        2
+      ],
+      [
+        2,
+        34,
+        2
+      ],
+      [
+        7,
+        34,
+        2
+      ],
+      [
+        3,
+        34,
+        2
+      ],
+      [
+        34,
+        38,
+        2
+      ],
+      [
+        4,
+        44,
+        2
+      ],
+      [
+        2,
+        46,
+        2
+      ],
+      [
+        151,
+        55,
+        2
+      ],
+      [
+        337,
+        59,
+        2
+      ],
+      [
+        1,
+        66,
+        2
+      ],
+      [
+        461,
+        100,
+        2
+      ],
+      [
+        21,
+        115,
+        2
+      ],
+      [
+        461,
+        112,
+        2
+      ],
+      [
+        21,
+        121,
+        2
+      ],
+      [
+        451,
+        133,
+        2
+      ],
+      [
+        452,
+        133,
+        2
+      ],
+      [
+        21,
+        136,
+        2
+      ],
+      [
+        22,
+        160,
+        2
+      ],
+      [
+        21,
+        239,
+        2
+      ],
+      [
+        207,
+        248,
+        2
+      ],
+      [
+        22,
+        250,
+        2
+      ],
+      [
+        1,
+        336,
+        2
+      ],
+      [
+        461,
+        463,
+        2
+      ],
+      [
+        40,
+        410,
+        2
+      ],
+      [
+        229,
+        3,
+        2
+      ],
+      [
+        37,
+        2,
+        2
+      ],
+      [
+        323,
+        2,
+        2
+      ],
+      [
+        208,
+        12,
+        2
+      ],
+      [
+        240,
+        12,
+        2
+      ],
+      [
+        85,
+        13,
+        2
+      ],
+      [
+        208,
+        13,
+        2
+      ],
+      [
+        328,
+        17,
+        2
+      ],
+      [
+        331,
+        17,
+        2
+      ],
+      [
+        56,
+        24,
+        2
+      ],
+      [
+        573,
+        30,
+        2
+      ],
+      [
+        9,
+        30,
+        2
+      ],
+      [
+        12,
+        30,
+        2
+      ],
+      [
+        65,
+        30,
+        2
+      ],
+      [
+        2,
+        32,
+        2
+      ],
+      [
+        333,
+        31,
+        2
+      ],
+      [
+        136,
+        36,
+        2
+      ],
+      [
+        9,
+        39,
+        2
+      ],
+      [
+        732,
+        48,
+        2
+      ],
+      [
+        30,
+        45,
+        2
+      ],
+      [
+        364,
+        51,
+        2
+      ],
+      [
+        113,
+        63,
+        2
+      ],
+      [
+        324,
+        63,
+        2
+      ],
+      [
+        331,
+        78,
+        2
+      ],
+      [
+        393,
+        82,
+        2
+      ],
+      [
+        123,
+        83,
+        2
+      ],
+      [
+        573,
+        99,
+        2
+      ],
+      [
+        2,
+        101,
+        2
+      ],
+      [
+        205,
+        101,
+        2
+      ],
+      [
+        68,
+        106,
+        2
+      ],
+      [
+        9,
+        97,
+        2
+      ],
+      [
+        0,
+        106,
+        2
+      ],
+      [
+        251,
+        97,
+        2
+      ],
+      [
+        331,
+        115,
+        2
+      ],
+      [
+        290,
+        115,
+        2
+      ],
+      [
+        63,
+        113,
+        2
+      ],
+      [
+        12,
+        115,
+        2
+      ],
+      [
+        135,
+        145,
+        2
+      ],
+      [
+        196,
+        145,
+        2
+      ],
+      [
+        63,
+        145,
+        2
+      ],
+      [
+        120,
+        145,
+        2
+      ],
+      [
+        324,
+        145,
+        2
+      ],
+      [
+        113,
+        145,
+        2
+      ],
+      [
+        134,
+        162,
+        2
+      ],
+      [
+        123,
+        174,
+        2
+      ],
+      [
+        70,
+        165,
+        2
+      ],
+      [
+        419,
+        184,
+        2
+      ],
+      [
+        13,
+        182,
+        2
+      ],
+      [
+        47,
+        201,
+        2
+      ],
+      [
+        473,
+        202,
+        2
+      ],
+      [
+        335,
+        181,
+        2
+      ],
+      [
+        41,
+        214,
+        2
+      ],
+      [
+        109,
+        214,
+        2
+      ],
+      [
+        53,
+        214,
+        2
+      ],
+      [
+        15,
+        214,
+        2
+      ],
+      [
+        42,
+        214,
+        2
+      ],
+      [
+        114,
+        259,
+        2
+      ],
+      [
+        173,
+        246,
+        2
+      ],
+      [
+        13,
+        253,
+        2
+      ],
+      [
+        26,
+        249,
+        2
+      ],
+      [
+        202,
+        262,
+        2
+      ],
+      [
+        64,
+        246,
+        2
+      ],
+      [
+        275,
+        249,
+        2
+      ],
+      [
+        473,
+        262,
+        2
+      ],
+      [
+        205,
+        244,
+        2
+      ],
+      [
+        2,
+        301,
+        2
+      ],
+      [
+        7,
+        301,
+        2
+      ],
+      [
+        134,
+        306,
+        2
+      ],
+      [
+        55,
+        281,
+        2
+      ],
+      [
+        3,
+        301,
+        2
+      ],
+      [
+        323,
+        381,
+        2
+      ],
+      [
+        751,
+        396,
+        2
+      ],
+      [
+        65,
+        360,
+        2
+      ],
+      [
+        395,
+        398,
+        2
+      ],
+      [
+        136,
+        359,
+        2
+      ],
+      [
+        518,
+        519,
+        2
+      ],
+      [
+        198,
+        464,
+        2
+      ],
+      [
+        6,
+        11,
+        1
+      ],
+      [
+        129,
+        35,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        21,
+        5,
+        1
+      ],
+      [
+        33,
+        6,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        12,
+        11,
+        1
+      ],
+      [
+        428,
+        25,
+        1
+      ],
+      [
+        97,
+        25,
+        1
+      ],
+      [
+        22,
+        28,
+        1
+      ],
+      [
+        80,
+        35,
+        1
+      ],
+      [
+        22,
+        40,
+        1
+      ],
+      [
+        370,
+        46,
+        1
+      ],
+      [
+        4,
+        80,
+        1
+      ],
+      [
+        33,
+        96,
+        1
+      ],
+      [
+        92,
+        149,
+        1
+      ],
+      [
+        229,
+        191,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        435,
+        1,
+        1
+      ],
+      [
+        209,
+        1,
+        1
+      ],
+      [
+        56,
+        1,
+        1
+      ],
+      [
+        75,
+        1,
+        1
+      ],
+      [
+        90,
+        1,
+        1
+      ],
+      [
+        143,
+        1,
+        1
+      ],
+      [
+        64,
+        1,
+        1
+      ],
+      [
+        337,
+        1,
+        1
+      ],
+      [
+        39,
+        1,
+        1
+      ],
+      [
+        576,
+        1,
+        1
+      ],
+      [
+        7,
+        1,
+        1
+      ],
+      [
+        111,
+        1,
+        1
+      ],
+      [
+        77,
+        1,
+        1
+      ],
+      [
+        225,
+        1,
+        1
+      ],
+      [
+        325,
+        1,
+        1
+      ],
+      [
+        22,
+        3,
+        1
+      ],
+      [
+        97,
+        4,
+        1
+      ],
+      [
+        21,
+        2,
+        1
+      ],
+      [
+        50,
+        4,
+        1
+      ],
+      [
+        4,
+        2,
+        1
+      ],
+      [
+        62,
+        4,
+        1
+      ],
+      [
+        624,
+        4,
+        1
+      ],
+      [
+        64,
+        5,
+        1
+      ],
+      [
+        239,
+        5,
+        1
+      ],
+      [
+        337,
+        5,
+        1
+      ],
+      [
+        569,
+        5,
+        1
+      ],
+      [
+        229,
+        5,
+        1
+      ],
+      [
+        611,
+        5,
+        1
+      ],
+      [
+        435,
+        6,
+        1
+      ],
+      [
+        143,
+        6,
+        1
+      ],
+      [
+        74,
+        7,
+        1
+      ],
+      [
+        77,
+        6,
+        1
+      ],
+      [
+        576,
+        6,
+        1
+      ],
+      [
+        113,
+        6,
+        1
+      ],
+      [
+        22,
+        7,
+        1
+      ],
+      [
+        211,
+        6,
+        1
+      ],
+      [
+        12,
+        6,
+        1
+      ],
+      [
+        2,
+        6,
+        1
+      ],
+      [
+        19,
+        6,
+        1
+      ],
+      [
+        36,
+        6,
+        1
+      ],
+      [
+        21,
+        7,
+        1
+      ],
+      [
+        57,
+        7,
+        1
+      ],
+      [
+        123,
+        8,
+        1
+      ],
+      [
+        242,
+        8,
+        1
+      ],
+      [
+        400,
+        8,
+        1
+      ],
+      [
+        212,
+        10,
+        1
+      ],
+      [
+        239,
+        10,
+        1
+      ],
+      [
+        12,
+        14,
+        1
+      ],
+      [
+        668,
+        14,
+        1
+      ],
+      [
+        22,
+        13,
+        1
+      ],
+      [
+        105,
+        14,
+        1
+      ],
+      [
+        78,
+        14,
+        1
+      ],
+      [
+        239,
+        14,
+        1
+      ],
+      [
+        40,
+        15,
+        1
+      ],
+      [
+        21,
+        17,
+        1
+      ],
+      [
+        73,
+        16,
+        1
+      ],
+      [
+        345,
+        16,
+        1
+      ],
+      [
+        558,
+        16,
+        1
+      ],
+      [
+        2,
+        16,
+        1
+      ],
+      [
+        531,
+        20,
+        1
+      ],
+      [
+        22,
+        18,
+        1
+      ],
+      [
+        4,
+        19,
+        1
+      ],
+      [
+        41,
+        21,
+        1
+      ],
+      [
+        12,
+        22,
+        1
+      ],
+      [
+        166,
+        22,
+        1
+      ],
+      [
+        181,
+        21,
+        1
+      ],
+      [
+        105,
+        21,
+        1
+      ],
+      [
+        61,
+        28,
+        1
+      ],
+      [
+        40,
+        29,
+        1
+      ],
+      [
+        26,
+        28,
+        1
+      ],
+      [
+        55,
+        28,
+        1
+      ],
+      [
+        22,
+        30,
+        1
+      ],
+      [
+        22,
+        32,
+        1
+      ],
+      [
+        74,
+        32,
+        1
+      ],
+      [
+        6,
+        32,
+        1
+      ],
+      [
+        342,
+        34,
+        1
+      ],
+      [
+        12,
+        33,
+        1
+      ],
+      [
+        121,
+        33,
+        1
+      ],
+      [
+        64,
+        33,
+        1
+      ],
+      [
+        12,
+        34,
+        1
+      ],
+      [
+        166,
+        33,
+        1
+      ],
+      [
+        485,
+        34,
+        1
+      ],
+      [
+        105,
+        33,
+        1
+      ],
+      [
+        21,
+        36,
+        1
+      ],
+      [
+        345,
+        35,
+        1
+      ],
+      [
+        2,
+        35,
+        1
+      ],
+      [
+        212,
+        35,
+        1
+      ],
+      [
+        20,
+        37,
+        1
+      ],
+      [
+        122,
+        37,
+        1
+      ],
+      [
+        49,
+        38,
+        1
+      ],
+      [
+        59,
+        38,
+        1
+      ],
+      [
+        410,
+        40,
+        1
+      ],
+      [
+        451,
+        43,
+        1
+      ],
+      [
+        57,
+        50,
+        1
+      ],
+      [
+        74,
+        50,
+        1
+      ],
+      [
+        6,
+        54,
+        1
+      ],
+      [
+        22,
+        52,
+        1
+      ],
+      [
+        4,
+        62,
+        1
+      ],
+      [
+        313,
+        59,
+        1
+      ],
+      [
+        6,
+        66,
+        1
+      ],
+      [
+        74,
+        71,
+        1
+      ],
+      [
+        89,
+        74,
+        1
+      ],
+      [
+        333,
+        74,
+        1
+      ],
+      [
+        160,
+        74,
+        1
+      ],
+      [
+        30,
+        74,
+        1
+      ],
+      [
+        181,
+        94,
+        1
+      ],
+      [
+        12,
+        96,
+        1
+      ],
+      [
+        328,
+        96,
+        1
+      ],
+      [
+        6,
+        97,
+        1
+      ],
+      [
+        40,
+        97,
+        1
+      ],
+      [
+        22,
+        118,
+        1
+      ],
+      [
+        40,
+        128,
+        1
+      ],
+      [
+        33,
+        127,
+        1
+      ],
+      [
+        229,
+        133,
+        1
+      ],
+      [
+        221,
+        149,
+        1
+      ],
+      [
+        161,
+        149,
+        1
+      ],
+      [
+        303,
+        149,
+        1
+      ],
+      [
+        557,
+        151,
+        1
+      ],
+      [
+        21,
+        206,
+        1
+      ],
+      [
+        80,
+        206,
+        1
+      ],
+      [
+        4,
+        206,
+        1
+      ],
+      [
+        14,
+        200,
+        1
+      ],
+      [
+        21,
+        180,
+        1
+      ],
+      [
+        8,
+        224,
+        1
+      ],
+      [
+        21,
+        225,
+        1
+      ],
+      [
+        59,
+        251,
+        1
+      ],
+      [
+        168,
+        370,
+        1
+      ],
+      [
+        22,
+        485,
+        1
+      ],
+      [
+        193,
+        0,
+        1
+      ],
+      [
+        48,
+        2,
+        1
+      ],
+      [
+        239,
+        2,
+        1
+      ],
+      [
+        61,
+        2,
+        1
+      ],
+      [
+        71,
+        2,
+        1
+      ],
+      [
+        166,
+        2,
+        1
+      ],
+      [
+        101,
+        2,
+        1
+      ],
+      [
+        326,
+        3,
+        1
+      ],
+      [
+        319,
+        3,
+        1
+      ],
+      [
+        26,
+        7,
+        1
+      ],
+      [
+        2,
+        7,
+        1
+      ],
+      [
+        211,
+        7,
+        1
+      ],
+      [
+        166,
+        7,
+        1
+      ],
+      [
+        75,
+        7,
+        1
+      ],
+      [
+        362,
+        7,
+        1
+      ],
+      [
+        309,
+        7,
+        1
+      ],
+      [
+        7,
+        9,
+        1
+      ],
+      [
+        75,
+        9,
+        1
+      ],
+      [
+        70,
+        12,
+        1
+      ],
+      [
+        54,
+        12,
+        1
+      ],
+      [
+        102,
+        12,
+        1
+      ],
+      [
+        260,
+        12,
+        1
+      ],
+      [
+        12,
+        13,
+        1
+      ],
+      [
+        173,
+        13,
+        1
+      ],
+      [
+        97,
+        13,
+        1
+      ],
+      [
+        55,
+        15,
+        1
+      ],
+      [
+        19,
+        15,
+        1
+      ],
+      [
+        42,
+        15,
+        1
+      ],
+      [
+        41,
+        15,
+        1
+      ],
+      [
+        154,
+        15,
+        1
+      ],
+      [
+        711,
+        17,
+        1
+      ],
+      [
+        211,
+        17,
+        1
+      ],
+      [
+        327,
+        17,
+        1
+      ],
+      [
+        38,
+        17,
+        1
+      ],
+      [
+        109,
+        17,
+        1
+      ],
+      [
+        13,
+        19,
+        1
+      ],
+      [
+        164,
+        19,
+        1
+      ],
+      [
+        68,
+        18,
+        1
+      ],
+      [
+        611,
+        18,
+        1
+      ],
+      [
+        148,
+        19,
+        1
+      ],
+      [
+        12,
+        18,
+        1
+      ],
+      [
+        63,
+        19,
+        1
+      ],
+      [
+        328,
+        23,
+        1
+      ],
+      [
+        61,
+        27,
+        1
+      ],
+      [
+        58,
+        26,
+        1
+      ],
+      [
+        2,
+        27,
+        1
+      ],
+      [
+        308,
+        26,
+        1
+      ],
+      [
+        27,
+        26,
+        1
+      ],
+      [
+        54,
+        26,
+        1
+      ],
+      [
+        36,
+        30,
+        1
+      ],
+      [
+        166,
+        29,
+        1
+      ],
+      [
+        9,
+        29,
+        1
+      ],
+      [
+        608,
+        29,
+        1
+      ],
+      [
+        199,
+        29,
+        1
+      ],
+      [
+        427,
+        29,
+        1
+      ],
+      [
+        64,
+        29,
+        1
+      ],
+      [
+        428,
+        32,
+        1
+      ],
+      [
+        249,
+        32,
+        1
+      ],
+      [
+        427,
+        31,
+        1
+      ],
+      [
+        185,
+        31,
+        1
+      ],
+      [
+        103,
+        32,
+        1
+      ],
+      [
+        328,
+        31,
+        1
+      ],
+      [
+        179,
+        31,
+        1
+      ],
+      [
+        351,
+        32,
+        1
+      ],
+      [
+        216,
+        31,
+        1
+      ],
+      [
+        27,
+        32,
+        1
+      ],
+      [
+        128,
+        32,
+        1
+      ],
+      [
+        77,
+        32,
+        1
+      ],
+      [
+        608,
+        36,
+        1
+      ],
+      [
+        12,
+        36,
+        1
+      ],
+      [
+        30,
+        36,
+        1
+      ],
+      [
+        435,
+        37,
+        1
+      ],
+      [
+        168,
+        37,
+        1
+      ],
+      [
+        36,
+        39,
+        1
+      ],
+      [
+        342,
+        38,
+        1
+      ],
+      [
+        32,
+        38,
+        1
+      ],
+      [
+        83,
+        38,
+        1
+      ],
+      [
+        17,
+        38,
+        1
+      ],
+      [
+        103,
+        44,
+        1
+      ],
+      [
+        239,
+        44,
+        1
+      ],
+      [
+        101,
+        48,
+        1
+      ],
+      [
+        383,
+        48,
+        1
+      ],
+      [
+        54,
+        51,
+        1
+      ],
+      [
+        69,
+        51,
+        1
+      ],
+      [
+        13,
+        50,
+        1
+      ],
+      [
+        340,
+        52,
+        1
+      ],
+      [
+        573,
+        52,
+        1
+      ],
+      [
+        214,
+        53,
+        1
+      ],
+      [
+        42,
+        55,
+        1
+      ],
+      [
+        160,
+        52,
+        1
+      ],
+      [
+        468,
+        54,
+        1
+      ],
+      [
+        53,
+        55,
+        1
+      ],
+      [
+        2,
+        53,
+        1
+      ],
+      [
+        206,
+        52,
+        1
+      ],
+      [
+        52,
+        61,
+        1
+      ],
+      [
+        12,
+        56,
+        1
+      ],
+      [
+        13,
+        62,
+        1
+      ],
+      [
+        12,
+        61,
+        1
+      ],
+      [
+        703,
+        63,
+        1
+      ],
+      [
+        325,
+        61,
+        1
+      ],
+      [
+        12,
+        62,
+        1
+      ],
+      [
+        13,
+        60,
+        1
+      ],
+      [
+        2,
+        61,
+        1
+      ],
+      [
+        19,
+        56,
+        1
+      ],
+      [
+        229,
+        63,
+        1
+      ],
+      [
+        166,
+        64,
+        1
+      ],
+      [
+        127,
+        64,
+        1
+      ],
+      [
+        81,
+        64,
+        1
+      ],
+      [
+        13,
+        67,
+        1
+      ],
+      [
+        36,
+        67,
+        1
+      ],
+      [
+        267,
+        68,
+        1
+      ],
+      [
+        611,
+        67,
+        1
+      ],
+      [
+        208,
+        72,
+        1
+      ],
+      [
+        132,
+        70,
+        1
+      ],
+      [
+        51,
+        69,
+        1
+      ],
+      [
+        70,
+        69,
+        1
+      ],
+      [
+        29,
+        70,
+        1
+      ],
+      [
+        508,
+        71,
+        1
+      ],
+      [
+        143,
+        71,
+        1
+      ],
+      [
+        17,
+        71,
+        1
+      ],
+      [
+        12,
+        76,
+        1
+      ],
+      [
+        309,
+        77,
+        1
+      ],
+      [
+        143,
+        77,
+        1
+      ],
+      [
+        166,
+        78,
+        1
+      ],
+      [
+        325,
+        77,
+        1
+      ],
+      [
+        69,
+        84,
+        1
+      ],
+      [
+        70,
+        84,
+        1
+      ],
+      [
+        253,
+        83,
+        1
+      ],
+      [
+        110,
+        88,
+        1
+      ],
+      [
+        39,
+        87,
+        1
+      ],
+      [
+        166,
+        85,
+        1
+      ],
+      [
+        12,
+        87,
+        1
+      ],
+      [
+        13,
+        87,
+        1
+      ],
+      [
+        13,
+        103,
+        1
+      ],
+      [
+        468,
+        97,
+        1
+      ],
+      [
+        12,
+        103,
+        1
+      ],
+      [
+        51,
+        102,
+        1
+      ],
+      [
+        29,
+        99,
+        1
+      ],
+      [
+        50,
+        99,
+        1
+      ],
+      [
+        342,
+        112,
+        1
+      ],
+      [
+        15,
+        110,
+        1
+      ],
+      [
+        26,
+        111,
+        1
+      ],
+      [
+        12,
+        114,
+        1
+      ],
+      [
+        17,
+        119,
+        1
+      ],
+      [
+        83,
+        123,
+        1
+      ],
+      [
+        152,
+        123,
+        1
+      ],
+      [
+        97,
+        118,
+        1
+      ],
+      [
+        12,
+        118,
+        1
+      ],
+      [
+        23,
+        118,
+        1
+      ],
+      [
+        24,
+        124,
+        1
+      ],
+      [
+        239,
+        123,
+        1
+      ],
+      [
+        64,
+        123,
+        1
+      ],
+      [
+        229,
+        124,
+        1
+      ],
+      [
+        571,
+        127,
+        1
+      ],
+      [
+        12,
+        136,
+        1
+      ],
+      [
+        166,
+        125,
+        1
+      ],
+      [
+        611,
+        136,
+        1
+      ],
+      [
+        64,
+        127,
+        1
+      ],
+      [
+        29,
+        128,
+        1
+      ],
+      [
+        616,
+        138,
+        1
+      ],
+      [
+        32,
+        141,
+        1
+      ],
+      [
+        112,
+        167,
+        1
+      ],
+      [
+        12,
+        155,
+        1
+      ],
+      [
+        12,
+        154,
+        1
+      ],
+      [
+        12,
+        157,
+        1
+      ],
+      [
+        30,
+        152,
+        1
+      ],
+      [
+        24,
+        153,
+        1
+      ],
+      [
+        229,
+        153,
+        1
+      ],
+      [
+        123,
+        173,
+        1
+      ],
+      [
+        216,
+        158,
+        1
+      ],
+      [
+        229,
+        156,
+        1
+      ],
+      [
+        374,
+        172,
+        1
+      ],
+      [
+        32,
+        155,
+        1
+      ],
+      [
+        19,
+        167,
+        1
+      ],
+      [
+        261,
+        176,
+        1
+      ],
+      [
+        229,
+        178,
+        1
+      ],
+      [
+        12,
+        192,
+        1
+      ],
+      [
+        12,
+        183,
+        1
+      ],
+      [
+        13,
+        198,
+        1
+      ],
+      [
+        12,
+        193,
+        1
+      ],
+      [
+        12,
+        180,
+        1
+      ],
+      [
+        13,
+        180,
+        1
+      ],
+      [
+        611,
+        199,
+        1
+      ],
+      [
+        369,
+        194,
+        1
+      ],
+      [
+        17,
+        202,
+        1
+      ],
+      [
+        357,
+        192,
+        1
+      ],
+      [
+        471,
+        201,
+        1
+      ],
+      [
+        228,
+        192,
+        1
+      ],
+      [
+        229,
+        193,
+        1
+      ],
+      [
+        68,
+        192,
+        1
+      ],
+      [
+        37,
+        188,
+        1
+      ],
+      [
+        71,
+        194,
+        1
+      ],
+      [
+        23,
+        202,
+        1
+      ],
+      [
+        68,
+        193,
+        1
+      ],
+      [
+        31,
+        216,
+        1
+      ],
+      [
+        12,
+        216,
+        1
+      ],
+      [
+        611,
+        239,
+        1
+      ],
+      [
+        229,
+        221,
+        1
+      ],
+      [
+        230,
+        229,
+        1
+      ],
+      [
+        344,
+        211,
+        1
+      ],
+      [
+        12,
+        223,
+        1
+      ],
+      [
+        12,
+        235,
+        1
+      ],
+      [
+        65,
+        231,
+        1
+      ],
+      [
+        272,
+        241,
+        1
+      ],
+      [
+        61,
+        215,
+        1
+      ],
+      [
+        69,
+        211,
+        1
+      ],
+      [
+        166,
+        208,
+        1
+      ],
+      [
+        333,
+        228,
+        1
+      ],
+      [
+        224,
+        236,
+        1
+      ],
+      [
+        319,
+        228,
+        1
+      ],
+      [
+        86,
+        260,
+        1
+      ],
+      [
+        12,
+        257,
+        1
+      ],
+      [
+        12,
+        259,
+        1
+      ],
+      [
+        211,
+        244,
+        1
+      ],
+      [
+        12,
+        244,
+        1
+      ],
+      [
+        239,
+        258,
+        1
+      ],
+      [
+        527,
+        261,
+        1
+      ],
+      [
+        30,
+        251,
+        1
+      ],
+      [
+        17,
+        262,
+        1
+      ],
+      [
+        225,
+        270,
+        1
+      ],
+      [
+        68,
+        257,
+        1
+      ],
+      [
+        185,
+        250,
+        1
+      ],
+      [
+        69,
+        255,
+        1
+      ],
+      [
+        374,
+        268,
+        1
+      ],
+      [
+        12,
+        291,
+        1
+      ],
+      [
+        12,
+        318,
+        1
+      ],
+      [
+        433,
+        297,
+        1
+      ],
+      [
+        69,
+        295,
+        1
+      ],
+      [
+        225,
+        326,
+        1
+      ],
+      [
+        229,
+        302,
+        1
+      ],
+      [
+        48,
+        325,
+        1
+      ],
+      [
+        2,
+        323,
+        1
+      ],
+      [
+        167,
+        280,
+        1
+      ],
+      [
+        48,
+        298,
+        1
+      ],
+      [
+        61,
+        296,
+        1
+      ],
+      [
+        12,
+        317,
+        1
+      ],
+      [
+        229,
+        303,
+        1
+      ],
+      [
+        229,
+        304,
+        1
+      ],
+      [
+        328,
+        308,
+        1
+      ],
+      [
+        52,
+        291,
+        1
+      ],
+      [
+        12,
+        293,
+        1
+      ],
+      [
+        143,
+        299,
+        1
+      ],
+      [
+        234,
+        360,
+        1
+      ],
+      [
+        30,
+        335,
+        1
+      ],
+      [
+        194,
+        369,
+        1
+      ],
+      [
+        181,
+        335,
+        1
+      ],
+      [
+        269,
+        338,
+        1
+      ],
+      [
+        319,
+        361,
+        1
+      ],
+      [
+        51,
+        468,
+        1
+      ],
+      [
+        260,
+        455,
+        1
+      ],
+      [
+        23,
+        473,
+        1
+      ],
+      [
+        12,
+        531,
+        1
+      ],
+      [
+        351,
+        423,
+        1
+      ],
+      [
+        12,
+        470,
+        1
+      ],
+      [
+        12,
+        405,
+        1
+      ],
+      [
+        615,
+        424,
+        1
+      ],
+      [
+        12,
+        459,
+        1
+      ],
+      [
+        73,
+        509,
+        1
+      ],
+      [
+        190,
+        129,
+        0
+      ],
+      [
+        129,
+        191,
+        0
+      ],
+      [
+        356,
+        191,
+        0
+      ],
+      [
+        594,
+        191,
+        0
+      ],
+      [
+        129,
+        356,
+        0
+      ],
+      [
+        191,
+        1,
+        0
+      ],
+      [
+        191,
+        8,
+        0
+      ],
+      [
+        5,
+        11,
+        0
+      ],
+      [
+        22,
+        11,
+        0
+      ],
+      [
+        191,
+        28,
+        0
+      ],
+      [
+        11,
+        34,
+        0
+      ],
+      [
+        190,
+        35,
+        0
+      ],
+      [
+        190,
+        43,
+        0
+      ],
+      [
+        191,
+        43,
+        0
+      ],
+      [
+        190,
+        91,
+        0
+      ],
+      [
+        191,
+        92,
+        0
+      ],
+      [
+        35,
+        129,
+        0
+      ],
+      [
+        370,
+        150,
+        0
+      ],
+      [
+        133,
+        190,
+        0
+      ],
+      [
+        14,
+        190,
+        0
+      ],
+      [
+        116,
+        190,
+        0
+      ],
+      [
+        191,
+        219,
+        0
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        35,
+        1,
+        0
+      ],
+      [
+        276,
+        1,
+        0
+      ],
+      [
+        92,
+        1,
+        0
+      ],
+      [
+        632,
+        1,
+        0
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        49,
+        4,
+        0
+      ],
+      [
+        11,
+        2,
+        0
+      ],
+      [
+        191,
+        3,
+        0
+      ],
+      [
+        149,
+        4,
+        0
+      ],
+      [
+        20,
+        4,
+        0
+      ],
+      [
+        276,
+        5,
+        0
+      ],
+      [
+        6,
+        5,
+        0
+      ],
+      [
+        74,
+        5,
+        0
+      ],
+      [
+        10,
+        5,
+        0
+      ],
+      [
+        14,
+        5,
+        0
+      ],
+      [
+        22,
+        6,
+        0
+      ],
+      [
+        59,
+        6,
+        0
+      ],
+      [
+        5,
+        6,
+        0
+      ],
+      [
+        6,
+        8,
+        0
+      ],
+      [
+        122,
+        8,
+        0
+      ],
+      [
+        33,
+        8,
+        0
+      ],
+      [
+        92,
+        8,
+        0
+      ],
+      [
+        11,
+        9,
+        0
+      ],
+      [
+        80,
+        10,
+        0
+      ],
+      [
+        436,
+        10,
+        0
+      ],
+      [
+        219,
+        10,
+        0
+      ],
+      [
+        632,
+        10,
+        0
+      ],
+      [
+        300,
+        11,
+        0
+      ],
+      [
+        165,
+        11,
+        0
+      ],
+      [
+        611,
+        11,
+        0
+      ],
+      [
+        13,
+        11,
+        0
+      ],
+      [
+        26,
+        11,
+        0
+      ],
+      [
+        70,
+        11,
+        0
+      ],
+      [
+        214,
+        11,
+        0
+      ],
+      [
+        78,
+        11,
+        0
+      ],
+      [
+        229,
+        11,
+        0
+      ],
+      [
+        86,
+        11,
+        0
+      ],
+      [
+        31,
+        11,
+        0
+      ],
+      [
+        54,
+        11,
+        0
+      ],
+      [
+        61,
+        11,
+        0
+      ],
+      [
+        296,
+        11,
+        0
+      ],
+      [
+        2,
+        11,
+        0
+      ],
+      [
+        77,
+        11,
+        0
+      ],
+      [
+        32,
+        11,
+        0
+      ],
+      [
+        144,
+        11,
+        0
+      ],
+      [
+        218,
+        11,
+        0
+      ],
+      [
+        189,
+        11,
+        0
+      ],
+      [
+        55,
+        11,
+        0
+      ],
+      [
+        450,
+        11,
+        0
+      ],
+      [
+        223,
+        11,
+        0
+      ],
+      [
+        27,
+        11,
+        0
+      ],
+      [
+        19,
+        11,
+        0
+      ],
+      [
+        307,
+        11,
+        0
+      ],
+      [
+        69,
+        11,
+        0
+      ],
+      [
+        198,
+        11,
+        0
+      ],
+      [
+        36,
+        11,
+        0
+      ],
+      [
+        166,
+        11,
+        0
+      ],
+      [
+        121,
+        11,
+        0
+      ],
+      [
+        0,
+        11,
+        0
+      ],
+      [
+        23,
+        11,
+        0
+      ],
+      [
+        68,
+        11,
+        0
+      ],
+      [
+        93,
+        11,
+        0
+      ],
+      [
+        84,
+        11,
+        0
+      ],
+      [
+        171,
+        11,
+        0
+      ],
+      [
+        368,
+        11,
+        0
+      ],
+      [
+        175,
+        11,
+        0
+      ],
+      [
+        179,
+        11,
+        0
+      ],
+      [
+        531,
+        11,
+        0
+      ],
+      [
+        333,
+        11,
+        0
+      ],
+      [
+        139,
+        14,
+        0
+      ],
+      [
+        46,
+        14,
+        0
+      ],
+      [
+        10,
+        14,
+        0
+      ],
+      [
+        16,
+        14,
+        0
+      ],
+      [
+        35,
+        14,
+        0
+      ],
+      [
+        137,
+        14,
+        0
+      ],
+      [
+        116,
+        14,
+        0
+      ],
+      [
+        14,
+        16,
+        0
+      ],
+      [
+        10,
+        16,
+        0
+      ],
+      [
+        137,
+        16,
+        0
+      ],
+      [
+        370,
+        16,
+        0
+      ],
+      [
+        59,
+        20,
+        0
+      ],
+      [
+        11,
+        18,
+        0
+      ],
+      [
+        5,
+        22,
+        0
+      ],
+      [
+        4,
+        22,
+        0
+      ],
+      [
+        4,
+        21,
+        0
+      ],
+      [
+        6,
+        22,
+        0
+      ],
+      [
+        14,
+        21,
+        0
+      ],
+      [
+        33,
+        21,
+        0
+      ],
+      [
+        49,
+        21,
+        0
+      ],
+      [
+        632,
+        22,
+        0
+      ],
+      [
+        248,
+        25,
+        0
+      ],
+      [
+        15,
+        25,
+        0
+      ],
+      [
+        351,
+        25,
+        0
+      ],
+      [
+        350,
+        25,
+        0
+      ],
+      [
+        32,
+        25,
+        0
+      ],
+      [
+        2,
+        25,
+        0
+      ],
+      [
+        319,
+        25,
+        0
+      ],
+      [
+        287,
+        25,
+        0
+      ],
+      [
+        417,
+        25,
+        0
+      ],
+      [
+        126,
+        25,
+        0
+      ],
+      [
+        117,
+        25,
+        0
+      ],
+      [
+        144,
+        25,
+        0
+      ],
+      [
+        218,
+        25,
+        0
+      ],
+      [
+        444,
+        25,
+        0
+      ],
+      [
+        165,
+        25,
+        0
+      ],
+      [
+        263,
+        25,
+        0
+      ],
+      [
+        270,
+        25,
+        0
+      ],
+      [
+        4,
+        28,
+        0
+      ],
+      [
+        91,
+        28,
+        0
+      ],
+      [
+        92,
+        28,
+        0
+      ],
+      [
+        11,
+        32,
+        0
+      ],
+      [
+        190,
+        32,
+        0
+      ],
+      [
+        49,
+        33,
+        0
+      ],
+      [
+        4,
+        33,
+        0
+      ],
+      [
+        49,
+        34,
+        0
+      ],
+      [
+        21,
+        34,
+        0
+      ],
+      [
+        16,
+        34,
+        0
+      ],
+      [
+        436,
+        33,
+        0
+      ],
+      [
+        213,
+        35,
+        0
+      ],
+      [
+        49,
+        35,
+        0
+      ],
+      [
+        10,
+        35,
+        0
+      ],
+      [
+        91,
+        35,
+        0
+      ],
+      [
+        43,
+        35,
+        0
+      ],
+      [
+        92,
+        35,
+        0
+      ],
+      [
+        14,
+        35,
+        0
+      ],
+      [
+        149,
+        35,
+        0
+      ],
+      [
+        219,
+        43,
+        0
+      ],
+      [
+        4,
+        40,
+        0
+      ],
+      [
+        33,
+        43,
+        0
+      ],
+      [
+        40,
+        43,
+        0
+      ],
+      [
+        91,
+        43,
+        0
+      ],
+      [
+        133,
+        43,
+        0
+      ],
+      [
+        137,
+        43,
+        0
+      ],
+      [
+        16,
+        46,
+        0
+      ],
+      [
+        35,
+        46,
+        0
+      ],
+      [
+        116,
+        46,
+        0
+      ],
+      [
+        436,
+        49,
+        0
+      ],
+      [
+        11,
+        54,
+        0
+      ],
+      [
+        4,
+        59,
+        0
+      ],
+      [
+        46,
+        57,
+        0
+      ],
+      [
+        14,
+        57,
+        0
+      ],
+      [
+        34,
+        57,
+        0
+      ],
+      [
+        4,
+        74,
+        0
+      ],
+      [
+        191,
+        76,
+        0
+      ],
+      [
+        11,
+        82,
+        0
+      ],
+      [
+        256,
+        80,
+        0
+      ],
+      [
+        4,
+        94,
+        0
+      ],
+      [
+        10,
+        92,
+        0
+      ],
+      [
+        43,
+        91,
+        0
+      ],
+      [
+        133,
+        92,
+        0
+      ],
+      [
+        46,
+        96,
+        0
+      ],
+      [
+        129,
+        100,
+        0
+      ],
+      [
+        122,
+        116,
+        0
+      ],
+      [
+        139,
+        116,
+        0
+      ],
+      [
+        5,
+        122,
+        0
+      ],
+      [
+        116,
+        122,
+        0
+      ],
+      [
+        50,
+        129,
+        0
+      ],
+      [
+        190,
+        130,
+        0
+      ],
+      [
+        100,
+        129,
+        0
+      ],
+      [
+        112,
+        129,
+        0
+      ],
+      [
+        304,
+        129,
+        0
+      ],
+      [
+        197,
+        129,
+        0
+      ],
+      [
+        46,
+        139,
+        0
+      ],
+      [
+        139,
+        137,
+        0
+      ],
+      [
+        370,
+        137,
+        0
+      ],
+      [
+        116,
+        137,
+        0
+      ],
+      [
+        64,
+        150,
+        0
+      ],
+      [
+        279,
+        150,
+        0
+      ],
+      [
+        159,
+        150,
+        0
+      ],
+      [
+        11,
+        189,
+        0
+      ],
+      [
+        304,
+        191,
+        0
+      ],
+      [
+        460,
+        190,
+        0
+      ],
+      [
+        501,
+        190,
+        0
+      ],
+      [
+        191,
+        243,
+        0
+      ],
+      [
+        5,
+        207,
+        0
+      ],
+      [
+        10,
+        219,
+        0
+      ],
+      [
+        11,
+        217,
+        0
+      ],
+      [
+        190,
+        221,
+        0
+      ],
+      [
+        190,
+        302,
+        0
+      ],
+      [
+        122,
+        320,
+        0
+      ],
+      [
+        11,
+        434,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        352,
+        1,
+        0
+      ],
+      [
+        31,
+        1,
+        0
+      ],
+      [
+        61,
+        1,
+        0
+      ],
+      [
+        27,
+        1,
+        0
+      ],
+      [
+        52,
+        1,
+        0
+      ],
+      [
+        571,
+        1,
+        0
+      ],
+      [
+        182,
+        1,
+        0
+      ],
+      [
+        277,
+        1,
+        0
+      ],
+      [
+        336,
+        1,
+        0
+      ],
+      [
+        611,
+        1,
+        0
+      ],
+      [
+        85,
+        1,
+        0
+      ],
+      [
+        245,
+        1,
+        0
+      ],
+      [
+        208,
+        1,
+        0
+      ],
+      [
+        181,
+        1,
+        0
+      ],
+      [
+        66,
+        1,
+        0
+      ],
+      [
+        87,
+        1,
+        0
+      ],
+      [
+        142,
+        1,
+        0
+      ],
+      [
+        285,
+        1,
+        0
+      ],
+      [
+        97,
+        1,
+        0
+      ],
+      [
+        347,
+        1,
+        0
+      ],
+      [
+        42,
+        1,
+        0
+      ],
+      [
+        53,
+        1,
+        0
+      ],
+      [
+        568,
+        1,
+        0
+      ],
+      [
+        89,
+        1,
+        0
+      ],
+      [
+        293,
+        1,
+        0
+      ],
+      [
+        221,
+        1,
+        0
+      ],
+      [
+        307,
+        1,
+        0
+      ],
+      [
+        226,
+        1,
+        0
+      ],
+      [
+        310,
+        1,
+        0
+      ],
+      [
+        136,
+        1,
+        0
+      ],
+      [
+        199,
+        1,
+        0
+      ],
+      [
+        103,
+        1,
+        0
+      ],
+      [
+        73,
+        1,
+        0
+      ],
+      [
+        380,
+        1,
+        0
+      ],
+      [
+        102,
+        4,
+        0
+      ],
+      [
+        172,
+        4,
+        0
+      ],
+      [
+        86,
+        4,
+        0
+      ],
+      [
+        19,
+        4,
+        0
+      ],
+      [
+        260,
+        4,
+        0
+      ],
+      [
+        157,
+        4,
+        0
+      ],
+      [
+        151,
+        2,
+        0
+      ],
+      [
+        30,
+        4,
+        0
+      ],
+      [
+        175,
+        4,
+        0
+      ],
+      [
+        204,
+        4,
+        0
+      ],
+      [
+        13,
+        4,
+        0
+      ],
+      [
+        609,
+        4,
+        0
+      ],
+      [
+        549,
+        4,
+        0
+      ],
+      [
+        74,
+        2,
+        0
+      ],
+      [
+        284,
+        4,
+        0
+      ],
+      [
+        40,
+        2,
+        0
+      ],
+      [
+        16,
+        2,
+        0
+      ],
+      [
+        184,
+        4,
+        0
+      ],
+      [
+        126,
+        4,
+        0
+      ],
+      [
+        291,
+        4,
+        0
+      ],
+      [
+        292,
+        4,
+        0
+      ],
+      [
+        185,
+        4,
+        0
+      ],
+      [
+        34,
+        2,
+        0
+      ],
+      [
+        144,
+        4,
+        0
+      ],
+      [
+        218,
+        4,
+        0
+      ],
+      [
+        92,
+        3,
+        0
+      ],
+      [
+        165,
+        4,
+        0
+      ],
+      [
+        146,
+        4,
+        0
+      ],
+      [
+        101,
+        4,
+        0
+      ],
+      [
+        67,
+        4,
+        0
+      ],
+      [
+        121,
+        4,
+        0
+      ],
+      [
+        14,
+        2,
+        0
+      ],
+      [
+        122,
+        2,
+        0
+      ],
+      [
+        139,
+        2,
+        0
+      ],
+      [
+        8,
+        2,
+        0
+      ],
+      [
+        632,
+        3,
+        0
+      ],
+      [
+        641,
+        4,
+        0
+      ],
+      [
+        646,
+        4,
+        0
+      ],
+      [
+        492,
+        4,
+        0
+      ],
+      [
+        235,
+        4,
+        0
+      ],
+      [
+        269,
+        4,
+        0
+      ],
+      [
+        205,
+        4,
+        0
+      ],
+      [
+        206,
+        4,
+        0
+      ],
+      [
+        120,
+        5,
+        0
+      ],
+      [
+        36,
+        5,
+        0
+      ],
+      [
+        208,
+        5,
+        0
+      ],
+      [
+        113,
+        5,
+        0
+      ],
+      [
+        182,
+        5,
+        0
+      ],
+      [
+        30,
+        5,
+        0
+      ],
+      [
+        245,
+        5,
+        0
+      ],
+      [
+        13,
+        5,
+        0
+      ],
+      [
+        204,
+        5,
+        0
+      ],
+      [
+        135,
+        5,
+        0
+      ],
+      [
+        63,
+        5,
+        0
+      ],
+      [
+        196,
+        5,
+        0
+      ],
+      [
+        125,
+        5,
+        0
+      ],
+      [
+        86,
+        5,
+        0
+      ],
+      [
+        56,
+        5,
+        0
+      ],
+      [
+        15,
+        5,
+        0
+      ],
+      [
+        42,
+        5,
+        0
+      ],
+      [
+        53,
+        5,
+        0
+      ],
+      [
+        7,
+        5,
+        0
+      ],
+      [
+        31,
+        5,
+        0
+      ],
+      [
+        430,
+        5,
+        0
+      ],
+      [
+        300,
+        5,
+        0
+      ],
+      [
+        51,
+        5,
+        0
+      ],
+      [
+        192,
+        5,
+        0
+      ],
+      [
+        357,
+        5,
+        0
+      ],
+      [
+        257,
+        5,
+        0
+      ],
+      [
+        193,
+        5,
+        0
+      ],
+      [
+        19,
+        5,
+        0
+      ],
+      [
+        459,
+        5,
+        0
+      ],
+      [
+        69,
+        5,
+        0
+      ],
+      [
+        310,
+        5,
+        0
+      ],
+      [
+        136,
+        5,
+        0
+      ],
+      [
+        199,
+        5,
+        0
+      ],
+      [
+        470,
+        5,
+        0
+      ],
+      [
+        104,
+        5,
+        0
+      ],
+      [
+        73,
+        5,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        23,
+        5,
+        0
+      ],
+      [
+        68,
+        5,
+        0
+      ],
+      [
+        203,
+        5,
+        0
+      ],
+      [
+        506,
+        5,
+        0
+      ],
+      [
+        48,
+        5,
+        0
+      ],
+      [
+        111,
+        6,
+        0
+      ],
+      [
+        56,
+        6,
+        0
+      ],
+      [
+        285,
+        6,
+        0
+      ],
+      [
+        145,
+        6,
+        0
+      ],
+      [
+        39,
+        6,
+        0
+      ],
+      [
+        63,
+        6,
+        0
+      ],
+      [
+        551,
+        6,
+        0
+      ],
+      [
+        255,
+        6,
+        0
+      ],
+      [
+        278,
+        6,
+        0
+      ],
+      [
+        287,
+        6,
+        0
+      ],
+      [
+        75,
+        6,
+        0
+      ],
+      [
+        196,
+        6,
+        0
+      ],
+      [
+        225,
+        6,
+        0
+      ],
+      [
+        204,
+        6,
+        0
+      ],
+      [
+        13,
+        6,
+        0
+      ],
+      [
+        90,
+        6,
+        0
+      ],
+      [
+        611,
+        6,
+        0
+      ],
+      [
+        4,
+        7,
+        0
+      ],
+      [
+        209,
+        6,
+        0
+      ],
+      [
+        31,
+        6,
+        0
+      ],
+      [
+        30,
+        6,
+        0
+      ],
+      [
+        120,
+        6,
+        0
+      ],
+      [
+        135,
+        6,
+        0
+      ],
+      [
+        87,
+        6,
+        0
+      ],
+      [
+        417,
+        6,
+        0
+      ],
+      [
+        565,
+        6,
+        0
+      ],
+      [
+        566,
+        6,
+        0
+      ],
+      [
+        59,
+        7,
+        0
+      ],
+      [
+        76,
+        6,
+        0
+      ],
+      [
+        62,
+        6,
+        0
+      ],
+      [
+        32,
+        6,
+        0
+      ],
+      [
+        55,
+        6,
+        0
+      ],
+      [
+        50,
+        6,
+        0
+      ],
+      [
+        641,
+        6,
+        0
+      ],
+      [
+        325,
+        6,
+        0
+      ],
+      [
+        86,
+        8,
+        0
+      ],
+      [
+        743,
+        8,
+        0
+      ],
+      [
+        65,
+        8,
+        0
+      ],
+      [
+        224,
+        8,
+        0
+      ],
+      [
+        245,
+        8,
+        0
+      ],
+      [
+        19,
+        8,
+        0
+      ],
+      [
+        208,
+        8,
+        0
+      ],
+      [
+        279,
+        8,
+        0
+      ],
+      [
+        280,
+        8,
+        0
+      ],
+      [
+        402,
+        8,
+        0
+      ],
+      [
+        56,
+        8,
+        0
+      ],
+      [
+        215,
+        8,
+        0
+      ],
+      [
+        31,
+        8,
+        0
+      ],
+      [
+        187,
+        8,
+        0
+      ],
+      [
+        221,
+        8,
+        0
+      ],
+      [
+        303,
+        8,
+        0
+      ],
+      [
+        193,
+        8,
+        0
+      ],
+      [
+        164,
+        8,
+        0
+      ],
+      [
+        194,
+        8,
+        0
+      ],
+      [
+        463,
+        8,
+        0
+      ],
+      [
+        258,
+        8,
+        0
+      ],
+      [
+        259,
+        8,
+        0
+      ],
+      [
+        309,
+        8,
+        0
+      ],
+      [
+        169,
+        8,
+        0
+      ],
+      [
+        93,
+        8,
+        0
+      ],
+      [
+        371,
+        8,
+        0
+      ],
+      [
+        203,
+        8,
+        0
+      ],
+      [
+        270,
+        8,
+        0
+      ],
+      [
+        510,
+        8,
+        0
+      ],
+      [
+        325,
+        8,
+        0
+      ],
+      [
+        175,
+        8,
+        0
+      ],
+      [
+        745,
+        8,
+        0
+      ],
+      [
+        22,
+        9,
+        0
+      ],
+      [
+        57,
+        9,
+        0
+      ],
+      [
+        243,
+        10,
+        0
+      ],
+      [
+        26,
+        10,
+        0
+      ],
+      [
+        707,
+        10,
+        0
+      ],
+      [
+        125,
+        10,
+        0
+      ],
+      [
+        413,
+        10,
+        0
+      ],
+      [
+        416,
+        10,
+        0
+      ],
+      [
+        560,
+        10,
+        0
+      ],
+      [
+        415,
+        10,
+        0
+      ],
+      [
+        184,
+        10,
+        0
+      ],
+      [
+        126,
+        10,
+        0
+      ],
+      [
+        98,
+        10,
+        0
+      ],
+      [
+        562,
+        10,
+        0
+      ],
+      [
+        254,
+        10,
+        0
+      ],
+      [
+        161,
+        10,
+        0
+      ],
+      [
+        447,
+        10,
+        0
+      ],
+      [
+        304,
+        10,
+        0
+      ],
+      [
+        114,
+        10,
+        0
+      ],
+      [
+        168,
+        10,
+        0
+      ],
+      [
+        201,
+        10,
+        0
+      ],
+      [
+        313,
+        10,
+        0
+      ],
+      [
+        617,
+        10,
+        0
+      ],
+      [
+        509,
+        10,
+        0
+      ],
+      [
+        273,
+        10,
+        0
+      ],
+      [
+        149,
+        12,
+        0
+      ],
+      [
+        201,
+        14,
+        0
+      ],
+      [
+        166,
+        14,
+        0
+      ],
+      [
+        377,
+        14,
+        0
+      ],
+      [
+        0,
+        14,
+        0
+      ],
+      [
+        288,
+        14,
+        0
+      ],
+      [
+        417,
+        14,
+        0
+      ],
+      [
+        292,
+        14,
+        0
+      ],
+      [
+        195,
+        14,
+        0
+      ],
+      [
+        17,
+        14,
+        0
+      ],
+      [
+        225,
+        14,
+        0
+      ],
+      [
+        311,
+        14,
+        0
+      ],
+      [
+        138,
+        14,
+        0
+      ],
+      [
+        44,
+        14,
+        0
+      ],
+      [
+        73,
+        14,
+        0
+      ],
+      [
+        83,
+        14,
+        0
+      ],
+      [
+        615,
+        14,
+        0
+      ],
+      [
+        235,
+        14,
+        0
+      ],
+      [
+        79,
+        14,
+        0
+      ],
+      [
+        372,
+        14,
+        0
+      ],
+      [
+        676,
+        14,
+        0
+      ],
+      [
+        501,
+        14,
+        0
+      ],
+      [
+        243,
+        14,
+        0
+      ],
+      [
+        745,
+        14,
+        0
+      ],
+      [
+        4,
+        15,
+        0
+      ],
+      [
+        311,
+        16,
+        0
+      ],
+      [
+        44,
+        16,
+        0
+      ],
+      [
+        4,
+        17,
+        0
+      ],
+      [
+        243,
+        16,
+        0
+      ],
+      [
+        6,
+        17,
+        0
+      ],
+      [
+        252,
+        16,
+        0
+      ],
+      [
+        105,
+        16,
+        0
+      ],
+      [
+        40,
+        17,
+        0
+      ],
+      [
+        414,
+        16,
+        0
+      ],
+      [
+        288,
+        16,
+        0
+      ],
+      [
+        560,
+        16,
+        0
+      ],
+      [
+        415,
+        16,
+        0
+      ],
+      [
+        347,
+        16,
+        0
+      ],
+      [
+        424,
+        16,
+        0
+      ],
+      [
+        444,
+        16,
+        0
+      ],
+      [
+        14,
+        17,
+        0
+      ],
+      [
+        201,
+        16,
+        0
+      ],
+      [
+        364,
+        20,
+        0
+      ],
+      [
+        173,
+        20,
+        0
+      ],
+      [
+        9,
+        20,
+        0
+      ],
+      [
+        67,
+        20,
+        0
+      ],
+      [
+        8,
+        19,
+        0
+      ],
+      [
+        360,
+        20,
+        0
+      ],
+      [
+        21,
+        19,
+        0
+      ],
+      [
+        655,
+        20,
+        0
+      ],
+      [
+        152,
+        20,
+        0
+      ],
+      [
+        5,
+        19,
+        0
+      ],
+      [
+        97,
+        20,
+        0
+      ],
+      [
+        287,
+        20,
+        0
+      ],
+      [
+        185,
+        20,
+        0
+      ],
+      [
+        216,
+        20,
+        0
+      ],
+      [
+        60,
+        20,
+        0
+      ],
+      [
+        39,
+        20,
+        0
+      ],
+      [
+        81,
+        20,
+        0
+      ],
+      [
+        165,
+        20,
+        0
+      ],
+      [
+        146,
+        20,
+        0
+      ],
+      [
+        8,
+        18,
+        0
+      ],
+      [
+        84,
+        20,
+        0
+      ],
+      [
+        234,
+        20,
+        0
+      ],
+      [
+        318,
+        20,
+        0
+      ],
+      [
+        148,
+        20,
+        0
+      ],
+      [
+        238,
+        20,
+        0
+      ],
+      [
+        180,
+        21,
+        0
+      ],
+      [
+        26,
+        22,
+        0
+      ],
+      [
+        12,
+        21,
+        0
+      ],
+      [
+        404,
+        22,
+        0
+      ],
+      [
+        9,
+        22,
+        0
+      ],
+      [
+        47,
+        21,
+        0
+      ],
+      [
+        85,
+        21,
+        0
+      ],
+      [
+        64,
+        21,
+        0
+      ],
+      [
+        281,
+        21,
+        0
+      ],
+      [
+        66,
+        21,
+        0
+      ],
+      [
+        282,
+        21,
+        0
+      ],
+      [
+        56,
+        21,
+        0
+      ],
+      [
+        568,
+        22,
+        0
+      ],
+      [
+        352,
+        22,
+        0
+      ],
+      [
+        31,
+        21,
+        0
+      ],
+      [
+        76,
+        21,
+        0
+      ],
+      [
+        128,
+        22,
+        0
+      ],
+      [
+        99,
+        22,
+        0
+      ],
+      [
+        160,
+        22,
+        0
+      ],
+      [
+        187,
+        22,
+        0
+      ],
+      [
+        119,
+        22,
+        0
+      ],
+      [
+        221,
+        22,
+        0
+      ],
+      [
+        121,
+        21,
+        0
+      ],
+      [
+        625,
+        21,
+        0
+      ],
+      [
+        627,
+        21,
+        0
+      ],
+      [
+        173,
+        21,
+        0
+      ],
+      [
+        326,
+        22,
+        0
+      ],
+      [
+        4,
+        27,
+        0
+      ],
+      [
+        5,
+        27,
+        0
+      ],
+      [
+        1,
+        27,
+        0
+      ],
+      [
+        16,
+        27,
+        0
+      ],
+      [
+        4,
+        30,
+        0
+      ],
+      [
+        204,
+        28,
+        0
+      ],
+      [
+        27,
+        28,
+        0
+      ],
+      [
+        548,
+        28,
+        0
+      ],
+      [
+        419,
+        28,
+        0
+      ],
+      [
+        76,
+        28,
+        0
+      ],
+      [
+        189,
+        28,
+        0
+      ],
+      [
+        118,
+        28,
+        0
+      ],
+      [
+        438,
+        28,
+        0
+      ],
+      [
+        257,
+        28,
+        0
+      ],
+      [
+        146,
+        28,
+        0
+      ],
+      [
+        233,
+        28,
+        0
+      ],
+      [
+        264,
+        28,
+        0
+      ],
+      [
+        528,
+        28,
+        0
+      ],
+      [
+        533,
+        28,
+        0
+      ],
+      [
+        6,
+        31,
+        0
+      ],
+      [
+        74,
+        31,
+        0
+      ],
+      [
+        33,
+        31,
+        0
+      ],
+      [
+        22,
+        31,
+        0
+      ],
+      [
+        40,
+        32,
+        0
+      ],
+      [
+        59,
+        32,
+        0
+      ],
+      [
+        39,
+        33,
+        0
+      ],
+      [
+        301,
+        34,
+        0
+      ],
+      [
+        41,
+        33,
+        0
+      ],
+      [
+        83,
+        34,
+        0
+      ],
+      [
+        441,
+        33,
+        0
+      ],
+      [
+        61,
+        34,
+        0
+      ],
+      [
+        86,
+        34,
+        0
+      ],
+      [
+        338,
+        33,
+        0
+      ],
+      [
+        250,
+        33,
+        0
+      ],
+      [
+        419,
+        33,
+        0
+      ],
+      [
+        89,
+        33,
+        0
+      ],
+      [
+        185,
+        33,
+        0
+      ],
+      [
+        13,
+        34,
+        0
+      ],
+      [
+        32,
+        34,
+        0
+      ],
+      [
+        437,
+        33,
+        0
+      ],
+      [
+        578,
+        34,
+        0
+      ],
+      [
+        189,
+        34,
+        0
+      ],
+      [
+        55,
+        34,
+        0
+      ],
+      [
+        118,
+        33,
+        0
+      ],
+      [
+        50,
+        34,
+        0
+      ],
+      [
+        161,
+        33,
+        0
+      ],
+      [
+        450,
+        34,
+        0
+      ],
+      [
+        302,
+        33,
+        0
+      ],
+      [
+        27,
+        34,
+        0
+      ],
+      [
+        307,
+        34,
+        0
+      ],
+      [
+        78,
+        34,
+        0
+      ],
+      [
+        611,
+        34,
+        0
+      ],
+      [
+        167,
+        34,
+        0
+      ],
+      [
+        612,
+        34,
+        0
+      ],
+      [
+        68,
+        34,
+        0
+      ],
+      [
+        318,
+        34,
+        0
+      ],
+      [
+        371,
+        33,
+        0
+      ],
+      [
+        507,
+        33,
+        0
+      ],
+      [
+        48,
+        34,
+        0
+      ],
+      [
+        590,
+        35,
+        0
+      ],
+      [
+        591,
+        35,
+        0
+      ],
+      [
+        707,
+        35,
+        0
+      ],
+      [
+        325,
+        35,
+        0
+      ],
+      [
+        40,
+        36,
+        0
+      ],
+      [
+        126,
+        35,
+        0
+      ],
+      [
+        37,
+        35,
+        0
+      ],
+      [
+        220,
+        35,
+        0
+      ],
+      [
+        587,
+        35,
+        0
+      ],
+      [
+        584,
+        35,
+        0
+      ],
+      [
+        442,
+        35,
+        0
+      ],
+      [
+        586,
+        35,
+        0
+      ],
+      [
+        588,
+        35,
+        0
+      ],
+      [
+        589,
+        35,
+        0
+      ],
+      [
+        221,
+        35,
+        0
+      ],
+      [
+        462,
+        35,
+        0
+      ],
+      [
+        78,
+        35,
+        0
+      ],
+      [
+        40,
+        37,
+        0
+      ],
+      [
+        34,
+        37,
+        0
+      ],
+      [
+        14,
+        37,
+        0
+      ],
+      [
+        116,
+        37,
+        0
+      ],
+      [
+        4,
+        37,
+        0
+      ],
+      [
+        149,
+        37,
+        0
+      ],
+      [
+        4,
+        39,
+        0
+      ],
+      [
+        59,
+        39,
+        0
+      ],
+      [
+        287,
+        40,
+        0
+      ],
+      [
+        37,
+        40,
+        0
+      ],
+      [
+        166,
+        40,
+        0
+      ],
+      [
+        238,
+        40,
+        0
+      ],
+      [
+        211,
+        40,
+        0
+      ],
+      [
+        58,
+        40,
+        0
+      ],
+      [
+        344,
+        40,
+        0
+      ],
+      [
+        126,
+        43,
+        0
+      ],
+      [
+        98,
+        43,
+        0
+      ],
+      [
+        53,
+        40,
+        0
+      ],
+      [
+        427,
+        40,
+        0
+      ],
+      [
+        37,
+        43,
+        0
+      ],
+      [
+        34,
+        44,
+        0
+      ],
+      [
+        35,
+        44,
+        0
+      ],
+      [
+        585,
+        43,
+        0
+      ],
+      [
+        584,
+        43,
+        0
+      ],
+      [
+        445,
+        43,
+        0
+      ],
+      [
+        112,
+        43,
+        0
+      ],
+      [
+        131,
+        43,
+        0
+      ],
+      [
+        595,
+        43,
+        0
+      ],
+      [
+        462,
+        43,
+        0
+      ],
+      [
+        104,
+        43,
+        0
+      ],
+      [
+        46,
+        44,
+        0
+      ],
+      [
+        138,
+        43,
+        0
+      ],
+      [
+        0,
+        43,
+        0
+      ],
+      [
+        485,
+        40,
+        0
+      ],
+      [
+        370,
+        44,
+        0
+      ],
+      [
+        707,
+        43,
+        0
+      ],
+      [
+        14,
+        47,
+        0
+      ],
+      [
+        288,
+        46,
+        0
+      ],
+      [
+        416,
+        46,
+        0
+      ],
+      [
+        560,
+        46,
+        0
+      ],
+      [
+        415,
+        46,
+        0
+      ],
+      [
+        46,
+        47,
+        0
+      ],
+      [
+        44,
+        46,
+        0
+      ],
+      [
+        201,
+        46,
+        0
+      ],
+      [
+        105,
+        46,
+        0
+      ],
+      [
+        83,
+        46,
+        0
+      ],
+      [
+        615,
+        46,
+        0
+      ],
+      [
+        501,
+        46,
+        0
+      ],
+      [
+        239,
+        46,
+        0
+      ],
+      [
+        243,
+        46,
+        0
+      ],
+      [
+        31,
+        49,
+        0
+      ],
+      [
+        489,
+        49,
+        0
+      ],
+      [
+        12,
+        49,
+        0
+      ],
+      [
+        20,
+        51,
+        0
+      ],
+      [
+        22,
+        50,
+        0
+      ],
+      [
+        571,
+        49,
+        0
+      ],
+      [
+        111,
+        49,
+        0
+      ],
+      [
+        35,
+        50,
+        0
+      ],
+      [
+        444,
+        49,
+        0
+      ],
+      [
+        454,
+        49,
+        0
+      ],
+      [
+        169,
+        49,
+        0
+      ],
+      [
+        22,
+        55,
+        0
+      ],
+      [
+        14,
+        55,
+        0
+      ],
+      [
+        287,
+        59,
+        0
+      ],
+      [
+        8,
+        56,
+        0
+      ],
+      [
+        116,
+        60,
+        0
+      ],
+      [
+        21,
+        56,
+        0
+      ],
+      [
+        65,
+        57,
+        0
+      ],
+      [
+        14,
+        60,
+        0
+      ],
+      [
+        5,
+        56,
+        0
+      ],
+      [
+        46,
+        60,
+        0
+      ],
+      [
+        87,
+        59,
+        0
+      ],
+      [
+        57,
+        62,
+        0
+      ],
+      [
+        556,
+        57,
+        0
+      ],
+      [
+        155,
+        57,
+        0
+      ],
+      [
+        75,
+        59,
+        0
+      ],
+      [
+        144,
+        57,
+        0
+      ],
+      [
+        218,
+        57,
+        0
+      ],
+      [
+        612,
+        59,
+        0
+      ],
+      [
+        122,
+        60,
+        0
+      ],
+      [
+        139,
+        60,
+        0
+      ],
+      [
+        273,
+        59,
+        0
+      ],
+      [
+        4,
+        65,
+        0
+      ],
+      [
+        4,
+        67,
+        0
+      ],
+      [
+        1,
+        67,
+        0
+      ],
+      [
+        74,
+        67,
+        0
+      ],
+      [
+        57,
+        71,
+        0
+      ],
+      [
+        8,
+        71,
+        0
+      ],
+      [
+        149,
+        76,
+        0
+      ],
+      [
+        4,
+        77,
+        0
+      ],
+      [
+        102,
+        74,
+        0
+      ],
+      [
+        22,
+        77,
+        0
+      ],
+      [
+        260,
+        74,
+        0
+      ],
+      [
+        156,
+        74,
+        0
+      ],
+      [
+        255,
+        74,
+        0
+      ],
+      [
+        92,
+        78,
+        0
+      ],
+      [
+        46,
+        79,
+        0
+      ],
+      [
+        632,
+        78,
+        0
+      ],
+      [
+        505,
+        74,
+        0
+      ],
+      [
+        206,
+        80,
+        0
+      ],
+      [
+        27,
+        80,
+        0
+      ],
+      [
+        2,
+        80,
+        0
+      ],
+      [
+        291,
+        80,
+        0
+      ],
+      [
+        103,
+        80,
+        0
+      ],
+      [
+        632,
+        83,
+        0
+      ],
+      [
+        203,
+        80,
+        0
+      ],
+      [
+        273,
+        94,
+        0
+      ],
+      [
+        302,
+        91,
+        0
+      ],
+      [
+        272,
+        94,
+        0
+      ],
+      [
+        4,
+        86,
+        0
+      ],
+      [
+        441,
+        91,
+        0
+      ],
+      [
+        6,
+        89,
+        0
+      ],
+      [
+        524,
+        94,
+        0
+      ],
+      [
+        4,
+        90,
+        0
+      ],
+      [
+        303,
+        92,
+        0
+      ],
+      [
+        68,
+        92,
+        0
+      ],
+      [
+        451,
+        92,
+        0
+      ],
+      [
+        21,
+        89,
+        0
+      ],
+      [
+        121,
+        91,
+        0
+      ],
+      [
+        21,
+        85,
+        0
+      ],
+      [
+        280,
+        91,
+        0
+      ],
+      [
+        16,
+        85,
+        0
+      ],
+      [
+        126,
+        91,
+        0
+      ],
+      [
+        98,
+        91,
+        0
+      ],
+      [
+        59,
+        95,
+        0
+      ],
+      [
+        437,
+        91,
+        0
+      ],
+      [
+        144,
+        94,
+        0
+      ],
+      [
+        218,
+        94,
+        0
+      ],
+      [
+        584,
+        91,
+        0
+      ],
+      [
+        302,
+        92,
+        0
+      ],
+      [
+        595,
+        92,
+        0
+      ],
+      [
+        462,
+        91,
+        0
+      ],
+      [
+        14,
+        85,
+        0
+      ],
+      [
+        8,
+        85,
+        0
+      ],
+      [
+        3,
+        92,
+        0
+      ],
+      [
+        314,
+        92,
+        0
+      ],
+      [
+        229,
+        92,
+        0
+      ],
+      [
+        481,
+        94,
+        0
+      ],
+      [
+        641,
+        94,
+        0
+      ],
+      [
+        707,
+        91,
+        0
+      ],
+      [
+        525,
+        94,
+        0
+      ],
+      [
+        204,
+        92,
+        0
+      ],
+      [
+        527,
+        94,
+        0
+      ],
+      [
+        14,
+        105,
+        0
+      ],
+      [
+        33,
+        103,
+        0
+      ],
+      [
+        49,
+        103,
+        0
+      ],
+      [
+        1,
+        103,
+        0
+      ],
+      [
+        287,
+        96,
+        0
+      ],
+      [
+        16,
+        104,
+        0
+      ],
+      [
+        98,
+        96,
+        0
+      ],
+      [
+        562,
+        96,
+        0
+      ],
+      [
+        46,
+        105,
+        0
+      ],
+      [
+        47,
+        96,
+        0
+      ],
+      [
+        8,
+        103,
+        0
+      ],
+      [
+        232,
+        96,
+        0
+      ],
+      [
+        263,
+        96,
+        0
+      ],
+      [
+        116,
+        104,
+        0
+      ],
+      [
+        12,
+        116,
+        0
+      ],
+      [
+        78,
+        116,
+        0
+      ],
+      [
+        1,
+        114,
+        0
+      ],
+      [
+        292,
+        116,
+        0
+      ],
+      [
+        203,
+        116,
+        0
+      ],
+      [
+        504,
+        116,
+        0
+      ],
+      [
+        743,
+        122,
+        0
+      ],
+      [
+        33,
+        121,
+        0
+      ],
+      [
+        250,
+        122,
+        0
+      ],
+      [
+        10,
+        121,
+        0
+      ],
+      [
+        417,
+        122,
+        0
+      ],
+      [
+        76,
+        122,
+        0
+      ],
+      [
+        80,
+        117,
+        0
+      ],
+      [
+        436,
+        119,
+        0
+      ],
+      [
+        200,
+        122,
+        0
+      ],
+      [
+        243,
+        122,
+        0
+      ],
+      [
+        743,
+        139,
+        0
+      ],
+      [
+        10,
+        126,
+        0
+      ],
+      [
+        311,
+        137,
+        0
+      ],
+      [
+        105,
+        137,
+        0
+      ],
+      [
+        78,
+        139,
+        0
+      ],
+      [
+        219,
+        126,
+        0
+      ],
+      [
+        1,
+        125,
+        0
+      ],
+      [
+        74,
+        136,
+        0
+      ],
+      [
+        40,
+        131,
+        0
+      ],
+      [
+        10,
+        125,
+        0
+      ],
+      [
+        16,
+        138,
+        0
+      ],
+      [
+        117,
+        133,
+        0
+      ],
+      [
+        215,
+        133,
+        0
+      ],
+      [
+        35,
+        130,
+        0
+      ],
+      [
+        35,
+        125,
+        0
+      ],
+      [
+        91,
+        126,
+        0
+      ],
+      [
+        43,
+        126,
+        0
+      ],
+      [
+        585,
+        137,
+        0
+      ],
+      [
+        133,
+        126,
+        0
+      ],
+      [
+        83,
+        139,
+        0
+      ],
+      [
+        314,
+        133,
+        0
+      ],
+      [
+        116,
+        138,
+        0
+      ],
+      [
+        204,
+        133,
+        0
+      ],
+      [
+        6,
+        141,
+        0
+      ],
+      [
+        22,
+        141,
+        0
+      ],
+      [
+        1,
+        141,
+        0
+      ],
+      [
+        74,
+        141,
+        0
+      ],
+      [
+        4,
+        143,
+        0
+      ],
+      [
+        4,
+        144,
+        0
+      ],
+      [
+        33,
+        163,
+        0
+      ],
+      [
+        49,
+        169,
+        0
+      ],
+      [
+        213,
+        153,
+        0
+      ],
+      [
+        117,
+        151,
+        0
+      ],
+      [
+        215,
+        151,
+        0
+      ],
+      [
+        34,
+        161,
+        0
+      ],
+      [
+        35,
+        168,
+        0
+      ],
+      [
+        46,
+        168,
+        0
+      ],
+      [
+        138,
+        151,
+        0
+      ],
+      [
+        723,
+        151,
+        0
+      ],
+      [
+        177,
+        151,
+        0
+      ],
+      [
+        21,
+        183,
+        0
+      ],
+      [
+        74,
+        185,
+        0
+      ],
+      [
+        22,
+        187,
+        0
+      ],
+      [
+        14,
+        201,
+        0
+      ],
+      [
+        5,
+        200,
+        0
+      ],
+      [
+        91,
+        184,
+        0
+      ],
+      [
+        461,
+        197,
+        0
+      ],
+      [
+        46,
+        201,
+        0
+      ],
+      [
+        632,
+        202,
+        0
+      ],
+      [
+        311,
+        219,
+        0
+      ],
+      [
+        40,
+        225,
+        0
+      ],
+      [
+        10,
+        227,
+        0
+      ],
+      [
+        76,
+        219,
+        0
+      ],
+      [
+        437,
+        207,
+        0
+      ],
+      [
+        43,
+        220,
+        0
+      ],
+      [
+        92,
+        243,
+        0
+      ],
+      [
+        104,
+        219,
+        0
+      ],
+      [
+        94,
+        229,
+        0
+      ],
+      [
+        4,
+        260,
+        0
+      ],
+      [
+        14,
+        252,
+        0
+      ],
+      [
+        6,
+        244,
+        0
+      ],
+      [
+        33,
+        247,
+        0
+      ],
+      [
+        5,
+        258,
+        0
+      ],
+      [
+        213,
+        247,
+        0
+      ],
+      [
+        34,
+        265,
+        0
+      ],
+      [
+        100,
+        256,
+        0
+      ],
+      [
+        112,
+        256,
+        0
+      ],
+      [
+        450,
+        256,
+        0
+      ],
+      [
+        8,
+        244,
+        0
+      ],
+      [
+        632,
+        261,
+        0
+      ],
+      [
+        94,
+        272,
+        0
+      ],
+      [
+        12,
+        276,
+        0
+      ],
+      [
+        22,
+        275,
+        0
+      ],
+      [
+        14,
+        311,
+        0
+      ],
+      [
+        182,
+        276,
+        0
+      ],
+      [
+        14,
+        288,
+        0
+      ],
+      [
+        5,
+        300,
+        0
+      ],
+      [
+        6,
+        275,
+        0
+      ],
+      [
+        34,
+        330,
+        0
+      ],
+      [
+        34,
+        283,
+        0
+      ],
+      [
+        91,
+        302,
+        0
+      ],
+      [
+        91,
+        280,
+        0
+      ],
+      [
+        199,
+        276,
+        0
+      ],
+      [
+        378,
+        320,
+        0
+      ],
+      [
+        683,
+        320,
+        0
+      ],
+      [
+        4,
+        298,
+        0
+      ],
+      [
+        3,
+        370,
+        0
+      ],
+      [
+        49,
+        392,
+        0
+      ],
+      [
+        91,
+        394,
+        0
+      ],
+      [
+        461,
+        358,
+        0
+      ],
+      [
+        139,
+        376,
+        0
+      ],
+      [
+        4,
+        417,
+        0
+      ],
+      [
+        358,
+        461,
+        0
+      ],
+      [
+        4,
+        411,
+        0
+      ],
+      [
+        49,
+        507,
+        0
+      ],
+      [
+        436,
+        448,
+        0
+      ],
+      [
+        219,
+        441,
+        0
+      ],
+      [
+        448,
+        436,
+        0
+      ],
+      [
+        634,
+        0,
+        0
+      ],
+      [
+        659,
+        0,
+        0
+      ],
+      [
+        333,
+        0,
+        0
+      ],
+      [
+        69,
+        0,
+        0
+      ],
+      [
+        70,
+        0,
+        0
+      ],
+      [
+        101,
+        0,
+        0
+      ],
+      [
+        198,
+        0,
+        0
+      ],
+      [
+        102,
+        0,
+        0
+      ],
+      [
+        362,
+        0,
+        0
+      ],
+      [
+        313,
+        0,
+        0
+      ],
+      [
+        314,
+        0,
+        0
+      ],
+      [
+        615,
+        0,
+        0
+      ],
+      [
+        617,
+        0,
+        0
+      ],
+      [
+        476,
+        0,
+        0
+      ],
+      [
+        616,
+        0,
+        0
+      ],
+      [
+        24,
+        0,
+        0
+      ],
+      [
+        478,
+        0,
+        0
+      ],
+      [
+        231,
+        0,
+        0
+      ],
+      [
+        482,
+        0,
+        0
+      ],
+      [
+        483,
+        0,
+        0
+      ],
+      [
+        640,
+        0,
+        0
+      ],
+      [
+        642,
+        0,
+        0
+      ],
+      [
+        643,
+        0,
+        0
+      ],
+      [
+        491,
+        0,
+        0
+      ],
+      [
+        366,
+        0,
+        0
+      ],
+      [
+        267,
+        0,
+        0
+      ],
+      [
+        669,
+        0,
+        0
+      ],
+      [
+        498,
+        0,
+        0
+      ],
+      [
+        673,
+        0,
+        0
+      ],
+      [
+        675,
+        0,
+        0
+      ],
+      [
+        676,
+        0,
+        0
+      ],
+      [
+        502,
+        0,
+        0
+      ],
+      [
+        686,
+        0,
+        0
+      ],
+      [
+        687,
+        0,
+        0
+      ],
+      [
+        684,
+        0,
+        0
+      ],
+      [
+        322,
+        0,
+        0
+      ],
+      [
+        507,
+        0,
+        0
+      ],
+      [
+        380,
+        0,
+        0
+      ],
+      [
+        323,
+        0,
+        0
+      ],
+      [
+        510,
+        0,
+        0
+      ],
+      [
+        701,
+        0,
+        0
+      ],
+      [
+        512,
+        0,
+        0
+      ],
+      [
+        703,
+        0,
+        0
+      ],
+      [
+        140,
+        0,
+        0
+      ],
+      [
+        725,
+        0,
+        0
+      ],
+      [
+        726,
+        0,
+        0
+      ],
+      [
+        12,
+        2,
+        0
+      ],
+      [
+        167,
+        2,
+        0
+      ],
+      [
+        86,
+        2,
+        0
+      ],
+      [
+        77,
+        2,
+        0
+      ],
+      [
+        143,
+        2,
+        0
+      ],
+      [
+        569,
+        2,
+        0
+      ],
+      [
+        464,
+        2,
+        0
+      ],
+      [
+        126,
+        3,
+        0
+      ],
+      [
+        261,
+        3,
+        0
+      ],
+      [
+        336,
+        2,
+        0
+      ],
+      [
+        338,
+        2,
+        0
+      ],
+      [
+        249,
+        3,
+        0
+      ],
+      [
+        155,
+        2,
+        0
+      ],
+      [
+        157,
+        3,
+        0
+      ],
+      [
+        9,
+        2,
+        0
+      ],
+      [
+        98,
+        2,
+        0
+      ],
+      [
+        98,
+        3,
+        0
+      ],
+      [
+        15,
+        3,
+        0
+      ],
+      [
+        110,
+        3,
+        0
+      ],
+      [
+        7,
+        2,
+        0
+      ],
+      [
+        75,
+        2,
+        0
+      ],
+      [
+        291,
+        2,
+        0
+      ],
+      [
+        253,
+        3,
+        0
+      ],
+      [
+        185,
+        3,
+        0
+      ],
+      [
+        39,
+        3,
+        0
+      ],
+      [
+        81,
+        2,
+        0
+      ],
+      [
+        54,
+        2,
+        0
+      ],
+      [
+        296,
+        2,
+        0
+      ],
+      [
+        299,
+        2,
+        0
+      ],
+      [
+        62,
+        3,
+        0
+      ],
+      [
+        32,
+        2,
+        0
+      ],
+      [
+        50,
+        2,
+        0
+      ],
+      [
+        50,
+        3,
+        0
+      ],
+      [
+        446,
+        2,
+        0
+      ],
+      [
+        446,
+        3,
+        0
+      ],
+      [
+        112,
+        2,
+        0
+      ],
+      [
+        131,
+        2,
+        0
+      ],
+      [
+        132,
+        2,
+        0
+      ],
+      [
+        221,
+        3,
+        0
+      ],
+      [
+        303,
+        3,
+        0
+      ],
+      [
+        453,
+        3,
+        0
+      ],
+      [
+        302,
+        2,
+        0
+      ],
+      [
+        302,
+        3,
+        0
+      ],
+      [
+        595,
+        3,
+        0
+      ],
+      [
+        454,
+        3,
+        0
+      ],
+      [
+        27,
+        2,
+        0
+      ],
+      [
+        164,
+        3,
+        0
+      ],
+      [
+        195,
+        2,
+        0
+      ],
+      [
+        195,
+        3,
+        0
+      ],
+      [
+        458,
+        2,
+        0
+      ],
+      [
+        113,
+        3,
+        0
+      ],
+      [
+        307,
+        2,
+        0
+      ],
+      [
+        463,
+        2,
+        0
+      ],
+      [
+        463,
+        3,
+        0
+      ],
+      [
+        69,
+        3,
+        0
+      ],
+      [
+        70,
+        2,
+        0
+      ],
+      [
+        70,
+        3,
+        0
+      ],
+      [
+        101,
+        3,
+        0
+      ],
+      [
+        258,
+        2,
+        0
+      ],
+      [
+        198,
+        3,
+        0
+      ],
+      [
+        226,
+        3,
+        0
+      ],
+      [
+        121,
+        2,
+        0
+      ],
+      [
+        104,
+        2,
+        0
+      ],
+      [
+        138,
+        2,
+        0
+      ],
+      [
+        105,
+        2,
+        0
+      ],
+      [
+        65,
+        2,
+        0
+      ],
+      [
+        472,
+        3,
+        0
+      ],
+      [
+        362,
+        2,
+        0
+      ],
+      [
+        313,
+        2,
+        0
+      ],
+      [
+        24,
+        3,
+        0
+      ],
+      [
+        633,
+        3,
+        0
+      ],
+      [
+        648,
+        3,
+        0
+      ],
+      [
+        658,
+        3,
+        0
+      ],
+      [
+        317,
+        3,
+        0
+      ],
+      [
+        663,
+        3,
+        0
+      ],
+      [
+        368,
+        3,
+        0
+      ],
+      [
+        494,
+        3,
+        0
+      ],
+      [
+        380,
+        2,
+        0
+      ],
+      [
+        380,
+        3,
+        0
+      ],
+      [
+        270,
+        2,
+        0
+      ],
+      [
+        695,
+        3,
+        0
+      ],
+      [
+        510,
+        2,
+        0
+      ],
+      [
+        701,
+        3,
+        0
+      ],
+      [
+        325,
+        3,
+        0
+      ],
+      [
+        123,
+        3,
+        0
+      ],
+      [
+        176,
+        3,
+        0
+      ],
+      [
+        391,
+        3,
+        0
+      ],
+      [
+        272,
+        3,
+        0
+      ],
+      [
+        524,
+        3,
+        0
+      ],
+      [
+        525,
+        3,
+        0
+      ],
+      [
+        205,
+        3,
+        0
+      ],
+      [
+        206,
+        2,
+        0
+      ],
+      [
+        536,
+        3,
+        0
+      ],
+      [
+        759,
+        3,
+        0
+      ],
+      [
+        37,
+        7,
+        0
+      ],
+      [
+        243,
+        7,
+        0
+      ],
+      [
+        424,
+        7,
+        0
+      ],
+      [
+        128,
+        7,
+        0
+      ],
+      [
+        50,
+        7,
+        0
+      ],
+      [
+        209,
+        7,
+        0
+      ],
+      [
+        340,
+        7,
+        0
+      ],
+      [
+        98,
+        7,
+        0
+      ],
+      [
+        568,
+        7,
+        0
+      ],
+      [
+        433,
+        7,
+        0
+      ],
+      [
+        301,
+        7,
+        0
+      ],
+      [
+        590,
+        7,
+        0
+      ],
+      [
+        446,
+        7,
+        0
+      ],
+      [
+        303,
+        7,
+        0
+      ],
+      [
+        453,
+        7,
+        0
+      ],
+      [
+        302,
+        7,
+        0
+      ],
+      [
+        595,
+        7,
+        0
+      ],
+      [
+        454,
+        7,
+        0
+      ],
+      [
+        164,
+        7,
+        0
+      ],
+      [
+        195,
+        7,
+        0
+      ],
+      [
+        463,
+        7,
+        0
+      ],
+      [
+        165,
+        7,
+        0
+      ],
+      [
+        146,
+        7,
+        0
+      ],
+      [
+        612,
+        7,
+        0
+      ],
+      [
+        238,
+        7,
+        0
+      ],
+      [
+        90,
+        9,
+        0
+      ],
+      [
+        187,
+        9,
+        0
+      ],
+      [
+        19,
+        9,
+        0
+      ],
+      [
+        73,
+        9,
+        0
+      ],
+      [
+        224,
+        9,
+        0
+      ],
+      [
+        160,
+        9,
+        0
+      ],
+      [
+        37,
+        9,
+        0
+      ],
+      [
+        284,
+        9,
+        0
+      ],
+      [
+        297,
+        9,
+        0
+      ],
+      [
+        38,
+        9,
+        0
+      ],
+      [
+        85,
+        9,
+        0
+      ],
+      [
+        64,
+        9,
+        0
+      ],
+      [
+        154,
+        9,
+        0
+      ],
+      [
+        341,
+        9,
+        0
+      ],
+      [
+        157,
+        9,
+        0
+      ],
+      [
+        52,
+        9,
+        0
+      ],
+      [
+        430,
+        9,
+        0
+      ],
+      [
+        428,
+        9,
+        0
+      ],
+      [
+        60,
+        9,
+        0
+      ],
+      [
+        81,
+        9,
+        0
+      ],
+      [
+        99,
+        9,
+        0
+      ],
+      [
+        186,
+        9,
+        0
+      ],
+      [
+        188,
+        9,
+        0
+      ],
+      [
+        258,
+        9,
+        0
+      ],
+      [
+        103,
+        9,
+        0
+      ],
+      [
+        393,
+        9,
+        0
+      ],
+      [
+        605,
+        12,
+        0
+      ],
+      [
+        110,
+        12,
+        0
+      ],
+      [
+        84,
+        12,
+        0
+      ],
+      [
+        30,
+        12,
+        0
+      ],
+      [
+        115,
+        12,
+        0
+      ],
+      [
+        173,
+        12,
+        0
+      ],
+      [
+        60,
+        12,
+        0
+      ],
+      [
+        64,
+        12,
+        0
+      ],
+      [
+        574,
+        12,
+        0
+      ],
+      [
+        69,
+        12,
+        0
+      ],
+      [
+        277,
+        12,
+        0
+      ],
+      [
+        278,
+        12,
+        0
+      ],
+      [
+        340,
+        12,
+        0
+      ],
+      [
+        81,
+        12,
+        0
+      ],
+      [
+        432,
+        12,
+        0
+      ],
+      [
+        45,
+        12,
+        0
+      ],
+      [
+        111,
+        12,
+        0
+      ],
+      [
+        469,
+        12,
+        0
+      ],
+      [
+        475,
+        12,
+        0
+      ],
+      [
+        492,
+        12,
+        0
+      ],
+      [
+        102,
+        13,
+        0
+      ],
+      [
+        54,
+        13,
+        0
+      ],
+      [
+        469,
+        13,
+        0
+      ],
+      [
+        605,
+        13,
+        0
+      ],
+      [
+        185,
+        13,
+        0
+      ],
+      [
+        611,
+        13,
+        0
+      ],
+      [
+        432,
+        13,
+        0
+      ],
+      [
+        277,
+        13,
+        0
+      ],
+      [
+        278,
+        13,
+        0
+      ],
+      [
+        404,
+        13,
+        0
+      ],
+      [
+        211,
+        13,
+        0
+      ],
+      [
+        289,
+        13,
+        0
+      ],
+      [
+        428,
+        13,
+        0
+      ],
+      [
+        45,
+        13,
+        0
+      ],
+      [
+        574,
+        13,
+        0
+      ],
+      [
+        111,
+        13,
+        0
+      ],
+      [
+        260,
+        13,
+        0
+      ],
+      [
+        199,
+        13,
+        0
+      ],
+      [
+        12,
+        15,
+        0
+      ],
+      [
+        109,
+        15,
+        0
+      ],
+      [
+        110,
+        15,
+        0
+      ],
+      [
+        512,
+        15,
+        0
+      ],
+      [
+        344,
+        15,
+        0
+      ],
+      [
+        13,
+        15,
+        0
+      ],
+      [
+        229,
+        15,
+        0
+      ],
+      [
+        179,
+        15,
+        0
+      ],
+      [
+        214,
+        15,
+        0
+      ],
+      [
+        2,
+        15,
+        0
+      ],
+      [
+        157,
+        15,
+        0
+      ],
+      [
+        58,
+        15,
+        0
+      ],
+      [
+        290,
+        15,
+        0
+      ],
+      [
+        53,
+        15,
+        0
+      ],
+      [
+        348,
+        15,
+        0
+      ],
+      [
+        89,
+        15,
+        0
+      ],
+      [
+        132,
+        15,
+        0
+      ],
+      [
+        230,
+        15,
+        0
+      ],
+      [
+        7,
+        17,
+        0
+      ],
+      [
+        604,
+        17,
+        0
+      ],
+      [
+        37,
+        17,
+        0
+      ],
+      [
+        309,
+        17,
+        0
+      ],
+      [
+        143,
+        17,
+        0
+      ],
+      [
+        105,
+        17,
+        0
+      ],
+      [
+        173,
+        17,
+        0
+      ],
+      [
+        166,
+        17,
+        0
+      ],
+      [
+        208,
+        17,
+        0
+      ],
+      [
+        351,
+        17,
+        0
+      ],
+      [
+        255,
+        17,
+        0
+      ],
+      [
+        299,
+        17,
+        0
+      ],
+      [
+        119,
+        17,
+        0
+      ],
+      [
+        308,
+        17,
+        0
+      ],
+      [
+        270,
+        17,
+        0
+      ],
+      [
+        239,
+        17,
+        0
+      ],
+      [
+        174,
+        17,
+        0
+      ],
+      [
+        36,
+        18,
+        0
+      ],
+      [
+        236,
+        19,
+        0
+      ],
+      [
+        393,
+        18,
+        0
+      ],
+      [
+        97,
+        18,
+        0
+      ],
+      [
+        2,
+        18,
+        0
+      ],
+      [
+        455,
+        19,
+        0
+      ],
+      [
+        13,
+        18,
+        0
+      ],
+      [
+        206,
+        18,
+        0
+      ],
+      [
+        56,
+        19,
+        0
+      ],
+      [
+        204,
+        19,
+        0
+      ],
+      [
+        12,
+        19,
+        0
+      ],
+      [
+        181,
+        18,
+        0
+      ],
+      [
+        154,
+        18,
+        0
+      ],
+      [
+        553,
+        18,
+        0
+      ],
+      [
+        251,
+        18,
+        0
+      ],
+      [
+        9,
+        18,
+        0
+      ],
+      [
+        15,
+        18,
+        0
+      ],
+      [
+        15,
+        19,
+        0
+      ],
+      [
+        41,
+        18,
+        0
+      ],
+      [
+        41,
+        19,
+        0
+      ],
+      [
+        214,
+        19,
+        0
+      ],
+      [
+        7,
+        19,
+        0
+      ],
+      [
+        29,
+        18,
+        0
+      ],
+      [
+        54,
+        18,
+        0
+      ],
+      [
+        30,
+        18,
+        0
+      ],
+      [
+        26,
+        19,
+        0
+      ],
+      [
+        187,
+        18,
+        0
+      ],
+      [
+        299,
+        18,
+        0
+      ],
+      [
+        77,
+        18,
+        0
+      ],
+      [
+        143,
+        18,
+        0
+      ],
+      [
+        18,
+        19,
+        0
+      ],
+      [
+        55,
+        18,
+        0
+      ],
+      [
+        55,
+        19,
+        0
+      ],
+      [
+        27,
+        18,
+        0
+      ],
+      [
+        120,
+        19,
+        0
+      ],
+      [
+        145,
+        19,
+        0
+      ],
+      [
+        113,
+        19,
+        0
+      ],
+      [
+        196,
+        19,
+        0
+      ],
+      [
+        135,
+        19,
+        0
+      ],
+      [
+        462,
+        19,
+        0
+      ],
+      [
+        78,
+        19,
+        0
+      ],
+      [
+        17,
+        18,
+        0
+      ],
+      [
+        165,
+        18,
+        0
+      ],
+      [
+        146,
+        18,
+        0
+      ],
+      [
+        84,
+        18,
+        0
+      ],
+      [
+        315,
+        18,
+        0
+      ],
+      [
+        492,
+        18,
+        0
+      ],
+      [
+        235,
+        18,
+        0
+      ],
+      [
+        175,
+        18,
+        0
+      ],
+      [
+        328,
+        19,
+        0
+      ],
+      [
+        721,
+        19,
+        0
+      ],
+      [
+        107,
+        19,
+        0
+      ],
+      [
+        179,
+        19,
+        0
+      ],
+      [
+        531,
+        19,
+        0
+      ],
+      [
+        179,
+        23,
+        0
+      ],
+      [
+        61,
+        23,
+        0
+      ],
+      [
+        113,
+        23,
+        0
+      ],
+      [
+        135,
+        23,
+        0
+      ],
+      [
+        545,
+        23,
+        0
+      ],
+      [
+        698,
+        23,
+        0
+      ],
+      [
+        267,
+        23,
+        0
+      ],
+      [
+        261,
+        24,
+        0
+      ],
+      [
+        618,
+        23,
+        0
+      ],
+      [
+        363,
+        23,
+        0
+      ],
+      [
+        634,
+        23,
+        0
+      ],
+      [
+        634,
+        24,
+        0
+      ],
+      [
+        640,
+        24,
+        0
+      ],
+      [
+        642,
+        24,
+        0
+      ],
+      [
+        491,
+        23,
+        0
+      ],
+      [
+        491,
+        24,
+        0
+      ],
+      [
+        365,
+        23,
+        0
+      ],
+      [
+        365,
+        24,
+        0
+      ],
+      [
+        649,
+        23,
+        0
+      ],
+      [
+        649,
+        24,
+        0
+      ],
+      [
+        366,
+        23,
+        0
+      ],
+      [
+        366,
+        24,
+        0
+      ],
+      [
+        659,
+        23,
+        0
+      ],
+      [
+        659,
+        24,
+        0
+      ],
+      [
+        663,
+        23,
+        0
+      ],
+      [
+        663,
+        24,
+        0
+      ],
+      [
+        664,
+        23,
+        0
+      ],
+      [
+        664,
+        24,
+        0
+      ],
+      [
+        369,
+        23,
+        0
+      ],
+      [
+        369,
+        24,
+        0
+      ],
+      [
+        665,
+        23,
+        0
+      ],
+      [
+        665,
+        24,
+        0
+      ],
+      [
+        494,
+        23,
+        0
+      ],
+      [
+        494,
+        24,
+        0
+      ],
+      [
+        267,
+        24,
+        0
+      ],
+      [
+        669,
+        23,
+        0
+      ],
+      [
+        669,
+        24,
+        0
+      ],
+      [
+        498,
+        23,
+        0
+      ],
+      [
+        498,
+        24,
+        0
+      ],
+      [
+        673,
+        23,
+        0
+      ],
+      [
+        673,
+        24,
+        0
+      ]
+    ]
   }
 };

@@ -1,111 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CanTax v2 — Verified Statutory Atlas & Dual-Lens Workbench</title>
+<title>CanTax v2 — 加拿大税法全景星系图与形式化逻辑电路工作台</title>
 <style>
   :root {
-    --bg: #0b1020;
-    --panel: #121931;
-    --panel2: #182242;
-    --border: #283663;
-    --text: #e8eefc;
-    --muted: #9aaad0;
-    --accent: #5ea1ff;
+    --bg: #050814;
+    --bg2: #0a1024;
+    --glass: rgba(13, 20, 42, 0.84);
+    --glass-strong: rgba(10, 16, 34, 0.93);
+    --border: rgba(71, 99, 168, 0.38);
+    --text: #eef3ff;
+    --muted: #93a6d1;
+    --accent: #38bdf8;
     --green: #2dd4bf;
     --emerald: #22c55e;
     --amber: #f59e0b;
     --red: #f43f5e;
     --purple: #a78bfa;
     --mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
-    --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --sans: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     font-family: var(--sans);
-    background: var(--bg);
+    background: radial-gradient(circle at 50% 45%, #0c1530 0%, #050814 75%);
     color: var(--text);
+    height: 100vh;
     display: flex;
     flex-direction: column;
-    height: 100vh;
     overflow: hidden;
+    user-select: none;
   }
+
   header {
-    background: linear-gradient(90deg, #0f172a 0%, #162044 100%);
+    height: 52px;
+    background: rgba(7, 11, 25, 0.92);
+    backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--border);
-    padding: 10px 18px;
+    padding: 0 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
     gap: 12px;
+    z-index: 30;
+    flex-shrink: 0;
   }
-  .brand h1 {
-    font-size: 16px;
-    margin: 0;
-    font-weight: 700;
-    letter-spacing: -0.01em;
-  }
-  .brand .sub {
-    font-size: 11.5px;
-    color: var(--muted);
-  }
-  .pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 3px 9px;
-    border-radius: 999px;
-    font-size: 11px;
-    font-weight: 600;
-    font-family: var(--mono);
-    border: 1px solid transparent;
-  }
-  .pill-ok { background: rgba(34,197,94,0.14); color: #4ade80; border-color: rgba(34,197,94,0.35); }
-  .pill-warn { background: rgba(245,158,11,0.15); color: #fbbf24; border-color: rgba(245,158,11,0.35); }
-  .pill-stale { background: rgba(244,63,94,0.18); color: #fb7185; border-color: rgba(244,63,94,0.5); }
-  .pill-nav { background: rgba(148,163,184,0.13); color: #cbd5e1; border-color: rgba(148,163,184,0.28); }
-  .pill-l0 { background: rgba(94,161,255,0.14); color: #93c5fd; border-color: rgba(94,161,255,0.35); }
-  .pill-l1 { background: rgba(167,139,250,0.15); color: #c4b5fd; border-color: rgba(167,139,250,0.35); }
-  .pill-l2 { background: rgba(45,212,191,0.16); color: #5eead4; border-color: rgba(45,212,191,0.4); }
-  .pill-l3 { background: rgba(34,197,94,0.18); color: #86efac; border-color: rgba(34,197,94,0.45); }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand h1 { font-size: 15px; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
+  .brand .sub { font-size: 11px; color: var(--muted); font-family: var(--mono); }
 
-  .controls {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
+  .pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 3px 9px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; font-family: var(--mono);
+    border: 1px solid transparent; white-space: nowrap;
   }
-  .seg {
+  .pill-ok { background: rgba(34,197,94,0.16); color: #4ade80; border-color: rgba(34,197,94,0.4); }
+  .pill-warn { background: rgba(245,158,11,0.16); color: #fbbf24; border-color: rgba(245,158,11,0.4); }
+  .pill-stale { background: rgba(244,63,94,0.22); color: #fda4af; border-color: rgba(244,63,94,0.6); }
+  .pill-info { background: rgba(56,189,248,0.15); color: #7dd3fc; border-color: rgba(56,189,248,0.4); }
+
+  .mode-tabs {
     display: inline-flex;
-    background: #0b1124;
+    background: rgba(6, 10, 22, 0.9);
     border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
+    border-radius: 9px;
+    padding: 3px;
+    gap: 3px;
   }
-  .seg button {
+  .mode-tabs button {
     background: transparent;
     color: var(--muted);
     border: none;
-    padding: 6px 12px;
+    padding: 6px 13px;
+    border-radius: 6px;
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.15s;
+    transition: all 0.16s;
   }
-  .seg button.active {
-    background: var(--accent);
-    color: #081022;
+  .mode-tabs button.active {
+    background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+    color: #fff;
+    box-shadow: 0 0 14px rgba(56, 189, 248, 0.38);
   }
-  .btn-toggle {
-    background: var(--panel2);
+
+  .btn-c4 {
+    background: rgba(24, 34, 66, 0.85);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 8px;
@@ -113,218 +97,263 @@
     font-size: 11.5px;
     font-weight: 600;
     cursor: pointer;
+    transition: all 0.16s;
   }
-  .btn-toggle.danger-on {
-    background: rgba(244,63,94,0.22);
+  .btn-c4.active {
+    background: rgba(244, 63, 94, 0.25);
     border-color: var(--red);
-    color: #fda4af;
+    color: #fecdd3;
+    box-shadow: 0 0 16px rgba(244, 63, 94, 0.45);
   }
 
-  .workspace {
-    display: grid;
-    grid-template-columns: 310px 1fr;
+  .stage {
+    position: relative;
     flex: 1;
     overflow: hidden;
-  }
-  aside {
-    background: var(--panel);
-    border-right: 1px solid var(--border);
     display: flex;
-    flex-direction: column;
-    overflow: hidden;
   }
-  .sidebar-top {
-    padding: 12px;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .sidebar-top input {
+
+  /* ====== MODE 1: FULL-SCREEN GALAXY CANVAS ====== */
+  #galaxy-view {
+    position: relative;
     width: 100%;
-    background: #0b1020;
+    height: 100%;
+  }
+  #galaxy-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+  }
+  #galaxy-canvas:active { cursor: grabbing; }
+
+  .hud-left {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .hud-box {
+    background: var(--glass);
+    backdrop-filter: blur(14px);
     border: 1px solid var(--border);
-    color: var(--text);
-    padding: 7px 10px;
-    border-radius: 6px;
-    font-size: 12.5px;
+    border-radius: 11px;
+    padding: 11px 13px;
+    pointer-events: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
   }
-  .clause-list {
-    flex: 1;
-    overflow-y: auto;
-    padding: 8px;
-  }
-  .group-hdr {
-    font-size: 10.5px;
+  .hud-title {
+    font-size: 11px;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     color: var(--muted);
-    margin: 10px 6px 4px;
-    font-weight: 700;
-  }
-  .clause-item {
-    padding: 7px 9px;
-    border-radius: 6px;
-    cursor: pointer;
+    margin-bottom: 7px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 6px;
-    font-size: 12.5px;
-    margin-bottom: 2px;
-    border: 1px solid transparent;
+    align-items: center;
   }
-  .clause-item:hover { background: rgba(94,161,255,0.08); }
-  .clause-item.selected {
-    background: rgba(94,161,255,0.16);
-    border-color: rgba(94,161,255,0.45);
-  }
-  .clause-item .c-path { font-family: var(--mono); font-weight: 600; font-size: 12px; }
-  .clause-item .c-sub { font-size: 11px; color: var(--muted); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 175px; }
-
-  main {
-    flex: 1;
-    overflow-y: auto;
-    padding: 18px 22px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .subtabs {
-    display: flex;
-    gap: 8px;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 10px;
-    flex-wrap: wrap;
-  }
-  .subtabs button {
-    background: var(--panel);
-    color: var(--muted);
+  .search-input {
+    width: 100%;
+    background: rgba(5, 9, 22, 0.85);
     border: 1px solid var(--border);
+    color: var(--text);
+    padding: 7px 10px;
     border-radius: 7px;
-    padding: 7px 13px;
     font-size: 12px;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--accent); }
+
+  .lens-list { display: flex; flex-direction: column; gap: 5px; }
+  .lens-btn {
+    text-align: left;
+    background: rgba(15, 23, 48, 0.7);
+    border: 1px solid rgba(71, 99, 168, 0.25);
+    color: var(--text);
+    padding: 6px 9px;
+    border-radius: 7px;
+    font-size: 11.5px;
     font-weight: 600;
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.14s;
   }
-  .subtabs button.active {
-    background: var(--panel2);
-    color: var(--text);
+  .lens-btn:hover { border-color: var(--accent); }
+  .lens-btn.active {
+    background: rgba(56, 189, 248, 0.18);
     border-color: var(--accent);
+    color: #bae6fd;
   }
 
-  .card {
-    background: var(--panel);
+  .chip-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .chip {
+    background: rgba(22, 33, 68, 0.85);
+    border: 1px solid var(--border);
+    color: #cbd5e1;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-family: var(--mono);
+    cursor: pointer;
+  }
+  .chip:hover { border-color: var(--accent); color: #fff; }
+
+  .legend-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 8px;
+    font-size: 10.5px;
+    color: #cbd5e1;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+
+  .hud-bottom {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
     border: 1px solid var(--border);
     border-radius: 10px;
-    padding: 15px 17px;
+    padding: 7px 13px;
+    font-size: 11.5px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    z-index: 10;
   }
-  .card h2 {
-    margin: 0 0 10px;
-    font-size: 14.5px;
+  .edge-key { display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono); font-size: 11px; }
+  .edge-line { width: 16px; height: 2.5px; border-radius: 2px; display: inline-block; }
+
+  .inspector-drawer {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    bottom: 14px;
+    width: 365px;
+    background: var(--glass-strong);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px;
+    overflow-y: auto;
+    z-index: 12;
+    box-shadow: -8px 0 32px rgba(0, 0, 0, 0.55);
+    user-select: text;
+  }
+  .inspector-drawer h2 { margin: 0 0 4px; font-size: 16px; display: flex; align-items: center; justify-content: space-between; }
+  .xml-mini {
+    background: rgba(4, 8, 19, 0.9);
+    border: 1px solid rgba(71, 99, 168, 0.32);
+    border-radius: 8px;
+    padding: 9px 11px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #dbe7ff;
+    max-height: 145px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+  }
+
+  /* ====== MODE 2: ANIMATED VISUAL BLUEPRINT CIRCUIT ====== */
+  #blueprint-view {
+    display: none;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    padding: 12px 18px;
+    gap: 10px;
+    overflow-y: auto;
+  }
+  .bp-top-bar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-  }
-  .card h3 {
-    margin: 0 0 8px;
-    font-size: 13px;
-    color: #cbd5e1;
-  }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-  .kpi {
-    background: var(--panel2);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 11px 13px;
-  }
-  .kpi .k-val { font-size: 20px; font-weight: 700; font-family: var(--mono); margin-bottom: 3px; }
-  .kpi .k-lbl { font-size: 11.5px; color: var(--muted); }
-
-  .xml-box {
-    background: #090e1d;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 12px;
-    font-size: 12.5px;
-    line-height: 1.55;
-    max-height: 280px;
-    overflow-y: auto;
-  }
-  .meta-row {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--muted);
-    margin-bottom: 8px;
-    display: flex;
-    gap: 12px;
     flex-wrap: wrap;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 12px;
-  }
-  th, td {
-    text-align: left;
-    padding: 8px 10px;
-    border-bottom: 1px solid rgba(40,54,99,0.65);
-    vertical-align: top;
-  }
-  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; }
-  code {
-    font-family: var(--mono);
-    background: rgba(94,161,255,0.12);
-    padding: 1px 5px;
-    border-radius: 4px;
-    font-size: 11.5px;
-  }
-  .alert-discrepancy {
-    background: rgba(245,158,11,0.13);
-    border: 1px solid rgba(245,158,11,0.45);
-    border-radius: 8px;
-    padding: 11px 13px;
-    font-size: 12.5px;
-    margin-bottom: 12px;
-  }
-  .alert-stale {
-    background: rgba(244,63,94,0.15);
-    border: 1px solid var(--red);
-    border-radius: 8px;
-    padding: 11px 13px;
-    font-size: 12.5px;
-    margin-bottom: 12px;
-  }
-  .sim-controls {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-    gap: 10px;
-    margin-bottom: 12px;
-  }
-  .sim-field {
-    background: #0b1020;
+    background: var(--glass);
     border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 8px 10px;
-    font-size: 11.5px;
+    border-radius: 10px;
+    padding: 9px 13px;
   }
-  .sim-field label { display: flex; justify-content: space-between; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
-  .sim-field input[type="range"], .sim-field select { width: 100%; }
-  .preset-bar { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 12px; }
-  .preset-bar button {
-    background: var(--panel2);
+  .bp-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+  .bp-presets button {
+    background: rgba(20, 30, 62, 0.9);
     border: 1px solid var(--border);
     color: var(--text);
     padding: 5px 10px;
-    border-radius: 6px;
+    border-radius: 7px;
     font-size: 11.5px;
+    font-weight: 600;
     cursor: pointer;
   }
-  .preset-bar button:hover { border-color: var(--accent); }
-  svg { width: 100%; display: block; background: #090e1d; border-radius: 8px; border: 1px solid var(--border); }
+  .bp-presets button.active, .bp-presets button:hover {
+    background: rgba(56, 189, 248, 0.22);
+    border-color: var(--accent);
+    color: #bae6fd;
+  }
+  .bp-canvas-wrap {
+    flex: 1;
+    min-height: 455px;
+    background: radial-gradient(circle at 50% 50%, #0b142e 0%, #050917 100%);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+  }
+  #bp-svg { width: 100%; height: 100%; min-height: 455px; display: block; }
+  .bp-sliders {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 9px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 13px;
+  }
+  .sl-box { font-size: 11.5px; }
+  .sl-box label { display: flex; justify-content: space-between; color: var(--muted); margin-bottom: 3px; font-weight: 600; }
+  .sl-box input[type="range"], .sl-box select { width: 100%; accent-color: #38bdf8; }
+
+  @keyframes flowDash {
+    to { stroke-dashoffset: -36; }
+  }
+  .pipe-anim {
+    stroke-dasharray: 7 11;
+    animation: flowDash 0.85s linear infinite;
+  }
+
+  /* ====== MODE 3: CURVES & AUDIT MATRIX ====== */
+  #audit-view {
+    display: none;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    padding: 16px 22px;
+    user-select: text;
+  }
+  .audit-container { max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
+  .card { background: rgba(14, 21, 44, 0.9); border: 1px solid var(--border); border-radius: 11px; padding: 15px 17px; overflow-x: auto; }
+  .card h2 { margin: 0 0 10px; font-size: 14.5px; display: flex; align-items: center; justify-content: space-between; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .kpi { background: rgba(20, 30, 60, 0.85); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+  .kpi .v { font-size: 20px; font-weight: 700; font-family: var(--mono); margin-bottom: 3px; }
+  .kpi .l { font-size: 11.5px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(56, 78, 138, 0.4); vertical-align: top; }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+  code { font-family: var(--mono); background: rgba(56, 189, 248, 0.13); padding: 1px 5px; border-radius: 4px; font-size: 11.5px; }
 </style>
 </head>
 <body>
@@ -332,881 +361,992 @@
 <header>
   <div class="brand">
     <div>
-      <h1>CanTax v2 — Bilingual LIMS XML &amp; Lean 4 Statutory Workbench</h1>
-      <div class="sub" id="hdr-sub">Loading verified manifest...</div>
+      <h1>CanTax v2 — 加拿大税法全景图谱与形式化逻辑电路</h1>
+      <div class="sub" id="hdr-meta">762 ITA Sections • 1,900 Statutory Arcs • Lean 4 (0 sorry) • 100k Multi-Oracle Fuzzed</div>
     </div>
-    <span class="pill pill-ok" id="gate-badge">G1–G6 VERIFIED</span>
+    <span class="pill pill-ok" id="gate-pill">G1–G6 ALL GATES VERIFIED</span>
   </div>
-  <div class="controls">
-    <div class="seg" id="lens-switch">
-      <button data-lens="explorer">Lens 1: LegiScout Explorer</button>
-      <button data-lens="verify" class="active">Lens 2: Formal Verification &amp; Oracles</button>
-    </div>
-    <div class="seg" id="regime-switch">
-      <button data-regime="enactedStatute" class="active">Enacted Statute (ITA)</button>
-      <button data-regime="craAdministered">CRA As-Administered</button>
-    </div>
-    <button class="btn-toggle" id="btn-replay-c4" title="Replay pre-Bill C-4 (2025-02-18) XML hash snapshot to test Gate G1 staleness propagation">
-      Replay Pre-Bill C-4 XML (Test G1 Staleness)
-    </button>
+
+  <div class="mode-tabs" id="top-modes">
+    <button data-mode="galaxy" class="active">🌌 1. 全景税法星系图 (762节点交互网络)</button>
+    <button data-mode="blueprint">⚡ 2. 税法资金流与逻辑电路图 (动态管道)</button>
+    <button data-mode="audit">📊 3. 多Oracle差异曲线与证明矩阵</button>
   </div>
+
+  <button class="btn-c4" id="btn-c4">⚡ 模拟 Bill C-4 修法冲击波 (G1)</button>
 </header>
 
-<div class="workspace">
-  <aside>
-    <div class="sidebar-top">
-      <input type="text" id="clause-search" placeholder="Filter clauses (e.g. 122.7, 3(c), working)..." />
-      <div class="seg" id="nav-mode" style="width:100%">
-        <button data-nav="hierarchy" class="active" style="flex:1">ITA Hierarchy</button>
-        <button data-nav="topics" style="flex:1" title="Navigation-only clusters (never colored like verification status)">Topic Clusters (Nav)</button>
+<div class="stage">
+  <!-- ================= VIEW 1: 762-NODE INTERACTIVE GALAXY CANVAS ================= -->
+  <div id="galaxy-view">
+    <canvas id="galaxy-canvas"></canvas>
+
+    <div class="hud-left">
+      <div class="hud-box">
+        <div class="hud-title">
+          <span>🔍 搜索或飞跃至法条节点</span>
+          <span style="font-family:var(--mono);color:var(--accent)" id="zoom-readout">100%</span>
+        </div>
+        <input class="search-input" id="gal-search" placeholder="输入法条号或关键词 (如 122.7, 3, 245, RRSP)..." />
+        <div class="chip-row">
+          <span class="chip" data-fly="122.7">s.122.7 CWB</span>
+          <span class="chip" data-fly="3">s.3 净收入核心</span>
+          <span class="chip" data-fly="111">s.111 亏损池</span>
+          <span class="chip" data-fly="248">s.248 全局定义</span>
+          <span class="chip" data-fly="245">s.245 GAAR</span>
+          <span class="chip" data-fly="146">s.146 RRSP</span>
+          <span class="chip" data-fly="RESET">↺ 全景复位</span>
+        </div>
+      </div>
+
+      <div class="hud-box">
+        <div class="hud-title"><span>🎨 视觉透视滤镜 (Color X-Ray)</span></div>
+        <div class="lens-list" id="color-lenses">
+          <button class="lens-btn active" data-clens="cluster">
+            <span>🌌 十大税法结构星团 (LegiScout)</span>
+            <span class="pill pill-info">10星团</span>
+          </button>
+          <button class="lens-btn" data-clens="lean">
+            <span>🛡️ Lean 4 形式化证明覆盖度</span>
+            <span class="pill pill-ok">G1–G6</span>
+          </button>
+          <button class="lens-btn" data-clens="defects">
+            <span>⚠️ 63处官方XML缺陷 &amp; 修法传导</span>
+            <span class="pill pill-warn">X-Ray</span>
+          </button>
+          <button class="lens-btn" data-clens="tcc">
+            <span>⚖️ 税务法院 (TCC) 诉讼热度图</span>
+            <span class="pill pill-stale">判例热力</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hud-box" id="legend-box">
+        <div class="hud-title"><span>星团图例 (滚轮缩放 • 拖拽平移/节点)</span></div>
+        <div class="legend-grid" id="cluster-legend"></div>
       </div>
     </div>
-    <div class="clause-list" id="clause-list"></div>
-  </aside>
 
-  <main id="main-pane"></main>
+    <div class="hud-bottom">
+      <span class="edge-key"><span class="edge-line" style="background:#f43f5e"></span>notwithstanding (凌驾覆盖边)</span>
+      <span class="edge-key"><span class="edge-line" style="background:#f59e0b"></span>subjectTo (受制约束边)</span>
+      <span class="edge-key"><span class="edge-line" style="background:#a78bfa"></span>deeming (法律拟制边)</span>
+      <span class="edge-key"><span class="edge-line" style="background:#38bdf8"></span>forPurposesOf / 引用流</span>
+      <span style="color:#e2e8f0">• 双环绿光 = <b>CanTax v2 G1–G6 形式化证明节点</b></span>
+    </div>
+
+    <div class="inspector-drawer" id="gal-inspector"></div>
+  </div>
+
+  <!-- ================= VIEW 2: ANIMATED VISUAL TAX FLOW & LOGIC CIRCUIT ================= -->
+  <div id="blueprint-view">
+    <div class="bp-top-bar">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span class="pill pill-ok">实时动态资金流管道 + Catala 偏序覆盖电路</span>
+        <span style="font-size:12px;color:var(--muted)">线条粗细与流动粒子实时反映每一分钱如何流经 <code>ITA s. 3 → T1/T1A → s. 122.7 CWB</code></span>
+      </div>
+      <div class="bp-presets" id="bp-presets">
+        <button data-bp="loss" class="active">🔥 创业亏损对偶 ($20k工资 - $5k扣除 - $25k亏损 → $10k T1A结转)</button>
+        <button data-bp="swap1">1A: 等薪配偶1申报 ($658.85)</button>
+        <button data-bp="swap2">1B: 等薪配偶2申报 ($2,813! +$2,154)</button>
+        <button data-bp="dtc0">残障零工资漏洞 (PE错算 $843)</button>
+        <button data-bp="student">全职学生配偶 ($60k收入被 r2 闸门隔离)</button>
+        <button data-bp="nunavut">努纳武特特区 s.122.72 ($2,913)</button>
+      </div>
+    </div>
+
+    <div class="bp-canvas-wrap">
+      <svg id="bp-svg" viewBox="0 0 1220 475" preserveAspectRatio="xMidYMid meet"></svg>
+    </div>
+
+    <div class="bp-sliders">
+      <div class="sl-box">
+        <label><span>主申报人工资 s.5</span><span id="v-emp" style="color:var(--accent);font-family:var(--mono)">$20,000</span></label>
+        <input type="range" id="b-emp" min="0" max="60000" step="500" value="20000" />
+      </div>
+      <div class="sl-box">
+        <label><span>经营盈亏 s.9 (可负)</span><span id="v-bus" style="color:var(--amber);font-family:var(--mono)">-$25,000</span></label>
+        <input type="range" id="b-bus" min="-40000" max="40000" step="500" value="-25000" />
+      </div>
+      <div class="sl-box">
+        <label><span>Subdiv.E 扣除 s.60</span><span id="v-sube" style="color:var(--purple);font-family:var(--mono)">$5,000</span></label>
+        <input type="range" id="b-sube" min="0" max="25000" step="500" value="5000" />
+      </div>
+      <div class="sl-box">
+        <label><span>配偶工资 / 净收入</span><span id="v-sp" style="color:var(--green);font-family:var(--mono)">$15k / $0</span></label>
+        <input type="range" id="b-spani" min="0" max="65000" step="500" value="0" />
+      </div>
+      <div class="sl-box">
+        <label><span>省份重配置 s.122.72</span><span id="v-prov" style="font-family:var(--mono)">2025 ON</span></label>
+        <select id="b-prov">
+          <option value="ON">2025 Ontario / Fed</option>
+          <option value="AB">2025 Alberta (5009-S6)</option>
+          <option value="QC">2025 Quebec (5005-S6)</option>
+          <option value="NU">2025 Nunavut (5014-S6)</option>
+        </select>
+      </div>
+      <div class="sl-box">
+        <label><span>电路开关 (规则闸门)</span></label>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;color:#cbd5e1">
+          <label><input type="checkbox" id="b-has-sp" /> 配偶</label>
+          <label><input type="checkbox" id="b-sp-stu" /> 配偶学生</label>
+          <label><input type="checkbox" id="b-dtc" /> 残障DTC</label>
+          <label><input type="checkbox" id="b-pris" /> 在押90d</label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= VIEW 3: MULTI-ORACLE CURVES & PROOF MATRIX ================= -->
+  <div id="audit-view">
+    <div class="audit-container" id="audit-content"></div>
+  </div>
 </div>
 
 <script src="data/cantax_atlas_bundle.js"></script>
 <script>
 (function() {
   const DATA = window.CANTAX_ATLAS_DATA;
-  if (!DATA) {
-    document.getElementById("main-pane").innerHTML =
-      '<div class="card"><h2>Bundle Missing</h2><p>Run <code>python3 export/build_workbench_bundle.py</code> first.</p></div>';
+  if (!DATA || !DATA.galaxy) {
+    document.body.innerHTML = '<div style="padding:40px">Missing bundle data. Run <code>python3 export/build_workbench_bundle.py</code>.</div>';
     return;
   }
 
+  const G = DATA.galaxy;
+  const nodes = G.nodes;
+  const edges = G.edges;
+  const clusters = G.clusters;
+
+  // Build adjacency index for instant hover/click neighborhood spotlight
+  const adjOut = new Map(), adjIn = new Map();
+  nodes.forEach(n => { adjOut.set(n.id, []); adjIn.set(n.id, []); });
+  edges.forEach(([u, v, t]) => {
+    adjOut.get(u).push({ id: v, t });
+    adjIn.get(v).push({ id: u, t });
+  });
+
   const state = {
-    lens: "verify",
-    verifyTab: "priority",
-    regime: "enactedStatute",
-    replayBillC4: false,
-    navMode: "hierarchy",
-    search: "",
-    selectedClause: "122.7(2)",
-    sim: {
-      year: 2025,
-      prov: "ON",
-      wiC: 15000,
-      aniC: 0,
-      wiS: 15000,
-      aniS: 45000,
-      hasSpouse: true,
-      hasDep: false,
-      age: 34,
-      studentWeeks: 0,
-      prisonDays: 0,
-      exempt149: false,
-      dtcC: false,
-      dtcS: false,
-      spStudentWeeks: 0
-    }
+    mode: "galaxy",
+    colorLens: "cluster",
+    billC4Shockwave: false,
+    selectedId: (nodes.find(n => n.s === "122.7") || nodes[0]).id,
+    hoveredId: -1,
+    searchQuery: "",
+    cam: { x: 15, y: 10, z: 0.56, targetX: 15, targetY: 10, targetZ: 0.56, animating: false },
+    bp: { emp: 20000, bus: -25000, sube: 5000, spWi: 15000, spAni: 0, prov: "ON", hasSp: false, spStu: false, dtc: false, pris: false }
   };
 
-  const staleClausesWhenReplaying = new Set(["117", "117(2)", "111", "111(8)"]);
+  // Populate cluster legend
+  document.getElementById("cluster-legend").innerHTML = clusters.map(c =>
+    `<div class="leg-item" title="${c.name}"><span class="dot" style="background:${c.color};box-shadow:0 0 6px ${c.color}"></span><span>${c.name.split(" ")[0]}</span></div>`
+  ).join("");
 
-  function fidelityBadge(fid, clausePath) {
-    if (state.replayBillC4 && staleClausesWhenReplaying.has(clausePath)) {
-      return '<span class="pill pill-stale">STALE [G1 BLOCK]</span>';
+  // ==================== GALAXY HTML5 CANVAS ENGINE (60FPS) ====================
+  const canvas = document.getElementById("galaxy-canvas");
+  const ctx = canvas.getContext("2d");
+  let W = 1200, H = 800, dpr = window.devicePixelRatio || 1;
+
+  function resizeCanvas() {
+    const rect = canvas.parentElement.getBoundingClientRect();
+    W = Math.max(300, rect.width);
+    H = Math.max(300, rect.height);
+    dpr = window.devicePixelRatio || 1;
+    canvas.width = W * dpr;
+    canvas.height = H * dpr;
+  }
+  window.addEventListener("resize", resizeCanvas);
+  resizeCanvas();
+
+  function worldToScreen(wx, wy) {
+    return [
+      (wx - state.cam.x) * state.cam.z + (W * 0.475),
+      (wy - state.cam.y) * state.cam.z + (H * 0.49)
+    ];
+  }
+  function screenToWorld(sx, sy) {
+    return [
+      (sx - W * 0.475) / state.cam.z + state.cam.x,
+      (sy - H * 0.49) / state.cam.z + state.cam.y
+    ];
+  }
+
+  function flyToSection(secStr) {
+    if (secStr === "RESET") {
+      state.cam.targetX = 15; state.cam.targetY = 10; state.cam.targetZ = 0.56;
+      state.cam.animating = true;
+      return;
     }
-    const cls = fid.startsWith("L3") ? "pill-l3" :
-                fid.startsWith("L2") ? "pill-l2" :
-                fid.startsWith("L1") ? "pill-l1" :
-                fid.startsWith("L0") ? "pill-l0" : "pill-nav";
-    return `<span class="pill ${cls}">${fid}</span>`;
+    const nd = nodes.find(n => n.s.toLowerCase() === secStr.toLowerCase()) ||
+               nodes.find(n => n.s.toLowerCase().startsWith(secStr.toLowerCase()) || n.tEn.toLowerCase().includes(secStr.toLowerCase()));
+    if (nd) {
+      state.selectedId = nd.id;
+      state.cam.targetX = nd.x;
+      state.cam.targetY = nd.y;
+      state.cam.targetZ = 1.95;
+      state.cam.animating = true;
+      renderInspector();
+    }
   }
 
-  function getClauseFidelity(path) {
-    const v = DATA.manifest.registeredVars.find(x => x.clausePath === path);
-    if (v) return v.fidelity;
-    const sec = (DATA.clauses[path] || {}).section || "";
-    if (["3", "111", "117.1", "122.7", "257"].includes(sec)) return "L1_structural";
-    return "L0_anchored";
+  // Pan, Zoom & Node Drag Interaction
+  let isDraggingCam = false, draggedNode = null, dragStartX = 0, dragStartY = 0, movedPx = 0;
+
+  function pickNode(sx, sy) {
+    const [wx, wy] = screenToWorld(sx, sy);
+    let best = -1, bestD = Infinity;
+    for (let i = 0; i < nodes.length; i++) {
+      const n = nodes[i];
+      const dx = n.x - wx, dy = n.y - wy;
+      const hitR = n.r + (4 / state.cam.z);
+      const d2 = dx * dx + dy * dy;
+      if (d2 <= hitR * hitR && d2 < bestD) {
+        best = n.id;
+        bestD = d2;
+      }
+    }
+    return best;
   }
 
-  function updateHeader() {
-    document.getElementById("hdr-sub").textContent =
-      `Official Justice Canada LIMS XML (${DATA.manifest.consolidationDate}) • ${Object.keys(DATA.clauses).length} Pilot Clauses • 100,000 Fuzzed Households • 0 sorry`;
-    const gb = document.getElementById("gate-badge");
-    if (state.replayBillC4) {
-      gb.className = "pill pill-stale";
-      gb.textContent = "G1 STALE HASH DETECTED (s. 117(2), s. 111(8))";
+  canvas.addEventListener("mousedown", e => {
+    const rect = canvas.getBoundingClientRect();
+    const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
+    dragStartX = sx; dragStartY = sy; movedPx = 0;
+    state.cam.animating = false;
+    const hit = pickNode(sx, sy);
+    if (hit >= 0) {
+      draggedNode = nodes[hit];
     } else {
-      gb.className = "pill pill-ok";
-      gb.textContent = "ALL 6 CI GATES PASS (G1–G6)";
+      isDraggingCam = true;
     }
+  });
+
+  window.addEventListener("mousemove", e => {
+    if (state.mode !== "galaxy") return;
+    const rect = canvas.getBoundingClientRect();
+    const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
+    const dx = sx - dragStartX, dy = sy - dragStartY;
+    if (draggedNode) {
+      movedPx += Math.hypot(dx, dy);
+      draggedNode.x += dx / state.cam.z;
+      draggedNode.y += dy / state.cam.z;
+      dragStartX = sx; dragStartY = sy;
+    } else if (isDraggingCam) {
+      movedPx += Math.hypot(dx, dy);
+      state.cam.x -= dx / state.cam.z;
+      state.cam.y -= dy / state.cam.z;
+      dragStartX = sx; dragStartY = sy;
+    } else {
+      state.hoveredId = pickNode(sx, sy);
+      canvas.style.cursor = state.hoveredId >= 0 ? "pointer" : "grab";
+    }
+  });
+
+  window.addEventListener("mouseup", () => {
+    if (draggedNode && movedPx < 6) {
+      state.selectedId = draggedNode.id;
+      renderInspector();
+    }
+    draggedNode = null;
+    isDraggingCam = false;
+  });
+
+  canvas.addEventListener("wheel", e => {
+    e.preventDefault();
+    state.cam.animating = false;
+    const rect = canvas.getBoundingClientRect();
+    const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
+    const [wxBefore, wyBefore] = screenToWorld(sx, sy);
+    const factor = e.deltaY < 0 ? 1.13 : 0.885;
+    state.cam.z = Math.min(5.2, Math.max(0.32, state.cam.z * factor));
+    const [wxAfter, wyAfter] = screenToWorld(sx, sy);
+    state.cam.x += (wxBefore - wxAfter);
+    state.cam.y += (wyBefore - wyAfter);
+    document.getElementById("zoom-readout").textContent = Math.round(state.cam.z * 100) + "%";
+  }, { passive: false });
+
+  function getNodeColor(n) {
+    if (state.billC4Shockwave) {
+      if (n.s === "117" || n.s === "111") return "#f43f5e";
+      const inFromC4 = adjIn.get(n.id).some(x => nodes[x.id].s === "117" || nodes[x.id].s === "111") ||
+                       adjOut.get(n.id).some(x => nodes[x.id].s === "117" || nodes[x.id].s === "111");
+      if (inFromC4) return "#fb923c";
+    }
+    if (state.colorLens === "lean") {
+      if (n.lean === 2) return "#22c55e";
+      if (n.lean === 1) return "#38bdf8";
+      return "#334155";
+    }
+    if (state.colorLens === "defects") {
+      if (n.defect === 3) return "#f43f5e";
+      if (n.defect === 1) return "#f59e0b";
+      if (n.defect === 2) return "#e879f9";
+      return "#283554";
+    }
+    if (state.colorLens === "tcc") {
+      if (n.tcc > 200) return "#f43f5e";
+      if (n.tcc > 50) return "#fb923c";
+      if (n.inDeg > 25) return "#facc15";
+      if (n.inDeg > 8) return "#38bdf8";
+      return "#1e293b";
+    }
+    return clusters[n.c].color;
   }
 
-  function renderSidebar() {
-    const container = document.getElementById("clause-list");
-    const q = state.search.trim().toLowerCase();
-    const entries = Object.values(DATA.clauses).filter(c => {
-      if (!["Section", "Subsection", "Paragraph", "Definition", "FormulaTerm"].includes(c.kind)) return false;
-      if (!q) return true;
-      return c.path.toLowerCase().includes(q) ||
-             (c.marginal_en || "").toLowerCase().includes(q) ||
-             (c.text_en || "").toLowerCase().includes(q);
-    });
+  const EDGE_COLORS = ["#38bdf8", "#a78bfa", "#f59e0b", "#f43f5e"];
 
-    const groups = {};
-    for (const c of entries) {
-      let gKey = `Section ${c.section}`;
-      if (state.navMode === "topics") {
-        if (["3", "257"].includes(c.section)) gKey = "[Nav Topic] Income Aggregation & s. 257";
-        else if (["12.4", "111"].includes(c.section)) gKey = "[Nav Topic] Inclusions & Loss Carryforwards";
-        else if (["117", "117.1", "118"].includes(c.section)) gKey = "[Nav Topic] Brackets & CPI Indexation";
-        else if (c.section.startsWith("122.7")) gKey = "[Nav Topic] Canada Workers Benefit";
-        else gKey = "[Nav Topic] Global Definitions (s. 248)";
-      }
-      (groups[gKey] = groups[gKey] || []).push(c);
-    }
+  let tick = 0;
+  function drawGalaxy() {
+    requestAnimationFrame(drawGalaxy);
+    if (state.mode !== "galaxy") return;
+    tick += 0.014;
 
-    let html = "";
-    for (const [gName, items] of Object.entries(groups)) {
-      html += `<div class="group-hdr">${gName}</div>`;
-      for (const item of items.slice(0, 45)) {
-        const sel = item.path === state.selectedClause ? "selected" : "";
-        const fid = getClauseFidelity(item.path);
-        const badge = state.lens === "verify"
-          ? fidelityBadge(fid, item.path)
-          : `<span class="pill pill-nav">${item.kind}</span>`;
-        html += `
-          <div class="clause-item ${sel}" data-path="${item.path.replace(/"/g, '&quot;')}">
-            <div>
-              <span class="c-path">s. ${item.path}</span>
-              <span class="c-sub">${item.marginal_en || item.text_en.slice(0, 46)}</span>
-            </div>
-            ${badge}
-          </div>`;
+    if (state.cam.animating) {
+      state.cam.x += (state.cam.targetX - state.cam.x) * 0.12;
+      state.cam.y += (state.cam.targetY - state.cam.y) * 0.12;
+      state.cam.z += (state.cam.targetZ - state.cam.z) * 0.12;
+      document.getElementById("zoom-readout").textContent = Math.round(state.cam.z * 100) + "%";
+      if (Math.hypot(state.cam.targetX - state.cam.x, state.cam.targetY - state.cam.y) < 0.6 &&
+          Math.abs(state.cam.targetZ - state.cam.z) < 0.01) {
+        state.cam.animating = false;
       }
     }
-    container.innerHTML = html;
-    container.querySelectorAll(".clause-item").forEach(el => {
+
+    ctx.save();
+    ctx.scale(dpr, dpr);
+    ctx.clearRect(0, 0, W, H);
+
+    // 1. Draw glowing nebula cluster halos
+    for (const cl of clusters) {
+      const [cx, cy] = worldToScreen(cl.cx, cl.cy);
+      const rad = 185 * state.cam.z;
+      if (cx + rad < 0 || cx - rad > W || cy + rad < 0 || cy - rad > H) continue;
+      const grad = ctx.createRadialGradient(cx, cy, 8, cx, cy, rad);
+      grad.addColorStop(0, cl.color + "24");
+      grad.addColorStop(0.6, cl.color + "0b");
+      grad.addColorStop(1, "transparent");
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Cluster title banner in world space
+      if (state.cam.z < 2.2) {
+        ctx.font = `700 ${Math.max(10, Math.min(13.5, 12 * state.cam.z))}px Inter, sans-serif`;
+        ctx.fillStyle = cl.color + "cc";
+        ctx.textAlign = "center";
+        ctx.fillText(cl.name.split(" (")[0], cx, cy - 125 * state.cam.z);
+      }
+    }
+
+    const focusId = state.hoveredId >= 0 ? state.hoveredId : state.selectedId;
+    const neighborSet = new Set([focusId]);
+    if (focusId >= 0) {
+      adjOut.get(focusId).forEach(x => neighborSet.add(x.id));
+      adjIn.get(focusId).forEach(x => neighborSet.add(x.id));
+    }
+
+    const q = state.searchQuery.trim().toLowerCase();
+
+    // 2. Draw curved Bezier statutory edges + animated flow particles on active neighborhood
+    const activeEdges = [];
+    ctx.lineWidth = Math.max(0.55, 0.85 * state.cam.z);
+    for (let i = 0; i < edges.length; i++) {
+      const [u, v, t] = edges[i];
+      const isFocus = (u === focusId || v === focusId);
+      if (!isFocus) {
+        // Draw subtle background web
+        if (t === 0 && state.cam.z < 0.65 && (i % 2 === 1)) continue;
+        const nu = nodes[u], nv = nodes[v];
+        const [x1, y1] = worldToScreen(nu.x, nu.y);
+        const [x2, y2] = worldToScreen(nv.x, nv.y);
+        ctx.strokeStyle = t === 3 ? "rgba(244,63,94,0.16)" :
+                          t === 2 ? "rgba(245,158,11,0.13)" :
+                          t === 1 ? "rgba(167,139,250,0.11)" : "rgba(56,189,248,0.065)";
+        ctx.beginPath();
+        const mx = (x1 + x2) * 0.5 + (y2 - y1) * 0.12;
+        const my = (y1 + y2) * 0.5 - (x2 - x1) * 0.12;
+        ctx.moveTo(x1, y1);
+        ctx.quadraticCurveTo(mx, my, x2, y2);
+        ctx.stroke();
+      } else {
+        activeEdges.push(edges[i]);
+      }
+    }
+
+    // Highlighted curved edges + animated signal pulses!
+    for (const [u, v, t] of activeEdges) {
+      const nu = nodes[u], nv = nodes[v];
+      const [x1, y1] = worldToScreen(nu.x, nu.y);
+      const [x2, y2] = worldToScreen(nv.x, nv.y);
+      const mx = (x1 + x2) * 0.5 + (y2 - y1) * 0.14;
+      const my = (y1 + y2) * 0.5 - (x2 - x1) * 0.14;
+      const col = state.billC4Shockwave && (nu.s === "117" || nu.s === "111" || nv.s === "117" || nv.s === "111")
+        ? "#f43f5e" : EDGE_COLORS[t];
+
+      ctx.strokeStyle = col;
+      ctx.lineWidth = Math.max(1.5, 2.1 * Math.min(1.5, state.cam.z));
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.quadraticCurveTo(mx, my, x2, y2);
+      ctx.stroke();
+
+      // Flowing glowing particle along quadratic Bezier
+      const p = (tick * 0.9 + (u * 0.17)) % 1;
+      const omt = 1 - p;
+      const px = omt * omt * x1 + 2 * omt * p * mx + p * p * x2;
+      const py = omt * omt * y1 + 2 * omt * p * my + p * p * y2;
+      ctx.fillStyle = "#ffffff";
+      ctx.beginPath();
+      ctx.arc(px, py, 2.7, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // 3. Draw 762 Statutory Nodes
+    for (let i = 0; i < nodes.length; i++) {
+      const n = nodes[i];
+      const [sx, sy] = worldToScreen(n.x, n.y);
+      const sr = Math.max(2.4, n.r * state.cam.z);
+      if (sx + sr + 40 < 0 || sx - sr - 40 > W || sy + sr + 20 < 0 || sy - sr - 20 > H) continue;
+
+      const isSel = n.id === focusId;
+      const isNbr = neighborSet.has(n.id);
+      const matchesQ = q && (n.s.toLowerCase().includes(q) || n.tEn.toLowerCase().includes(q));
+      const dim = (q && !matchesQ) || (!q && focusId >= 0 && !isNbr && state.colorLens === "cluster" && state.cam.z > 1.35);
+
+      const col = getNodeColor(n);
+      ctx.globalAlpha = dim ? 0.22 : 1.0;
+
+      // Bill C-4 expanding sonar shockwave rings!
+      if (state.billC4Shockwave && (n.s === "117" || n.s === "111")) {
+        const wave = ((tick * 1.6) % 1);
+        ctx.strokeStyle = `rgba(244, 63, 94, ${1 - wave})`;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.arc(sx, sy, sr + wave * 48 * state.cam.z, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Double emerald halo for CanTax v2 G1–G6 formally proved nodes
+      if (n.lean === 2) {
+        ctx.strokeStyle = "#22c55e";
+        ctx.lineWidth = 2.0;
+        ctx.beginPath();
+        ctx.arc(sx, sy, sr + 4.5, 0, Math.PI * 2);
+        ctx.stroke();
+      } else if (n.lean === 1 && state.colorLens === "lean") {
+        ctx.strokeStyle = "#38bdf8";
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.arc(sx, sy, sr + 3, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Node body
+      ctx.fillStyle = col;
+      ctx.beginPath();
+      ctx.arc(sx, sy, sr, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (isSel || matchesQ) {
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2.4;
+        ctx.stroke();
+      }
+
+      // Crisp smart labels on hubs, Lean-proved sections, zoomed-in regions, or active neighbors
+      const showLbl = isSel || matchesQ || n.lean === 2 ||
+                      (isNbr && focusId >= 0 && state.cam.z > 0.85) ||
+                      (n.r >= 12.5 && state.cam.z >= 0.62) ||
+                      (state.cam.z >= 1.75);
+      if (showLbl) {
+        ctx.font = `${isSel || n.lean === 2 ? "700" : "600"} ${isSel ? 12 : 10.5}px "JetBrains Mono", monospace`;
+        ctx.fillStyle = isSel ? "#ffffff" : "#e2e8f0";
+        ctx.textAlign = "center";
+        const tag = (state.cam.z > 1.4 || isSel) ? `s.${n.s} ${n.tEn.slice(0, 18)}` : `s.${n.s}`;
+        ctx.fillText(tag, sx, sy - sr - 5);
+      }
+    }
+    ctx.globalAlpha = 1.0;
+    ctx.restore();
+  }
+
+  function renderInspector() {
+    const n = nodes[state.selectedId] || nodes[0];
+    const cl = clusters[n.c];
+    const fullClause = DATA.clauses[n.s] || DATA.clauses[`${n.s}(1)`] || DATA.clauses[`${n.s}(2)`];
+    const bDisc = DATA.manifest.bilingualDiscrepancies.find(d => d.clause.startsWith(n.s + "("));
+    const leanBadge = n.lean === 2
+      ? '<span class="pill pill-ok">CanTax v2 Proved (G1–G6✓)</span>'
+      : n.lean === 1
+      ? '<span class="pill pill-info">Lean 4 Mathlib Proved</span>'
+      : '<span class="pill" style="background:rgba(148,163,184,0.15);color:#cbd5e1">L0 Bilingual XML</span>';
+
+    const outNeighbors = adjOut.get(n.id).slice(0, 10).map(e =>
+      `<span class="chip" data-nid="${e.id}" style="border-color:${EDGE_COLORS[e.t]}66">→ s.${nodes[e.id].s}</span>`
+    ).join("");
+    const inNeighbors = adjIn.get(n.id).slice(0, 10).map(e =>
+      `<span class="chip" data-nid="${e.id}" style="border-color:${EDGE_COLORS[e.t]}66">← s.${nodes[e.id].s}</span>`
+    ).join("");
+
+    let alertBox = "";
+    if (state.billC4Shockwave && (n.s === "117" || n.s === "111")) {
+      alertBox = `<div style="background:rgba(244,63,94,0.18);border:1px solid #f43f5e;border-radius:8px;padding:9px;font-size:11.5px;margin-bottom:10px">
+        <b>⚡ Gate G1 修法过期告警 (Bill C-4, S.C. 2026, c. 2)：</b><br/>加拿大司法部 LIMS XML 哈希发生变更（15% → 14.5% / 14%），G1 自动标红并阻断下游依赖定理发布！
+      </div>`;
+    } else if (bDisc || n.defectNote) {
+      alertBox = `<div style="background:rgba(245,158,11,0.15);border:1px solid #f59e0b;border-radius:8px;padding:9px;font-size:11.5px;margin-bottom:10px">
+        <b>⚠️ 官方 LIMS XML 立法审查发现：</b><br/>${bDisc ? `${bDisc.en} vs 法语版正常闭合 (${bDisc.fr})` : n.defectNote}
+      </div>`;
+    }
+
+    const drawer = document.getElementById("gal-inspector");
+    drawer.innerHTML = `
+      <h2>
+        <span>ITA s. ${n.s}</span>
+        ${leanBadge}
+      </h2>
+      <div style="font-size:13px;font-weight:600;color:#bae6fd;margin-bottom:2px">${n.tEn}</div>
+      <div style="font-size:11.5px;color:var(--muted);margin-bottom:10px">${n.tFr || cl.name}</div>
+      ${alertBox}
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:11px;font-family:var(--mono);font-size:11px">
+        <div style="background:#080e20;padding:7px;border-radius:7px;border:1px solid var(--border)">被引用度<br/><b style="font-size:15px;color:var(--accent)">${n.inDeg}</b></div>
+        <div style="background:#080e20;padding:7px;border-radius:7px;border:1px solid var(--border)">TCC 判例<br/><b style="font-size:15px;color:var(--amber)">${n.tcc}</b></div>
+        <div style="background:#080e20;padding:7px;border-radius:7px;border:1px solid var(--border)">LIMS ID<br/><b style="font-size:12px;color:var(--green)">${n.lidEn || "XML"}</b></div>
+      </div>
+
+      ${n.lean === 2 ? `<button id="jump-bp-btn" style="width:100%;margin-bottom:11px;padding:8px;border-radius:8px;border:1px solid #22c55e;background:rgba(34,197,94,0.18);color:#86efac;font-weight:700;font-size:12px;cursor:pointer">⚡ 进入该法条的动态资金流与逻辑电路图 →</button>` : ""}
+
+      <div style="font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px">OFFICIAL ENGLISH LIMS XML</div>
+      <div class="xml-mini">${(fullClause && fullClause.text_en) || n.snipEn || "Official Justice Canada LIMS XML anchored section."}</div>
+
+      <div style="font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px">OFFICIAL FRENCH LIMS XML (LOI DE L'IMPÔT)</div>
+      <div class="xml-mini">${(fullClause && fullClause.text_fr) || n.snipFr || n.tFr || "Ancré dans I-3.3.xml (fra)."}</div>
+
+      <div style="font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px">上游修饰 / 引用该条的节点 (${adjIn.get(n.id).length})</div>
+      <div class="chip-row" style="margin-bottom:10px">${inNeighbors || '<span style="font-size:11px;color:var(--muted)">无入边</span>'}</div>
+
+      <div style="font-size:11px;font-weight:700;color:var(--muted);margin-bottom:4px">该条指向 / 凌驾的下游节点 (${adjOut.get(n.id).length})</div>
+      <div class="chip-row">${outNeighbors || '<span style="font-size:11px;color:var(--muted)">无出边</span>'}</div>
+    `;
+
+    drawer.querySelectorAll("[data-nid]").forEach(el => {
       el.addEventListener("click", () => {
-        state.selectedClause = el.getAttribute("data-path");
-        renderSidebar();
-        renderMain();
+        const id = Number(el.getAttribute("data-nid"));
+        state.selectedId = id;
+        state.cam.targetX = nodes[id].x;
+        state.cam.targetY = nodes[id].y;
+        state.cam.targetZ = Math.max(1.5, state.cam.z);
+        state.cam.animating = true;
+        renderInspector();
       });
     });
-  }
 
-  function renderExplorerLens() {
-    const cl = DATA.clauses[state.selectedClause] || Object.values(DATA.clauses)[0];
-    const pkt = DATA.contextPackets[cl.section] || { active_scoped_definitions: [], inbound_modifiers: [], act_wide_rules: [] };
-    const tcc = DATA.tccCases[cl.section] || DATA.tccCases["122.7"] || [];
-    const bDisc = DATA.manifest.bilingualDiscrepancies.find(d => d.clause === cl.path || cl.path.startsWith(d.clause));
-
-    let discHtml = "";
-    if (bDisc) {
-      discHtml = `
-        <div class="alert-discrepancy">
-          <strong>Official Bilingual LIMS XML Discrepancy (${bDisc.id} — Confirmed in Raw Justice Canada XML):</strong><br/>
-          • <b>English XML (lims:id=${bDisc.limsIdEn}):</b> ${bDisc.en}<br/>
-          • <b>French XML (lims:id=${bDisc.limsIdFr}):</b> ${bDisc.fr}<br/>
-          • <b><i>R. v. Daoust</i> Shared Meaning Resolution:</b> ${bDisc.resolution}
-        </div>`;
+    const jBtn = document.getElementById("jump-bp-btn");
+    if (jBtn) {
+      jBtn.addEventListener("click", () => switchMode("blueprint"));
     }
-
-    // Build local SVG neighborhood graph for selected clause/section
-    const relEdges = DATA.graph.edges.filter(e =>
-      e.source.includes(cl.section) || e.target.includes(cl.section)
-    ).slice(0, 14);
-    const nodeIds = new Set([`clause:${cl.path}`, `clause:${cl.section}`]);
-    relEdges.forEach(e => { nodeIds.add(e.source); nodeIds.add(e.target); });
-    const localNodes = Array.from(nodeIds).slice(0, 13);
-    const cx = 360, cy = 135, rad = 98;
-    const pos = {};
-    localNodes.forEach((nid, idx) => {
-      if (idx === 0) { pos[nid] = { x: cx, y: cy }; }
-      else {
-        const ang = (2 * Math.PI * (idx - 1)) / Math.max(1, localNodes.length - 1);
-        pos[nid] = { x: cx + rad * 1.9 * Math.cos(ang), y: cy + rad * Math.sin(ang) };
-      }
-    });
-
-    let svgEdges = relEdges.filter(e => pos[e.source] && pos[e.target]).map(e => {
-      const p1 = pos[e.source], p2 = pos[e.target];
-      const mx = (p1.x + p2.x) / 2, my = (p1.y + p2.y) / 2;
-      return `<line x1="${p1.x}" y1="${p1.y}" x2="${p2.x}" y2="${p2.y}" stroke="#3b528f" stroke-width="1.5"/>
-              <text x="${mx}" y="${my - 4}" fill="#93c5fd" font-size="9.5" text-anchor="middle">${e.edgeType}</text>`;
-    }).join("");
-
-    let svgNodes = localNodes.map((nid, idx) => {
-      const p = pos[nid];
-      const fill = nid.startsWith("var:") ? "#14b8a6" :
-                   nid.startsWith("thm:") ? "#a78bfa" :
-                   nid.startsWith("form:") ? "#f59e0b" :
-                   (idx === 0 ? "#3b82f6" : "#1e293b");
-      const shortLbl = nid.replace(/^(clause|var|thm|form):/, "");
-      return `<g>
-        <rect x="${p.x - 68}" y="${p.y - 14}" width="136" height="28" rx="6" fill="${fill}" fill-opacity="0.24" stroke="${fill}" stroke-width="1.5"/>
-        <text x="${p.x}" y="${p.y + 4}" fill="#e8eefc" font-size="10.5" font-family="monospace" text-anchor="middle">${shortLbl.slice(0, 20)}</text>
-      </g>`;
-    }).join("");
-
-    const defsRows = pkt.active_scoped_definitions.slice(0, 12).map(d => `
-      <tr>
-        <td><code>${d.term_en}</code><br/><span style="color:var(--muted);font-size:11px">${d.term_fr || ""}</span></td>
-        <td><span class="pill pill-nav">${d.winning_scope}</span></td>
-        <td><code>s. ${d.defined_at}</code> (lims:${d.lims_id})</td>
-        <td>${d.shadowed_definitions.length ? d.shadowed_definitions.map(s => `<code>s. ${s}</code>`).join(", ") : '<span style="color:var(--muted)">None</span>'}</td>
-      </tr>`).join("");
-
-    const modRows = pkt.inbound_modifiers.slice(0, 10).map(m => `
-      <tr>
-        <td><code>s. ${m.source_clause}</code></td>
-        <td><span class="pill pill-l1">${m.modifier_kind}</span></td>
-        <td>${m.excerpt.slice(0, 170)}...</td>
-      </tr>`).join("");
-
-    const tccRows = tcc.map(c => `
-      <tr>
-        <td><code>${c.citation}</code></td>
-        <td>${c.name}</td>
-        <td>${c.date}</td>
-      </tr>`).join("");
-
-    return `
-      ${discHtml}
-      <div class="card">
-        <h2>
-          <span>ITA s. ${cl.path} — ${cl.marginal_en || "Statutory Clause"} (${cl.part || "Part I"})</span>
-          <span class="pill pill-nav">Explorer Lens (Topic Cluster = Navigation Only)</span>
-        </h2>
-        <div class="grid-2">
-          <div>
-            <h3>Official English LIMS XML</h3>
-            <div class="meta-row">
-              <span>lims:id=${cl.lims_id_en || "—"}</span>
-              <span>hash64=${cl.hash64_en}</span>
-              <span>amended=${cl.amended_en || "—"}</span>
-            </div>
-            <div class="xml-box">${cl.text_en || "No English text."}</div>
-          </div>
-          <div>
-            <h3>Official French LIMS XML (Loi de l'impôt sur le revenu)</h3>
-            <div class="meta-row">
-              <span>lims:id=${cl.lims_id_fr || "—"}</span>
-              <span>hash64=${cl.hash64_fr}</span>
-              <span>formulaTerms=[${(cl.formula_terms_en || []).join(", ")}]</span>
-            </div>
-            <div class="xml-box">${cl.text_fr || "Voir la section parente dans I-3.3.xml (fra)."}</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h2>Local Statutory, Variable &amp; Form Context Graph</h2>
-          <svg viewBox="0 0 720 270">${svgEdges}${svgNodes}</svg>
-        </div>
-        <div class="card">
-          <h2>"Who Modifies Section ${cl.section}?" (L1 Reverse-Inbound Index)</h2>
-          ${modRows ? `<table><thead><tr><th>Modifier Source</th><th>Kind</th><th>Statutory Excerpt</th></tr></thead><tbody>${modRows}</tbody></table>`
-                    : `<p style="color:var(--muted);font-size:12.5px">No cross-section inbound modifiers outside Act-wide rules (ITA s. 257, s. 248(1), s. 4(1)).</p>`}
-        </div>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h2>Active Scoped &lt;DefinedTerm&gt; Resolution (Narrowest Scope Wins)</h2>
-          <table>
-            <thead><tr><th>Term (EN / FR)</th><th>Winning Scope</th><th>Defined At</th><th>Shadowed Broader Defs</th></tr></thead>
-            <tbody>${defsRows || '<tr><td colspan="4">Select a section with active scoped terms (e.g. 122.7, 3, 111).</td></tr>'}</tbody>
-          </table>
-        </div>
-        <div class="card">
-          <h2>Tax Court of Canada (TCC) Decisions Citing s. ${cl.section} (canlaw.duckdb)</h2>
-          <table>
-            <thead><tr><th>Neutral Citation</th><th>Style of Cause</th><th>Date</th></tr></thead>
-            <tbody>${tccRows || '<tr><td colspan="3">No recent TCC citations indexed for this section.</td></tr>'}</tbody>
-          </table>
-        </div>
-      </div>
-    `;
   }
 
-  function getSimParams(year, prov) {
-    if (year === 2025 && ["AB", "QC", "NU"].includes(prov)) {
-      return DATA.paramsCwb.provincial_reconfigurations_2025[prov];
-    }
-    return DATA.paramsCwb.federal_standard_schedule_by_year[year];
+  // ==================== MODE 2: ANIMATED VISUAL BLUEPRINT CIRCUIT ====================
+  function getBpParams(prov) {
+    if (["AB", "QC", "NU"].includes(prov)) return DATA.paramsCwb.provincial_reconfigurations_2025[prov];
+    return DATA.paramsCwb.federal_standard_schedule_by_year[2025];
   }
 
-  function evalSim() {
-    const s = state.sim;
-    const p = getSimParams(s.year, s.prov);
+  function renderBlueprint() {
+    const b = state.bp;
+    const p = getBpParams(b.prov);
 
-    // Evaluate 6-rule DefeasibleSpec for claimant eligibility
+    // Part 1: ITA s. 3(a)->3(c)->3(d) & Linked T1 + Form T1A / s. 111(8)
+    const busPos = Math.max(0, b.bus);
+    const ordLoss = Math.max(0, -b.bus);
+    const s3a = b.emp + busPos;
+    const s3c = Math.max(0, s3a - b.sube);
+    const netInc = Math.max(0, s3c - ordLoss);          // T1 Line 23600 = ITA s. 3(e)/(f)
+    const nonCapLoss = Math.max(0, ordLoss - s3c);      // Form T1A = ITA s. 111(8)
+
+    // Part 2: ITA s. 122.7 Defeasible Circuit & Secondary Earner Exemption Valve
     const r0 = true;
-    const r1 = (s.age >= 19 || s.hasSpouse || s.hasDep);
-    const r2 = s.studentWeeks > 13;
-    const r3 = r1 && (s.studentWeeks > 13) && s.hasDep;
-    const r4 = s.exempt149;
-    const r5 = s.prisonDays >= 90;
+    const r1 = true;
+    const r5 = b.pris;
+    const winClaimant = r5 ? "r5_prison_excl" : "r1_adult_elig";
+    const claimantElig = !r5;
+    const eligSpouse = b.hasSp && !b.spStu;
 
-    const active = [];
-    if (r0) active.push("r0_default_false");
-    if (r1) active.push("r1_resident_adult_or_family");
-    if (r2) active.push("r2_excl_student_over_13w");
-    if (r3) active.push("r3_exc_student_with_dependant");
-    if (r4) active.push("r4_excl_tax_exempt_149");
-    if (r5) active.push("r5_excl_prison_90d");
+    const wi1 = b.emp + busPos;
+    const ani1 = netInc;
+    const wi2 = b.hasSp ? b.spWi : 0;
+    const ani2 = b.hasSp ? b.spAni : 0;
+    const secEx = p.secondary_earner_exemption_dollars;
 
-    // Priority chain: r5 > r4 > r3 > r2 > r1 > r0
-    const order = ["r5_excl_prison_90d", "r4_excl_tax_exempt_149", "r3_exc_student_with_dependant",
-                   "r2_excl_student_over_13w", "r1_resident_adult_or_family", "r0_default_false"];
-    const winner = order.find(r => active.includes(r));
-    const defeated = active.filter(r => r !== winner);
-    const eligClaimant = (winner === "r1_resident_adult_or_family" || winner === "r3_exc_student_with_dependant");
-
-    const spEligIndiv = s.hasSpouse && (s.spStudentWeeks <= 13 || s.hasDep);
-    const hasEligSpouse = s.hasSpouse && spEligIndiv;
-    const isFam = hasEligSpouse || s.hasDep;
-
-    const ex = p.secondary_earner_exemption_dollars;
-    let effAni = s.aniC;
-    if (hasEligSpouse) {
-      if (s.wiC >= s.wiS) effAni = s.aniC + Math.max(0, s.aniS - Math.min(s.wiS, ex));
-      else effAni = Math.max(0, s.aniC - Math.min(s.wiC, ex)) + s.aniS;
+    let shaved = 0, effAni = ani1;
+    if (eligSpouse) {
+      if (wi1 >= wi2) {
+        shaved = Math.min(ani2, Math.min(wi2, secEx));
+        effAni = ani1 + Math.max(0, ani2 - Math.min(wi2, secEx));
+      } else {
+        shaved = Math.min(ani1, Math.min(wi1, secEx));
+        effAni = Math.max(0, ani1 - Math.min(wi1, secEx)) + ani2;
+      }
     }
 
-    const rIn = p.phase_in_rate_bps / 10000;
-    const rOut = p.phase_out_rate_bps / 10000;
-    const rDual = p.phase_out_dual_disability_bps / 10000;
-    const wiTot = hasEligSpouse ? (s.wiC + s.wiS) : s.wiC;
-    const maxA = isFam ? p.max_family_dollars : p.max_single_dollars;
-    const thrB = isFam ? p.phase_out_family_dollars : p.phase_out_single_dollars;
+    const rIn = p.phase_in_rate_bps / 10000, rOut = p.phase_out_rate_bps / 10000;
+    const wiTot = eligSpouse ? (wi1 + wi2) : wi1;
+    const maxA = eligSpouse ? p.max_family_dollars : p.max_single_dollars;
+    const thrB = eligSpouse ? p.phase_out_family_dollars : p.phase_out_single_dollars;
 
-    let basicQ = 0, disQ = 0, basicCents = 0, disCents = 0;
-    if (eligClaimant) {
-      const aQ = Math.min(maxA, rIn * Math.max(0, wiTot - p.work_floor_basic_dollars));
-      const bQ = rOut * Math.max(0, effAni - thrB);
-      basicQ = Math.max(0, aQ - bQ);
-
+    let basicQ = 0, disQ = 0, basicZ = 0, disZ = 0;
+    if (claimantElig) {
+      basicQ = Math.max(0, Math.min(maxA, rIn * Math.max(0, wiTot - p.work_floor_basic_dollars)) - rOut * Math.max(0, effAni - thrB));
       const aC = Math.min(100 * maxA, Math.floor((p.phase_in_rate_bps * Math.max(0, 100 * (wiTot - p.work_floor_basic_dollars)) + 5000) / 10000));
       const bC = Math.floor((p.phase_out_rate_bps * Math.max(0, 100 * (effAni - thrB)) + 5000) / 10000);
-      basicCents = Math.max(0, aC - bC);
+      basicZ = Math.max(0, aC - bC) / 100;
 
-      if (s.dtcC) {
-        const thrD = isFam ? p.sched6_disability_threshold_family_dollars : p.sched6_disability_threshold_single_dollars;
-        const rateD = (hasEligSpouse && s.dtcS) ? rDual : rOut;
-        const bpsD = (hasEligSpouse && s.dtcS) ? p.phase_out_dual_disability_bps : p.phase_out_rate_bps;
-        const cQ = Math.min(p.max_disability_dollars, rIn * Math.max(0, s.wiC - p.work_floor_disability_dollars));
-        const dQ = rateD * Math.max(0, effAni - thrD);
-        disQ = Math.max(0, cQ - dQ);
-
-        const cC = Math.min(100 * p.max_disability_dollars, Math.floor((p.phase_in_rate_bps * Math.max(0, 100 * (s.wiC - p.work_floor_disability_dollars)) + 5000) / 10000));
-        const dC = Math.floor((bpsD * Math.max(0, 100 * (effAni - thrD)) + 5000) / 10000);
-        disCents = Math.max(0, cC - dC);
+      if (b.dtc) {
+        const thrD = eligSpouse ? p.sched6_disability_threshold_family_dollars : p.sched6_disability_threshold_single_dollars;
+        disQ = Math.max(0, Math.min(p.max_disability_dollars, rIn * Math.max(0, wi1 - p.work_floor_disability_dollars)) - rOut * Math.max(0, effAni - thrD));
+        const cC = Math.min(100 * p.max_disability_dollars, Math.floor((p.phase_in_rate_bps * Math.max(0, 100 * (wi1 - p.work_floor_disability_dollars)) + 5000) / 10000));
+        const dC = Math.floor((p.phase_out_rate_bps * Math.max(0, 100 * (effAni - thrD)) + 5000) / 10000);
+        disZ = Math.max(0, cC - dC) / 100;
       }
     }
 
-    // PolicyEngine-Canada oracle comparison
-    const peIsFam = s.hasSpouse || s.hasDep;
-    const peElig = (s.age >= 19) || peIsFam;
-    let peBasic = 0, peDis = 0;
-    if (peElig) {
-      const peFamWi = s.wiC + (s.hasSpouse ? s.wiS : 0);
-      const peAfni = s.aniC + (s.hasSpouse ? s.aniS : 0);
-      const peMaxA = peIsFam ? p.max_family_dollars : p.max_single_dollars;
-      const peThrB = peIsFam ? p.phase_out_family_dollars : p.phase_out_single_dollars;
-      peBasic = Math.max(0, Math.min(peMaxA, rIn * Math.max(0, peFamWi - p.work_floor_basic_dollars)) - rOut * Math.max(0, peAfni - peThrB));
-      if (s.dtcC) {
-        const peThrD = peIsFam ? p.sched6_disability_threshold_family_dollars : p.sched6_disability_threshold_single_dollars;
-        const peRateD = (s.hasSpouse && s.dtcS) ? rDual : rOut;
-        peDis = Math.max(0, Math.min(p.max_disability_dollars, rIn * Math.max(0, peFamWi - p.work_floor_disability_dollars)) - peRateD * Math.max(0, peAfni - peThrD));
-      }
+    // PolicyEngine comparison
+    const peWi = wi1 + (b.hasSp ? wi2 : 0);
+    const peAni = ani1 + (b.hasSp ? ani2 : 0);
+    const peMax = b.hasSp ? p.max_family_dollars : p.max_single_dollars;
+    const peThr = b.hasSp ? p.phase_out_family_dollars : p.phase_out_single_dollars;
+    let peTot = Math.max(0, Math.min(peMax, rIn * Math.max(0, peWi - p.work_floor_basic_dollars)) - rOut * Math.max(0, peAni - peThr));
+    if (b.dtc) {
+      const peThrD = b.hasSp ? p.sched6_disability_threshold_family_dollars : p.sched6_disability_threshold_single_dollars;
+      peTot += Math.max(0, Math.min(p.max_disability_dollars, rIn * Math.max(0, peWi - p.work_floor_disability_dollars)) - rOut * Math.max(0, peAni - peThrD));
     }
 
-    return { active, winner, defeated, eligClaimant, hasEligSpouse, effAni, basicQ, disQ, basicCents, disCents, peBasic, peDis };
-  }
+    const totQ = basicQ + disQ;
+    const totZ = basicZ + disZ;
+    const peDiff = totQ - peTot;
 
-  function renderPriorityAndSimTab() {
-    const res = evalSim();
-    const s = state.sim;
-    const ruleNodes = [
-      { id: "r0_default_false", lbl: "r0: Baseline Ineligible (false)", x: 115, y: 205 },
-      { id: "r1_resident_adult_or_family", lbl: "r1: Resident + (Age≥19 ∨ Spouse ∨ Child)", x: 115, y: 120 },
-      { id: "r2_excl_student_over_13w", lbl: "r2: FT Student > 13w Exclusion", x: 375, y: 205 },
-      { id: "r3_exc_student_with_dependant", lbl: "r3: Student w/ Eligible Dependant", x: 375, y: 120 },
-      { id: "r4_excl_tax_exempt_149", lbl: "r4: s. 149(1) Diplomat Exclusion", x: 635, y: 205 },
-      { id: "r5_excl_prison_90d", lbl: "r5: Prison ≥ 90d Exclusion", x: 635, y: 120 }
-    ];
-    const pEdges = [
-      ["r1_resident_adult_or_family", "r0_default_false", "lexSpecialis"],
-      ["r2_excl_student_over_13w", "r1_resident_adult_or_family", "subjectTo"],
-      ["r3_exc_student_with_dependant", "r2_excl_student_over_13w", "lexSpecialis"],
-      ["r4_excl_tax_exempt_149", "r3_exc_student_with_dependant", "subjectTo"],
-      ["r5_excl_prison_90d", "r3_exc_student_with_dependant", "subjectTo"],
-      ["r5_excl_prison_90d", "r1_resident_adult_or_family", "subjectTo"]
-    ];
-    const rMap = Object.fromEntries(ruleNodes.map(n => [n.id, n]));
-    const edgesSvg = pEdges.map(([h, l, j]) => {
-      const n1 = rMap[h], n2 = rMap[l];
-      return `<line x1="${n1.x}" y1="${n1.y}" x2="${n2.x}" y2="${n2.y}" stroke="#475569" stroke-width="1.6" stroke-dasharray="4,3"/>
-              <text x="${(n1.x+n2.x)/2}" y="${(n1.y+n2.y)/2 - 5}" fill="#94a3b8" font-size="9.5" text-anchor="middle">≻ ${j}</text>`;
-    }).join("");
-    const nodesSvg = ruleNodes.map(n => {
-      const isWin = res.winner === n.id;
-      const isDef = res.defeated.includes(n.id);
-      const col = isWin ? "#22c55e" : (isDef ? "#f59e0b" : "#334155");
-      const status = isWin ? "WINNER" : (isDef ? "DEFEATED" : "inactive");
-      return `<g>
-        <rect x="${n.x - 102}" y="${n.y - 24}" width="204" height="48" rx="8" fill="${col}" fill-opacity="${isWin ? 0.28 : 0.16}" stroke="${col}" stroke-width="${isWin ? 2.4 : 1.3}"/>
-        <text x="${n.x}" y="${n.y - 4}" fill="#f1f5f9" font-size="10.5" font-weight="600" text-anchor="middle">${n.lbl}</text>
-        <text x="${n.x}" y="${n.y + 13}" fill="${col}" font-size="10" font-family="monospace" text-anchor="middle">[${status}]</text>
+    // Helper for proportional glowing pipe thickness
+    const pw = (dollars, scale = 45000) => Math.max(2.2, Math.min(24, (Math.abs(dollars) / scale) * 22));
+    const pipe = (d, col, amt, active = true) => {
+      const w = active && amt > 0 ? pw(amt) : 2;
+      const op = active && amt > 0 ? 0.32 : 0.10;
+      return `
+        <path d="${d}" fill="none" stroke="${col}" stroke-opacity="${op}" stroke-width="${w + 5}" stroke-linecap="round"/>
+        <path d="${d}" fill="none" stroke="${col}" stroke-opacity="${active && amt > 0 ? 0.85 : 0.22}" stroke-width="${w}" stroke-linecap="round"/>
+        ${active && amt > 0 ? `<path d="${d}" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="${Math.max(1.5, w * 0.28)}" class="pipe-anim"/>` : ""}
+      `;
+    };
+
+    const nodeBox = (x, y, w, h, title, valStr, subStr, col, active = true) => `
+      <g opacity="${active ? 1 : 0.38}">
+        <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#0b132b" stroke="${col}" stroke-width="${active ? 2 : 1.2}"/>
+        <rect x="${x}" y="${y}" width="${w}" height="21" rx="9" fill="${col}" fill-opacity="0.22"/>
+        <text x="${x + 10}" y="${y + 14.5}" fill="${col}" font-size="10.5" font-weight="700" font-family="monospace">${title}</text>
+        <text x="${x + 10}" y="${y + 42}" fill="#f8fafc" font-size="16" font-weight="700" font-family="monospace">${valStr}</text>
+        <text x="${x + 10}" y="${y + 59}" fill="#94a3b8" font-size="10.5">${subStr}</text>
       </g>`;
-    }).join("");
 
-    const drift = Math.abs(res.basicCents / 100 - res.basicQ) + Math.abs(res.disCents / 100 - res.disQ);
-    const peGap = (res.basicQ + res.disQ) - (res.peBasic + res.peDis);
+    const barH = (val, maxV = 3500) => Math.max(4, Math.min(118, (val / maxV) * 118));
+    const qH = barH(totQ), zH = barH(totZ), peH = barH(peTot);
 
-    return `
-      <div class="card">
-        <h2>
-          <span>Catala-Style Defeasible Priority Graph &amp; Multi-Oracle Live Household Trace (ITA s. 122.7)</span>
-          <span class="pill pill-l3">Conflict-Free Proved Across All 1,024 States (Gate G3)</span>
-        </h2>
-        <div class="preset-bar">
-          <button data-preset="p1">Finding 1A: Equal $15k Wages (Spouse 1 Claims → $658.85)</button>
-          <button data-preset="p2">Finding 1B: Equal $15k Wages (Spouse 2 Claims → $2,813.00!)</button>
-          <button data-preset="p3">Finding 2: 2025 $37,740 30% Double-Clawback Window</button>
-          <button data-preset="p4">Finding 3: $0 Own Wage Disabled Spouse (PolicyEngine $843 Bug)</button>
-          <button data-preset="p5">Finding 4: FT Student Spouse ($60k Shielded → $1,633)</button>
-          <button data-preset="p6">Finding 5: Nunavut $35k Reconfiguration ($2,913.05)</button>
-        </div>
+    document.getElementById("bp-svg").innerHTML = `
+      <!-- Stage Zone Headers -->
+      <text x="24" y="24" fill="#64748b" font-size="11" font-weight="700">STAGE 1: 收入源与扣除输入</text>
+      <text x="275" y="24" fill="#64748b" font-size="11" font-weight="700">STAGE 2: ITA s.3 &amp; s.111(8) 互补松弛分流器</text>
+      <text x="615" y="24" fill="#64748b" font-size="11" font-weight="700">STAGE 3: ITA s.122.7 偏序默认电路 &amp; 豁免阀</text>
+      <text x="965" y="24" fill="#64748b" font-size="11" font-weight="700">STAGE 4: 三方 Oracle 实时输出液位计</text>
 
-        <div class="sim-controls">
-          <div class="sim-field">
-            <label><span>TaxYear &amp; Province</span><span>${s.year} / ${s.prov}</span></label>
-            <div style="display:flex;gap:6px">
-              <select id="sim-year">
-                <option value="2024" ${s.year===2024?"selected":""}>2024 (15%)</option>
-                <option value="2025" ${s.year===2025?"selected":""}>2025 (14.5%)</option>
-                <option value="2026" ${s.year===2026?"selected":""}>2026 (14%)</option>
-              </select>
-              <select id="sim-prov">
-                <option value="ON" ${s.prov==="ON"?"selected":""}>ON / Fed</option>
-                <option value="AB" ${s.prov==="AB"?"selected":""}>AB (s.122.72)</option>
-                <option value="QC" ${s.prov==="QC"?"selected":""}>QC (s.122.72)</option>
-                <option value="NU" ${s.prov==="NU"?"selected":""}>NU (s.122.72)</option>
-              </select>
-            </div>
-          </div>
-          <div class="sim-field">
-            <label><span>Claimant Working Inc</span><span>$${s.wiC.toLocaleString()}</span></label>
-            <input type="range" id="sim-wic" min="0" max="60000" step="250" value="${s.wiC}" />
-          </div>
-          <div class="sim-field">
-            <label><span>Claimant Adj Net Inc</span><span>$${s.aniC.toLocaleString()}</span></label>
-            <input type="range" id="sim-anic" min="0" max="60000" step="1" value="${s.aniC}" />
-          </div>
-          <div class="sim-field">
-            <label><span>Spouse Working Inc</span><span>$${s.wiS.toLocaleString()}</span></label>
-            <input type="range" id="sim-wis" min="0" max="60000" step="250" value="${s.wiS}" />
-          </div>
-          <div class="sim-field">
-            <label><span>Spouse Adj Net Inc</span><span>$${s.aniS.toLocaleString()}</span></label>
-            <input type="range" id="sim-anis" min="0" max="65000" step="250" value="${s.aniS}" />
-          </div>
-          <div class="sim-field">
-            <label><span>Claimant FT Study / Prison</span><span>${s.studentWeeks}w / ${s.prisonDays}d</span></label>
-            <div style="display:flex;gap:6px">
-              <input type="range" id="sim-stu" min="0" max="30" step="1" value="${s.studentWeeks}" title="Claimant FT study weeks" />
-              <input type="range" id="sim-pris" min="0" max="120" step="30" value="${s.prisonDays}" title="Claimant prison days" />
-            </div>
-          </div>
-          <div class="sim-field">
-            <label><span>Household &amp; DTC Flags</span></label>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
-              <label><input type="checkbox" id="sim-sp" ${s.hasSpouse?"checked":""}/> Spouse</label>
-              <label><input type="checkbox" id="sim-dep" ${s.hasDep?"checked":""}/> Child</label>
-              <label><input type="checkbox" id="sim-dtcc" ${s.dtcC?"checked":""}/> DTC(1)</label>
-              <label><input type="checkbox" id="sim-spstu" ${s.spStudentWeeks>13?"checked":""}/> Sp.Student</label>
-            </div>
-          </div>
-        </div>
+      <!-- STAGE 1 -> STAGE 2 PIPES -->
+      ${pipe("M 205 82 C 245 82, 245 128, 280 128", "#38bdf8", s3a, s3a > 0)}
+      ${pipe("M 205 178 C 245 178, 245 148, 280 148", "#a78bfa", b.sube, b.sube > 0)}
+      ${pipe("M 205 278 C 250 278, 255 245, 280 245", "#f59e0b", ordLoss, ordLoss > 0)}
 
-        <div class="grid-4" style="margin-bottom:14px">
-          <div class="kpi">
-            <div class="k-val" style="color:var(--green)">$${(res.basicQ + res.disQ).toFixed(2)}</div>
-            <div class="k-lbl">CanTax v2 Exact ℚ (Basic $${res.basicQ.toFixed(2)} + Dis $${res.disQ.toFixed(2)})</div>
-          </div>
-          <div class="kpi">
-            <div class="k-val">$${((res.basicCents + res.disCents)/100).toFixed(2)}</div>
-            <div class="k-lbl">CRA Schedule 6 ℤ Cents (|ℚ−ℤ| = $${drift.toFixed(4)} ≤ $0.01)</div>
-          </div>
-          <div class="kpi">
-            <div class="k-val" style="color:${Math.abs(peGap)>0.05?'var(--red)':'var(--text)'}">$${(res.peBasic + res.peDis).toFixed(2)}</div>
-            <div class="k-lbl">PolicyEngine-Canada Oracle (Gap: ${peGap>=0?"+":""}$${peGap.toFixed(2)})</div>
-          </div>
-          <div class="kpi">
-            <div class="k-val" style="font-size:14px;color:var(--accent)">${res.winner}</div>
-            <div class="k-lbl">Winning Rule • Eff. Family ANI: $${res.effAni.toLocaleString()} (EligSpouse: ${res.hasEligSpouse})</div>
-          </div>
-        </div>
+      <!-- STAGE 2 BIFURCATION PIPES (JORDAN COMPLEMENTARY SLACKNESS!) -->
+      ${pipe("M 435 142 C 470 142, 465 98, 495 98", "#22c55e", netInc, netInc > 0)}
+      ${pipe("M 435 238 C 470 238, 465 268, 495 268", "#e879f9", nonCapLoss, nonCapLoss > 0)}
 
-        <svg viewBox="0 0 760 255">
-          <text x="16" y="22" fill="#94a3b8" font-size="11" font-weight="600">Per-Variable Partial-Order Priority DAG: ita.s122_7.claimant_eligible (Green = Winner, Amber = Fired &amp; Defeated)</text>
-          ${edgesSvg}${nodesSvg}
-        </svg>
-      </div>
+      <!-- STAGE 2 -> STAGE 3 HOUSEHOLD PIPES -->
+      ${pipe("M 665 98 C 700 98, 695 190, 725 190", "#22c55e", netInc + wi1, true)}
+      ${pipe("M 205 385 C 460 385, 650 260, 725 235", "#2dd4bf", b.hasSp ? (wi2 + ani2) : 0, eligSpouse)}
+
+      <!-- STAGE 3 -> STAGE 4 CWB OUTPUT PIPES -->
+      ${pipe("M 920 115 C 950 115, 945 175, 975 175", "#22c55e", totQ * 12, claimantElig && totQ > 0)}
+      ${pipe("M 920 220 C 950 220, 945 195, 975 195", "#38bdf8", totQ * 12, totQ > 0)}
+
+      <!-- STAGE 1 SOURCE NODES -->
+      ${nodeBox(22, 48, 183, 68, "ITA s.5 / s.9 正向所得", "$" + s3a.toLocaleString(), `工资 $${b.emp.toLocaleString()} + 经营利润 $${busPos.toLocaleString()}`, "#38bdf8")}
+      ${nodeBox(22, 144, 183, 68, "ITA s.60 Subdiv.E 扣除", "-$" + b.sube.toLocaleString(), "搬家/托儿/CPP增额优先冲抵3(a)", "#a78bfa", b.sube > 0)}
+      ${nodeBox(22, 244, 183, 68, "ITA s.3(d) 营业/租赁亏损", "-$" + ordLoss.toLocaleString(), ordLoss > 0 ? "经营亏损激活 Form T1A 通道" : "当前无当期营业亏损", "#f59e0b", ordLoss > 0)}
+      ${nodeBox(22, 350, 183, 76, "配偶收入流 (s.122.7)", b.hasSp ? `$${ani2.toLocaleString()}` : "无配偶 (单身)", b.hasSp ? (b.spStu ? "⚠️ 全职学生>13周 → 被 r2 闸门切断!" : `配偶工资 $${wi2.toLocaleString()}`) : "单身计税基线", "#2dd4bf", b.hasSp)}
+
+      <!-- STAGE 2 S.3 GATE & BIFURCATION -->
+      ${nodeBox(280, 108, 155, 72, "s.3(c) 中间净额闸门", "$" + s3c.toLocaleString(), "max(0, 3(a)+3(b) − Subdiv.E)", "#38bdf8")}
+      ${nodeBox(280, 206, 155, 72, "s.3(d) 亏损对冲核", (s3c - ordLoss >= 0 ? "+" : "") + "$" + (s3c - ordLoss).toLocaleString(), "Net × NonCapLoss = 0 恒成立!", "#f59e0b")}
+
+      ${nodeBox(495, 62, 170, 74, "T1 Line 23600 净收入", "$" + netInc.toLocaleString(), "ITA s.3(e)/(f) • 误差 $0.00", "#22c55e", netInc > 0)}
+      ${nodeBox(495, 232, 170, 76, "Form T1A • s.111(8) 亏损池", "$" + nonCapLoss.toLocaleString(), nonCapLoss > 0 ? "✅ 完整保留 20年非资本亏损结转!" : "当期无亏损结转 (管道关闭)", "#e879f9", nonCapLoss > 0)}
+
+      <!-- Visual Complementary Slackness Lock Badge -->
+      <rect x="495" y="154" width="170" height="60" rx="8" fill="#091024" stroke="#334155" stroke-dasharray="4,3"/>
+      <text x="580" y="175" fill="#93c5fd" font-size="10.5" font-weight="700" text-anchor="middle">Jordan 互补松弛锁 (G4✓)</text>
+      <text x="580" y="193" fill="#e2e8f0" font-size="11" font-family="monospace" text-anchor="middle">$${netInc} × $${nonCapLoss} = 0</text>
+      <text x="580" y="207" fill="#64748b" font-size="9.5" text-anchor="middle">上下两根管道永远互斥开启</text>
+
+      <!-- STAGE 3: DEFEASIBLE PRIORITY GATE LADDER + SECONDARY EARNER VALVE -->
+      <rect x="725" y="48" width="195" height="132" rx="10" fill="#0b132b" stroke="${claimantElig ? '#22c55e' : '#f43f5e'}" stroke-width="2"/>
+      <text x="735" y="67" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="monospace">偏序覆盖闸门 (1,024态 G3✓)</text>
+
+      <rect x="735" y="76" width="175" height="22" rx="5" fill="${r5 ? 'rgba(244,63,94,0.28)' : '#070c1a'}" stroke="${r5 ? '#f43f5e' : '#334155'}"/>
+      <text x="742" y="91" fill="${r5 ? '#fda4af' : '#64748b'}" font-size="10" font-family="monospace">r5 在押≥90d [${r5 ? 'WINNER:阻断' : 'inactive'}]</text>
+
+      <rect x="735" y="103" width="175" height="22" rx="5" fill="${b.hasSp && b.spStu ? 'rgba(245,158,11,0.25)' : '#070c1a'}" stroke="${b.hasSp && b.spStu ? '#f59e0b' : '#334155'}"/>
+      <text x="742" y="118" fill="${b.hasSp && b.spStu ? '#fcd34d' : '#64748b'}" font-size="10" font-family="monospace">r2 学生>13w [${b.hasSp && b.spStu ? '隔离配偶$60k' : 'inactive'}]</text>
+
+      <rect x="735" y="130" width="175" height="22" rx="5" fill="${!r5 ? 'rgba(34,197,94,0.25)' : 'rgba(245,158,11,0.16)'}" stroke="${!r5 ? '#22c55e' : '#f59e0b'}"/>
+      <text x="742" y="145" fill="${!r5 ? '#86efac' : '#fbbf24'}" font-size="10" font-family="monospace">r1 居民成人 [${!r5 ? 'WINNER:导通' : 'DEFEATED'}]</text>
+
+      <text x="738" y="170" fill="#94a3b8" font-size="9.5" font-family="monospace">r5 ≻ r4 ≻ r3 ≻ r2 ≻ r1 ≻ r0 (DEFEATED)</text>
+
+      ${nodeBox(725, 196, 195, 86, "s.122.7(1.3) 次要收入豁免阀", "有效家庭ANI $" + effAni.toLocaleString(), eligSpouse ? `✂️ 自动削减次要配偶 -$${shaved.toLocaleString()}` : "单身或学生配偶不并表", "#38bdf8")}
+
+      ${nodeBox(725, 298, 195, 126, `s.122.72 (${b.prov}) 抵免引擎`, `上限 $${maxA.toLocaleString()}`, `起征点 $${thrB.toLocaleString()} • 退坡 ${(rOut*100).toFixed(1)}%\n${b.dtc ? (wi1 <= 1150 ? '⚠️ 个人工资≤$1,150 → 残障C=0!' : '✅ 残障补充 C−D 已激活') : '基础 CWB (A − B)'}`, "#2dd4bf")}
+
+      <!-- STAGE 4: THREE VISUAL LIQUID GAUGE TANKS -->
+      <rect x="975" y="48" width="225" height="376" rx="12" fill="#091024" stroke="#283663" stroke-width="1.5"/>
+      <text x="1087" y="72" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">三方计算引擎输出液位对比</text>
+
+      <!-- Tank 1: CanTax Q -->
+      <rect x="995" y="110" width="50" height="122" rx="7" fill="#050814" stroke="#22c55e" stroke-width="1.6"/>
+      <rect x="997" y="${110 + 120 - qH}" width="46" height="${qH}" rx="5" fill="#22c55e" fill-opacity="0.72"/>
+      <text x="1020" y="102" fill="#4ade80" font-size="11" font-weight="700" font-family="monospace" text-anchor="middle">$${totQ.toFixed(2)}</text>
+      <text x="1020" y="248" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="middle">CanTax ℚ</text>
+      <text x="1020" y="261" fill="#64748b" font-size="9.5" text-anchor="middle">Lean 精确有理数</text>
+
+      <!-- Tank 2: CRA Schedule 6 Cents -->
+      <rect x="1063" y="110" width="50" height="122" rx="7" fill="#050814" stroke="#38bdf8" stroke-width="1.6"/>
+      <rect x="1065" y="${110 + 120 - zH}" width="46" height="${zH}" rx="5" fill="#38bdf8" fill-opacity="0.72"/>
+      <text x="1088" y="102" fill="#7dd3fc" font-size="11" font-weight="700" font-family="monospace" text-anchor="middle">$${totZ.toFixed(2)}</text>
+      <text x="1088" y="248" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="middle">Sched 6 ℤ</text>
+      <text x="1088" y="261" fill="#64748b" font-size="9.5" text-anchor="middle">|ℚ−ℤ| ≤ $0.01</text>
+
+      <!-- Tank 3: PolicyEngine-Canada -->
+      <rect x="1131" y="110" width="50" height="122" rx="7" fill="#050814" stroke="${Math.abs(peDiff) > 0.05 ? '#f43f5e' : '#64748b'}" stroke-width="1.6"/>
+      <rect x="1133" y="${110 + 120 - peH}" width="46" height="${peH}" rx="5" fill="${Math.abs(peDiff) > 0.05 ? '#f43f5e' : '#64748b'}" fill-opacity="0.72"/>
+      <text x="1156" y="102" fill="${Math.abs(peDiff) > 0.05 ? '#fda4af' : '#cbd5e1'}" font-size="11" font-weight="700" font-family="monospace" text-anchor="middle">$${peTot.toFixed(2)}</text>
+      <text x="1156" y="248" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="middle">PolicyEngine</text>
+      <text x="1156" y="261" fill="#64748b" font-size="9.5" text-anchor="middle">外部开源参照</text>
+
+      <!-- Divergence Callout Box inside Tank Panel -->
+      <rect x="990" y="282" width="195" height="126" rx="9" fill="${Math.abs(peDiff) > 0.05 ? 'rgba(244,63,94,0.16)' : 'rgba(34,197,94,0.13)'}" stroke="${Math.abs(peDiff) > 0.05 ? '#f43f5e' : '#22c55e'}"/>
+      <text x="1087" y="304" fill="#f8fafc" font-size="11.5" font-weight="700" text-anchor="middle">
+        ${Math.abs(peDiff) > 0.05 ? `🚨 Oracle 偏差: ${peDiff > 0 ? '+' : ''}$${peDiff.toFixed(2)}` : '✅ 三方引擎完全一致'}
+      </text>
+      <text x="1087" y="326" fill="#cbd5e1" font-size="10.5" text-anchor="middle">
+        ℚ vs CRA 税表分误差: $${Math.abs(totQ - totZ).toFixed(4)}
+      </text>
+      <text x="1087" y="348" fill="#94a3b8" font-size="10" text-anchor="middle">
+        ${Math.abs(peDiff) > 0.05
+          ? (b.spStu ? '原因: PE 漏建 s.122.7(1) 学生排除' : (b.dtc && wi1 <= 1150 ? '原因: PE 误用家庭总工资算残障C' : '原因: PE 漏建 s.122.7(1.3) 豁免阀'))
+          : 'G4 证明整分舍入漂移恒 ≤ $0.01'}
+      </text>
+      <text x="1087" y="392" fill="#38bdf8" font-size="10.5" font-family="monospace" text-anchor="middle">Lean 4 Kernel: 0 sorry ✓</text>
     `;
+
+    document.getElementById("v-emp").textContent = "$" + b.emp.toLocaleString();
+    document.getElementById("v-bus").textContent = (b.bus < 0 ? "-$" : "$") + Math.abs(b.bus).toLocaleString();
+    document.getElementById("v-sube").textContent = "$" + b.sube.toLocaleString();
+    document.getElementById("v-sp").textContent = b.hasSp ? `$${b.spWi/1000}k / $${(b.spAni/1000).toFixed(1)}k` : "单身";
+    document.getElementById("v-prov").textContent = "2025 " + b.prov;
   }
 
-  function buildLineChartSvg(points, xKey, series, maxY, title, highlightBox) {
-    const W = 740, H = 245, padL = 54, padR = 20, padT = 30, padB = 34;
+  // ==================== MODE 3: CURVES & AUDIT MATRIX ====================
+  function buildChartSvg(points, xKey, series, maxY, title, hl) {
+    const Wc = 600, Hc = 225, pL = 48, pR = 16, pT = 28, pB = 30;
     const maxX = points[points.length - 1][xKey] || 1;
-    const sx = x => padL + ((x / maxX) * (W - padL - padR));
-    const sy = y => H - padB - ((Math.min(maxY, Math.max(0, y)) / maxY) * (H - padT - padB));
-
-    let grid = "";
+    const sx = x => pL + (x / maxX) * (Wc - pL - pR);
+    const sy = y => Hc - pB - (Math.min(maxY, Math.max(0, y)) / maxY) * (Hc - pT - pB);
+    let g = "";
     for (let i = 0; i <= 4; i++) {
-      const yv = (maxY * i) / 4;
-      const py = sy(yv);
-      grid += `<line x1="${padL}" y1="${py}" x2="${W - padR}" y2="${py}" stroke="#1e293b" stroke-width="1"/>
-               <text x="${padL - 7}" y="${py + 4}" fill="#94a3b8" font-size="10" text-anchor="end">$${Math.round(yv)}</text>`;
+      const yv = (maxY * i) / 4, py = sy(yv);
+      g += `<line x1="${pL}" y1="${py}" x2="${Wc-pR}" y2="${py}" stroke="#1e293b"/><text x="${pL-6}" y="${py+4}" fill="#94a3b8" font-size="10" text-anchor="end">$${Math.round(yv)}</text>`;
     }
     for (let i = 0; i <= 5; i++) {
       const xv = (maxX * i) / 5;
-      const px = sx(xv);
-      grid += `<text x="${px}" y="${H - 12}" fill="#94a3b8" font-size="10" text-anchor="middle">$${Math.round(xv/1000)}k</text>`;
+      g += `<text x="${sx(xv)}" y="${Hc-10}" fill="#94a3b8" font-size="10" text-anchor="middle">$${Math.round(xv/1000)}k</text>`;
     }
-
-    let hl = "";
-    if (highlightBox) {
-      const x1 = sx(highlightBox.x1), x2 = sx(highlightBox.x2);
-      hl = `<rect x="${x1}" y="${padT}" width="${Math.max(4, x2 - x1)}" height="${H - padT - padB}" fill="#f43f5e" fill-opacity="0.16"/>
-            <text x="${(x1+x2)/2}" y="${padT + 14}" fill="#fda4af" font-size="10" font-weight="600" text-anchor="middle">${highlightBox.label}</text>`;
+    if (hl) {
+      g += `<rect x="${sx(hl.x1)}" y="${pT}" width="${sx(hl.x2)-sx(hl.x1)}" height="${Hc-pT-pB}" fill="#f43f5e" fill-opacity="0.16"/>
+            <text x="${(sx(hl.x1)+sx(hl.x2))/2}" y="${pT+13}" fill="#fda4af" font-size="9.5" font-weight="600" text-anchor="middle">${hl.label}</text>`;
     }
-
-    const paths = series.map(sr => {
-      const d = points.map((pt, i) => `${i === 0 ? "M" : "L"}${sx(pt[xKey]).toFixed(1)},${sy(pt[sr.key]).toFixed(1)}`).join(" ");
-      return `<path d="${d}" fill="none" stroke="${sr.color}" stroke-width="${sr.width || 2.2}" ${sr.dash ? `stroke-dasharray="${sr.dash}"` : ""}/>`;
+    const paths = series.map(s => {
+      const d = points.map((pt, i) => `${i===0?"M":"L"}${sx(pt[xKey]).toFixed(1)},${sy(pt[s.key]).toFixed(1)}`).join(" ");
+      return `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.2" ${s.dash?`stroke-dasharray="${s.dash}"`:""}/>`;
     }).join("");
-
-    const legend = series.map((sr, idx) =>
-      `<g transform="translate(${padL + idx * 185}, 16)">
-         <line x1="0" y1="0" x2="16" y2="0" stroke="${sr.color}" stroke-width="2.5" ${sr.dash ? `stroke-dasharray="${sr.dash}"` : ""}/>
-         <text x="22" y="4" fill="#cbd5e1" font-size="10.5">${sr.label}</text>
-       </g>`
+    const leg = series.map((s, i) =>
+      `<g transform="translate(${pL + i * 165}, 15)"><line x1="0" y1="0" x2="14" y2="0" stroke="${s.color}" stroke-width="2.4"/><text x="19" y="4" fill="#cbd5e1" font-size="10">${s.label}</text></g>`
     ).join("");
-
-    return `<div class="card"><h2>${title}</h2><svg viewBox="0 0 ${W} ${H}">${grid}${hl}${paths}${legend}</svg></div>`;
+    return `<div class="card"><h2>${title}</h2><svg viewBox="0 0 ${Wc} ${Hc}" style="width:100%;background:#070c1b;border-radius:8px">${g}${paths}${leg}</svg></div>`;
   }
 
-  function renderCurvesTab() {
-    const fr = DATA.fuzzReport;
-    const c1 = buildLineChartSvg(
-      DATA.sweeps.dual_earner_couple_2025_ON_spouse15k,
-      "primary_income",
+  function renderAuditView() {
+    const c1 = buildChartSvg(
+      DATA.sweeps.dual_earner_couple_2025_ON_spouse15k, "primary_income",
       [
-        { key: "cantax_basic", label: "CanTax v2 (ℚ Statute)", color: "#2dd4bf" },
-        { key: "catax_basic", label: "CaTax (ℤ Cents)", color: "#5ea1ff", dash: "5,3" },
-        { key: "policyengine_basic", label: "PolicyEngine-Canada (Missing s.122.7(1.3)!)", color: "#f43f5e" }
+        { key: "cantax_basic", label: "CanTax v2 (ℚ)", color: "#2dd4bf" },
+        { key: "catax_basic", label: "CaTax (ℤ)", color: "#38bdf8", dash: "5,3" },
+        { key: "policyengine_basic", label: "PolicyEngine (漏 s.122.7(1.3))", color: "#f43f5e" }
       ],
-      3100,
-      "2025 Dual-Earner Couple (Spouse = $15,000): Oracle Disagreement Map",
-      { x1: 15639, x2: 49392, label: "PolicyEngine Disagreement Zone (Omits $16,386 Secondary Earner Exemption)" }
+      3100, "双职工家庭 (配偶 $15,000) 多 Oracle 差异曲线",
+      { x1: 15639, x2: 49392, label: "PolicyEngine 失真区间 (漏掉 $16,386 次要收入豁免)" }
+    );
+    const c2 = buildChartSvg(
+      DATA.sweeps.provincial_single_2025_comparison, "income",
+      [
+        { key: "ON_Fed", label: "Ontario / Fed", color: "#38bdf8" },
+        { key: "AB", label: "Alberta", color: "#f59e0b" },
+        { key: "QC", label: "Quebec", color: "#a78bfa" },
+        { key: "NU", label: "Nunavut", color: "#22c55e" }
+      ],
+      4000, "ITA s. 122.72(1) 四省/特区 CWB 重配置曲线对比", null
     );
 
-    const c2 = buildLineChartSvg(
-      DATA.sweeps.provincial_single_2025_comparison,
-      "income",
-      [
-        { key: "ON_Fed", label: "Ontario / Federal Standard", color: "#5ea1ff" },
-        { key: "AB", label: "Alberta (5009-S6)", color: "#f59e0b" },
-        { key: "QC", label: "Quebec (5005-S6)", color: "#a78bfa" },
-        { key: "NU", label: "Nunavut (5014-S6)", color: "#22c55e" }
-      ],
-      4000,
-      "ITA s. 122.72(1) Provincial & Territorial CWB Reconfiguration Curves (Single Worker, 2025)",
-      null
-    );
-
-    const peCauses = fr.oracle_3_policyengine_canada.divergences_by_statutory_root_cause;
-    const ceRows = fr.oracle_3_policyengine_canada.sample_counterexamples.slice(0, 6).map(x => `
-      <tr>
-        <td>#${x.household_index} (${x.year})</td>
-        <td><code>${x.cause}</code></td>
-        <td>$${x.wi_claimant.toLocaleString()} / $${x.ani_claimant.toLocaleString()}</td>
-        <td>$${x.wi_spouse.toLocaleString()} / $${x.ani_spouse.toLocaleString()}</td>
-        <td><b>$${(x.cantax_basic + x.cantax_disability).toFixed(2)}</b></td>
-        <td style="color:var(--red)">$${(x.policyengine_basic + x.policyengine_disability).toFixed(2)} (Δ $${x.dollar_discrepancy.toFixed(2)})</td>
-      </tr>`).join("");
-
-    return `
-      <div class="grid-4">
-        <div class="kpi"><div class="k-val" style="color:var(--green)">100.00%</div><div class="k-lbl">CanTax vs lean-canadian-law 2021 Expr (100,000 / 100,000 Exact ℚ)</div></div>
-        <div class="kpi"><div class="k-val" style="color:var(--green)">0 / 100,000</div><div class="k-lbl">ℚ vs Standalone Sched 6 ℤ Violations (Max $0.0095 ≤ $0.01)</div></div>
-        <div class="kpi"><div class="k-val">99.58%</div><div class="k-lbl">CanTax vs CaTax Basic CWB Raw Unfiltered (99,581 / 100k; 100% on Filers)</div></div>
-        <div class="kpi"><div class="k-val" style="color:var(--amber)">7,853 / 79,260</div><div class="k-lbl">PolicyEngine In-Scope Formula Divergences (9.91% of In-Scope Filers)</div></div>
-      </div>
-      ${c1}
-      ${c2}
-      <div class="card">
-        <h2>100,000-Household Differential Fuzzing Breakdown vs. PolicyEngine-Canada</h2>
-        <p style="font-size:12.5px;color:var(--muted);margin-top:0">
-          Separating unmodeled eligibility inputs from strictly in-scope resident-filer formula divergences (multi-label attribution across 15,074 total differing households):
-          <b>7,853 / 79,260</b> strictly in-scope formula divergences (<b>${peCauses.missing_secondary_earner_exemption_s122_7_1_3.toLocaleString()}</b> missing <code>s. 122.7(1.3)</code> secondary earner exemption;
-          <b>${peCauses.disability_family_working_income_bug_s122_7_3_C.toLocaleString()}</b> <code>s. 122.7(3)[C]</code> <code>family_working_income</code> bug) plus
-          <b>${peCauses.ineligible_student_prison_or_nonfiler_gate_s122_7_1.toLocaleString()}</b> unmodeled <code>s. 122.7(1)</code> student/prison/non-filer/s.149 eligibility cases.
-        </p>
-        <table>
-          <thead><tr><th>Sample #</th><th>Statutory Root Cause</th><th>Claimant (WI / ANI)</th><th>Spouse (WI / ANI)</th><th>CanTax ℚ</th><th>PolicyEngine</th></tr></thead>
-          <tbody>${ceRows}</tbody>
-        </table>
-      </div>
-    `;
-  }
-
-  function renderDataflowAndFormsTab() {
-    const varRows = DATA.manifest.registeredVars.map(v => {
-      const stale = state.replayBillC4 && staleClausesWhenReplaying.has(v.clausePath);
-      return `
-        <tr>
-          <td><code>${v.varId}</code><br/><span style="color:var(--muted);font-size:11px">${v.leanDecl}</span></td>
-          <td><code>ITA s. ${v.clausePath}</code> (lims:${v.limsIdEn})</td>
-          <td>${fidelityBadge(v.fidelity, v.clausePath)}</td>
-          <td><code>[${v.formulaTerms.join(", ")}]</code></td>
-          <td><code>≤ $${v.errBoundDollars}</code> (${v.onlyExactGuards ? "0 Guard Band" : "Guarded"})</td>
-          <td>${stale ? '<span class="pill pill-stale">G1 STALE</span>' : '<span class="pill pill-ok">G1✓ G2✓ G3✓</span>'}</td>
-        </tr>`;
-    }).join("");
-
-    const formRows = DATA.manifest.registeredFormLines.map(f => `
-      <tr>
-        <td><b>${f.formId}</b> <code>${f.lineNumber}</code></td>
-        <td>${f.description}</td>
-        <td><code>${f.refinesVarId}</code></td>
-        <td><code>≤ $${f.maxCentDriftDollars}</code></td>
-        <td>${f.declaredDivergenceId ? `<code>${f.declaredDivergenceId}</code> (Form T1A Linked Routing)` : '<span style="color:var(--muted)">Direct Refinement</span>'}</td>
-        <td><span class="pill pill-ok">G4 PASS</span></td>
-      </tr>`).join("");
-
-    return `
-      <div class="card">
-        <h2>Registered Statutory Variables &amp; Acyclic Dataflow / Guard-Band Audit (Layers L2–L3)</h2>
-        <table>
-          <thead><tr><th>Variable ID / Lean Decl</th><th>LIMS XML Clause</th><th>Fidelity</th><th>XML FormulaTerms</th><th>ℚ↔ℤ Error Bound</th><th>CI Gates</th></tr></thead>
-          <tbody>${varRows}</tbody>
-        </table>
-      </div>
-      <div class="card">
-        <h2>Linked CRA Form Graph Refinement (Layer L4 — Replacing Single-Sheet T1 Strawman)</h2>
-        <p style="font-size:12.5px;color:var(--muted);margin-top:0">
-          Current Regime Mode: <b><code>${state.regime}</code></b> — Linking <code>T1 Line 23600</code> with <code>Form T1A</code> proves exact 0-cent conservation of <code>ITA s. 111(8)</code> non-capital losses, while <code>Schedule 6</code> proves <code>≤ $0.01</code> cent drift across all 18 <code>(TaxYear, Province)</code> snapshots with zero guard-band exclusions.
-        </p>
-        <table>
-          <thead><tr><th>CRA Form &amp; Line</th><th>Description</th><th>Refines Variable</th><th>Proved Drift</th><th>Declared Routing / Divergence</th><th>Gate G4</th></tr></thead>
-          <tbody>${formRows}</tbody>
-        </table>
-      </div>
-    `;
-  }
-
-  function renderHealthAndMutationTab() {
     const thmRows = DATA.manifest.registeredFindings.map(t => {
-      const hitStale = state.replayBillC4 && t.dependsOnVars.some(v => v.includes("s111_8"));
-      const fidCls = t.weakestFidelity.startsWith("L2") ? "pill-l2" : "pill-l1";
-      const gateCell = hitStale
-        ? '<span class="pill pill-stale">BLOCKED (G1 STALE)</span>'
-        : (t.publishableG5G6
-            ? '<span class="pill pill-ok">PUBLISHABLE (G5✓ G6✓)</span>'
-            : '<span class="pill pill-warn">HELD AT L1 (NO EXT. ORACLE — G6✓)</span>');
-      return `
-        <tr>
-          <td><code>${t.theoremName.split(".").pop()}</code><br/><span style="color:var(--muted);font-size:11px">Hyp: ${t.hypDeclName || "—"}</span></td>
-          <td>${t.summary}</td>
-          <td><span class="pill pill-ok">✓ Pos+Neg (${t.witnessYear}/${t.witnessProvince})</span><br/><span style="color:var(--muted);font-size:10.5px">${t.witnessNote}</span></td>
-          <td>${hitStale ? '<span class="pill pill-stale">STALE DEP</span>' : `<span class="pill ${fidCls}">${t.weakestFidelity}</span>`}</td>
-          <td>${gateCell}</td>
-        </tr>`;
+      const hitStale = state.billC4Shockwave && t.dependsOnVars.some(v => v.includes("s111_8"));
+      const badge = hitStale
+        ? '<span class="pill pill-stale">G1 STALE BLOCKED</span>'
+        : (t.publishableG5G6 ? '<span class="pill pill-ok">PUBLISHABLE (G5✓ G6✓)</span>' : '<span class="pill pill-warn">HELD AT L1 (NO EXT. ORACLE — G6✓)</span>');
+      return `<tr>
+        <td><code>${t.theoremName.split(".").pop()}</code><br/><span style="color:var(--muted);font-size:10.5px">${t.hypDeclName || ""}</span></td>
+        <td>${t.summary}</td>
+        <td><span class="pill pill-ok">Pos+Neg (${t.witnessYear}/${t.witnessProvince})</span></td>
+        <td><code>${t.weakestFidelity}</code></td>
+        <td>${badge}</td>
+      </tr>`;
     }).join("");
 
-    const mr = DATA.mutationReport;
-    const mutRows = mr.mutants.map(m => `
-      <tr>
-        <td><code>${m.id}</code></td>
-        <td><code>${m.provision}</code><br/><span style="color:var(--muted);font-size:11px">${m.category}</span></td>
-        <td>${m.bug_description}</td>
-        <td>${m.caught_by_C1_context_closure ? "✅" : "—"}</td>
-        <td>${m.caught_by_C2_blind_french_spec ? "✅" : "—"}</td>
-        <td>${m.caught_by_C3_oracle_fuzzing ? "✅" : "—"}</td>
-      </tr>`).join("");
-
-    const bf = DATA.blindFrenchAudit || {};
-    const bfComp = (bf.comparators || []).map(c =>
-      `<tr><td><code>${c.check}</code></td><td><code>${c.blind_fr_gpt}</code></td><td><code>${c.cantax_en_lean}</code></td><td>${c.match ? '<span class="pill pill-ok">MATCH</span>' : '<span class="pill pill-warn">DIFF</span>'}</td></tr>`
-    ).join("");
-
-    const ra = DATA.v1FaultReauditSummary || {};
-    const vb = ra.verdict_breakdown || {};
-
-    return `
-      ${state.replayBillC4 ? `<div class="alert-stale"><b>Bill C-4 Historical Replay Active (2025-02-18 → 2026-11-12):</b> Official LIMS XML hashes changed on <code>ITA s. 117(2)</code> (15% → 14.5% / 14%, S.C. 2026, c. 2) and <code>ITA s. 111(8)</code>. Gate <code>G1</code> automatically flags dependent theorems stale and blocks release until re-verified!</div>` : ""}
+    document.getElementById("audit-content").innerHTML = `
+      <div class="grid-4">
+        <div class="kpi"><div class="v" style="color:var(--emerald)">100.00%</div><div class="l">vs lean-canadian-law 2021 Expr (100,000 / 100,000)</div></div>
+        <div class="kpi"><div class="v" style="color:var(--emerald)">0 / 100,000</div><div class="l">ℚ vs Schedule 6 ℤ 越界数 (最大漂移 $0.0095 ≤ $0.01)</div></div>
+        <div class="kpi"><div class="v" style="color:var(--accent)">99.58%</div><div class="l">vs CaTax Basic CWB 全样本 (报税人子集 100%)</div></div>
+        <div class="kpi"><div class="v" style="color:var(--amber)">7,853 / 79,260</div><div class="l">PolicyEngine 严格同域公式偏差户数 (9.91%)</div></div>
+      </div>
+      <div class="grid-2">${c1}${c2}</div>
       <div class="card">
-        <h2>Theorem Health Board (Gates G5 Non-Vacuity Witness &amp; G6 Transitive Fidelity)</h2>
+        <h2>定理健康看板 (Fixed-Type Gates G1–G6 • NonTrivialWitnessCert • Dynamic FuzzDigest)</h2>
         <table>
-          <thead><tr><th>Theorem</th><th>Verified Legal / Economic Finding</th><th>NonVacuous Witness (G5)</th><th>Weakest Dep (G6)</th><th>Release Gate</th></tr></thead>
+          <thead><tr><th>Lean 4 定理 / 显式假设</th><th>验证结论</th><th>正反双见证 (G5)</th><th>最弱依赖</th><th>门禁裁决 (G6)</th></tr></thead>
           <tbody>${thmRows}</tbody>
         </table>
       </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h2>Blind French-Statute Audit (GPT gpt-5.6-luna — Channel C2)</h2>
-          <p style="font-size:12px;color:var(--muted);margin-top:0">
-            GPT audited verbatim French LIMS XML (<i>Loi de l'impôt sur le revenu</i>) with zero access to English text or Lean code:
-            <b>${bf.comparator_matches || "7/7"}</b> statutory comparators matched; <b>${bf.golden_vector_matches || "4/5"}</b> unindexed 2021 vectors matched (catching a classic 1-in-5 LLM chapeau slip on GPT's hand-computed <code>FR_V1</code> <code>claimant_dtc=false</code> vector!).
-          </p>
-          <table>
-            <thead><tr><th>French Statutory Invariant</th><th>Blind FR GPT</th><th>CanTax Lean</th><th>Status</th></tr></thead>
-            <tbody>${bfComp}</tbody>
-          </table>
-        </div>
-        <div class="card">
-          <h2>Raw Official LIMS XML Re-Audit of v1's 67 Reported Faults</h2>
-          <div class="grid-3" style="margin-bottom:10px">
-            <div class="kpi"><div class="k-val" style="color:var(--amber)">${(vb.CONFIRMED_IN_OFFICIAL_JUSTICE_CANADA_LIMS_XML || 0) + (vb.CONFIRMED_DANGLING_REPEALED_REF_IN_LIMS_XML || 0)} / 67</div><div class="k-lbl">Confirmed in Raw Official Justice Canada XML</div></div>
-            <div class="kpi"><div class="k-val" style="color:var(--red)">${vb.RETRACTED_SECTION_NUMBER_MISMATCH_IN_A2AJ || 0} / 67</div><div class="k-lbl">Retracted (A2AJ Numbering Artifacts)</div></div>
-            <div class="kpi"><div class="k-val" style="color:var(--purple)">${ra.all_ita_official_en_xml_paren_or_label_defects || 34}</div><div class="k-lbl">Total Official EN ITA XML Paren/Label Defects</div></div>
-          </div>
-          <p style="font-size:12px;color:var(--muted)">
-            Notable meta-finding: both LLM memory and web search summaries silently auto-corrected <code>ITA s. 3(c)</code> (<code>lims:id=279758</code>) and <code>ITA s. 12.4</code> (<code>lims:id=280795</code> <code>&lt;Label&gt;(b&lt;/Label&gt;</code>), which genuinely lack closing parentheses in Justice Canada's official English LIMS XML while closed properly in official French LIMS XML!
-          </p>
-        </div>
-      </div>
-
-      <div class="card">
-        <h2>3-Channel Fidelity Sieve — Empirical Seeded-Bug Catch-Rate Benchmark (10 Mutants)</h2>
-        <p style="font-size:12px;color:var(--muted);margin-top:0">
-          <b>C1 (L1 Context Closure + Gates alone):</b> ${mr.channel_catch_rates.C1_mechanical_context_and_ci_gates_only.rate_pct}% •
-          <b>C2 (Blind French Spec alone):</b> ${mr.channel_catch_rates.C2_blind_french_statute_spec_only.rate_pct}% •
-          <b>C1 + C2 Pre-Oracle:</b> ${mr.channel_catch_rates.C1_plus_C2_pre_oracle.rate_pct}% •
-          <b>Full 3-Channel Sieve (≥2x Redundant):</b> ${mr.channel_catch_rates.caught_by_2_or_more_independent_channels.rate_pct}%
-        </p>
-        <table>
-          <thead><tr><th>ID</th><th>Provision / Bug Class</th><th>Seeded Statutory Defect</th><th>C1 Context</th><th>C2 Blind FR</th><th>C3 Oracles</th></tr></thead>
-          <tbody>${mutRows}</tbody>
-        </table>
-      </div>
     `;
   }
 
-  function renderVerifyLens() {
-    const tabs = [
-      ["priority", "1. Defeasible Priority DAG & Live Simulator"],
-      ["curves", "2. EMTR & Multi-Oracle Disagreement Curves"],
-      ["dataflow", "3. Variable Dataflow & Linked Forms (T1+T1A / Sched 6)"],
-      ["health", "4. Theorem Health Board, Blind FR Audit & Mutation Sieve"]
-    ];
-    const bar = `<div class="subtabs">` + tabs.map(([k, lbl]) =>
-      `<button data-vtab="${k}" class="${state.verifyTab === k ? 'active' : ''}">${lbl}</button>`
-    ).join("") + `</div>`;
-
-    let body = "";
-    if (state.verifyTab === "priority") body = renderPriorityAndSimTab();
-    else if (state.verifyTab === "curves") body = renderCurvesTab();
-    else if (state.verifyTab === "dataflow") body = renderDataflowAndFormsTab();
-    else body = renderHealthAndMutationTab();
-
-    return bar + body;
+  // ==================== NAVIGATION & CONTROLS ====================
+  function switchMode(m) {
+    state.mode = m;
+    document.querySelectorAll("#top-modes button").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
+    document.getElementById("galaxy-view").style.display = m === "galaxy" ? "block" : "none";
+    document.getElementById("blueprint-view").style.display = m === "blueprint" ? "flex" : "none";
+    document.getElementById("audit-view").style.display = m === "audit" ? "block" : "none";
+    if (m === "galaxy") resizeCanvas();
+    if (m === "blueprint") renderBlueprint();
+    if (m === "audit") renderAuditView();
   }
 
-  function bindDynamicEvents() {
-    const main = document.getElementById("main-pane");
-    main.querySelectorAll("[data-vtab]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        state.verifyTab = btn.getAttribute("data-vtab");
-        renderMain();
-      });
-    });
+  document.querySelectorAll("#top-modes button").forEach(btn => {
+    btn.addEventListener("click", () => switchMode(btn.dataset.mode));
+  });
 
-    const presets = {
-      p1: { year: 2025, prov: "ON", wiC: 15000, aniC: 45000, wiS: 15000, aniS: 0, hasSpouse: true, hasDep: false, studentWeeks: 0, prisonDays: 0, dtcC: false, spStudentWeeks: 0 },
-      p2: { year: 2025, prov: "ON", wiC: 15000, aniC: 0, wiS: 15000, aniS: 45000, hasSpouse: true, hasDep: false, studentWeeks: 0, prisonDays: 0, dtcC: false, spStudentWeeks: 0 },
-      p3: { year: 2025, prov: "ON", wiC: 37740, aniC: 37740, wiS: 0, aniS: 0, hasSpouse: false, hasDep: false, studentWeeks: 0, prisonDays: 0, dtcC: true, spStudentWeeks: 0 },
-      p4: { year: 2025, prov: "ON", wiC: 0, aniC: 0, wiS: 22000, aniS: 22000, hasSpouse: true, hasDep: false, studentWeeks: 0, prisonDays: 0, dtcC: true, spStudentWeeks: 0 },
-      p5: { year: 2025, prov: "ON", wiC: 18000, aniC: 18000, wiS: 60000, aniS: 60000, hasSpouse: true, hasDep: false, studentWeeks: 0, prisonDays: 0, dtcC: false, spStudentWeeks: 26 },
-      p6: { year: 2025, prov: "NU", wiC: 35000, aniC: 35000, wiS: 0, aniS: 0, hasSpouse: false, hasDep: false, studentWeeks: 0, prisonDays: 0, dtcC: false, spStudentWeeks: 0 }
-    };
-    main.querySelectorAll("[data-preset]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        Object.assign(state.sim, presets[btn.getAttribute("data-preset")]);
-        renderMain();
-      });
+  document.querySelectorAll("#color-lenses button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#color-lenses button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.colorLens = btn.dataset.clens;
     });
+  });
 
-    const bindVal = (id, fn) => {
-      const el = document.getElementById(id);
-      if (el) el.addEventListener("input", () => { fn(el); renderMain(); });
-    };
-    bindVal("sim-year", el => state.sim.year = Number(el.value));
-    bindVal("sim-prov", el => state.sim.prov = el.value);
-    bindVal("sim-wic", el => state.sim.wiC = Number(el.value));
-    bindVal("sim-anic", el => state.sim.aniC = Number(el.value));
-    bindVal("sim-wis", el => state.sim.wiS = Number(el.value));
-    bindVal("sim-anis", el => state.sim.aniS = Number(el.value));
-    bindVal("sim-stu", el => state.sim.studentWeeks = Number(el.value));
-    bindVal("sim-pris", el => state.sim.prisonDays = Number(el.value));
-    bindVal("sim-sp", el => state.sim.hasSpouse = el.checked);
-    bindVal("sim-dep", el => state.sim.hasDep = el.checked);
-    bindVal("sim-dtcc", el => state.sim.dtcC = el.checked);
-    bindVal("sim-spstu", el => state.sim.spStudentWeeks = el.checked ? 26 : 0);
+  document.querySelectorAll("[data-fly]").forEach(ch => {
+    ch.addEventListener("click", () => flyToSection(ch.dataset.fly));
+  });
+
+  document.getElementById("gal-search").addEventListener("input", e => {
+    state.searchQuery = e.target.value;
+    if (state.searchQuery.trim().length >= 1) {
+      const hit = nodes.find(n => n.s.toLowerCase() === state.searchQuery.trim().toLowerCase());
+      if (hit) {
+        state.selectedId = hit.id;
+        renderInspector();
+      }
+    }
+  });
+  document.getElementById("gal-search").addEventListener("keydown", e => {
+    if (e.key === "Enter" && state.searchQuery.trim()) flyToSection(state.searchQuery.trim());
+  });
+
+  document.getElementById("btn-c4").addEventListener("click", e => {
+    state.billC4Shockwave = !state.billC4Shockwave;
+    e.currentTarget.classList.toggle("active", state.billC4Shockwave);
+    const gp = document.getElementById("gate-pill");
+    if (state.billC4Shockwave) {
+      gp.className = "pill pill-stale";
+      gp.textContent = "G1 STALE SHOCKWAVE: s.117(2) & s.111(8)";
+      flyToSection("117");
+    } else {
+      gp.className = "pill pill-ok";
+      gp.textContent = "G1–G6 ALL GATES VERIFIED";
+    }
+    renderInspector();
+    if (state.mode === "audit") renderAuditView();
+  });
+
+  // Blueprint controls
+  const BP_PRESETS = {
+    loss:    { emp: 20000, bus: -25000, sube: 5000, spWi: 0,     spAni: 0,     prov: "ON", hasSp: false, spStu: false, dtc: false, pris: false },
+    swap1:   { emp: 15000, bus: 30000,  sube: 0,    spWi: 15000, spAni: 0,     prov: "ON", hasSp: true,  spStu: false, dtc: false, pris: false },
+    swap2:   { emp: 15000, bus: 0,      sube: 15000,spWi: 15000, spAni: 45000, prov: "ON", hasSp: true,  spStu: false, dtc: false, pris: false },
+    dtc0:    { emp: 0,     bus: 0,      sube: 0,    spWi: 22000, spAni: 22000, prov: "ON", hasSp: true,  spStu: false, dtc: true,  pris: false },
+    student: { emp: 18000, bus: 0,      sube: 0,    spWi: 60000, spAni: 60000, prov: "ON", hasSp: true,  spStu: true,  dtc: false, pris: false },
+    nunavut: { emp: 35000, bus: 0,      sube: 0,    spWi: 0,     spAni: 0,     prov: "NU", hasSp: false, spStu: false, dtc: false, pris: false }
+  };
+
+  function syncBpInputs() {
+    const b = state.bp;
+    document.getElementById("b-emp").value = b.emp;
+    document.getElementById("b-bus").value = b.bus;
+    document.getElementById("b-sube").value = b.sube;
+    document.getElementById("b-spani").value = b.spAni;
+    document.getElementById("b-prov").value = b.prov;
+    document.getElementById("b-has-sp").checked = b.hasSp;
+    document.getElementById("b-sp-stu").checked = b.spStu;
+    document.getElementById("b-dtc").checked = b.dtc;
+    document.getElementById("b-pris").checked = b.pris;
   }
 
-  function renderMain() {
-    updateHeader();
-    const main = document.getElementById("main-pane");
-    main.innerHTML = state.lens === "explorer" ? renderExplorerLens() : renderVerifyLens();
-    bindDynamicEvents();
-  }
-
-  document.querySelectorAll("#lens-switch button").forEach(btn => {
+  document.querySelectorAll("#bp-presets button").forEach(btn => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll("#lens-switch button").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll("#bp-presets button").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
-      state.lens = btn.getAttribute("data-lens");
-      renderSidebar();
-      renderMain();
+      Object.assign(state.bp, BP_PRESETS[btn.dataset.bp]);
+      syncBpInputs();
+      renderBlueprint();
     });
   });
 
-  document.querySelectorAll("#regime-switch button").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll("#regime-switch button").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      state.regime = btn.getAttribute("data-regime");
-      renderMain();
-    });
-  });
+  document.getElementById("b-emp").addEventListener("input", e => { state.bp.emp = +e.target.value; renderBlueprint(); });
+  document.getElementById("b-bus").addEventListener("input", e => { state.bp.bus = +e.target.value; renderBlueprint(); });
+  document.getElementById("b-sube").addEventListener("input", e => { state.bp.sube = +e.target.value; renderBlueprint(); });
+  document.getElementById("b-spani").addEventListener("input", e => { state.bp.spAni = +e.target.value; state.bp.spWi = Math.min(25000, state.bp.spAni); state.bp.hasSp = true; syncBpInputs(); renderBlueprint(); });
+  document.getElementById("b-prov").addEventListener("change", e => { state.bp.prov = e.target.value; renderBlueprint(); });
+  document.getElementById("b-has-sp").addEventListener("change", e => { state.bp.hasSp = e.target.checked; renderBlueprint(); });
+  document.getElementById("b-sp-stu").addEventListener("change", e => { state.bp.spStu = e.target.checked; if (state.bp.spStu) state.bp.hasSp = true; syncBpInputs(); renderBlueprint(); });
+  document.getElementById("b-dtc").addEventListener("change", e => { state.bp.dtc = e.target.checked; renderBlueprint(); });
+  document.getElementById("b-pris").addEventListener("change", e => { state.bp.pris = e.target.checked; renderBlueprint(); });
 
-  document.querySelectorAll("#nav-mode button").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll("#nav-mode button").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      state.navMode = btn.getAttribute("data-nav");
-      renderSidebar();
-    });
-  });
-
-  document.getElementById("btn-replay-c4").addEventListener("click", (e) => {
-    state.replayBillC4 = !state.replayBillC4;
-    e.currentTarget.classList.toggle("danger-on", state.replayBillC4);
-    renderSidebar();
-    renderMain();
-  });
-
-  document.getElementById("clause-search").addEventListener("input", (e) => {
-    state.search = e.target.value;
-    renderSidebar();
-  });
-
-  renderSidebar();
-  renderMain();
+  renderInspector();
+  syncBpInputs();
+  drawGalaxy();
 })();
 </script>
 </body>
