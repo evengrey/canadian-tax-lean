@@ -279,16 +279,16 @@ def build_typed_graph(
 
 
 GALAXY_CLUSTERS = [
-    {"id": 0, "name": "核心计税主干 (s.1–4 Core Charging & Net Income)", "color": "#38bdf8", "cx": 0, "cy": -40},
-    {"id": 1, "name": "雇佣与经营财产所得 (s.5–37 Employment & Business)", "color": "#4ade80", "cx": -470, "cy": -250},
-    {"id": 2, "name": "资本利得与处置 (s.38–55 Capital Gains)", "color": "#fbbf24", "cx": -560, "cy": 80},
-    {"id": 3, "name": "其他收入与Subdiv.E扣除 (s.56–79 Deductions & Attribution)", "color": "#a78bfa", "cx": -340, "cy": 330},
-    {"id": 4, "name": "公司重组、合伙与信托 (s.80–109 Corporate & Trusts)", "color": "#60a5fa", "cx": 40, "cy": -370},
-    {"id": 5, "name": "亏损结转、税率与CWB/CCB抵免 (s.110–127.5 Tax, Losses & CWB)", "color": "#2dd4bf", "cx": 420, "cy": -190},
-    {"id": 6, "name": "注册养老与免税账户 (s.146/207 RRSP·TFSA·FHSA·OAS)", "color": "#f472b6", "cx": 560, "cy": 140},
-    {"id": 7, "name": "特殊实体与跨境预提税 (s.128–145, 212–229 International)", "color": "#fb923c", "cx": 290, "cy": 370},
-    {"id": 8, "name": "征管执法与GAAR反避税 (s.230–247 GAAR & Enforcement)", "color": "#f43f5e", "cx": -20, "cy": 380},
-    {"id": 9, "name": "全局定义与公式法则 (s.248–262 Definitions & s.257)", "color": "#eab308", "cx": 150, "cy": 100},
+    {"id": 0, "name": "Core Charging & Net Income (s.1–4)", "color": "#38bdf8", "cx": 0, "cy": -40},
+    {"id": 1, "name": "Employment & Business (s.5–37)", "color": "#4ade80", "cx": -470, "cy": -250},
+    {"id": 2, "name": "Capital Gains & Dispositions (s.38–55)", "color": "#fbbf24", "cx": -560, "cy": 80},
+    {"id": 3, "name": "Subdiv. E Deductions & Attribution (s.56–79)", "color": "#a78bfa", "cx": -340, "cy": 330},
+    {"id": 4, "name": "Corporations, Partnerships & Trusts (s.80–109)", "color": "#60a5fa", "cx": 40, "cy": -370},
+    {"id": 5, "name": "Losses, Tax & CWB/CCB Credits (s.110–127.5)", "color": "#2dd4bf", "cx": 420, "cy": -190},
+    {"id": 6, "name": "Registered Plans & OAS (s.146/180/207)", "color": "#f472b6", "cx": 560, "cy": 140},
+    {"id": 7, "name": "Special Entities & Non-Residents (s.128–229)", "color": "#fb923c", "cx": 290, "cy": 370},
+    {"id": 8, "name": "GAAR & Enforcement (s.230–247)", "color": "#f43f5e", "cx": -20, "cy": 380},
+    {"id": 9, "name": "Global Definitions & s.257 Rules (s.248–262)", "color": "#eab308", "cx": 150, "cy": 100},
 ]
 
 
