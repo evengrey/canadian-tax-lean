@@ -279,17 +279,17 @@ def build_typed_graph(
 
 
 GALAXY_CLUSTERS = [
-    {"id": 0,  "name": "Core Charging & Net Income (Div. A & s.1–4)", "color": "#38bdf8", "cx": 0, "cy": -35},
-    {"id": 1,  "name": "Employment, Business & Property (s.5–37.3)", "color": "#4ade80", "cx": -475, "cy": -250},
-    {"id": 2,  "name": "Capital Gains & Dispositions (s.38–55)", "color": "#fbbf24", "cx": -575, "cy": 55},
-    {"id": 3,  "name": "Other Income, Subdiv. E & Rules (s.56–80.6)", "color": "#a78bfa", "cx": -380, "cy": 330},
-    {"id": 4,  "name": "Corporations, Partnerships & Trusts (s.81–109)", "color": "#60a5fa", "cx": -60, "cy": -375},
-    {"id": 5,  "name": "Losses, Tax & CWB/CCB (Div. C/E/E.1: s.110–127.55)", "color": "#2dd4bf", "cx": 380, "cy": -240},
-    {"id": 6,  "name": "Registered Plans & OAS (s.146–147.5, 180.2, 204–207.7)", "color": "#f472b6", "cx": 575, "cy": 40},
-    {"id": 7,  "name": "Non-Residents & Special Entities (s.115–116, 128–219)", "color": "#fb923c", "cx": 420, "cy": 330},
-    {"id": 8,  "name": "Returns, Assessments, Appeals & Admin (s.150–180, 220–244)", "color": "#818cf8", "cx": 85, "cy": 385},
-    {"id": 9,  "name": "GAAR & Transfer Pricing (Part XVI, s.245–247)", "color": "#f43f5e", "cx": -145, "cy": 215},
-    {"id": 10, "name": "Interpretation, FATCA/CRS & Schedules (s.248–295)", "color": "#eab308", "cx": 165, "cy": 75},
+    {"id": 0,  "short": "CORE INCOME",           "name": "Core Charging & Net Income (Div. A & s.1–4)", "color": "#38bdf8", "cx": 0,    "cy": -40},
+    {"id": 1,  "short": "EMPLOYMENT & BUSINESS", "name": "Employment, Business & Property (s.5–37.3)", "color": "#4ade80", "cx": -680, "cy": -330},
+    {"id": 2,  "short": "CAPITAL GAINS",         "name": "Capital Gains & Dispositions (s.38–55)", "color": "#fbbf24", "cx": -810, "cy": 85},
+    {"id": 3,  "short": "DEDUCTIONS & FAMILY",   "name": "Other Income, Subdiv. E & Rules (s.56–80.6)", "color": "#a78bfa", "cx": -520, "cy": 460},
+    {"id": 4,  "short": "CORPS & TRUSTS",        "name": "Corporations, Partnerships & Trusts (s.81–109)", "color": "#60a5fa", "cx": -85,  "cy": -520},
+    {"id": 5,  "short": "TAX, LOSSES & CREDITS", "name": "Losses, Tax & CWB/CCB (Div. C/E/E.1: s.110–127.55)", "color": "#2dd4bf", "cx": 530,  "cy": -320},
+    {"id": 6,  "short": "SAVINGS & PENSIONS",    "name": "Registered Plans & OAS (s.146–147.5, 180.2, 204–207.7)", "color": "#f472b6", "cx": 815,  "cy": 60},
+    {"id": 7,  "short": "INTERNATIONAL",         "name": "Non-Residents & Special Entities (s.115–116, 128–219)", "color": "#fb923c", "cx": 590,  "cy": 465},
+    {"id": 8,  "short": "ADMIN & APPEALS",       "name": "Returns, Assessments, Appeals & Admin (s.150–180, 220–244)", "color": "#818cf8", "cx": 115,  "cy": 535},
+    {"id": 9,  "short": "ANTI-AVOIDANCE",        "name": "GAAR & Transfer Pricing (Part XVI, s.245–247)", "color": "#f43f5e", "cx": -225, "cy": 265},
+    {"id": 10, "short": "DEFINITIONS",           "name": "Interpretation, FATCA/CRS & Schedules (s.248–295)", "color": "#eab308", "cx": 245,  "cy": 135},
 ]
 
 
@@ -323,21 +323,81 @@ def classify_ita_cluster(sec_str: str) -> int:
     return 10     # Part XVII Interpretation (s. 248–262) & Parts XVIII–XX International Reporting (s. 263–295)
 
 
+def compute_full_tcc_section_counts() -> dict[str, int]:
+    """Scans all 8,149 Tax Court of Canada decisions in db/canlaw.duckdb (~0.9s) so all 762 sections get real counts."""
+    import os
+    prev_cwd = os.getcwd()
+    try:
+        os.chdir(ROOT)
+        db_path = ROOT / "db" / "canlaw.duckdb"
+        if not db_path.exists():
+            return {}
+        con = duckdb.connect(str(db_path), read_only=True)
+        rows = con.execute(
+            """
+            SELECT sec, count(*) AS cnt FROM (
+                SELECT DISTINCT citation_en,
+                       unnest(regexp_extract_all(
+                           unofficial_text_en,
+                           '(?:[Ss]ections?|[Ss]ubsections?|[Pp]aragraphs?|s\\.)\\s*(\\d+(?:\\.\\d+)?)',
+                           1
+                       )) AS sec
+                FROM cases_full
+                WHERE dataset = 'TCC' AND unofficial_text_en IS NOT NULL
+            )
+            GROUP BY sec
+            """
+        ).fetchall()
+        con.close()
+        return {str(r[0]): int(r[1]) for r in rows if r[0]}
+    except Exception:
+        return {}
+    finally:
+        os.chdir(prev_cwd)
+
+
 def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
-    """Builds a 762-section 2D force-clustered galaxy graph of the entire Canadian Income Tax Act."""
+    """Builds a 762-section cartographic & network-science star-map of the Canadian Income Tax Act."""
     con = duckdb.connect()
     clauses_pq = REPO / "ingest" / "out" / "clauses.parquet"
     inbound_pq = REPO / "ingest" / "out" / "inbound_modifiers.parquet"
+    defs_json_path = REPO / "ingest" / "out" / "defined_terms.json"
     ita_graph_json = json.loads((REPO / "corpus" / "ita_sections_graph.json").read_text())
     tcc_json = json.loads((REPO / "corpus" / "tcc_judicial_stats.json").read_text())
 
     in_deg_map = {s["section"]: int(s.get("in_degree", 0)) for s in ita_graph_json.get("sections", [])}
     out_ref_map = {s["section"]: s.get("out_references", []) for s in ita_graph_json.get("sections", [])}
-    tcc_map: dict[str, int] = {}
+
+    # Full 8,149-decision TCC scan across all 762 sections, falling back to Top-30 JSON if DuckDB absent
+    tcc_map: dict[str, int] = compute_full_tcc_section_counts()
     for row in tcc_json.get("top_litigated_ita_sections_in_tcc", []):
         sec_k = str(row.get("ita_section", row.get("section", ""))).replace("ITA s. ", "").strip()
-        if sec_k:
+        if sec_k and sec_k not in tcc_map:
             tcc_map[sec_k] = int(row.get("tcc_cases_mentioning", row.get("decisions", row.get("count", 0))))
+
+    # Scoped defined terms per section + polymorphic terms defined in multiple sections
+    defs_by_sec: dict[str, list[dict[str, str]]] = {}
+    term_locations: dict[str, list[dict[str, str]]] = {}
+    if defs_json_path.exists():
+        for d in json.loads(defs_json_path.read_text()):
+            sec_d = str(d.get("section", ""))
+            t_en = str(d.get("term_en", "")).strip()
+            if not sec_d or not t_en:
+                continue
+            rec = {
+                "t": t_en,
+                "at": str(d.get("defined_at", sec_d)),
+                "sc": str(d.get("scope_kind", "Section")),
+                "sv": str(d.get("scope_value", sec_d)),
+            }
+            defs_by_sec.setdefault(sec_d, []).append(rec)
+            term_locations.setdefault(t_en.lower(), []).append({"sec": sec_d, **rec})
+
+    polymorphic_terms = [
+        {"term": locs[0]["t"], "count": len(locs), "defs": locs[:6]}
+        for _, locs in sorted(term_locations.items(), key=lambda kv: (-len({x["sec"] for x in kv[1]}), -len(kv[1])))
+        if len({x["sec"] for x in locs}) >= 2
+    ][:40]
 
     defect_map: dict[str, tuple[int, str]] = {}
     for d in reaudit.get("official_ita_lims_xml_defects", []):
@@ -361,8 +421,49 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
         "146.6", "149", "180.2", "204.2", "207.01", "207.02", "245", "248", "250", "251",
     }
 
+    # Per-section structural clause counts, algebraic formula counts & semantic-zoom child subsections
+    clause_cnt_map: dict[str, int] = {}
+    formula_cnt_map: dict[str, int] = {}
+    subs_by_sec: dict[str, list[dict[str, Any]]] = {}
     sec_rows: list[dict[str, Any]] = []
     if clauses_pq.exists():
+        for sec, c_cnt, f_cnt in con.execute(
+            f"""
+            SELECT section,
+                   count(*) AS clause_cnt,
+                   sum(CASE WHEN len(formula_terms_en) > 0 THEN len(formula_terms_en) ELSE 0 END) AS form_cnt
+            FROM '{clauses_pq}'
+            GROUP BY section
+            """
+        ).fetchall():
+            clause_cnt_map[str(sec)] = int(c_cnt or 1)
+            formula_cnt_map[str(sec)] = int(f_cnt or 0)
+
+        for sec, path, kind, m_en, s_en, f_terms in con.execute(
+            f"""
+            SELECT section, path, kind, marginal_en, substr(text_en, 1, 130), len(formula_terms_en)
+            FROM '{clauses_pq}'
+            WHERE kind IN ('Subsection', 'Paragraph')
+            ORDER BY lims_id_en
+            """
+        ).fetchall():
+            sec_s = str(sec)
+            lst = subs_by_sec.setdefault(sec_s, [])
+            is_priority = sec_s in lean_v2_proved or sec_s in lean_v2_l1_or_param or sec_s in lean_v1
+            cap = 14 if sec_s in ("3", "111", "117", "117.1", "118", "122.7", "122.71", "146", "245", "257") else (7 if is_priority else 4)
+            if kind == "Subsection" and len(lst) < cap:
+                lst.append({
+                    "p": str(path),
+                    "t": (str(m_en or "").strip() or str(s_en or "").strip()[:48]),
+                    "f": int(f_terms or 0),
+                })
+            elif kind == "Paragraph" and sec_s in ("3", "122.7", "111") and len(lst) < cap:
+                lst.append({
+                    "p": str(path),
+                    "t": (str(m_en or "").strip() or str(s_en or "").strip()[:48]),
+                    "f": int(f_terms or 0),
+                })
+
         q = con.execute(
             f"""
             SELECT section, part, division, marginal_en, marginal_fr, lims_id_en, lims_id_fr,
@@ -401,7 +502,7 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
         by_cluster[cid].append(r)
         cl = GALAXY_CLUSTERS[cid]
         angle = k * 2.39996323
-        rad = 17.5 * math.sqrt(k + 0.6)
+        rad = 18.5 * math.sqrt(k + 0.6)
         x = cl["cx"] + rad * math.cos(angle)
         y = cl["cy"] + rad * 0.82 * math.sin(angle)
         indeg = in_deg_map.get(sec, 0)
@@ -409,6 +510,7 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
         lean_lvl = 3 if sec in lean_v2_proved else (2 if sec in lean_v2_l1_or_param else (1 if sec in lean_v1 else 0))
         def_code, def_note = defect_map.get(sec, (0, ""))
         amended_code = 1 if sec == "117" else (2 if sec == "111" else 0)
+        s_defs = defs_by_sec.get(sec, [])
         node = {
             "id": len(g_nodes),
             "s": sec,
@@ -417,6 +519,11 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
             "y": round(y, 1),
             "inDeg": indeg,
             "tcc": tcc_cnt,
+            "clauseCnt": clause_cnt_map.get(sec, 1),
+            "formulaCnt": formula_cnt_map.get(sec, 0),
+            "defCnt": len(s_defs),
+            "defs": s_defs[:6],
+            "subs": subs_by_sec.get(sec, []),
             "lean": lean_lvl,
             "defect": def_code,
             "amended": amended_code,
@@ -431,8 +538,9 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
         sec_to_idx[sec] = node["id"]
         g_nodes.append(node)
 
-    # Collect typed cross-section edges: 3=notwithstanding, 2=subjectTo, 1=deeming, 0=forPurposesOf/ref
+    # Collect FULL typed cross-section edges: 3=notwithstanding, 2=subjectTo, 1=deeming, 0=forPurposesOf/ref
     edge_best: dict[tuple[int, int], int] = {}
+    mod_in_cnt: dict[int, int] = {i: 0 for i in range(len(g_nodes))}
     kind_rank = {"notwithstanding": 3, "subjectTo": 2, "deeming": 1, "forPurposesOf": 0}
     if inbound_pq.exists():
         rows_e = con.execute(
@@ -450,34 +558,134 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
         u = sec_to_idx.get(str(src_s))
         if u is None:
             continue
-        for dst_s in targets[:8]:
+        for dst_s in targets:
             v = sec_to_idx.get(str(dst_s))
             if v is not None and u != v and (u, v) not in edge_best:
                 edge_best[(u, v)] = 0
 
-    # Keep all override/deeming edges (types 3, 2, 1) + top hub citation edges up to 1,900 edges for crisp 60fps rendering
+    for (u, v), rk in edge_best.items():
+        if rk >= 1:
+            mod_in_cnt[v] = mod_in_cnt.get(v, 0) + 1
+    for nd in g_nodes:
+        nd["modIn"] = mod_in_cnt.get(nd["id"], 0)
+        nd["complexity"] = round(
+            math.log2(1 + nd["clauseCnt"]) * 2.2
+            + math.log2(1 + nd["formulaCnt"]) * 3.0
+            + math.log2(1 + nd["modIn"] * 2 + nd["defCnt"]) * 2.4,
+            2,
+        )
+
+    # Pure-Python PageRank on FULL unfiltered citation + modifier graph
+    n_cnt = len(g_nodes)
+    out_adj: list[list[int]] = [[] for _ in range(n_cnt)]
+    undir_w: list[dict[int, float]] = [{} for _ in range(n_cnt)]
+    for (u, v), rk in edge_best.items():
+        out_adj[u].append(v)
+        w = 1.0 + rk * 1.25
+        undir_w[u][v] = undir_w[u].get(v, 0.0) + w
+        undir_w[v][u] = undir_w[v].get(u, 0.0) + w
+
+    pr = [1.0 / n_cnt] * n_cnt
+    damping = 0.85
+    for _ in range(32):
+        sink_sum = sum(pr[i] for i in range(n_cnt) if not out_adj[i])
+        nxt = [(1.0 - damping + damping * sink_sum) / n_cnt] * n_cnt
+        for u in range(n_cnt):
+            deg = len(out_adj[u])
+            if deg:
+                share = damping * pr[u] / deg
+                for v in out_adj[u]:
+                    nxt[v] += share
+        pr = nxt
+    max_pr = max(pr) or 1.0
+    for i, nd in enumerate(g_nodes):
+        nd["pr"] = round(100.0 * pr[i] / max_pr, 2)
+
+    # Weighted asynchronous label-propagation community detection seeded from hubs to reveal cross-Part functional communities
+    comm = [nd["c"] for nd in g_nodes]
+    order = sorted(range(n_cnt), key=lambda i: -pr[i])
+    for _ in range(10):
+        for i in order:
+            if not undir_w[i]:
+                continue
+            scores: dict[int, float] = {nd_c: 0.35 if nd_c == g_nodes[i]["c"] else 0.0 for nd_c in range(num_clusters)}
+            for nb, w in undir_w[i].items():
+                scores[comm[nb]] = scores.get(comm[nb], 0.0) + w
+            comm[i] = max(scores.items(), key=lambda kv: kv[1])[0]
+    for i, nd in enumerate(g_nodes):
+        nd["netComm"] = comm[i]
+
+    # Inter-cluster arterial highway bundles (computed over FULL edge_best before any visual edge cap!)
+    hw_agg: dict[tuple[int, int], list[int]] = {}
+    for (u, v), rk in edge_best.items():
+        cu, cv = g_nodes[u]["c"], g_nodes[v]["c"]
+        if cu != cv:
+            arr = hw_agg.setdefault((cu, cv), [0, 0, 0, 0])
+            arr[rk] += 1
+    highways = [
+        {
+            "src": cu,
+            "dst": cv,
+            "total": sum(cnts),
+            "refs": cnts[0],
+            "deem": cnts[1],
+            "subj": cnts[2],
+            "notw": cnts[3],
+        }
+        for (cu, cv), cnts in sorted(hw_agg.items(), key=lambda kv: -sum(kv[1]))
+        if sum(cnts) >= 3
+    ]
+
+    # Executable tax-and-benefit signal propagation spine mapped directly onto galaxy section stars
+    signal_spine = [
+        {"src": "5", "dst": "3", "role": "flow", "label": "Employment wages -> Net Income s.3(a)"},
+        {"src": "9", "dst": "3", "role": "flow", "label": "Business profit -> Net Income s.3(a)"},
+        {"src": "12", "dst": "3", "role": "flow", "label": "Property/investment income -> Net Income s.3(a)"},
+        {"src": "38", "dst": "3", "role": "flow", "label": "Taxable capital gains -> Net Income s.3(b)"},
+        {"src": "146", "dst": "60", "role": "deduct", "label": "RRSP contribution -> Subdiv. E deduction"},
+        {"src": "60", "dst": "3", "role": "deduct", "label": "Subdiv. E deductions reduce s.3(c) Net Income"},
+        {"src": "4", "dst": "3", "role": "gate", "label": "Per-source ring-fencing s.4(1)(a)"},
+        {"src": "257", "dst": "3", "role": "gate", "label": "Act-wide max(0, x) floor clamps negative net income"},
+        {"src": "3", "dst": "2", "role": "flow", "label": "Net Income -> Division C Taxable Income"},
+        {"src": "3", "dst": "111", "role": "flow", "label": "Current-year loss enters 20-yr s.111(8) NCL pool"},
+        {"src": "257", "dst": "111", "role": "gate", "label": "s.257 clamps s.111(8) NCL formula terms at $0"},
+        {"src": "111", "dst": "2", "role": "deduct", "label": "Loss carryback/carryforward reduces Taxable Income"},
+        {"src": "2", "dst": "117", "role": "flow", "label": "Taxable Income -> Federal bracket schedule s.117(2)"},
+        {"src": "117.1", "dst": "117", "role": "index", "label": "Annual unrounded CPI chain indexes bracket thresholds"},
+        {"src": "117", "dst": "118", "role": "index", "label": "Lowest marginal rate (Bill C-4: 15%->14%) scales non-refundable credits"},
+        {"src": "117.1", "dst": "118", "role": "index", "label": "CPI chain indexes Basic Personal Amount"},
+        {"src": "3", "dst": "122.7", "role": "flow", "label": "Adjusted Net Income drives CWB phase-out taper"},
+        {"src": "5", "dst": "122.7", "role": "flow", "label": "Working income drives CWB phase-in"},
+        {"src": "117.1", "dst": "122.7", "role": "index", "label": "Unrounded CPI chain indexes CWB max & thresholds"},
+        {"src": "257", "dst": "122.7", "role": "gate", "label": "s.257 clamps CWB phase-in/taper excesses at $0"},
+        {"src": "122.71", "dst": "122.7", "role": "override", "label": "Provincial reconfiguration overrides federal CWB (AB/QC/NU)"},
+        {"src": "3", "dst": "122.61", "role": "flow", "label": "Adjusted Family Net Income drives CCB taper"},
+        {"src": "3", "dst": "180.2", "role": "flow", "label": "Net Income drives Part I.2 OAS recovery tax"},
+        {"src": "245", "dst": "3", "role": "override", "label": "GAAR redetermines tax consequences of abusive avoidance"},
+    ]
+
+    # Keep all override/deeming edges (types 3, 2, 1) + top hub citation edges up to 2,400 edges
     scored_edges = sorted(
         edge_best.items(),
         key=lambda kv: (kv[1], g_nodes[kv[0][0]]["lean"] + g_nodes[kv[0][1]]["lean"], g_nodes[kv[0][1]]["inDeg"]),
         reverse=True,
-    )[:1900]
+    )[:2400]
 
-    # Fast 25-iteration collision & spring relaxation so zero circles overlap!
-    n_cnt = len(g_nodes)
+    # Collision & spring relaxation with larger inter-cluster breathing space so nebulae have negative space
     radii = [
-        4.2 + min(15.0, math.log2(1 + nd["inDeg"] + nd["tcc"] * 0.4) * 2.1) + (2.2 if nd["lean"] >= 2 else 0)
+        3.8 + min(13.5, math.log2(1 + nd["inDeg"] + 1) * 1.85)
         for nd in g_nodes
     ]
     for nd, rad_i in zip(g_nodes, radii):
         nd["r"] = round(rad_i, 1)
 
-    for _ in range(28):
+    for _ in range(32):
         for i in range(n_cnt):
             xi, yi, ri = g_nodes[i]["x"], g_nodes[i]["y"], radii[i]
             for j in range(i + 1, n_cnt):
                 dx = g_nodes[j]["x"] - xi
                 dy = g_nodes[j]["y"] - yi
-                min_d = ri + radii[j] + 4.5
+                min_d = ri + radii[j] + 5.2
                 if abs(dx) < min_d and abs(dy) < min_d:
                     d2 = dx * dx + dy * dy
                     if d2 < min_d * min_d:
@@ -487,17 +695,19 @@ def build_full_ita_galaxy(reaudit: dict[str, Any]) -> dict[str, Any]:
                         g_nodes[i]["y"] -= dy * push
                         g_nodes[j]["x"] += dx * push
                         g_nodes[j]["y"] += dy * push
-        # Gentle pull back toward cluster center
         for i, nd in enumerate(g_nodes):
             cl = GALAXY_CLUSTERS[nd["c"]]
-            nd["x"] = round(nd["x"] + (cl["cx"] - nd["x"]) * 0.04, 1)
-            nd["y"] = round(nd["y"] + (cl["cy"] - nd["y"]) * 0.04, 1)
+            nd["x"] = round(nd["x"] + (cl["cx"] - nd["x"]) * 0.038, 1)
+            nd["y"] = round(nd["y"] + (cl["cy"] - nd["y"]) * 0.038, 1)
 
     g_edges = [[u, v, t] for (u, v), t in scored_edges]
     return {
         "clusters": GALAXY_CLUSTERS,
         "nodes": g_nodes,
         "edges": g_edges,
+        "highways": highways,
+        "signalSpine": signal_spine,
+        "polymorphicTerms": polymorphic_terms,
     }
 
 
