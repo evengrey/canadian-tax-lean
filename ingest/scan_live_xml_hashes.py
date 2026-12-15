@@ -25,8 +25,14 @@ DEFAULT_FRA_XML = REPO.parent / "data" / "lims-xml" / "fra" / "I-3.3.xml"
 ANCHORS_LEAN = REPO / "CanTax" / "Generated" / "LimsAnchors.lean"
 OUT_LIVE_LEAN = REPO / "CanTax" / "Generated" / "LiveXmlHashes.lean"
 
-LIVE_ENG_URL = "https://laws-lois.justice.gc.ca/eng/XML/I-3.3.xml"
-LIVE_FRA_URL = "https://laws-lois.justice.gc.ca/fra/XML/I-3.3.xml"
+LIVE_ENG_URLS = [
+    "https://laws-lois.justice.gc.ca/eng/XML/I-3.3.xml",
+    "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/I-3.3.xml",
+]
+LIVE_FRA_URLS = [
+    "https://laws-lois.justice.gc.ca/fra/XML/I-3.3.xml",
+    "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/fra/lois/I-3.3.xml",
+]
 LIMS_ID_ATTR = "{http://justice.gc.ca/lims}id"
 
 
@@ -73,10 +79,20 @@ def extract_tracked_lims_pairs(anchors_lean: Path) -> list[tuple[str, str]]:
     return pairs
 
 
-def download_url(url: str, dest: Path) -> None:
-    req = urllib.request.Request(url, headers={"User-Agent": "CanTax-CI-LiveScanner/0.2"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        dest.write_bytes(resp.read())
+def download_with_fallback(urls: list[str], dest: Path) -> None:
+    last_err: Exception | None = None
+    for url in urls:
+        try:
+            print(f"[G1-LiveScan] Fetching {url} ...")
+            req = urllib.request.Request(url, headers={"User-Agent": "CanTax-CI-LiveScanner/0.2"})
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                dest.write_bytes(resp.read())
+            return
+        except Exception as err:
+            print(f"[G1-LiveScan] Primary/mirror failed ({url}): {err}")
+            last_err = err
+    assert last_err is not None
+    raise last_err
 
 
 def main() -> None:
@@ -94,10 +110,8 @@ def main() -> None:
         tmp_dir.mkdir(parents=True, exist_ok=True)
         eng_path = tmp_dir / "I-3.3_eng.xml"
         fra_path = tmp_dir / "I-3.3_fra.xml"
-        print(f"[G1-LiveScan] Fetching {LIVE_ENG_URL} ...")
-        download_url(LIVE_ENG_URL, eng_path)
-        print(f"[G1-LiveScan] Fetching {LIVE_FRA_URL} ...")
-        download_url(LIVE_FRA_URL, fra_path)
+        download_with_fallback(LIVE_ENG_URLS, eng_path)
+        download_with_fallback(LIVE_FRA_URLS, fra_path)
 
     pairs = extract_tracked_lims_pairs(ANCHORS_LEAN)
     eng_idx = index_by_lims_id(eng_path)
