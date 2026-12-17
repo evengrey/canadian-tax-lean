@@ -16,7 +16,7 @@
     "ita.s111_8.non_capital_loss"
   ],
   "oracle_0_catax_s3_net_income": {
-    "scope_note": "Compares CanTax s3NetIncomeIR (ITA s. 3(a)-(f)) against lexifina/lean-tax-models CaTax.income.net over 100,000 synthetic returns with positive & negative self-employment/rental sources and Subdivision E deductions.",
+    "scope_note": "Compares CanTax s3NetIncomeIR (ITA s. 3(a)-(f)) against a Python transcription of lexifina/lean-tax-models CaTax.income.net (not Lexifina's executable) over 100,000 synthetic returns with positive & negative self-employment/rental sources and Subdivision E deductions.",
     "taxpayers_compared": 100000,
     "exact_cent_matches": 100000,
     "agreement_rate_pct": 100.0
@@ -41,7 +41,9 @@
     "documented_scope_differences": [
       "CaTax models s. 122.7(2) basic CWB only (omits s. 122.7(3) disability supplement).",
       "When claimant did not file a return (419 cases) while eligible spouse filed, CaTax computes household CWB on spouse's return whereas CanTax evaluates the specific claimant's return."
-    ]
+    ],
+    "comparator": "Python transcription of CaTax (CaTax/Household.lean cwb, CaTax/CwbStatus.lean), 2024-2025 parameters; Lexifina's executable not run.",
+    "reading_of_the_419": "Not an error in CaTax: s. 122.7(2) lets the eligible spouse who files claim the family amount, which is what CaTax does. CanTax evaluates only the designated claimant's return."
   },
   "oracle_3_policyengine_canada": {
     "households_compared_all": 100000,

@@ -1,0 +1,47 @@
+{
+  "comparator": "lexifina/lean-tax-models@4771f36b001581fd91cce1a6bb836fdf4b467364 global/americas/ca/lean, executable caglobal (Canada federal + Ontario 2025)",
+  "transcription": "oracles/fuzz_100k_oracles.py catax_oracle_cents, 2025 parameters (params/ita_122_7_cwb.yaml)",
+  "scope": "tax year 2025; adults 19+; wages only; resident, not exempt, no student or prison facts; no disability supplement; adjusted net income = caglobal netIncomeCents",
+  "seed": 20261217,
+  "households": 20000,
+  "exact_cent_matches": 20000,
+  "agreement_pct": 100.0,
+  "caglobal_cwb_nonzero": 8467,
+  "caglobal_cwb_at_maximum": 2026,
+  "caglobal_cwb_partly_phased_out": 1929,
+  "by_household_kind": {
+    "couple": {
+      "matches": 4610,
+      "cases": 4610
+    },
+    "couple+children": {
+      "matches": 3027,
+      "cases": 3027
+    },
+    "couple+children+nonfiler": {
+      "matches": 516,
+      "cases": 516
+    },
+    "couple+nonfiler": {
+      "matches": 823,
+      "cases": 823
+    },
+    "single": {
+      "matches": 6089,
+      "cases": 6089
+    },
+    "single+children": {
+      "matches": 4043,
+      "cases": 4043
+    },
+    "single+children+nonfiler": {
+      "matches": 359,
+      "cases": 359
+    },
+    "single+nonfiler": {
+      "matches": 533,
+      "cases": 533
+    }
+  },
+  "first_differences": []
+}

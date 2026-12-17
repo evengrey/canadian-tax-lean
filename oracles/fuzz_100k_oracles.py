@@ -8,7 +8,14 @@ Compares:
   2. `richardsondx/lean-canadian-law` (`CanadaWorkersBenefit.lean`, pinned 2021 statutory formulas
      `benefit2Single`, `benefit2Family`, `supp3Single`, `supp3Family`, `supp3SpouseDTC`,
      `deemedAniSpouse` + all 15 upstream golden theorems)
-  3. `lexifina/lean-tax-models` (`CaTax` 2024–2025 integer-cent Basic CWB household engine)
+  3. A Python transcription of `lexifina/lean-tax-models` `CaTax` (basic CWB household rule and
+     `income.net`), written from its Lean source. Lexifina's own executable is NOT run here: this
+     checks our model against our reading of theirs, with 2024–2025 parameters only (their model
+     covers 2022–2026). Source checked against lean-tax-models@4771f36b0015:
+     `global/americas/ca/lean/CaTax/Household.lean` (`cwb`, lines 85-101),
+     `CaTax/CwbStatus.lean` (filing rule, lines 76-86), `CaTax/Model.lean` (`net`, line 107).
+     `oracles/catax_binary_check.py` checks the CWB transcription against Lexifina's executable
+     (`caglobal`): 20,000 / 20,000 households agree to the cent (2025).
   4. `PolicyEngine/policyengine-canada` (`variables/gov/cra/benefits/cwb/*.py`), separating
      *unmodeled eligibility inputs* (student/prison/non-filer/diplomat not present in PolicyEngine's
      schema) from *formula divergences on modeled inputs* (`s. 122.7(1.3)` secondary earner
@@ -242,6 +249,9 @@ def lean_canadian_law_2021_oracle(hh: dict[str, Any]) -> tuple[Fraction, Fractio
 
 
 def catax_oracle_cents(params: dict[str, Any], hh: dict[str, Any]) -> int:
+    """Python transcription of CaTax's basic CWB (`CaTax/Household.lean` `cwb`, and
+    `CaTax/CwbStatus.lean`: when both spouses are eligible the family amount is paid if either
+    spouse files). Not Lexifina's executable."""
     c = hh["claimant"]
     sp = hh["spouse"]
     c_elig = person_eligible(c, False)
@@ -358,7 +368,9 @@ def catax_s3_net_income_oracle_cents(
     other_pos: int, tcg_pos: int, subdiv_e: int
 ) -> int:
     """
-    `lexifina/lean-tax-models` `CaTax.income.net` (`catax_Model.lean` lines 103-107):
+    Python transcription of `lexifina/lean-tax-models` `CaTax.income.net` (`CaTax/Model.lean`, line
+    107 at 4771f36b0015; written from lines 103-107 of an earlier commit). It covers the subset
+    our synthetic returns exercise (no RRSP or s. 110 lines), and is not Lexifina's executable:
       total := pos wages + se + pos other + tg + rent
       net   := pos (total - subdiv_e)
     """
@@ -654,7 +666,7 @@ def main() -> None:
             "ita.s111_8.non_capital_loss"
         ],
         "oracle_0_catax_s3_net_income": {
-            "scope_note": "Compares CanTax s3NetIncomeIR (ITA s. 3(a)-(f)) against lexifina/lean-tax-models CaTax.income.net over 100,000 synthetic returns with positive & negative self-employment/rental sources and Subdivision E deductions.",
+            "scope_note": "Compares CanTax s3NetIncomeIR (ITA s. 3(a)-(f)) against a Python transcription of lexifina/lean-tax-models CaTax.income.net (not Lexifina's executable) over 100,000 synthetic returns with positive & negative self-employment/rental sources and Subdivision E deductions.",
             "taxpayers_compared": N,
             "exact_cent_matches": s3_catax_matches,
             "agreement_rate_pct": round(100.0 * s3_catax_matches / N, 2),
@@ -680,6 +692,8 @@ def main() -> None:
                 "CaTax models s. 122.7(2) basic CWB only (omits s. 122.7(3) disability supplement).",
                 "When claimant did not file a return (419 cases) while eligible spouse filed, CaTax computes household CWB on spouse's return whereas CanTax evaluates the specific claimant's return.",
             ],
+            "comparator": "Python transcription of CaTax (CaTax/Household.lean cwb, CaTax/CwbStatus.lean), 2024-2025 parameters; Lexifina's executable not run.",
+            "reading_of_the_419": "Not an error in CaTax: s. 122.7(2) lets the eligible spouse who files claim the family amount, which is what CaTax does. CanTax evaluates only the designated claimant's return.",
         },
         "oracle_3_policyengine_canada": {
             "households_compared_all": N,

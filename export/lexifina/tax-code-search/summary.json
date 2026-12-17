@@ -1,0 +1,29 @@
+{
+  "built_utc": "2026-12-17T09:09:14Z",
+  "xml_current_dates": {
+    "ITA": "2026-11-12",
+    "ETA": "2026-10-29",
+    "ITR": "2026-11-12"
+  },
+  "candidates": 64,
+  "dispositions": {
+    "new_candidate": 49,
+    "needs_reading_historical_wording": 7,
+    "already_held_by_lexifina": 6,
+    "duplicate_of_earlier_item": 1,
+    "lexifina_withdrew_same_point": 1
+  },
+  "by_issue_type": {
+    "unbalanced-parenthesis/raw": 30,
+    "repealed-reference/raw": 27,
+    "malformed-label/raw": 5,
+    "repealed-reference/withdrawn": 1
+  },
+  "official_xml": "justicecanada/laws-lois-xml@37bd482b1bbcff2da542853f6b14c7cf5b6f836f",
+  "quote_found_in_official_xml": {
+    "True": 63
+  },
+  "quote_found_in_lexifina_copy": {
+    "True": 63
+  }
+}

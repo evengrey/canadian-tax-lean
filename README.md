@@ -52,11 +52,20 @@ canadian-tax-lean/
 - **Standalone CRA Form Refinement**: Standalone line-by-line CRA `(T1 Line 23600, Form T1A Part 1)` agrees with `(ITA s. 3, s. 111(8))` to **`$0.00`**, and standalone line-by-line CRA **`Schedule 6 (Form 5000-S6)`** agrees with `ITA s. 122.7(2)–(3)` within **`≤ $0.01`** for every `DatedParams` schedule (`9` distinct schedules across `18` `(TaxYear, Province)` lookup entries; `0` violations across `100,000` fuzzed cent-level returns; empirical max drift `$0.0095`).
 - **`100,000`-Household 4-Oracle Comparison**:
   - `100,000 / 100,000` (`100.00%`) exact rational agreement with `richardsondx/lean-canadian-law`'s verbatim 2021 unindexed `Expr` formulas.
-  - `99,581 / 100,000` (`99.58%`) raw unfiltered cent agreement with `lexifina/lean-tax-models` (`CaTax` Basic CWB; `419` cases reflect non-filer claimant vs. filer-spouse household routing).
+  - `99,581 / 100,000` (`99.58%`) raw unfiltered cent agreement with **our Python transcription** of `lexifina/lean-tax-models` `CaTax` Basic CWB (2024–2025 parameters; see `oracles/fuzz_100k_oracles.py`). Checked against Lexifina's own executable: `oracles/catax_binary_check.py` builds nothing itself but runs `caglobal` (lean-tax-models@4771f36b, Canada 2025) and the transcription on the same 20,000 households (8,467 with a non-zero benefit, 1,929 in the phase-out, 2,231 with an adult who filed no return): `20,000 / 20,000` exact cent agreement on the CWB (`oracles/out/catax_binary_check.json`). The `419` other cases are a limit of CanTax, not an error in CaTax: when the designated claimant did not file but the eligible spouse did, s. 122.7(2) lets the spouse claim the family amount, as CaTax does, while CanTax evaluates only the claimant's return.
   - Across `79,260` strictly in-scope resident-filer households in `PolicyEngine-Canada` (excluding student/prison/diplomat flags absent from `PolicyEngine`'s inputs), `7,853` households diverge due to missing `s. 122.7(1.3)` secondary earner exemption and `family_working_income` in `s. 122.7(3)[C]`.
-- **Raw Official LIMS XML Audit**: `63 / 67` `v1` surfaced items confirmed directly in raw official Justice Canada LIMS XML (`32` unbalanced parenthesis / malformed `<Label>` tokens—including English consolidation typos in `ITA s. 3(c)` `lims:id="279758"` and `s. 12.4` `lims:id="280795"` `<Label>(b</Label>` confirmed against well-formed French XML—plus `31` active cross-references to `<Repealed>` provisions; `4` A2AJ numbering artifacts retracted).
+- **Drafting faults, rebuilt for Lexifina's record format (17 Dec 2026)**: `export/lexifina/` re-derives every item from the official XML and writes it in the shape of `lexifina/tax-code-search` `findings/issues.jsonl`: `63` records (`30` unbalanced parentheses, `5` malformed labels, `28` references to repealed provisions; one v1 duplicate dropped). Every quote is found word for word in Justice Canada's published XML (`justicecanada/laws-lois-xml` at `37bd482b`, byte-identical to the files read) and in Lexifina's own copy (`lexifina/canada-law`). `7` are already in `tax-code-search` (`6` held, `1` withdrawn there), and `7` references to repealed provisions carry wording that may keep them alive for earlier years and must be read before they are reported. All records are `raw`: found, and not yet checked by hand. See `export/lexifina/README.md`.
+- **Raw Official LIMS XML Audit (v1 re-audit, superseded by the line above)**: `63 / 67` `v1` surfaced items confirmed directly in raw official Justice Canada LIMS XML (`32` unbalanced parenthesis / malformed `<Label>` tokens—including English consolidation typos in `ITA s. 3(c)` `lims:id="279758"` and `s. 12.4` `lims:id="280795"` `<Label>(b</Label>` confirmed against well-formed French XML—plus `31` active cross-references to `<Repealed>` provisions; `4` A2AJ numbering artifacts retracted).
 
 ---
+
+## How this was made
+
+Most of the code, proofs and text in this repository were written with AI models (Claude Code, OpenAI GPT and Gemini sessions, named in the commit history and in `FINDINGS.md`). Results are checked by the Lean kernel, by the CI gates and by the comparisons described above; drafting-fault records in `export/lexifina/` are marked `raw` until checked by hand against the official page.
+
+## Licence
+
+The repository is under Apache-2.0 (`LICENSE`). The contents of `export/lexifina/`, prepared for contribution to Lexifina's CC0 repositories, are also dedicated to the public domain under CC0 1.0 (`export/lexifina/LICENSE`).
 
 ## Reproducing Everything End-to-End
 
