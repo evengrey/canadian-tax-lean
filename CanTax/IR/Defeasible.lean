@@ -22,7 +22,10 @@ incorporating all soundness checks from the Gemini–Claude–GPT architectural 
 - **Decidable Graph Well-Formedness (`DefeasibleSpec.wellFormed`)**: Verifies unique non-empty
   rule IDs, valid edge endpoints, and global priority acyclicity.
 - **Structural Spec Digest (`DefeasibleSpec.specHash`)**: Computes a deterministic 64-bit hash
-  over rules, clause digests, and priority edges (eliminating hardcoded dummy hashes).
+  over rule ids, clause digests, and priority edges. It cannot see a rule's `cond` or `val`
+  (functions), so on its own it does not detect an edit to what a rule tests or returns.
+  Bind reviews to `DefeasibleSpec.reviewHash spec (logic_hash% decl)` instead, which mixes in the
+  elaboration-time logic hash of the defining declaration (`CanTax.Elab.LogicHash`).
 -/
 
 @[expose] public section
@@ -80,12 +83,21 @@ structure DefeasibleSpec (σ α : Type) where
   rules : List (Rule σ α)
   edges : List PriorityEdge
 
-/-- Structural 64-bit digest over a `DefeasibleSpec`'s rules, clause hashes, and priority edges. -/
+/-- Structural 64-bit digest over a `DefeasibleSpec`'s rule ids, clause hashes, and priority edges.
+It does not cover the rules' `cond` / `val` functions: use `reviewHash` to bind a review. -/
 def DefeasibleSpec.specHash {σ α : Type} (spec : DefeasibleSpec σ α) : UInt64 :=
   let hRules := spec.rules.foldl (fun acc r =>
     mixHash acc (mixHash (hash r.id) (mixHash r.clause.hashEn r.clause.hashFr))) (hash spec.varId)
   spec.edges.foldl (fun acc e =>
     mixHash acc (mixHash (hash e.higher) (hash e.lower))) hRules
+
+/-- The hash a review certificate binds for a `DefeasibleSpec`: `specHash` mixed with
+`logicHash`, which must be `logic_hash% decl` for the declaration that defines `spec`. Unlike
+`specHash` alone, this changes whenever a rule's condition or value, a helper it calls, or the fact
+structure it reads is edited. -/
+def DefeasibleSpec.reviewHash {σ α : Type} (spec : DefeasibleSpec σ α) (logicHash : UInt64) :
+    UInt64 :=
+  mixHash spec.specHash logicHash
 
 /-- Bounded transitive reachability `u ≻⁺ v` along `edges` in at most `fuel` steps. -/
 def reaches (edges : List PriorityEdge) : Nat → String → String → Bool

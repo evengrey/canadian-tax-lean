@@ -13,10 +13,12 @@ public import CanTax.Generated.Params
 public import CanTax.IR.Defeasible
 public import CanTax.IR.FormulaIR
 public import CanTax.Elab.Gates
+public import CanTax.Elab.LogicHash
 public import CanTax.ITA.S003_S111
 public import CanTax.ITA.S122_7_CWB
 public import CanTax.Forms.LinkedT1AndSched6
 public import CanTax.Props.PilotTheorems
+public import CanTax.Props.LogicHashChecks
 
 /-!
 # `CanTax` v2 Verified Statutory Tax Formalization Library

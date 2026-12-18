@@ -6,6 +6,7 @@ Authors: CanTax Formalization Project
 module
 
 public import CanTax.Elab.Gates
+public import CanTax.Elab.LogicHash
 public import CanTax.Forms.LinkedT1AndSched6
 
 /-!
@@ -376,7 +377,7 @@ def pilotRegisteredVars : List RegisteredVar :=
       pinnedHashEn := 4873140152234514680
       pinnedHashFr := 5443781545847979521
       declaredFidelity := .diffTested
-      exprHash := (cwbPersonEligibleSpec false).specHash
+      exprHash := (cwbPersonEligibleSpec false).reviewHash (logic_hash% cwbPersonEligibleSpec)
       modeledFormulaTerms := []
       upstreamVars := []
       contextItems := [
