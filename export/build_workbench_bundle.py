@@ -17,6 +17,7 @@ from __future__ import annotations
 
 from fractions import Fraction
 import json
+import os
 from pathlib import Path
 import re
 from typing import Any
@@ -25,7 +26,9 @@ import duckdb
 import math
 
 REPO = Path(__file__).resolve().parents[1]
-ROOT = REPO.parent
+# External data (db/canlaw.duckdb) is expected in the repo's parent directory by
+# default; set CANTAX_DATA_ROOT to override.
+ROOT = Path(os.environ.get("CANTAX_DATA_ROOT", REPO.parent))
 EXPORT_DIR = REPO / "export"
 WEB_DATA_DIR = REPO / "web" / "data"
 

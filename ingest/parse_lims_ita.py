@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -31,7 +32,9 @@ from typing import Any
 import duckdb
 
 REPO = Path(__file__).resolve().parents[1]
-ROOT = REPO.parent
+# External data (data/lims-xml) is expected in the repo's parent directory by
+# default; set CANTAX_DATA_ROOT to override.
+ROOT = Path(os.environ.get("CANTAX_DATA_ROOT", REPO.parent))
 LIMS_DIR = ROOT / "data" / "lims-xml"
 OUT_DIR = REPO / "ingest" / "out"
 GEN_LEAN_DIR = REPO / "CanTax" / "Generated"
